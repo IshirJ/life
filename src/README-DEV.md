@@ -24,6 +24,10 @@ cd ../repo-life && git add -A && git commit -m "..." && git push origin HEAD:mai
 - ui4.js: everything newer — hero art, header, intro (`ixRun`), JARVIS phone HUD + voice + local intents (`jvIntent`, strict matching, Undo), E2E sheet (verify-before-activate, passphrase variants, "Start fresh with this device's data"), projects grouping, injury daily log (`db.injlog`, `db.meds`), perf CSS (#perfglass, #perfwide).
 - foods.txt: TSV `name, kcal, protein, carbs, fat (per 100 g), source, aliases, serving "grams|label"`; 75,133 rows (USDA, IFCT, OpenNutrition, 132 restaurant components `RC`). See FOOD_SOURCES.md (licences/attribution rules).
 
+## Interfaces
+- Classic (default), Signal (skin.css / skin.js, `html[data-skin="signal"]`) and Ridgeline (skin3.css / skin3.js, `html[data-skin="ridge"]`, photographs in src/rg/ -> /rg/). Chosen in Settings -> Look & feel -> Interface, stored in `db.settings.skin` and mirrored to `localStorage.lifeSkin` so the first paint is already right.
+- Ridgeline only re-tokens Classic's CSS variables and wraps `header`, `buildPane`, `render`, `playIn`, `runSplash`, `lookPanel`, `setLook`, `applyLook`; every wrapper returns the original result unless the skin is on. Design rationale is at the top of skin3.css, the audit it answers is src/AUDIT.md.
+
 ## Server (repo-life/worker)
 - Cloudflare Worker + KV LIFE + Durable Object SyncHub + Workers AI (`AI`).
 - Gemini (owner's free key, stored server-side) with model fallbacks; when its quota is out, /ai/food and /jarvis/ask fall back to Workers AI (Llama 3.2 Vision / 3.3 70B / 3.1 8B).

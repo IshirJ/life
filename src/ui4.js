@@ -1063,6 +1063,8 @@ fitHello=function(){const h=$('#top .hello h1');if(!h)return;h.style.transition=
   const avail=h.parentElement?h.parentElement.clientWidth:h.clientWidth;if(!avail)return;
   const r=document.createRange();r.selectNodeContents(h);const w=r.getBoundingClientRect().width;
   if(w>avail){const fs=parseFloat(getComputedStyle(h).fontSize);h.style.fontSize=Math.max(13,fs*avail/w*.97).toFixed(1)+'px'}requestAnimationFrame(()=>h.style.transition='')};
+/* a web font that arrives late changes the greeting's width after it was fitted: fit again whenever fonts finish loading */
+try{document.fonts&&document.fonts.addEventListener&&document.fonts.addEventListener('loadingdone',()=>requestAnimationFrame(()=>fitHello()))}catch(e){}
 (function(){const t=document.getElementById('top');if(!t||!window.MutationObserver)return;let last=t.classList.contains('float');
   new MutationObserver(()=>{const f=t.classList.contains('float');if(f!==last){last=f;requestAnimationFrame(()=>fitHello())}}).observe(t,{attributes:true,attributeFilter:['class']});
   /* the header animates between floating and normal; measuring mid-animation gave a too-big greeting that ran into the buttons.

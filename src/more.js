@@ -92,7 +92,10 @@ document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closes
 const _openAddM=openAdd;openAdd=function(){
   const k=TABS[state.tab].subs?state.sub[state.tab]:null;
   if(k==='grades')return openClassGrades(null);if(k==='cards')return openCardForm();if(k==='expense')return openMoneyAdd();
-  _openAddM();const b=$('#sheetBody');if(b&&!$('#sheetBody [data-qform]'))b.querySelector('.sh-h')?.insertAdjacentHTML('afterend',quickBar('qcAdd'))};
+  _openAddM();const b=$('#sheetBody');
+  /* only the "Add anything" sheet gets the bar. On a sub-tab + opens that type's form directly, and a form inside a form is dropped by the browser:
+     its icon, field and + landed loose in the entry form, stacked, and that + submitted the entry form instead of the quick add. */
+  if(b&&!b.querySelector('form')&&!$('#sheetBody [data-qform]'))b.querySelector('.sh-h')?.insertAdjacentHTML('afterend',quickBar('qcAdd'))};
 const _openSearchM=openSearch;openSearch=function(){_openSearchM();const q=$('#q');if(!q)return;const hint=document.createElement('div');hint.id='qLog';$('#results').before(hint);
   q.addEventListener('input',()=>{const p=parseQuick(q.value);hint.innerHTML=p&&p.kind!=='scrap'&&q.value.trim().length>2?`<button class="qlog" id="qLogBtn">${ic('bolt')}<span>Add it<small>${esc(p.label)}</small></span><b>↵</b></button>`:''});
   q.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&$('#qLogBtn')){ev.preventDefault();runQuick(q.value);closeSheet()}})};

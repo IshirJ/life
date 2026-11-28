@@ -13,6 +13,14 @@ csp=("default-src 'self'; script-src 'self' 'unsafe-inline' "+SCRIPT_CDN+"; styl
 connect_other=CONNECT_OTHER
 # the Signal interface: one stylesheet keyed off html[data-skin="signal"], inlined so the first paint is already in the right look
 skincss=open('skin.css').read().replace('@H','html:root[data-skin="signal"][data-skin] :is(#top,#view)').replace('@S','html:root[data-skin="signal"]')
+# the Ridgeline interface: its own stylesheet keyed off html[data-skin="ridge"]; @R is a high-specificity scope so nothing of Classic or Signal leaks in
+skin3css=open('skin3.css').read()
+_dk=re.search(r'/\*DARK-BEGIN\*/(.*?)/\*DARK-END\*/',skin3css,flags=re.S).group(1)
+# the dark tokens are written once; "Auto" theme (no data-theme attribute) gets the same block through the system setting
+skin3css=skin3css.replace('/*DARK-END*/','/*DARK-END*/\n@media (prefers-color-scheme:dark){'+_dk.replace('@R[data-theme="dark"]','@R:not([data-theme="light"])')+'}')
+# the JARVIS screen is always dark, so it always gets the dark tokens
+skin3css+=_dk.replace('@R[data-theme="dark"]','@R #jvHud')
+skin3css=re.sub(r'/\*.*?\*/','',skin3css,flags=re.S).replace('@R','html[data-skin="ridge"]:not(#_):not(#_)')
 head=f'''<!doctype html>
 <html lang="en">
 <head>
@@ -21,6 +29,8 @@ head=f'''<!doctype html>
 <style>html,body{{background:#080A09}}html:not(.booted),html:not(.booted) body{{background:#080A09!important}}</style>
 <script>try{{if(localStorage.getItem('lifeSkin')==='signal')document.documentElement.dataset.skin='signal'}}catch(e){{}}</script>
 <style id="skin">{skincss}</style>
+<script>try{{if(localStorage.getItem('lifeSkin')==='ridge'){{document.documentElement.dataset.skin='ridge';var _rl=document.createElement('link');_rl.rel='preload';_rl.as='image';_rl.href='rg/today.webp';document.head.appendChild(_rl)}}}}catch(e){{}}</script>
+<style id="skin3">{skin3css}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="{csp}">
 <script>/* once a server is connected, a second policy narrows connect-src from any *.workers.dev to exactly that server
@@ -68,7 +78,7 @@ except FileNotFoundError: prev=''
 m=re.search(r"life-v(\d+)",prev) or re.search(r"life-v(\d+)",open('sw.src.js').read())
 nv=int(m.group(1))+1
 sw=re.sub(r"life-v\d+",f"life-v{nv}",open('sw.src.js').read(),count=1)
-body=body.replace('/*@@EXT@@*/','\n'.join(open(f).read() for f in ['secure.js','ext.js','more.js','ui2.js','ui3.js','icons.js','ui4.js','feat.js','grades26.js','journey.js','premium.js','skin.js']))
+body=body.replace('/*@@EXT@@*/','\n'.join(open(f).read() for f in ['secure.js','ext.js','more.js','ui2.js','ui3.js','icons.js','ui4.js','feat.js','grades26.js','journey.js','premium.js','skin.js','skin3.js']))
 # one radius scale for the whole app: every single border-radius snaps to 8 / 12 / 16 / 22 / 28
 def _rad(m):
     n=int(m.group(1))
@@ -94,5 +104,6 @@ shutil.copy('notes.js','dist/notes.js')
 shutil.copy('pause.html','dist/pause.html')
 shutil.copy('pf.js','dist/pf.js')
 shutil.copytree('pdfjs','dist/pdfjs',dirs_exist_ok=True)
+shutil.copytree('rg','dist/rg',dirs_exist_ok=True)
 open('dist/sw.js','w').write(sw)
 print('built', re.search(r"life-v\d+",sw).group(0))
