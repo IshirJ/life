@@ -1,0 +1,1772 @@
+0611247355626	Non-alcoholic Cocktail Mix by Green Mountain Coffee Roasters	212	0.0	51.9	0.0	ONB		52|52 g	1mes
+0612781101045	Marie Callender's Ready to Bake by Marie Callender's	261	1.7	39.5	10.9	ONB		119|0.111 pie	1mfq
+0615433210041	Wasabi Sauce by Inland Market	200	0.0	20.0	20.0	ONB		5|5 g	1miu
+0611269313758	Energy Drink, Tangerine by Red Bull	44	0.0	11.2	0.0	ONB		250|8.4 oz	1mli
+0616575030047	Coy's Country, Fruit Cobbler Baking Mix by Coy's Country	360	6.0	86.0	0.0	ONB		50|50 g	1mvg
+0617762259128	Stuffed Beef Cutlets by Mama Vicky's Food	240	15.1	5.3	17.3	ONB		225|225 g	1my1
+0613008715847	Arizona Iced Tea With Lemon Flavor by Arizona	41	0.0	10.3	0.0	ONB		340|11.5 fl oz	1n05
+0613008722869	Black & White Iced Tea With Ginseng & Honey by Arizona	17	0.0	3.9	0.0	ONB		355|12 fl oz	1n8j
+0613008714901	Combo Tray Salsa Chips by Arizona	246	4.6	32.3	12.3	ONB		65|65 g	1nd7
+0618645225971	Milk Chocolate Mini Graham Crackers by Nassau Candy	500	7.5	67.5	22.5	ONB		40|40 g	1nez
+0611247311653	Beverage Mix by Green Mountain Coffee Roasters	195	0.0	54.7	0.0	ONB		51.2|1.8 oz	1nju
+0617395959389	Greek Salad by Farmer's Fridge	131	3.6	12.2	8.1	ONB		360|1 jar	1noo
+0616973004473	Pulled Chicken by Colameco's	196	14.3	16.1	8.9	ONB		56|56 g	1o16
+0611190389181	Little Temptations, Marshmallow Strawberries by Jnc International Inc.	324	5.9	76.5	0.0	ONB		34|34 g	1o1j
+0613008718435	Rx Stress Herbal Iced Tea by Arizona	28	0.0	7.0	0.0	ONB		355|12 fl oz	1o3y
+0611247310861	Waterful, Water Mix, Blissful Berry by Green Mountain Coffee Roasters	0	0.0	0.0	0.0	ONB		40|40 ml	1obe
+0618650295556	Non Pareil Cherry Hearts by The Fresh Market	350	0.0	90.0	0.0	ONB		40|40 g	1ogr
+0610764031396	Whole Lotta Chocolata by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	1oki
+0612781101236	Turtle Pie by Marie Callender's	439	4.3	43.9	27.3	ONB		139|0.2 pie	1okp
+0619159877113	Puffed Potato Snack by Jersey Italian Gravy	500	3.6	57.1	25.0	ONB		28|28 g	1otj
+0618650692782	The Fresh Market, Candy, Strawberry Hearts by The Fresh Market	342	2.6	81.6	0.0	ONB		38|38 g	1otk
+0617037565251	Tamarind Pulp With Chilli by Tierra Madre	248	0.5	58.3	1.1	ONB		60|60 g	1oty
+0614458514493	Coconut Milk With Jungle Peanuts & Sea Salt by Kitchen Table Games	506	9.4	46.9	37.5	ONB		32|32 g	1ovb
+0610129084968	Mediterrancean Patties by Veggie Patch	171	7.1	21.4	8.6	ONB		70|70 g	1oya
+0612524799195	Gluten Be Gone, Delicious Oatmeal Raisin Cookie Dough by Imagebuilder Software	393	3.6	67.9	10.7	ONB		28|1 piece	1pdc
+0611269142488	Energy Drink, Orange by Red Bull	0	0.3	0.3	0.0	ONB		355|12 oz	1pf5
+0616973008044	Maple Sausage by Colameco's	250	14.3	3.6	21.4	ONB		28|28 g	1ppy
+0618645319175	Peter's, Solid Dark Chocolate Turkey by Nassau Candy	575	5.0	55.0	37.5	ONB		40|40 g	1pu2
+0618964743484	Homemade Eggplant Salad by Ita	54	0.0	7.1	4.6	ONB		28|28 g	1pv5
+0614074001988	Organic English Muffins by Alpine Valley	213	9.8	44.3	2.5	ONB		61|2.2 oz	1pz0
+0616029068015	Raspberry Sherbet by Oberweis Dairy	128	1.1	28.7	1.6	ONB		94|94 g	1q43
+0616594506080	Mexican Style Cream by La Chona	200	6.7	6.7	20.0	ONB		30|2 tbsp	1qbz
+0613008756802	Fruit Snacks by Arizona	300	3.3	66.7	0.0	ONB		30|30 g	1qm7
+0610764181183	Black Cherry Vanilla Energy Drink by Bang	1	0.0	0.0	0.0	ONB		100|100 ml	1qrr
+0615433300636	Pumpkin Spice, Atlantic Salmon, 2 Bonless Fillets by Inland Market	232	20.4	5.6	13.4	ONB		142|142 g	1qx6
+0614074001858	Hawaiian Rolls by Alpine Valley	321	10.7	57.1	5.4	ONB		28|1 roll	1r2h
+0616136000175	Hushpuppies by Guidry's Catfish	245	4.1	36.7	9.2	ONB		49|3 hushpuppie	1r65
+0613008743406	Golden Bear Lemonade by Arizona	29	0.0	7.5	0.0	ONB		240|240 ml	1rc5
+0613008738228	Sparkling Water by Arizona	2	0.0	0.4	0.0	ONB		240|8 oz	1rk9
+0619360090608	White Balsamic Dressing by Terrapin Ridge Farms	345	0.0	17.2	31.0	ONB		29|29 g	1ros
+0616973011426	Dry Rubbed Peppered Thick Sliced Uncured Bacon by Colameco's	455	27.3	9.1	36.4	ONB		11|11 g	1rvf
+0613008715625	Arizona by Arizona	42	0.0	10.4	0.0	ONB		240|8 fl oz	1rwm
+0619159877069	Boo Chips by Jersey Italian Gravy	464	3.6	60.7	25.0	ONB		28|28 g	1rxm
+0610821069430	Gourmet Taco Seasoning by Mama Socorro's	333	0.0	66.7	0.0	ONB		4.5|4.5 g	1s07
+0617135525300	Seedless Red Raspberry by Moore Good Foods	333	0.0	93.3	0.0	ONB		15|1 tbsp	1s8h
+0616112029350	Mild Classic Guacamole, Mild by Wholly Guacamole	200	3.3	6.7	20.0	ONB		30|2 tbsp	1sfi
+0618650692713	The Fresh Market, Gummi Bears by The Fresh Market	300	5.0	72.5	0.0	ONB		40|40 g	1st9
+0611269000924	Sugar Free Coconut Redbull by Red Bull	4	0.0	0.8	0.0	ONB		250|8.4 oz	1swo
+0617353707953	Baked Puffys by Gibble's Foods	536	10.7	46.4	28.6	ONB		28|28 g	1t4f
+0613008741631	Lemon Tea by Arizona	27	0.0	6.9	0.0	ONB		591|20 fl oz	1t4r
+0611621218387	Buffalo Ranch Dressing by La Nova	117	0.0	6.7	8.3	ONB		30|30 ml	1tfu
+0612781101199	Chocolate Satin Pie Frozen Dessert by Marie Callender's	438	4.1	38.8	29.8	ONB		121|0.167 pie	1tk7
+0619128652246	Nature's Harvest, Spanish Roasted & Salted Peanuts by Nature's Harvest	586	28.6	17.9	50.0	ONB		28|28 g	1tkw
+0616029331294	Sweet Cream Butter by Oberweis Dairy	714	0.0	0.0	78.6	ONB		14|14 g	1tvt
+0619128652253	Nature's Harvest, Roasted & Salted Peanuts by Nature's Harvest	604	28.6	14.3	53.6	ONB		28|28 g	1tyh
+0618645378837	Sour Green Candies by Nassau Candy	357	0.0	90.5	0.0	ONB		42|42 g	1u0f
+0613008737733	Lemon Iced Tea Liquid Water Enhancer by Arizona	0	0.0	0.0	0.0	ONB		1.8|1.75 ml	1u4x
+0613008724818	Arizona, Green Tea With Ginseng and Honey by Arizona	22	0.0	5.9	0.0	ONB		202|1 box	1u99
+0610370113851	Citrus Lime Organic Energy Drink by Spirit Sales & Marketing	0	0.0	3.7	0.0	ONB		355|12 fl oz	1uff
+0616973020107	Roast Beef by Colameco's	125	26.8	0.0	5.4	ONB		56|56 g	1ugh
+0618551600428	Garlic Chipotle Salsa, Medium by Food Pantry	45	0.0	6.1	0.0	ONB		33|2 tbsp	1ujl
+0611190360449	The Candy Tree, Gumballs Candy by Jnc International Inc.	375	0.0	100.0	0.0	ONB		4|4 g	1uog
+0616676092289	Sweet Chili Gormet Rice Snacks by Shearer's, Shearer's Foods	500	7.1	64.3	25.0	ONB		28|28 g	1uq8
+0613911110012	Ostrim, Turkey Snack Stick, Applewood by Ostrim	214	33.3	4.8	6.0	ONB		42|42 g	1uxs
+0619360091025	Tropical Tequila Sauce by Terrapin Ridge Farms	167	0.0	43.3	0.0	ONB		30|2 tbsp	1v3y
+0613008741518	Arizona, Arnold Palmer Iced Tea by Arizona	29	0.0	7.5	0.0	ONB		240|240 ml	1v5j
+0611269235791	Energy Drink, Limeade by Red Bull	4	0.3	0.6	0.0	ONB		355|12 oz	1vah
+0612322030032	Gluten Free Oat Grahams by Nairn's	475	7.5	70.0	20.0	ONB		40|4 cookie	1vgi
+0614583624081	Panapesca Cleaned Octopus by Panapesca	60	14.0	0.5	0.0	ONB		100|100 g	1vuc
+0619309001214	Premium Italian Seasoned Bread Crumbs by Sophia	382	14.7	70.6	4.4	ONB		34|34 g	1vwz
+0612820113411	Almond Rice Sticks With Seaweed Snack Bites, Almond Rice Sticks With Seaweed by Mrs. May's Naturals	500	11.5	57.7	23.1	ONB		26|3 piece	1vy6
+0616932068331	New Day Farms, Microgreens, Sunflower & Radish by Support Quest	33	2.2	4.4	1.1	ONB		90.5|0.5 bag	1w0r
+0611269281125	The Green Edition Kiwi Apple Energy Drink, Kiwi Apple by Red Bull	45	0.3	11.3	0.0	ONB		355|12 oz	1w0w
+0617762259074	Beef & Pork Dumplings by Mama Vicky's Food	227	10.0	31.8	6.4	ONB		110|110 g	1w8t
+0612681448028	Harvest Sweets, Milk Chocolate, Cherries by Cape Cod Provisions	460	2.9	68.6	20.0	ONB		35|35 g	1wa1
+0617353707465	Gibble's, Potato Chips by Gibble's Foods	464	7.1	67.9	21.4	ONB		28|28 g	1whv
+0619309700001	Premium Soy Sauce by Sophia	60	6.7	13.3	0.0	ONB		15|1 tbsp	1wje
+0610563222278	Sweet Action Ice Cream, Raspberry Lime Sorbet by Peoples-Zebra Records	97	0.0	24.8	0.0	ONB		113|113 g	1wk0
+0615984000108	Redners Sharp Cheese by Redner's Warehouse Markets	393	21.4	7.1	32.1	ONB		28|0.25 cup	1wt4
+0611508175123	Pickle Rick Gummy Candy, Dill Pickle by Boston America Corp.	353	4.7	82.4	0.0	ONB		42.5|42.5 g	1wws
+0619360091339	Margarita Jelly by Terrapin Ridge Farms	200	0.0	53.3	0.0	ONB		15|1 tbsp	1wzg
+0610074987741	Latta, Kombucha Raw & Organic, Black Tea by Arizona Chile Pepper Co.	15	0.4	2.9	0.0	ONB		240|240 ml	1x0l
+0615433300711	Buttermilk & Chive Ranch Crusted Tilapia by Inland Market	176	24.6	6.3	5.6	ONB		142|142 g	1xhw
+0616453285606	Smoky Sweet Bbq Sauce by Deaf Man's	132	0.0	32.4	0.0	ONB		34|34 g	1xof
+0611247373972	Chai Latte Coffee Beverage Mix by Green Mountain Coffee Roasters	429	7.1	64.3	17.9	ONB		14|14 g	1xv2
+0610708526919	313 Energy, Energy Drink by Elegant Music	8	0.0	2.0	0.0	ONB		250|250 ml	1xzy
+0613008721916	Arizona, Decaf-zero Green Tea With Ginseng by Arizona	1	0.0	0.6	0.0	ONB		355|12 oz	1y2h
+0611190480925	Little Temptations, Sour Rainbow Belts by Jnc International Inc.	400	2.5	80.0	3.8	ONB		40|40 g	1ycf
+0619923100607	Spreadable Tub Cheese by Squire Mountain	333	14.3	4.8	28.6	ONB		21|21 g	1yfk
+0613008740603	Cowboy Cocktail, Fruit Juice Cocktail by Arizona	35	0.0	9.1	0.0	ONB		340|340 ml	1ygm
+0616973081252	Pork Breakfast Link Sausage by Colameco's	250	15.4	5.8	17.3	ONB		52|52 g	1yju
+0613440000013	Medium Texas Salsa by Clint's	18	0.0	7.1	0.0	ONB		28|2 tbsp	1yss
+0612669513007	100% Grass Fed Beef by Laura's Lean Beef	170	20.5	0.0	9.8	ONB		112|112 g	1ytb
+0619309077004	Sophia, Premium Sunflower Oil & Extra Virgin Olive Oil Mediterranean Blend by Sophia	800	0.0	0.0	93.3	ONB		15|1 tbsp	1yz2
+0616029067544	Oberweis, Super Premium Ice Cream, Egg Nog by Oberweis Dairy	278	3.8	26.6	16.5	ONB		79|79 g	1z3o
+0614156001820	Sour Cream & Cheddar Potato Chips by Uncle Ray's	571	7.1	57.1	35.7	ONB		28|1 oz	1z6o
+0614156062128	Beyond Good!, Potato Chips, Cheddar by Uncle Ray's	571	7.1	57.1	35.7	ONB		28|28 g	1zas
+0611269272833	Energy Drink, Limeade by Red Bull	4	0.3	0.6	0.0	ONB		355|12 oz	1vah
+0619360090561	Sauce by Terrapin Ridge Farms	182	0.0	39.4	4.5	ONB		33|33 g	1zri
+0619128751000	Nature's Harvest, Sun-dried Apricots by Nature's Harvest	275	2.5	65.0	0.0	ONB		40|40 g	1zrj
+0613103053165	Kieran's, Crab Rangoon Dip by Resource Dynamics Inc.	161	14.3	7.1	8.9	ONB		28|28 g	1zti
+0619360091049	Ranch Dressing by Terrapin Ridge Farms	467	3.3	6.7	50.0	ONB		30|2 tbsp	1zvr
+0619128680322	Natural Pinenuts by Nature's Harvest	679	14.3	14.3	67.9	ONB		28|1 oz	200y
+0611247352632	Cafe Escapes, U-pod, Chai Late by Green Mountain Coffee Roasters	429	7.1	64.3	17.9	ONB		14|14 g	2058
+0616973811651	Uncured Turkey Bacon by Colameco's	107	21.4	0.0	3.6	ONB		28|28 g	20e9
+0616112891810	Mashed Avocado by Wholly Guacamole	220	2.0	8.0	20.0	ONB		50|0.25 cup	20ol
+0612781401602	Marie Callenders Peach Cobbler, 32 Oz by Marie Callender's	301	1.8	35.4	16.8	ONB		113|0.125 cobbler	20ov
+0611785106407	Rice Flour by Golden Tropics	364	3.6	80.4	0.9	ONB		56|56 g	20qt
+0610696150424	Authentic Ethiopian Flat Bread by M & P Plastics	74	2.9	14.7	0.6	ONB		340|12 oz	20re
+0619360091292	Cinnamon Graham Pretzels by Terrapin Ridge Farms	429	7.1	85.7	7.1	ONB		28|28 g	20zd
+0616806681628	Marinara Pizza and Cooking Sauce by Coppola	49	0.8	4.9	3.7	ONB		123|123 g	211u
+0618645319168	Peter's, Solid Dark Chocolate Turkey by Nassau Candy	575	5.0	55.0	37.5	ONB		40|40 g	1pu2
+0613008764746	Arizona Super Lxr Citrus Lemon Lime by Arizona	6	0.0	4.2	0.0	ONB		240|8 oz	217g
+0610395788966	Natural Tamarind by Pine Tree Productions	267	0.0	66.7	0.0	ONB		15|15 g	217x
+0616594506059	Authentic Mexican Cheese by La Chona	357	21.4	7.1	25.0	ONB		28|0.25 cup	2183
+0617215927208	Organic Hummus by Baba Small Batch	167	5.6	16.7	9.7	ONB		36|36 g	21ea
+0613008742195	Arizona, Natural Energy Drink, Watermelon by Arizona	29	0.0	7.5	0.0	ONB		240|8 oz	21ii
+0611785108050	Golden Tropics, Cocoyam Fufu Flour by Golden Tropics	267	2.0	84.0	0.1	ONB		100|100 g	21jy
+0616973701709	All Natural Uncured Pepperoni Snack Sticks by Colameco's	391	21.7	4.3	30.4	ONB		23|23 g	21ra
+0610563222124	Sweet Action, Ice Cream, Cherry Basil by Peoples-Zebra Records	188	2.4	16.5	11.8	ONB		85|85 g	21u8
+0616973701631	Turkey Snack Sticks by Colameco's	348	34.8	8.7	19.6	ONB		23|23 g	21zf
+0617353708219	Old Fashion Mini Pretzels by Gibble's Foods	393	10.7	78.6	5.4	ONB		28|28 g	221a
+0619309000750	Italian Green Olives by Sophia	150	0.0	3.3	16.7	ONB		30|30 g	226s
+0619309070722	Premium Onions Coktail by Sophia	0	0.0	0.0	0.0	ONB		10|5 onion	228o
+0619309070524	Premium Honey by Sophia	333	0.0	81.0	0.0	ONB		21|21 g	228t
+0619801991907	Salvadorian Style Sour Cream by La Vaquita	179	0.0	0.0	17.9	ONB		28|2 tbsp	229c
+0619309000620	Original Everything Flatbread by Sophia	424	10.6	70.7	8.8	ONB		28.3|28.3 g	22gn
+0617389881726	Chicken Marsala With Penne Pasta by Clearly Cuisine	121	7.1	12.9	3.2	ONB		140|140 g	22h7
+0610585457979	Ish, Premium Horseradish, Crafted With Fresh Garlic by Lineberry Vine Company	200	0.0	40.0	0.0	ONB		5|1 tsp	22lh
+0610563197095	Green Tea Chocolate Chunk by Peoples-Zebra Records	219	0.0	21.9	13.2	ONB		114|0.667 cup	22mi
+0618645320898	Nancy Adams, Milk Chocolate Covered Caramels by Nassau Candy	395	2.6	57.9	15.8	ONB		38|38 g	22nc
+0618650692775	The Fresh Market, Conversation Hearts Candy by The Fresh Market	400	0.0	97.5	0.0	ONB		40|40 g	22rx
+0610563197033	Ice Cream by Peoples-Zebra Records	186	4.4	12.4	12.4	ONB		113|113 g	22tb
+0612781102202	Frozen Pie Dessert by Marie Callender's	451	3.5	58.4	22.1	ONB		113|0.125 pie	22u4
+0616136021231	Catfish Fillet by Guidry's Catfish	80	14.3	0.0	3.1	ONB		112|112 g	2369
+0613008740580	Fruit Juice Cocktail by Arizona	35	0.0	9.1	0.0	ONB		340|11.5 oz	237n
+0611340100048	Prima Frutta Strawberry Preserve by Menz & Gasser Inc.	250	5.0	65.0	0.0	ONB		20|20 g	23ab
+0617526300721	C'mon Man, Fish Fry by Targil	333	0.0	66.7	3.3	ONB		15|15 g	23ai
+0613008759742	Arizona Rx Energy Herbal Tonic by Arizona	42	0.0	11.0	0.0	ONB		355|12 oz	23cn
+0610563222148	Sweet Action, Ice Cream, Raspberry Chip by Peoples-Zebra Records	212	2.4	21.2	12.9	ONB		85|85 g	23gf
+0617037959135	Cajun Style Dirty Rice by Tierra Madre	115	4.4	16.8	3.1	ONB		113|113 g	23rb
+0613008740931	Arizona, Sun Brewed Style Iced Tea, Lemon by Arizona	29	0.0	9.2	0.0	ONB		240|240 ml	23tg
+0613008737443	Arizona, Soda Shaq, Orange Cream Soda, Orange by Arizona	38	0.0	10.0	0.0	ONB		240|240 ml	23ze
+0611247358382	Hot Cocoa by Green Mountain Coffee Roasters	400	6.7	60.0	20.0	ONB		15|15 g	24cv
+0618645275303	Clever Candy, Happy New Year Milk Chocolate Bar by Nassau Candy	531	4.1	65.3	28.6	ONB		49|49 g	24f1
+0617037449247	Herbal Tea Blend by Tierra Madre	356	6.7	80.0	0.0	ONB		45|45 g	24hj
+0616806681659	Pizza & Cooking Sauce by Coppola	81	2.4	9.8	3.7	ONB		123|123 g	24qm
+0612510090909	Pretzel Sub by Premo	229	11.8	31.8	5.3	ONB		170|170 g	24tk
+0611625102347	Onion Roll by Knickerbocker Baking Company	310	9.9	56.3	5.6	ONB		71|71 g	24xn
+0617389897024	Seasoned Chicken Breast by Clearly Cuisine	89	7.5	11.8	1.2	ONB		280|1 container	250r
+0614133710028	Willow Creek Northwest, Garlic Pepper Red King Salmon by Willow Creek Northwest	161	21.4	2.7	7.1	ONB		56|56 g	253e
+0617209895476	Jumbo Sunflower Seeds by Pistachio Usa Inc.	607	17.9	21.4	57.1	ONB		28|28 g	254h
+0618645298760	Nassau Candy, Gummy Frogs Candy by Nassau Candy	390	7.3	90.2	0.0	ONB		41|41 g	2557
+0612884887419	Organic Chai Black Tea Latte by Third Street	50	0.0	13.3	0.0	ONB		120|120 ml	2576
+0615433300483	Atlantic Salmon by Inland Market	215	19.7	2.1	13.4	ONB		142|142 g	258s
+0617389861452	Braised Beef Stew With Potatoes & Carrots by Clearly Cuisine	94	5.9	10.0	3.5	ONB		170|170 g	25ce
+0618551600343	Fruit Poha Berries Infused With Pineapple Juice, Fruit Poha Berries by Food Pantry	300	5.0	67.5	6.2	ONB		40|40 g	25f1
+0613008756499	Iced Tea With Lemon Flavor by Arizona	42	0.0	10.4	0.0	ONB		355|12 fl oz	25r6
+0616241244150	Fully Cooked Chicken Breast Strip Fritter With Rib Meat by Cedar Mountain Trading	222	18.1	13.9	9.7	ONB		72|72 g	25vq
+0619309000675	Whole Wheat Flatbread by Sophia	459	10.6	70.7	10.6	ONB		28.3|28.3 g	264l
+0616973007542	Genoa Uncured Salami by Colameco's	321	25.0	3.6	25.0	ONB		28|28 g	26lq
+0612900745549	Vicolo, Quattro Formaggi Pizza, Original Four Cheese by Vicolo Wholesale	288	10.1	36.7	12.2	ONB		139|139 g	26o1
+0619360091315	Butter Braided Pretzel Twists by Terrapin Ridge Farms	393	10.7	78.6	7.1	ONB		28|28 g	26ox
+0619360091223	Hot Pepper Raspberry Preserves by Terrapin Ridge Farms	200	0.0	60.0	0.0	ONB		15|1 tbsp	26w6
+0611269716467	Sugar Free by Red Bull	3	0.3	1.1	0.0	ONB		355|12 oz	26xm
+0615433180078	Seafood Cheese Spread by Inland Market	241	11.1	11.1	18.5	ONB		27|27 g	2778
+0613008731434	Peach Half & Half, Sweet Tea, Lemonade, Peach by Arizona	20	0.0	5.1	0.0	ONB		355|12 fl oz	278u
+0611190300339	Sweet Candy Hearts by Jnc International Inc.	400	0.0	100.0	0.0	ONB		15|15 g	27g3
+0619128761317	California Fruit Mix by Nature's Harvest	321	3.6	92.9	0.0	ONB		28|1 oz	27i3
+0614294201076	Greek Wrap by Superfresh Foods	174	6.7	25.5	5.4	ONB		149|149 g	27t7
+0618650692522	Gummi Trees & Snowmen by The Fresh Market	325	5.0	72.5	0.0	ONB		40|40 g	27ym
+0612781101069	Strawberry Rhubarb Streusel Pie by Marie Callender's	291	1.7	41.9	12.8	ONB		117|0.125 pie	27yw
+0613911103250	Ostrim Bbq Flavor by Ostrim	190	33.3	4.8	3.6	ONB		42|42 g	2894
+0613911120059	Beef & Elk Snack Sticks by Ostrim	214	33.3	4.8	6.0	ONB		42|42 g	28n7
+0610965235449	Pluto's, Jamaican Jerk Sauce, Hot by Pluto's Caribbean Bliss	67	0.0	13.3	0.0	ONB		15|1 tbsp	28op
+0614294201175	Monterey Jack Cheese & Salsa Verde by Superfresh Foods	295	13.4	31.5	12.8	ONB		149|5.25 oz	28pj
+0619128662467	Nature's Harvest, Freshly Roasted Mixed Nuts by Nature's Harvest	621	14.3	21.4	57.1	ONB		28|28 g	28rp
+0616909561254	Original Bbq Sauce by Computer Companions	81	0.0	16.1	0.0	ONB		31|2 tbsp	28zh
+0614156000304	Bbq Flavored Potato Chips by Uncle Ray's	536	7.1	57.1	32.1	ONB		28|28 g	296c
+0612573100195	White Chocolate Macadamia Nut Toffee by Helen Grace Chocolates	558	9.3	44.2	44.2	ONB		43|1.5 oz	29dv
+0616320910372	Handmade Artisan Pickles by Backyard Brine	107	0.0	25.0	0.0	ONB		28|28 g	29fe
+0613008759773	Fruit Punch by Arizona	38	0.0	9.6	0.0	ONB		240|240 ml	29ht
+0610395940111	Pancakes by Pine Tree Productions	400	11.1	64.4	13.3	ONB		45|45 g	2agc
+0618650185802	Patriotic Stars by The Fresh Market	375	7.5	85.0	0.0	ONB		40|40 g	2aip
+0616618001287	Roasted Peppers With Garlic by Marco Polo	29	1.4	5.7	0.0	ONB		35|1 pepper	2apx
+0615433210010	Cocktail Sauce by Inland Market	83	1.7	20.0	0.0	ONB		60|60 g	2aw0
+0611443340365	Kitchen Basics, Stock for Cooking, Veal, Veal by Mccormick & Company	10	0.8	1.2	0.0	ONB		240|240 ml	2b3l
+0617135525423	No Sugar Added Seedless Blackberry by Moore Good Foods	200	0.0	46.7	0.0	ONB		15|1 tbsp	2b4v
+0610216812122	Raw Shrimp by H & N Foods International Inc.	97	19.5	0.0	1.8	ONB		113|113 g	2b7s
+0617115018303	Buena Carrotena by Lowell	42	0.0	10.0	0.0	ONB		240|1 cup	2bda
+0613008718374	Arizona, Iced Tea, Lemon by Arizona	38	0.0	10.4	0.0	ONB		240|240 ml	2bgb
+0611269151596	The Cherry Edition Energy Drink, Wild Cherry by Red Bull	0	0.4	0.4	0.0	ONB		250|8.4 oz	2bn4
+0616112031537	Mild Chunky Avocado Minis by Wholly Guacamole	228	1.8	8.8	19.3	ONB		57|1 mini	2bpl
+0619309001405	Italian Pasta With Pesto and Cheese Sauce by Sophia	378	13.5	62.2	8.1	ONB		74|74 g	2byq
+0611247385241	Milk Chocolate Flavor Hot Cocoa Mix K-cup Pods, Milk Chocolate by Green Mountain Coffee Roasters	400	0.0	73.3	16.7	ONB		15|15 g	2c85
+0611508176120	Pink Nightmare by Boston America Corp.	400	0.0	80.0	0.0	ONB		2.5|4 piece	2cly
+0610379425047	Breaded Flounder Fillets by North Atlantic	153	8.2	12.2	7.1	ONB		98|98 g	2co0
+0617390359368	Gourmet Bread Crumbs by Nonna Antuzzi	387	12.9	71.0	4.8	ONB		31|31 g	2cq2
+0617037449278	Super Herbal Tea Blend by Tierra Madre	205	27.0	38.0	2.0	ONB		100|100 g	2csq
+0616973330022	Wellshire, Uncured Irish Loin Back Bacon by Colameco's	161	21.4	0.0	7.1	ONB		28|28 g	2ctz
+0619360006135	Hot Wasabi Sauce by Terrapin Ridge Farms	467	0.0	6.7	46.7	ONB		15|1 tbsp	2d16
+0615433210065	Sriracha Sauce by Inland Market	643	0.0	7.1	64.3	ONB		14|14 g	2d4e
+0613008738471	Iced Tea With Lemon Flavor by Arizona	42	0.0	10.4	0.0	ONB		355|12 fl oz	25r6
+0617237595188	Plaintain Chips by Big Fork	536	3.6	60.7	32.1	ONB		28|28 g	2d8f
+0619128650006	Nature's Harvest, Natural California Almonds by Nature's Harvest	461	25.0	17.9	42.9	ONB		28|28 g	2ddz
+0616003945219	Margarita Mix by Zing Zang	76	0.0	20.3	0.0	ONB		118|118 ml	2dga
+0616003515160	Mango Margarita Mix by Zing Zang	75	0.0	19.2	0.0	ONB		120|4 oz	2dkx
+0614156000908	Kosher Dill Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|28 g	2dmr
+0619360090592	Creamy Italian White Balsamic Dressing by Terrapin Ridge Farms	345	0.0	10.3	31.0	ONB		29|2 tbsp	2dq5
+0611247353318	Light Hot Cocoa Mix by Green Mountain Coffee Roasters	333	16.7	66.7	0.0	ONB		12|12 g	2dr8
+0616136000229	Farm Raised Catfish by Guidry's Catfish	80	14.3	0.0	3.1	ONB		112|4 oz	2dsb
+0616320910396	Jalapeno Bread & Butter by Backyard Brine	107	0.0	25.0	0.0	ONB		28|4 slice	2dv6
+0611247390726	Classic Cappuccino by Green Mountain Coffee Roasters	450	10.0	60.0	22.5	ONB		20|20 g	2dz7
+0616112883143	Wholly Avocado by Wholly Guacamole	193	1.8	10.5	15.8	ONB		57|1 mini	2e2l
+0615565601540	Pumpkin Pie by Handmade Pies By Upper Crust	239	5.3	36.3	8.0	ONB		113|113 g	2e5b
+0616112320181	Wholly Guac Verde Mini by Wholly Guacamole	140	1.8	8.8	10.5	ONB		57|1 mini	2e5r
+0612681900038	Sweet Obsessions, Mocha Latte Truffles, Dark Chocolate by Cape Cod Provisions	443	4.8	52.4	33.3	ONB		21|21 g	2enl
+0613302601020	Korean Ginseng Tea by American Heng Seng Enterprises	400	0.0	100.0	0.5	ONB		2|2 g	2epv
+0616029033143	Sweet Cream Butter by Oberweis Dairy	714	0.0	0.0	78.6	ONB		14|14 g	1tvt
+0612781101182	Lemon Meringue Pie Frozen Dessert by Marie Callender's	277	1.8	42.9	10.7	ONB		112|0.125 pie	2es5
+0617401110445	All-purpose Seasoning by Bobby's	0	0.0	0.0	0.0	ONB		0.5|0.5 g	2f1a
+0618645236182	Nassau Candy, Milk Chocolate Buttery Toffee Crunch by Nassau Candy	514	2.9	57.1	31.4	ONB		35|35 g	2fav
+0616973090193	Wellshire, Uncured Beef Cocktail Franks by Colameco's	228	12.3	1.8	19.3	ONB		57|57 g	2ffr
+0617215927611	Organic Classic Hummus by Baba Small Batch	167	5.6	16.7	9.7	ONB		36|36 g	2fgc
+0616029014661	Classic Egg Nog by Oberweis Dairy	200	4.2	19.2	11.7	ONB		120|0.5 cup	2fm6
+0614074001773	Organic Chia & Honey Bread by Alpine Valley	250	10.7	50.0	3.6	ONB		28|28 g	2fq8
+0616029010632	Fat Free Milk by Oberweis Dairy	37	3.7	5.1	0.1	ONB		355|355 ml	2ft0
+0618645411701	Dark Chocolate Mint Cremes by Nassau Candy	429	0.0	82.1	10.7	ONB		28|2 piece	2g2f
+0619128650464	Nature's Harvest, Sierra Trail Mix by Nature's Harvest	500	16.7	40.0	30.0	ONB		30|30 g	2g3l
+0617215927352	Hummus by Baba Small Batch	167	5.6	16.7	9.7	ONB		36|36 g	2g6x
+0618645323271	English Toffee by Nassau Candy	487	2.6	64.1	25.6	ONB		39|39 g	2g7z
+0619128760354	Nature's Harvest, Dehydrated Ginger by Nature's Harvest	366	0.0	90.2	0.0	ONB		41|41 g	2g8k
+0610074987765	Latta, Kombucha Raw & Organic, Green Tea by Arizona Chile Pepper Co.	15	0.4	2.9	0.0	ONB		240|240 ml	2g9k
+0616029011332	Reduced Fat Milk by Oberweis Dairy	76	3.1	11.3	2.2	ONB		355|355 ml	2gi3
+0613008744069	Cowboy Cocktail, Fruit Punch by Arizona	33	0.0	8.3	0.0	ONB		240|240 ml	2gkw
+0617237991058	Portabella Hardwood Smoked Pork & Uncured Bacon Sausage, Portabella by Big Fork	247	11.8	4.7	20.0	ONB		85|85 g	2gmt
+0616112278680	Spicy Homestyle Dip, Medium by Wholly Guacamole	167	0.0	6.7	15.0	ONB		30|30 g	2gn3
+0613911120028	Beef & Elk Snack Stick by Ostrim	214	33.3	4.8	6.0	ONB		42|42 g	2gui
+0611247355541	Swiss Miss, Hot Cocoa K-cup Pods, Milk Chocolate by Green Mountain Coffee Roasters	400	6.7	73.3	16.7	ONB		15|15 g	2gwx
+0616973007085	Genoa Uncured Salami by Colameco's	321	25.0	3.6	25.0	ONB		28|28 g	26lq
+0616973090292	Uncured Beef Franks by Colameco's	190	16.7	0.0	11.9	ONB		42|42 g	2h74
+0617375932579	Flatbread Stuffed With Spinach by Bolani	112	4.7	20.0	3.5	ONB		85|85 g	2hdr
+0611269281934	Beach Breeze Flavored Energy Drink by Red Bull	45	0.3	11.3	0.0	ONB		355|1 can	2hln
+0615433300872	Seasoned Salmon Burgers by Inland Market	150	17.7	4.4	6.2	ONB		113|113 g	2hmm
+0615433180337	Smoky Bacon Cheddar Krab Spread, Smoky Bacon Cheddar by Inland Market	327	9.1	10.9	27.3	ONB		55|2 oz	2hpl
+0616932083075	Sustainable Indulgence, Almond Chia by Support Quest	472	5.6	66.7	22.2	ONB		36|3 cookie	2hr2
+0614156060100	Puffers by Uncle Ray's	500	3.6	67.9	25.0	ONB		28|28 g	2hsb
+0611190360593	Little Temptations, Chocolatey Eggs, Chocolate, Caramel & Fudge by Jnc International Inc.	500	2.8	63.9	27.8	ONB		36|36 g	2hym
+0614074001643	Organic Honey Sprout Bread by Alpine Valley	214	10.7	50.0	3.6	ONB		28|28 g	2i8r
+0614156062616	Flavored Potato Chips by Uncle Ray's	607	7.1	60.7	35.7	ONB		28|28 g	2i8u
+0616112725290	Chipotle Lime Flavored Guacamole Medium by Wholly Guacamole	207	3.5	10.3	17.2	ONB		29|29 g	2ieo
+0618645323257	Nancy Adams, Caramel Pretzels, Milk Chocolate by Nassau Candy	419	3.2	61.3	16.1	ONB		31|2 piece	2ig6
+0610764025319	Potent Brain and Body Fuel by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	2ilk
+0617115021532	Cucumbers in Brine by Lowell	0	0.0	0.0	0.0	ONB		30|30 g	2iyu
+0616112032015	Minis, Guacamole With Tomatillo Sauce by Wholly Guacamole	123	1.8	7.0	10.5	ONB		57|1 mini	2iyx
+0616973707398	Garrett Valley, Uncured Pepperoni by Colameco's	357	28.6	3.6	25.0	ONB		28|28 g	2izb
+0613196070056	Kimchee Base Spicy Chili Sauce by Momoya	83	0.0	16.7	0.0	ONB		6|1 tsp	2ja8
+0611340100116	Fig Fruit Spread by Menz & Gasser Inc.	250	5.0	60.0	0.0	ONB		20|20 g	2jbb
+0617115023802	Rhubarb Jam by Lowell	150	0.0	35.0	0.0	ONB		20|20 g	2jgv
+0619128671438	Sunflower Seeds by Nature's Harvest	596	21.4	21.4	50.0	ONB		28|28 g	2jn7
+0616909469512	Capitol Cold Brew Coffee by Computer Companions	4	1.4	0.0	0.0	ONB		371|371 g	2jpt
+0618551600459	Salsa Pineapple by Food Pantry	45	0.0	9.1	0.0	ONB		33|33 g	2k3r
+0619159877120	Rick's Chips, Puffed Potato Snack by Jersey Italian Gravy	464	3.6	57.1	28.6	ONB		28|28 g	2k6m
+0610715108238	Pine Barren Honey by Don Sausser Adiaries	286	0.0	81.0	0.0	ONB		21|21 g	2kej
+0610395487401	Jdickey's, Maryland - Homemade Bbq, Grilling & Marinade Sauce by Pine Tree Productions	83	0.0	16.7	0.0	ONB		30|30 g	2ken
+0618840007174	Lavender Lemonade by Coast Kitchen And Cannery Foods	51	0.0	12.7	0.0	ONB		236|236 ml	2kh3
+0616320910426	Holiday Thyme Pickle by Backyard Brine	18	0.0	3.6	0.0	ONB		28|1 oz	2kz4
+0616973007276	Colameco's, Uncured Sopressata Pork by Colameco's	321	21.4	0.0	25.0	ONB		28|28 g	2l5j
+0619360090820	Terrapin Ridge Farms, Cinnamon, Clove Tomato Jam by Terrapin Ridge Farms	188	0.0	50.0	0.0	ONB		16|16 g	2l8y
+0617209895537	Pistachios by Pistachio Usa Inc.	536	17.9	28.6	42.9	ONB		28|28 g	2lbv
+0612669317049	Ground Sirloin by Laura's Lean Beef	125	20.5	0.0	4.0	ONB		112|112 g	2le0
+0611443010886	Organic Creamy Bean & Vegetable by Mccormick & Company	29	2.9	2.5	0.6	ONB		240|240 ml	2lio
+0610546451060	King Henry's, Roasted & Salted Peanuts by King Henry's Inc.	786	17.9	10.7	64.3	ONB		28|0.25 cup	2llg
+0616618481010	Pomegranate Juice by Marco Polo	61	0.2	15.0	0.0	ONB		240|8 oz	2lo4
+0617215927383	Organic Hummus by Baba Small Batch	167	5.6	16.7	9.7	ONB		36|36 g	21ea
+0616112802595	Dip & Spread by Wholly Guacamole	233	3.3	10.0	20.0	ONB		30|2 tbsp	2m0r
+0613008745349	Liquid Green Tea by Arizona	0	0.0	0.0	0.0	ONB		1.8|1.75 ml	2m21
+0610395969099	Apple Sauce by Pine Tree Productions	44	0.0	7.9	0.0	ONB		113|4 oz	2m64
+0617526302022	Season-all Special Blend by Targil	0	0.0	0.0	0.0	ONB		1|1 g	2m6n
+0612510090916	Classic Italian Gourmet Sub Sandwich by Premo	188	13.5	15.3	7.7	ONB		170|170 g	2m8a
+0611269001372	Red Bull Green Edition by Red Bull	45	0.0	11.3	0.0	ONB		355|12 oz	2m8f
+0611190487023	Little Temptations, Milk Chocolate Peanuts by Jnc International Inc.	512	7.3	51.2	34.2	ONB		41|41 g	2mho
+0610764263391	Bang Frose Rose by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	2mr6
+0618551603719	Akaline Water by Food Pantry	0	0.0	0.0	0.0	ONB		360|12 oz	2mt0
+0618650296898	Sanded Gummi Bunnies by The Fresh Market	300	3.3	73.3	0.0	ONB		30|30 g	2mwe
+0619309000958	Italian Mediterranean Quinoa by Sophia	364	9.1	67.3	3.6	ONB		55|55 g	2mxx
+0618645239459	Nassau Candy, Dark Chocolate Covered Almonds & Caramel by Nassau Candy	514	8.1	43.2	32.4	ONB		37|37 g	2my2
+0616112031520	Avocado Ranch Guacamole Minis by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|57 g	2myn
+0619360090455	Strawberry and Fig Jam by Terrapin Ridge Farms	219	0.0	56.2	0.0	ONB		16|1 tbsp	2n4x
+0611625102255	Plain Soft Bread Sticks by Knickerbocker Baking Company	311	11.1	60.0	3.3	ONB		45|45 g	2n99
+0617209895551	Mixed Nuts by Pistachio Usa Inc.	571	17.9	25.0	46.4	ONB		28|28 g	2ndz
+0612820550018	Almond Nut Clusters Snack Bites, Almond Nut Clusters by Mrs. May's Naturals	567	16.7	36.7	40.0	ONB		30|12 piece	2ngg
+0610546451145	King Henry's, Royal Trail Mix by King Henry's Inc.	429	10.7	50.0	21.4	ONB		28|1 oz	2njw
+0616983975251	Italian Garden Vegetable Soup Mix With Infused Dried Pasta by The Local Epicurean	374	15.4	61.5	7.7	ONB		39|39 g	2njz
+0614583170618	Calamari by Panapesca	98	15.2	2.7	1.8	ONB		112|4 oz	2nk8
+0617135525294	Freedom Farms, Strawberry Jam by Moore Good Foods	333	0.0	93.3	0.0	ONB		15|1 tbsp	2nlm
+0614156061381	Kettle Cooked Potato Chips by Uncle Ray's	500	7.1	53.6	32.1	ONB		28|28 g	2nlz
+0619360090462	Cilantro Lime Ranch Dressing by Terrapin Ridge Farms	393	0.0	7.1	39.3	ONB		28|2 tbsp	2nwp
+0614583624067	Panapesca, Seafood Mix by Panapesca	91	15.0	2.0	1.0	ONB		100|100 g	2nz9
+0612681721510	Cape Harvest, Dark Chocolate Covered Cranberries & Almonds by Cape Cod Provisions	494	5.7	57.1	31.4	ONB		35|35 g	2o1c
+0613008746216	Sparkling Water + Minerals by Arizona	0	0.0	0.0	0.0	ONB		355|12 oz	2oi6
+0611247310793	Red Barn, Craft Soda, Zesty Lemon Lime by Green Mountain Coffee Roasters	250	0.0	62.5	0.0	ONB		40|1 kold	2oud
+0613008749408	Fruit Punch by Arizona	38	0.0	9.6	0.0	ONB		240|240 ml	29ht
+0610256509136	Rawxies, Chocolate Chip Cookie Dough by Niche Software Inc.	277	8.5	34.0	12.8	ONB		47|47 g	2p1z
+0611269281743	Beach Breeze Energy Drink, Beach Breeze by Red Bull	44	0.4	11.2	0.0	ONB		250|8.4 oz	2p7t
+0616320910389	Pumpernickel Ry-ry, Handmade Artisan Pickles by Backyard Brine	107	0.0	25.0	0.0	ONB		28|28 g	2pbu
+0610585871539	Sesame Sticks Wide by Lineberry Vine Company	543	10.0	46.7	36.7	ONB		30|30 g	2pc3
+0617389881498	Kung Pao Chicken With Jasmine Rice by Clearly Cuisine	129	7.1	18.6	1.4	ONB		140|140 g	2pmx
+0616909561261	Randy Lee's Bbq Sauce by Computer Companions	81	0.0	16.1	0.0	ONB		31|31 g	2pnw
+0611190642040	Little Temptations, Diet Trail Mix by Jnc International Inc.	571	14.3	42.9	35.7	ONB		28|28 g	2pqu
+0618645266004	Clever Candy, Enough Matzoh! Milk Chocolate Bar by Nassau Candy	560	4.0	68.0	28.0	ONB		25|25 g	2psn
+0617526303111	Cajun Seafood Boil by Targil	0	0.0	0.0	0.0	ONB		1|1 g	2pw9
+0612781102639	Marie Callender's Frozen Pie Dessert, Cherry Crunch, 40 Ounce, 40 Oz by Marie Callender's	310	1.6	48.4	11.9	ONB		126|0.111 pie	2pzi
+0617389831806	Beef Bolognese With Cavatappi Pasta by Clearly Cuisine	129	5.7	15.7	4.3	ONB		140|140 g	2q76
+0619309000477	Wafers by Sophia	543	5.7	65.7	28.6	ONB		35|35 g	2q7f
+0618645275860	Nancy Adams, Dark Chocolate Graham Crackers by Nassau Candy	536	7.1	64.3	28.6	ONB		28|28 g	2qaj
+0613008741693	Peach Tea by Arizona	25	0.0	6.7	0.0	ONB		240|240 ml	2qgp
+0619309000637	Sesame Flatbread by Sophia	459	10.6	70.7	10.6	ONB		28.3|1 oz	2qil
+0616112241110	Classic Guacamole by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|30 g	2qm8
+0611621192625	Pizza Dough by La Nova	260	10.0	50.0	3.0	ONB		50|50 g	2qrf
+0616003579315	Real Lemon & Lime All Natural Sweet & Sour Mix, Lemon & Lime by Zing Zang	76	0.0	20.3	0.0	ONB		118|118 ml	2qua
+0619309000767	Italian Green & Black Mixed Olives by Sophia	133	0.0	3.3	16.7	ONB		30|30 g	2qwo
+0619128662092	Nature's Harvest, Roasted & Salted Cashews by Nature's Harvest	581	16.3	27.9	48.8	ONB		43|43 g	2qyi
+0614074001018	Organic Natural Whole Grain Breads by Alpine Valley	286	10.7	50.0	3.6	ONB		28|1 slice	2r3w
+0610585908464	Frutique by Lineberry Vine Company	177	3.5	32.7	4.4	ONB		113|113 g	2r9i
+0616112029404	Hatch Chile Guacamole, Hatch Chile by Wholly Guacamole	167	3.3	10.0	11.7	ONB		30|30 g	2rag
+0613008715069	Arizona, Diet Green Tea With Ginseng by Arizona	0	0.0	0.4	0.0	ONB		240|240 ml	2rdv
+0611247351079	Diet Soda Mix by Green Mountain Coffee Roasters	0	0.0	0.0	0.0	ONB		40|40 ml	2rm2
+0618645300968	Sweet Flowers Gummy by Nassau Candy	357	7.1	78.6	0.0	ONB		28|28 g	2rny
+0615433330299	Wild Caught Honey Jalapeno Mahi by Inland Market	99	14.8	4.9	1.4	ONB		142|142 g	2s0x
+0615984503357	Corn Muffins by Redner's Warehouse Markets	360	4.0	46.0	18.0	ONB		50|50 g	2s15
+0616029032207	Small Curd Cottage Cheese by Oberweis Dairy	71	11.5	3.5	1.8	ONB		113|0.5 cup	2scj
+0613522021004	Tres Estrellas, Rice Flour Harina De Arroz by Molinos Del Sudeste	361	8.3	77.8	2.8	ONB		36|36 g	2sdh
+0619309000903	Risotto by Sophia	368	12.3	66.7	6.1	ONB		57|57 g	2sfp
+0619801998456	La Vaquita Queso Fresco Fresh Cheese Kilo by La Vaquita	286	21.4	3.6	25.0	ONB		28|1 oz	2shg
+0618645225988	Dark Chocolate Mini Graham Crackers, Dark Chocolate by Nassau Candy	481	7.4	66.7	22.2	ONB		27|6 piece	2shp
+0619360091513	Nashville Hot Spice Mustard by Terrapin Ridge Farms	400	0.0	20.0	30.0	ONB		5|1 tsp	2sk9
+0614156061718	Uncle Ray's, Potato Chips, Cheddar & Sour Cream by Uncle Ray's	571	7.1	57.1	35.7	ONB		28|28 g	2smi
+0616348824118	100% Pure Honey by Organic Matters Co	286	0.0	81.0	0.0	ONB		21|21 g	2t0g
+0614074001667	Ancient Grains Organic Bread by Alpine Valley	250	10.7	53.6	1.8	ONB		28|28 g	2t6u
+0617407102253	Oasis Naturals, Organic Hummus, Original by Oasis Naturals	150	6.7	20.0	5.0	ONB		30|30 g	2t8u
+0614074000677	Organic Honey Sprout Bread Loaves, Honey Sprout by Alpine Valley	237	10.5	47.4	2.6	ONB		38|38 g	2tdb
+0616973781855	Garrett Valley, Sliced Uncured Turkey Ham by Colameco's	125	17.9	3.6	3.6	ONB		56|56 g	2tdn
+0616973091558	Uncured Cooked Pastrami by Colameco's	179	25.0	0.0	7.1	ONB		56|56 g	2tgl
+0616618002338	Wafer With Rum Filling by Marco Polo	500	5.0	60.0	30.0	ONB		20|20 g	2tjt
+0617115012271	Pork and Gelatin Tuszonka by Lowell	393	7.1	0.0	39.3	ONB		56|56 g	2trr
+0619360091018	Hatch Chile Bacon Ranch Dip By by Terrapin Ridge Farms	433	3.3	13.3	40.0	ONB		30|2 tbsp	2ts8
+0611269250688	Energy Drink, Kiwi Apple by Red Bull	44	0.4	11.2	0.0	ONB		250|8.4 oz	2tyc
+0613008728304	Premium Brewed Arnold Palmer Bottled Tea Ounce by Arizona	23	0.0	5.7	0.0	ONB		473|16 fl oz	2tyn
+0611247310892	Flyte, Sports Hydration Mix, Lemon, Lime by Green Mountain Coffee Roasters	125	0.0	35.0	0.0	ONB		40|40 ml	2u0s
+0619140007987	Flavored Latte Foam Coffee Topping by Fsi Beverage Systems	0	0.0	0.0	0.0	ONB		4.5|4.5 ml	2u8p
+0611247386057	Hot Apple Cider by Green Mountain Coffee Roasters	391	0.0	91.3	0.0	ONB		23|23 g	2ub0
+0610708421108	Natural Decadence, Gluten Free Graham Crackers by Elegant Music	393	3.6	71.4	8.9	ONB		28|28 g	2uf2
+0615953456103	Aloha Teriyaki Beef Jerky by Lawless Jerky	286	39.3	25.0	3.6	ONB		28|28 g	2uhv
+0611690087112	Sugar Cookies by Charlie's Specialties Inc	471	4.4	64.7	23.5	ONB		34|34 g	2ur9
+0614294201090	Enchilada Wrap by Superfresh Foods	168	6.7	24.2	6.0	ONB		149|149 g	2uv0
+0613008724023	Arizona, Pomegranate Green Tea, Pomegranate by Arizona	29	0.0	7.9	0.0	ONB		240|8 oz	2vb2
+0616029011387	Chocolate 2% Reduced Fat Milk by Oberweis Dairy	75	3.3	11.2	2.1	ONB		240|1 cup	2vf8
+0619360008184	Truffle Aioli by Terrapin Ridge Farms	643	0.0	0.0	71.4	ONB		14|1 tbsp	2vgh
+0618645313968	Peter's, Dark Chocolate Bunny by Nassau Candy	571	4.8	54.8	38.1	ONB		42|0.125 bunny	2vj6
+0611825000931	Soft Hazelnuts Nougat by Pernigotti S.P.A.	500	7.1	50.0	28.6	ONB		28|28 g	2vnh
+0617762259708	Stuffed Chicken Cutlets by Mama Vicky's Food	151	16.0	6.2	7.1	ONB		225|225 g	2w5h
+0611247397398	Salted Caramel by Green Mountain Coffee Roasters	438	12.5	56.2	18.8	ONB		16|16 g	2wei
+0617807313303	White Shrimp by Ocean Jewel	88	16.8	0.9	1.8	ONB		113|113 g	2wg5
+0610370880678	Twin Cities Grub Rub by Spirit Sales & Marketing	300	0.0	60.0	0.0	ONB		5|5 g	2wlp
+0612900736660	Plant-based Spicy Mushroom Pizza W/ Chipotle Sauce by Vicolo Wholesale	243	5.0	31.4	11.4	ONB		140|0.333 pizza	2wmn
+0611247390917	Cinnamon Dulce Cappuccino by Green Mountain Coffee Roasters	450	10.0	60.0	22.5	ONB		20|20 g	2x1c
+0614074000745	Organic Bread by Alpine Valley	250	10.7	53.6	1.8	ONB		28|28 g	2xg4
+0610129005178	Veggie Patch, Crispy Meatless Chik'n Cutlet by Veggie Patch	235	14.7	20.6	10.3	ONB		68|1 cutlet	2xms
+0611247310854	Waterful, Keurig Kold, Flavored Water, Citrus Celebration by Green Mountain Coffee Roasters	0	0.0	0.0	0.0	ONB		40|40 ml	2xo4
+0617115024335	Strawberry Banana Jam by Lowell	150	0.0	35.0	0.0	ONB		20|20 g	2xpo
+0611443320282	Unsalted Vegetable Cooking Stock by Mccormick & Company	10	0.0	2.5	0.0	ONB		240|240 ml	2y0y
+0613008740009	Shaq-fu Punch by Arizona	38	0.0	9.6	0.0	ONB		240|8 oz	2y16
+0616913832333	Solera, Marcona Almonds by Farlar International	643	21.4	17.9	60.7	ONB		28|28 g	2y4o
+0618645320829	Mini Milk Chocolate Graham Crackers by Nassau Candy	500	6.2	68.8	21.9	ONB		32|32 g	2ybu
+0618645300937	Nassau Candy, Dark Turbinado Almonds by Nassau Candy	550	10.0	50.0	35.0	ONB		40|40 g	2yby
+0616453285583	Bbq Sauce by Deaf Man's	118	0.0	29.4	0.0	ONB		34|34 g	2yc4
+0610129067107	Veggie Patch, Tuscan Meatless Meatballs by Veggie Patch	167	17.9	13.1	6.0	ONB		84|6 meatball	2ydp
+0616932083037	Sustainable Indulgence, Premium Cookies, Chocolate Chipster by Support Quest	393	7.1	67.9	14.3	ONB		28|2 cookie	2yf3
+0616618020141	Marco Polo, Strawberry Candy by Marco Polo	380	0.0	95.0	0.0	ONB		20|3 piece	2yif
+0613008759681	Lite Half and Half by Arizona	23	0.0	5.6	0.0	ONB		355|12 fl oz	2ykw
+0614156061831	Uncle Ray's, Potato Chips, Cheddar & Sour Cream by Uncle Ray's	571	7.1	57.1	35.7	ONB		28|28 g	2smi
+0618645383800	Milk Chocolate Champagne Bottle by Nassau Candy	536	3.6	64.3	28.6	ONB		28|28 g	2ys2
+0616594506356	Mexican Style Shredded Cheese by La Chona	393	25.0	3.6	32.1	ONB		28|0.25 cup	2ysh
+0613008745097	Ice Tea With Lemon Flavor by Arizona	25	0.0	6.5	0.0	ONB		200|6.75 fl oz	2yxk
+0617389794620	Jasmine Rice by Clearly Cuisine	129	2.9	27.9	0.5	ONB		140|140 g	2yxv
+0613008736361	Natural Energy Arnold Palmer by Arizona	21	0.0	5.8	0.0	ONB		240|8 oz	2yz6
+0618650277316	Gummi Turtles by The Fresh Market	282	2.6	71.8	0.0	ONB		39|39 g	2ze3
+0618645300920	Nassau Candy, Peanut Butter Poppers, Milk Chocolate by Nassau Candy	475	5.0	70.0	20.0	ONB		40|40 g	2zes
+0616029067902	Vanilla Ice Cream by Oberweis Dairy	269	3.9	23.1	18.0	ONB		78|78 g	2zf3
+0610054110084	Oh-ke Po-ke, Shoyu Poke Sauce by Oh-Ke Po-Ke	79	8.8	5.3	1.8	ONB		56.7|56.7 g	2zf9
+0619078457304	Alexandra's, Kopytka, Potato Dumplings by Alexandra's	233	6.7	36.7	6.7	ONB		120|120 g	2zsn
+0614074000653	Multi Grain With Omega-3 Organic Bread Loaves, Multi Grain by Alpine Valley	263	10.5	47.4	6.6	ONB		38|38 g	2zzq
+0617407102369	Oasis Naturals, Cilantro Jalapeno Hummus by Oasis Naturals	133	3.3	13.3	6.7	ONB		30|30 g	30am
+0616112027103	Medium Guacasalsa, Medium by Wholly Guacamole	117	0.0	6.7	10.0	ONB		30|30 g	30ck
+0617037959036	Broccoli Rice Casserole by Tierra Madre	124	5.3	11.5	7.1	ONB		113|113 g	30ji
+0618650599982	The Fresh Market, Sour Jelly Pumpkins by The Fresh Market	351	0.0	86.5	0.0	ONB		37|37 g	30ov
+0614074001629	Organic Multi Grain With Omega-3 Bread by Alpine Valley	286	10.7	46.4	7.1	ONB		28|28 g	30pz
+0614156061947	Uncle Ray's, Corn Chips by Uncle Ray's	571	7.1	57.1	35.7	ONB		28|28 g	30qj
+0610965235333	Pluto's, Gluten Free Jamaican Jerk Sauce, Mild by Pluto's Caribbean Bliss	67	0.0	13.3	0.0	ONB		15|15 ml	30rl
+0610014141813	Spicy Garden Pesto by J&J Distributing	495	3.0	5.0	52.5	ONB		99|99 g	30xa
+0611247310809	Spiced Root Beer Craft Soda by Green Mountain Coffee Roasters	275	0.0	67.5	0.0	ONB		40|40 ml	310d
+0616112279526	Wholly Guacamole, Classic Guacamole, Mild by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|30 g	3140
+0611269333602	Peach Edition by Red Bull	44	0.0	11.2	0.0	ONB		250|8.4 oz	31ep
+0613008749422	Mucho Mango by Arizona	42	0.0	10.0	0.0	ONB		240|8 fl oz	31i0
+0613881100020	Extra Virgin Olive Oil by Tippin's Gourmet Pies Llc	800	0.0	0.0	93.3	ONB		15|15 ml	31mg
+0618650599975	Mellocreme Pumpkins by The Fresh Market	359	0.0	92.3	0.0	ONB		39|39 g	31us
+0614583624432	Whole Cleaned Cuttlefish by Panapesca	80	16.0	1.0	0.5	ONB		100|100 g	31ve
+0617037958893	Green Bean Casserole by Tierra Madre	53	0.9	4.4	5.3	ONB		113|113 g	31w6
+0617529176668	Charley King's, Hot Jerk Sauce by World Taste Corporation	136	0.0	27.3	4.5	ONB		33|33 g	31xo
+0617526302367	Seasoning by Targil	0	0.0	0.0	0.0	ONB		1|1 g	31zp
+0612781102424	Marie Callenders Strawberry Rhubarb Pie, 37 Oz by Marie Callender's	290	1.5	44.3	11.4	ONB		131|0.125 pie	32al
+0618650599999	The Fresh Market, Candy Corn Taffy by The Fresh Market	381	0.0	90.5	4.8	ONB		42|42 g	32c8
+0616112029411	Three Chile Guacamole, Three Chile by Wholly Guacamole	167	3.3	10.0	11.7	ONB		30|30 g	32my
+0611247311660	Diet Cola Beverage Mix by Green Mountain Coffee Roasters	0	0.0	0.0	0.0	ONB		41|1.4 oz	32rp
+0610395969266	Mexican Gourmet Chimi Salsa With Parsley by Pine Tree Productions	67	0.0	6.7	5.0	ONB		30|30 g	32y6
+0618650277644	The Fresh Market, Spring Pretzels by The Fresh Market	475	5.0	72.5	20.0	ONB		40|40 g	32ys
+0610370880760	10,000 Lakes No-salt Blend by Spirit Sales & Marketing	0	0.0	0.0	0.0	ONB		0.6|0.25 tsp	3381
+0613008737719	Green Tea With Ginseng & Honey Liquid Water Enhancer by Arizona	0	0.0	0.0	0.0	ONB		1.8|1.75 ml	33ao
+0618650249337	Candy by The Fresh Market	400	2.5	80.0	10.0	ONB		40|40 g	33bx
+0618645316921	Halloween Bloody Bones Candy by Nassau Candy	400	0.0	100.0	0.0	ONB		15|15 g	33iv
+0611190369329	Gummy Carrots by Jnc International Inc.	357	4.8	81.0	0.0	ONB		42|42 g	33jk
+0610256509174	Rawxies, Cookie, Lemon Poppy Seed by Niche Software Inc.	351	8.5	48.9	14.9	ONB		47|47 g	33md
+0613008759001	Half & Half Fruit Snacks by Arizona	333	3.3	76.7	0.0	ONB		30|30 g	33nn
+0613008750107	100% Natural Sparkling Water, Orange Grapefruit by Arizona	0	0.0	0.0	0.0	ONB		355|12 oz	33o4
+0615984503333	3 Pack Chocolate Chip Muffins by Redner's Warehouse Markets	380	6.0	46.0	20.0	ONB		50|50 g	33pg
+0612781101502	Frozen Pie Dessert by Marie Callender's	451	3.5	58.4	22.1	ONB		113|0.125 pie	22u4
+0612781101090	Banana Cream Pie Frozen Dessert by Marie Callender's	274	2.4	30.6	16.1	ONB		124|0.125 pie	340j
+0610764264701	Bang Coffee by Bang	29	4.5	1.1	0.5	ONB		443|1 can	34bx
+0610764029287	Bang Blackberry Blast Sweet Tea by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	34cl
+0619140007963	Coffee Topping by Fsi Beverage Systems	0	0.0	0.0	0.0	ONB		4.5|4.5 ml	34f2
+0610764863126	Potent Brain and Body Fuel by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	2ilk
+0612510090954	Chicken Salad on Croissant by Premo	239	6.3	18.3	17.6	ONB		142|142 g	356e
+0610563197026	Mr. Green Tea, All Natural Ice Cream, Ginger by Peoples-Zebra Records	212	4.4	20.4	12.4	ONB		113|113 g	35ap
+0614156062173	Potato Chips, Pepperoni Pizza by Uncle Ray's	607	7.1	60.7	35.7	ONB		28|28 g	35ep
+0610395940173	Pancakes Mix by Pine Tree Productions	400	13.3	64.4	10.0	ONB		45|45 g	35fc
+0619128671306	Roasted Pumpkin Seeds Kernels by Nature's Harvest	525	32.1	14.3	42.9	ONB		28|28 g	35v5
+0616029032252	Small Curd Cottage Cheese by Oberweis Dairy	71	11.5	3.5	1.8	ONB		113|0.5 cup	2scj
+0613008734022	Lemonade With Mango by Arizona	29	0.0	7.5	0.0	ONB		240|240 ml	364q
+0616973040402	Boneless Ham Steak by Colameco's	143	19.6	3.6	5.4	ONB		56|56 g	36af
+0616973003322	Wellshire, Fully Cooked Original Pork Sausage Skinless Links, Original by Colameco's	321	14.3	0.0	28.6	ONB		28|28 g	36bx
+0610014163204	Romaine, Dressing Greek Vinagrette, Feta Crumbles, Olives, Pepperocini, Grape Tomatoes, Sliced Cucumber, Red Onion. Greek Salad by J&J Distributing	83	1.3	4.5	7.4	ONB		312|11 oz	36dk
+0618650277309	Fruit Filled Shells Candy by The Fresh Market	375	0.0	92.5	0.0	ONB		40|40 g	36j4
+0612884887310	Festivus Chai, Spicy Pumpkin by Third Street	67	0.0	15.8	0.0	ONB		120|120 ml	36ld
+0612681442590	Harvest Sweets, Dark Chocolate, Milk Chocolate, Yogurt Covered Cranberries by Cape Cod Provisions	457	2.9	71.4	20.0	ONB		35|35 g	36lv
+0616973020046	Black Forest Uncured Seasoned Deli Ham by Colameco's	143	19.6	3.6	5.4	ONB		56|56 g	36pn
+0615872396030	Spicy Guys, Original Spice Pretzels by Cedar Knoll Farm	395	7.0	60.5	16.3	ONB		43|43 g	36r9
+0611625102118	Cinnamon Nugget Michigan Baked! by Knickerbocker Baking Company	260	6.0	52.0	4.0	ONB		50|50 g	370t
+0617390580410	Smoked Salmon Pate by Nonna Antuzzi	228	19.3	1.8	15.8	ONB		57|57 g	3713
+0612820510081	Dark Chocolate Freeze-dried Strawberries Snack Bites, Dark Chocolate Freeze-dried Strawberries by Mrs. May's Naturals	500	3.3	56.7	33.3	ONB		30|30 g	371v
+0614583624098	Panapesca, Seafood Mix by Panapesca	91	15.0	2.0	1.0	ONB		100|100 g	2nz9
+0618650277606	Holiday Tree Pretzel by The Fresh Market	500	5.0	70.0	20.0	ONB		40|40 g	37as
+0613008738495	Green Tea by Arizona	28	0.0	7.3	0.0	ONB		355|12 fl oz	37l9
+0617115020382	Jam by Lowell	150	0.0	35.0	0.0	ONB		20|20 g	37qn
+0610370343098	Original Energy Bar by Spirit Sales & Marketing	416	10.5	56.6	19.7	ONB		76|2.7 oz	37zc
+0611825501353	Fine Gianduia Chocolates by Pernigotti S.P.A.	550	7.5	47.5	37.5	ONB		40|40 g	386p
+0616973701624	Turkey Snack Sticks by Colameco's	348	34.8	8.7	19.6	ONB		23|23 g	21zf
+0616029011363	Low Fat Milk by Oberweis Dairy	38	3.8	5.9	0.2	ONB		237|237 ml	388d
+0614632100177	Vegefarm, Vege Beef Chunk by Vegefarm Corp	201	11.0	10.0	13.0	ONB		100|3.5 oz	38na
+0619942301047	Extra Hot Piquin Sauce by Don Victor	0	0.0	0.0	0.0	ONB		30|30 g	38q0
+0619159397581	Pizza Sauce by Jersey Italian Gravy	68	1.7	10.2	2.5	ONB		118|118 g	38rw
+0612669513502	Dakota Grass Fed Beef, Organic Ground Beef Patties Burgers by Laura's Lean Beef	196	13.4	0.0	15.2	ONB		112|112 g	38wo
+0611091890106	Pine Manor Farms, Extra Lean Ground Chicken by Pine Manor Inc.	98	22.3	0.9	0.9	ONB		112|112 g	38yk
+0610054461018	Clams and Lemon-garlic Butter Sauce by Oh-Ke Po-Ke	57	7.1	1.4	3.2	ONB		140|140 g	38yr
+0613008751623	Unsweet Brewed Tea by Arizona	0	0.0	0.4	0.0	ONB		240|240 ml	391l
+0612669317025	Ground Round by Laura's Lean Beef	125	21.4	0.0	4.0	ONB		112|112 g	395y
+0614362042259	Catfish Fillets by Southfresh Aquaculture	145	15.4	0.0	9.1	ONB		110|110 g	398v
+0619360008160	Harissa Aioli by Terrapin Ridge Farms	500	0.0	7.1	57.1	ONB		14|1 tbsp	39a5
+0617526502286	Chipotle Chili by Targil	0	0.0	0.0	0.0	ONB		1|0.25 tsp	39d5
+0618650599814	The Fresh Market, Candy Cane Taffy by The Fresh Market	381	0.0	90.5	4.8	ONB		42|42 g	39l4
+0618645225964	Nassau Candy, Milk Chocolate Nonpareils by Nassau Candy	500	5.0	67.5	22.5	ONB		40|40 g	39ms
+0615953456110	Beef Jerky by Lawless Jerky	286	39.3	25.0	3.6	ONB		28|28 g	39rw
+0610696700087	White Sharp Cheddar Rosemary Wafers by M & P Plastics	500	14.3	17.9	39.3	ONB		28|28 g	39tr
+0613008759537	Green Tea Fruit Snacks by Arizona	314	3.9	78.4	0.0	ONB		25.5|1 pouch	39x2
+0619360090110	Smokey Onion Mustard by Terrapin Ridge Farms	100	0.0	20.0	0.0	ONB		5|1 tsp	39zk
+0617237991065	Pork & Uncured Bacon Sausage by Big Fork	282	12.9	5.9	22.4	ONB		85|85 g	3a0e
+0616029068060	Mango Pomegranate Sorbate by Oberweis Dairy	160	0.0	37.7	0.0	ONB		106|1 tube	3a68
+0617390359405	Gourmet Bread Crumbs Coconut by Nonna Antuzzi	387	12.9	71.0	4.8	ONB		31|31 g	3a83
+0618645381172	Dark Chocolate by Nassau Candy	467	3.3	63.3	23.3	ONB		30|30 g	3aaf
+0613008721848	Ice Tea With Lemon Flavlor by Arizona	0	0.0	0.3	0.0	ONB		355|12 fl oz	3aej
+0611190485128	Little Temptations, Gummy Peaches by Jnc International Inc.	338	6.2	76.9	0.0	ONB		32.5|32.5 g	3agb
+0613008759629	Mucho Mango by Arizona	42	0.0	10.0	0.0	ONB		240|8 fl oz	31i0
+0616594507131	La Chona, Crema Sour Cream by La Chona	200	3.3	6.7	20.0	ONB		30|30 g	3amy
+0616003321167	Strawberry Daiquiri Mix, Strawberry by Zing Zang	110	0.0	29.7	0.0	ONB		118|118 ml	3asa
+0612681718022	Cape Harvest, Milk Chocolate Covered Cherries by Cape Cod Provisions	460	2.9	68.6	20.0	ONB		35|1.25 oz	3asq
+0613103040042	Blue Corn Chips by Resource Dynamics Inc.	571	7.1	57.1	39.3	ONB		28|28 g	3avb
+0619360090974	Marinade Dipping Sauce by Terrapin Ridge Farms	467	3.3	6.7	50.0	ONB		30|2 tbsp	3b0c
+0616112810323	Guacamole With Tortilla Chips, Classic, Mild by Wholly Guacamole	285	3.8	25.3	19.0	ONB		79|1 snack	3b4s
+0615433060103	Wild Caught Succulent Swordfish Fillets Marinated in Tangy and Fragrant Lemon Basil Seasoning by Inland Market	204	15.5	1.4	15.5	ONB		142|5 oz	3b6d
+0611269263428	Energy Drink, Acai Berry by Red Bull	4	0.4	0.8	0.0	ONB		250|8.4 oz	3bd0
+0611190191586	Jelly Roll by Jnc International Inc.	288	4.1	54.8	6.8	ONB		73|73 g	3bex
+0613008743826	A Refreshing Herbal Tonic by Arizona	38	0.0	9.6	0.0	ONB		240|240 ml	3bhu
+0611190480932	Belts Candy by Jnc International Inc.	400	2.5	80.0	3.8	ONB		40|40 g	3bqt
+0618650150961	Peppermint Puffs by The Fresh Market	375	0.0	93.8	0.0	ONB		16|16 g	3c57
+0617115023789	Fig Jam by Lowell	150	0.0	35.0	0.0	ONB		20|20 g	3c9q
+0614583624333	Seafood Mix for Ceviche by Panapesca	70	14.0	1.0	1.0	ONB		100|100 g	3cb9
+0619309001184	Red Pepper Strips by Sophia	28	1.0	5.0	0.0	ONB		100|100 g	3cd0
+0613008721756	Arizona by Arizona	42	0.0	10.4	0.0	ONB		240|8 fl oz	1rwm
+0612781101168	Key Lime Pie Frozen Dessert by Marie Callender's	333	4.6	49.1	13.0	ONB		108|0.125 pie	3cpw
+0619801632107	Melting Cheese by La Vaquita	286	28.6	0.0	17.9	ONB		28|1 oz	3cvo
+0619360091087	Bacon Pepper Dip by Terrapin Ridge Farms	200	0.0	50.0	0.0	ONB		30|2 tbsp	3d5l
+0612669243041	Hickory Smoked Uncured Bacon by Laura's Lean Beef	455	45.4	0.0	31.8	ONB		11|11 g	3d5v
+0612510090930	Signature Smoked Corned Beef & Swiss on Brioche by Premo	224	12.9	22.4	8.8	ONB		170|170 g	3dbo
+0613008756512	Arizona Diet Green Tea by Arizona	0	0.0	0.3	0.0	ONB		355|12 fl oz	3des
+0611190361583	Little Temptations, Chocolatey Bunnies by Jnc International Inc.	553	2.6	68.4	31.6	ONB		38|38 g	3dp0
+0616639934519	Nuts for Drinks, Crunchy Coated Peanuts by Latch Hook Fanatics	483	13.3	56.7	20.0	ONB		30|30 g	3dp5
+0610965235180	Pluto's, Carib-b-q Sauce, Mild by Pluto's Caribbean Bliss	100	0.0	23.3	0.0	ONB		30|30 g	3dqb
+0615433020060	Burgers With Quinoa & Kale by Inland Market	204	19.5	5.3	11.5	ONB		113|113 g	3dts
+0610192099784	Sweet Onion Mustard With Chipotle by Aj's	200	0.0	40.0	0.0	ONB		5|1 tsp	3du8
+0619360091414	Onion Blossom Horseradish Dip by Terrapin Ridge Farms	567	0.0	20.0	56.7	ONB		30|2 tbsp	3e06
+0619360091117	Hatch Chile Cream Cheese Dip by Terrapin Ridge Farms	188	3.1	6.2	15.6	ONB		32|2 tbsp	3e1s
+0616112279588	Classic Guacamole by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|30 g	2qm8
+0616453285569	Bourbon Elite Bbq Sauce by Deaf Man's	118	2.9	29.4	0.0	ONB		34|34 g	3ebj
+0611269333213	Red Bull Watermelon by Red Bull	44	0.0	11.2	0.0	ONB		250|1 can	3ec6
+0610563222087	Sweet Action, Ice Cream, Brown Sugar Banana by Peoples-Zebra Records	188	1.2	17.6	11.8	ONB		85|85 g	3ejv
+0616029067018	Apple Pie Super Premium Ice Cream by Oberweis Dairy	283	2.6	36.3	14.2	ONB		113|0.667 cup	3es2
+0613008728120	Arizona, Arnold Palmer Half & Half Iced Tea Lemonade, Lemonade by Arizona	21	0.0	5.8	0.0	ONB		240|8 fl oz	3eto
+0612884887402	Third Street Chai Organic Conc Dragon Tongue Ginger of Size Fz by Third Street	67	0.0	15.8	0.0	ONB		120|120 ml	3f3h
+0612681727536	Cape Harvest, Dark Chocolate Covered Blueberries & Almonds by Cape Cod Provisions	497	5.7	57.1	31.4	ONB		35|35 g	3fci
+0614156062210	Potato Chips, Mesquite Bbq by Uncle Ray's	607	7.1	60.7	35.7	ONB		28|28 g	3fdd
+0612669318855	Organic Lean Ground Beef by Laura's Lean Beef	214	18.8	0.0	15.2	ONB		112|112 g	3fdr
+0611785102058	Lafun Cassava Flour by Golden Tropics	105	1.4	27.9	0.0	ONB		56|2 oz	3fdw
+0616973781152	Smoked Turkey Breast by Colameco's	107	21.4	1.8	1.8	ONB		56|56 g	3fjk
+0610546453903	Sour Belts Candy by King Henry's Inc.	375	2.5	82.5	2.5	ONB		40|40 g	3g1u
+0616029014036	Milk by Oberweis Dairy	133	3.3	3.3	11.7	ONB		30|30 ml	3g20
+0610696700056	Cheese Louise!, Lavender Shortbread Cookies by M & P Plastics	500	3.6	50.0	32.1	ONB		28|28 g	3g6q
+0616112061497	Layered Dips, Black Bean Dip by Wholly Guacamole	171	2.9	11.4	11.4	ONB		35|2 tbsp	3g95
+0611190467681	Little Temptations, Chocolate Rocks Candy by Jnc International Inc.	500	5.0	65.0	27.5	ONB		40|40 g	3gfo
+0611269001006	The Green Edition by Red Bull	44	0.0	11.2	0.0	ONB		250|1 can	3gmp
+0612820700000	Almond Crunch by Mrs. May's Naturals	557	17.9	28.6	46.4	ONB		28|28 g	3gmt
+0614458514523	Freeze Dried Raspberry Raw Dark Chocolate by Kitchen Table Games	594	9.4	43.8	43.8	ONB		32|32 g	3gp9
+0616618011378	Cucumber Dill Pickles by Marco Polo	17	0.0	3.3	0.0	ONB		30|1 piece	3gq6
+0610764863171	Chocolate Dream Whey Protein Dietary Supplement by Bang	400	73.3	13.3	5.0	ONB		30|30 g	3gu7
+0610764029249	Strawberry Kiss by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	3gyo
+0616618002321	Napolitanke by Marco Polo	500	5.0	60.0	30.0	ONB		20|4 piece	3hdt
+0612884887273	Third Street, Organic Lemonade, Half & Half by Third Street	34	0.0	8.1	0.0	ONB		236|8 fl oz	3hh1
+0619309101068	Premium Iodized Sea Salt by Sophia	0	0.0	0.0	0.0	ONB		1|0.25 tbsp	3hid
+0616043762753	Rico, Tortilla Chips by Altek Corporation	494	7.0	67.0	24.7	ONB		28.4|28.4 g	3hio
+0616618002413	Napolitanke by Marco Polo	500	5.0	60.0	30.0	ONB		20|4 piece	3hdt
+0618650600008	The Fresh Market, Spooky Eye Gumballs by The Fresh Market	312	0.0	87.5	0.0	ONB		8|8 g	3hjz
+0616618002307	Lemon Orange Napolitanke by Marco Polo	500	5.0	60.0	25.0	ONB		20|4 piece	3hnf
+0610563222261	Ice Cream by Peoples-Zebra Records	186	4.4	12.4	12.4	ONB		113|113 g	22tb
+0618551600381	Freeze-dried Fruit Apple by Food Pantry	382	2.9	94.1	0.0	ONB		34|1 bag	3hub
+0611625102415	Onion Pumpernickel by Knickerbocker Baking Company	214	7.1	46.4	1.8	ONB		28|28 g	3hut
+0614294223337	Monterey Jack Cheese & Pinto Beans Enchilada, Monterey Jack Cheese & Pinto Beans by Superfresh Foods	182	7.7	22.7	7.3	ONB		220|7.75 oz	3hvg
+0613008739706	Welch's, Cocktail, Sparkling Strawberry by Arizona	33	0.0	8.8	0.0	ONB		240|240 ml	3hwl
+0617115002463	Lowell Cucumbers in Brine by Lowell	0	0.0	0.0	0.0	ONB		30|1 oz	3hy3
+0610546452241	King Henry's, Cherry Sours by King Henry's Inc.	350	0.0	92.5	0.0	ONB		40|9 pc	3i2i
+0616973004183	Patties by Colameco's	179	16.1	5.4	10.7	ONB		56|56 g	3i8t
+0610074987284	Latta, Russian Kefir Traditional Yogurt, Strawberry by Arizona Chile Pepper Co.	47	2.7	8.7	0.0	ONB		150|150 g	3iax
+0610546452142	King Henry's, Assorted Taffy by King Henry's Inc.	381	0.0	90.5	4.8	ONB		42|42 g	3igj
+0612781102509	Marie Callenders Banana Cream Pie, 38 Oz by Marie Callender's	261	2.5	31.1	14.3	ONB		119|119 g	3ioz
+0610232011752	Super, Dried Lotus Root by Super	367	0.0	93.3	0.0	ONB		30|0.33 cup	3j51
+0614832100175	Uncured Beef Frankfurters by Old World Provisions	286	14.3	1.8	25.0	ONB		112|112 g	3jgr
+0619360091308	Chocolate Graham Pretzels by Terrapin Ridge Farms	429	7.1	82.1	7.1	ONB		28|28 g	3jlj
+0617115002807	Swedish Style Vegetable Salad by Lowell	54	0.8	10.0	0.0	ONB		120|120 g	3jpz
+0611825000955	Chocolate Allenocciole Gianduia by Pernigotti S.P.A.	607	6.7	46.7	40.0	ONB		15|15 g	3jwg
+0614832000024	Knockwurst by Old World Provisions	286	14.3	1.8	23.2	ONB		112|112 g	3jyq
+0615984090031	Sweet Cream Butter Unsalted by Redner's Warehouse Markets	714	0.0	0.0	78.6	ONB		14|1 tbsp	3jyv
+0618650694229	The Fresh Market, Speckled Malted Milk Eggs by The Fresh Market	450	2.5	80.0	15.0	ONB		40|40 g	3k6w
+0616241572437	Hot Sauce by Cedar Mountain Trading	0	0.0	0.0	0.0	ONB		4.5|4.5 g	3kar
+0613911104189	Beef & Ostrich Jerky by Ostrim	200	33.3	6.7	5.0	ONB		30|30 g	3kc2
+0614458514486	Small Batch Raw Chocolate by Kitchen Table Games	491	9.4	50.0	34.4	ONB		32|32 g	3kco
+0619286609069	King Soba, Organic Brown Rice Ramen by King Soba	347	7.1	74.3	2.9	ONB		70|2.5 oz	3kdt
+0618645225957	Nassau Candy, Nonpareils Dark Chocolate by Nassau Candy	500	5.0	62.5	22.5	ONB		40|40 g	3kex
+0618645239442	Nassau Candy, Milk Chocolate Covered Almonds & Caramel by Nassau Candy	515	12.1	39.4	33.3	ONB		33|33 g	3kpd
+0611190485203	Twin Cherries Sour by Jnc International Inc.	343	5.7	80.0	0.0	ONB		35|35 g	3kpn
+0613008725754	Fruit Punch by Arizona	38	0.0	9.6	0.0	ONB		240|240 ml	29ht
+0616973080439	Wellshire, Uncured Turkey Ham by Colameco's	125	19.6	3.6	4.5	ONB		56|56 g	3kvg
+0617389894658	Pork Steak Medallions in Sweet & Smoky Blue Ridge Bbq Sauce by Clearly Cuisine	179	10.7	16.4	7.1	ONB		140|140 g	3kx8
+0613881000108	Espinaca Con Queso by Tippin's Gourmet Pies Llc	200	10.0	6.7	15.0	ONB		30|30 g	3lnl
+0616112866726	Make It Spicy by Wholly Guacamole	200	0.0	10.0	16.7	ONB		30|2 tbsp	3lp4
+0613440000075	Roasted Serrano Texas Salsa by Clint's	18	0.0	3.6	0.0	ONB		28|2 tbsp	3ltc
+0611247394632	Milk Chocolate by Green Mountain Coffee Roasters	368	5.3	73.7	7.9	ONB		19|19 g	3lvt
+0615433180306	Spinach, Crab & Artichoke Dip by Inland Market	200	6.7	6.7	15.0	ONB		30|2 tbsp	3m0o
+0616973007177	Uncured Sopressata by Colameco's	321	21.4	3.6	25.0	ONB		28|28 g	3m32
+0613196070605	Kimchee Base Spicy Chili Sauce by Momoya	83	0.0	16.7	0.0	ONB		6|1 tsp	2ja8
+0614583624050	New England Medley by Panapesca	116	18.8	3.6	1.3	ONB		112|112 g	3m5j
+0617641012899	Go Girl, Energy Drink by Nor-Cal Beverage Co.	1	0.0	0.3	0.0	ONB		355|1 can	3mc8
+0619309000262	Old Fashioned Kosher Hamburger Chips, Old Fashioned by Sophia	10	0.3	1.7	0.0	ONB		30|30 g	3mft
+0611825503142	Pernigotti, Gianduiotti Hazelnut Milk Chocolate by Pernigotti S.P.A.	550	7.5	47.5	37.5	ONB		40|40 g	3mjd
+0617115023796	Orange Jam by Lowell	150	0.0	35.0	0.0	ONB		20|20 g	3mn9
+0617115024977	Apricot Jam by Lowell	150	0.0	35.0	0.0	ONB		20|20 g	3mo9
+0614458750648	Creamed Honey by Kitchen Table Games	286	0.0	81.0	0.0	ONB		21|1 tbsp	3mx8
+0617807136278	I.q.f Raw Peeled & Deveined Tail-off White Shrimp by Ocean Jewel	49	11.6	0.0	0.0	ONB		112|112 g	3n3h
+0610546453668	King Henry's, Mango With Chili by King Henry's Inc.	250	0.0	82.5	0.0	ONB		40|40 g	3n8b
+0616909561278	Chipotle Bbq Sauce by Computer Companions	81	0.0	16.1	0.0	ONB		31|31 g	3nep
+0611269001327	The Winter Edition (fig Apple) by Red Bull	45	0.0	11.3	0.0	ONB		355|1 can	3nia
+0611247311912	Canada Dry, Ginger Ale Soda Mix, Ginger Ale by Green Mountain Coffee Roasters	180	0.0	48.0	0.0	ONB		50|50 g	3nix
+0612781102417	Marie Callender's Frozen Pie Dessert, Blueberry, 39 Ounce by Marie Callender's	301	2.4	39.8	14.6	ONB		123|0.111 pie	3nmj
+0610585872413	Regular Sesame Sticks by Lineberry Vine Company	543	10.0	50.0	36.7	ONB		30|0.25 cup	3ns6
+0619309073105	Lupini Beans by Sophia	190	14.0	35.0	2.0	ONB		100|100 g	3o62
+0610563222063	Sweet Action, Ice Cream, Mint Chip by Peoples-Zebra Records	224	2.4	18.8	14.1	ONB		85|85 g	3ogu
+0616320910341	Handmade Artisan Pickles by Backyard Brine	107	0.0	25.0	0.0	ONB		28|28 g	29fe
+0619140003644	Honey Gourmet Flavored Syrup by Fsi Beverage Systems	293	0.0	73.3	0.0	ONB		30|30 ml	3ozi
+0613008724139	Green Tea by Arizona	28	0.0	7.3	0.0	ONB		355|12 fl oz	37l9
+0610764863850	Citrus Twist Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	3pav
+0617526303050	All Purpose Seasoning by Targil	0	0.0	0.0	0.0	ONB		1|1 g	3pda
+0612884887174	Black Tea by Third Street	25	0.0	6.4	0.0	ONB		236|236 ml	3pjs
+0612524376297	Sweet Peach Tea by Imagebuilder Software	16	0.0	4.0	0.0	ONB		500|16 oz	3pmy
+0613440000051	Black Bean & Corn Texas Salsa by Clint's	107	0.0	21.4	0.0	ONB		28|2 tbsp	3pqm
+0615565601526	Upper Crust Berry Supreme Pie by Handmade Pies By Upper Crust	257	3.5	40.7	8.0	ONB		113|113 g	3ps2
+0616973007603	Fresh Mozzarella Cheese Wrapped in Prosciutto by Colameco's	271	23.5	0.0	18.8	ONB		85|85 g	3pvp
+0618645255428	Nassau Candy, Malt Balls, Dark Chocolate by Nassau Candy	500	5.0	70.0	22.5	ONB		40|40 g	3q5q
+0612781101243	Cherry Crunch Pie Frozen Dessert by Marie Callender's	273	2.3	39.1	11.7	ONB		128|0.125 pie	3qds
+0613008751654	Zero Calorie Green Tea With Ginseng by Arizona	0	0.0	0.4	0.0	ONB		240|8 oz	3qfh
+0611269357011	Energy Drink, Cranberry by Red Bull	44	0.4	11.6	0.0	ONB		250|8.4 oz	3qi8
+0619309000286	Old Fashioned Sweet Relish Pickles, Old Fashioned by Sophia	67	0.7	16.7	0.0	ONB		30|30 g	3qif
+0614156061961	Nacho Cheese Flavored Tortilla Chips, Nacho Cheese by Uncle Ray's	500	7.1	53.6	32.1	ONB		28|28 g	3qlm
+0613008750015	100% Natural Lemon Lime Sparkling Water + Minerals, Lemon Lime by Arizona	0	0.0	0.0	0.0	ONB		355|12 oz	3qn2
+0615433300513	Atlantic Salmon by Inland Market	215	19.7	2.1	13.4	ONB		142|142 g	258s
+0613196040011	Seasoned Bamboo Shoots by Momoya	71	0.0	14.3	0.0	ONB		14|0.5 oz	3qr1
+0613008721831	Zero Calorie Green Tea With Ginseng by Arizona	0	0.0	0.4	0.0	ONB		240|8 oz	3qfh
+0615433300032	Lemon Basil Tilapia by Inland Market	141	20.4	0.7	6.3	ONB		142|142 g	3r03
+0619128660098	Nature's Harvest, Raw Cashews Natural by Nature's Harvest	567	16.7	26.7	46.7	ONB		30|30 g	3r4v
+0612820500181	Cran-blueberry Nut Clusters Snack Bites, Cran-blueberry Nut Clusters by Mrs. May's Naturals	533	10.0	46.7	33.3	ONB		30|6 piece	3r62
+0615433330312	Seasoned Tuna Burger by Inland Market	177	20.4	4.4	7.1	ONB		113|113 g	3r7y
+0617115018280	Buena Carrotena, Juice Drink, Mango & Carrot by Lowell	42	0.0	10.0	0.0	ONB		240|240 ml	3rar
+0613103053158	Kieran's, Jalapeno Crab Dip by Resource Dynamics Inc.	214	14.3	3.6	16.1	ONB		28|28 g	3rm6
+0615953456202	Pork Jerky by Lawless Jerky	286	42.9	14.3	5.4	ONB		28|28 g	3sg5
+0611247311684	Sprite, Lemon-lime Beverage Mix by Green Mountain Coffee Roasters	196	0.0	53.0	0.0	ONB		50.9|1.8 oz	3sgm
+0615984503319	Muffins by Redner's Warehouse Markets	368	3.5	49.1	19.3	ONB		57|57 g	369z
+0616676092210	Rice Works, Gourmet Rice Snacks, Sea Salt by Shearer's, Shearer's Foods	500	7.1	64.3	21.4	ONB		28|28 g	3suf
+0615433300728	Wild Caught Salmon by Inland Market	155	26.1	0.0	4.9	ONB		142|5 oz	3syo
+0613008737580	Mucho Mango by Arizona	42	0.0	10.0	0.0	ONB		240|8 fl oz	31i0
+0617807136049	Premium Shrimp by Ocean Jewel	71	13.3	0.9	0.9	ONB		113|113 g	3t3b
+0616973741866	All Natural Black Forest Uncured Seasoned Deli Ham by Colameco's	125	19.6	1.8	3.6	ONB		56|2 oz	3tas
+0618650167907	Gummi Bears by The Fresh Market	325	5.0	72.5	0.0	ONB		40|11 piece	3tbu
+0617928000281	Spoonable Organic the Original Natural Stevia Sweetener by Stevita Co.	0	0.0	0.0	0.0	ONB		1|0.25 tsp	3tq5
+0616639934380	Nuts for Drinks, Nuts for Stout Crunchy Coated Peanuts, Coffee & Dark Chocolate by Latch Hook Fanatics	483	13.3	56.7	20.0	ONB		30|30 g	3tsd
+0613522021011	Flour Mix Delicious Churros by Molinos Del Sudeste	400	13.3	63.3	8.3	ONB		30|30 g	3txr
+0616973040754	Black Forest All Natural* Boneless Uncured Seasoned Sliced Ham by Colameco's	125	19.6	3.6	3.6	ONB		56|56 g	3u2z
+0616003211017	Margarita Mix by Zing Zang	76	0.0	20.3	0.0	ONB		118|118 ml	2dga
+0615565601083	Strawberry Rhubarb Pie by Handmade Pies By Upper Crust	283	2.6	40.7	12.4	ONB		113|113 g	3u7c
+0616806597929	Bbq Marinade Simmer Dip by Coppola	125	3.1	31.2	0.0	ONB		32|32 g	3u84
+0617395959242	Falafel Bowl by Farmer's Fridge	140	3.4	16.2	7.3	ONB		357|1 jar	3u8n
+0613008725877	Water by Arizona	0	0.0	0.0	0.0	ONB		360|12 fl oz	3ua2
+0611785103154	Golden Tropics, Enriched Semolina by Golden Tropics	361	9.1	66.7	0.0	ONB		33|33 g	3uau
+0618650249207	Bars by The Fresh Market	385	0.0	84.6	7.7	ONB		13|13 g	3ufn
+0614074000578	Organic Whole Grain Bread by Alpine Valley	250	10.7	50.0	3.6	ONB		28|1 oz	3ugi
+0614294001447	Super Fresh! Foods, Bbq Chopped Salad With Smoked Tofu & Ranch Dressing by Superfresh Foods	137	5.3	9.9	8.4	ONB		284|284 g	3v2e
+0618650599944	The Fresh Market, Gummi Candy Corn by The Fresh Market	350	5.0	80.0	0.0	ONB		40|40 g	3v3n
+0610395972075	Super Granolee by Pine Tree Productions	493	9.6	65.0	23.2	ONB		28|28 g	3v97
+0612820500013	Dark Chocolate Blueberry Almond Snack Bites, Dark Chocolate Blueberry Almond by Mrs. May's Naturals	533	10.0	46.7	36.7	ONB		30|4 piece	3vb4
+0610572209383	State Street, Artisan Selects Popcorn, Chocolate Caramel by State Street Snacks	429	2.9	62.9	20.0	ONB		35|35 g	3vgc
+0614991100085	Small Pearl Size Mozzarella by Lioni Latticini Inc.	200	16.7	0.0	16.7	ONB		30|30 g	3vlc
+0616973020145	Uncured Beef Cooked Pastrami by Colameco's	143	26.8	0.0	3.6	ONB		56|56 g	3vlf
+0611190360456	Candy Duck by Jnc International Inc.	400	0.0	100.0	0.0	ONB		15|15 g	3vmr
+0619309075031	Avocado 100% Pure Oil by Sophia	800	6.7	0.0	93.3	ONB		15|15 mlt	3vr9
+0616983974926	Butternut Sage by The Local Epicurean	390	0.0	70.7	4.0	ONB		49.5|49.5 g	3vsg
+0619360090752	Garlic & Herb Vinaigrette Marinade Dipping Sauce by Terrapin Ridge Farms	33	0.0	13.3	0.0	ONB		15|15 g	3vw8
+0616594506066	Queso by La Chona	286	17.9	7.1	21.4	ONB		28|28 g	3vyo
+0610370113875	Marquis Super Berry by Spirit Sales & Marketing	0	0.0	2.5	0.0	ONB		355|355 ml	3w2k
+0610370487532	Homestyle Pretzels by Spirit Sales & Marketing	464	7.1	64.3	21.4	ONB		28|28 g	3w2z
+0611247310847	Seltzer Mix by Green Mountain Coffee Roasters	0	0.0	0.0	0.0	ONB		41|41 g	3w3h
+0611443440263	Turkey Cooking Stock, Original by Mccormick & Company	6	1.2	0.4	0.0	ONB		250|250 ml	3w4j
+0612573008309	Raspberry Rose Truffle by Helen Grace Chocolates	544	5.3	52.6	38.6	ONB		57|57 g	3wcv
+0611247351598	Flynn's, Diet Soda Mix, Orange Cream by Green Mountain Coffee Roasters	0	0.0	0.0	0.0	ONB		40|40 ml	3wgl
+0617375932609	Flatbread Stuffed With Roasted Green Lentil by Bolani	94	7.1	20.0	1.2	ONB		85|85 g	3wgv
+0616973007061	Herb Uncured Salami by Colameco's	321	21.4	0.0	25.0	ONB		28|28 g	3ws7
+0613008740993	Arizona, Cowboy Cocktail Drink, Fruit Punch by Arizona	33	0.0	8.3	0.0	ONB		240|240 ml	3wvy
+0619360090875	Teriyaki Dressing, Marinade, Dipping Sauce by Terrapin Ridge Farms	367	0.0	16.7	33.3	ONB		30|30 g	3wxo
+0611269133455	Sugar Free by Red Bull	3	0.3	1.1	0.0	ONB		355|12 oz	26xm
+0619211533100	Fruit Cocoktail in Light Syrup by Port Royal	60	0.7	15.0	0.7	ONB		140|140 g	3x21
+0617353707724	Potato Chips by Gibble's Foods	464	7.1	64.3	25.0	ONB		28|28 g	3x32
+0610546452623	Strawberry Sour Belts, Strawberry by King Henry's Inc.	375	2.5	82.5	2.5	ONB		40|40 g	3xbe
+0619128671377	Nature's Harvest, Rice Cracker Oriental Mix by Nature's Harvest	536	17.9	53.6	28.6	ONB		28|28 g	3xdf
+0612781101137	Marie Callender's Frozen Pie Dessert, Pumpkin Pecan Streusel, 38 Ounce by Marie Callender's	311	5.0	44.5	12.6	ONB		119|0.111 pie	3xnw
+0610821069423	Gourmet Taco Seasoning by Mama Socorro's	333	0.0	66.7	0.0	ONB		4.5|4.5 g	1s07
+0618650694076	The Fresh Market, Foil Chocolate Eggs by The Fresh Market	525	7.5	60.0	32.5	ONB		40|40 g	3xua
+0612681210816	Milk Chocolate Covered Raisins & Sea Salt Peanuts by Cape Cod Provisions	526	11.4	45.7	34.3	ONB		35|35 g	3xxd
+0612820500167	Dark Chocolate Strawberry Almond Snack Bites, Dark Chocolate Strawberry Almond by Mrs. May's Naturals	533	10.0	46.7	36.7	ONB		30|4 piece	3xzc
+0611621218325	Buffalo Blue Cheese Dressing by La Nova	150	0.0	6.7	13.3	ONB		30|30 ml	3y5r
+0614156061374	Kettle Cooked Potato Chips by Uncle Ray's	500	7.1	53.6	32.1	ONB		28|28 g	2nlz
+0612669317063	Lean Ground Beef by Laura's Lean Beef	125	21.4	0.0	4.0	ONB		112|112 g	3ybp
+0614362007708	Catfish Nuggets by Southfresh Aquaculture	145	15.4	0.0	9.1	ONB		110|110 g	3ygp
+0610764023919	Raging Raspberry Hibiscus by Bang	0	0.0	0.0	0.0	ONB		473|16 fl oz	3ym9
+0616241572444	Verde Sauce by Cedar Mountain Trading	0	0.0	0.0	0.0	ONB		5|5 g	3yp5
+0610585871508	Japanese Original Peanuts by Lineberry Vine Company	500	17.9	53.6	21.4	ONB		28|28 g	3ytm
+0617115011540	Lowell, Mixed Vegetable Salad by Lowell	38	0.8	7.5	0.0	ONB		120|120 g	3ytv
+0610098745488	All Natural Zesty Ranch by Tessemae' S Llc	759	0.0	6.9	82.8	ONB		14.5|1 tbsp	3yub
+0614156061626	Potato Chips Croustilles by Uncle Ray's	537	8.6	54.3	37.1	ONB		35|35 g	3yui
+0612322030117	Gluten Free Oat Grahams by Nairn's	475	7.5	70.0	20.0	ONB		40|4 cookie	1vgi
+0616112028551	Chunky Avocado Dip & Spread by Wholly Guacamole	220	2.0	8.0	20.0	ONB		50|0.25 cup	3z10
+0612669317858	All Natural Beef by Laura's Lean Beef	214	18.8	0.0	15.2	ONB		112|112 g	3z12
+0617395959396	Smoked Cheddar Cobb Salad by Farmer's Fridge	98	4.6	9.2	5.2	ONB		348|348 g	3zaq
+0612681728021	Dark Chocolate Covered Cherries by Cape Cod Provisions	451	2.9	65.7	22.9	ONB		35|35 g	3zcp
+0612781102622	Lattice Apple Pie by Marie Callender's	286	1.7	34.4	16.0	ONB		119|0.1 pie	3zhg
+0613008740269	Skinnygirl, Sparklers Sparkling Water, Black Raspberry by Arizona	2	0.0	0.8	0.0	ONB		240|8 oz	3zjn
+0619360008115	Jalapeno Aioli Garnishing Sauce Ounces by Terrapin Ridge Farms	500	0.0	0.0	50.0	ONB		14|1 tbsp	3zjq
+0610696672278	Mama O's, Premium Super Spicy Kimchi by M & P Plastics	27	0.0	5.4	0.0	ONB		56|56 g	3zk3
+0610696700100	Cheese Louise!, Artichoke Pepper Jack Dip by M & P Plastics	333	20.0	6.7	26.7	ONB		30|30 g	3zkm
+0619801659104	Queso Oaxaca by La Vaquita	321	21.4	3.6	25.0	ONB		28|0.25 cup	3zmp
+0618551600350	Freeze-dried Fruit Strawberry by Food Pantry	357	3.6	85.7	0.0	ONB		28|1 bag	3zo6
+0617135525287	Strawberry Rhubarb Jam by Moore Good Foods	333	0.0	93.3	0.0	ONB		15|1 tbsp	4030
+0610358991761	Deerfields Bakery, Mini Yellow Cupcakes by Radio Systems Corporation	394	6.1	33.3	27.3	ONB		33|33 g	4089
+0616029067001	Banana-licious Chocolate Chunk by Oberweis Dairy	241	1.5	28.5	13.9	ONB		137|0.667 cup	409e
+0613911120035	Beef/elk Snack Stick Teriyaki by Ostrim	210	33.3	4.8	6.0	ONB		42|42 g	409k
+0614156062548	Country Style Fried Hot Pork Rinds by Uncle Ray's	571	57.1	0.0	32.1	ONB		14|14 g	40c9
+0619128682007	Nature's Harvest, Almonds, Roasted & Salted by Nature's Harvest	607	25.0	17.9	53.6	ONB		28|28 g	40gi
+0614074001704	Organic 21 Whole Grains & Seeds by Alpine Valley	250	10.7	50.0	3.6	ONB		28|28 g	40u7
+0613008724979	Half Iced Tea & Half Lemonade by Arizona	294	0.0	58.8	0.0	ONB		1.7|1.7 g	413o
+0611269235685	The Blue Edition 2nd Row by Red Bull	44	0.4	11.6	0.0	ONB		250|8.4 oz	41b4
+0616973760300	Lou's Garrett Valley Naturals, Smoked Chorizo Sausage by Colameco's	247	16.5	1.2	18.8	ONB		85|85 g	41d3
+0618645438555	Gummy Sour Sharks by Nassau Candy	333	6.7	76.7	0.0	ONB		30|6 piece	41hi
+0610585870747	Roasted Salted Pumpkin Kernel by Lineberry Vine Company	552	27.6	17.2	44.8	ONB		29|0.333 cup	41j1
+0610395788973	Dulce De Tamarindo by Pine Tree Productions	369	0.0	85.7	0.0	ONB		35|35 g	41oh
+0616983974490	Asparagus Pasta by The Local Epicurean	386	14.0	73.7	3.5	ONB		57|57 g	41pk
+0619128682151	Nature's Harvest, Toasted Corn by Nature's Harvest	464	7.1	71.4	14.3	ONB		28|28 g	41tk
+0617115011526	Beet Salad With Onion by Lowell	58	1.7	9.2	1.7	ONB		120|120 g	41vd
+0618551603375	Roasted Macadamia Nuts Chopped by Food Pantry	714	7.1	14.3	78.6	ONB		28|1 oz	425o
+0614074001636	Organic 100% Whole Wheat Bread by Alpine Valley	214	10.7	50.0	1.8	ONB		28|28 g	4264
+0610821079255	Mama Socorro's, Mexican Veggie Dip Mix by Mama Socorro's	250	0.0	50.0	0.0	ONB		2|2 g	426n
+0616029031231	French Onion Dip by Oberweis Dairy	214	3.6	7.1	17.9	ONB		28|2 tbsp	4275
+0615433020053	Seasoned Mahi Burgers by Inland Market	128	16.8	3.5	4.4	ONB		113|113 g	42ko
+0611190365581	The Candy Tree, Sour Gummy Worms by Jnc International Inc.	333	5.1	76.9	0.0	ONB		39|39 g	42ks
+0613008760236	Raspberry Iced Tea by Arizona	39	0.0	9.6	0.0	ONB		355|355 ml	42lc
+0618645389826	Festive Easter Bark Confection White Candy Bar With Speckled Jelly Eggs, Pastel Candy and Nonpareil Seeds. by Nassau Candy	474	0.0	76.3	18.4	ONB		38|38 g	42ns
+0613911120011	Beef/elk Snack Stick Teriyaki by Ostrim	210	33.3	4.8	6.0	ONB		42|42 g	409k
+0619360090677	Terrapin Ridge Farms, Roasted Pineapple Habanero Dip by Terrapin Ridge Farms	167	0.0	50.0	0.0	ONB		30|30 g	42xr
+0619128661095	Tasty Cashews by Nature's Harvest	581	16.3	27.9	48.8	ONB		43|43 g	42yr
+0610764710338	Rainbow Unicorn by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	433r
+0618645249199	Chocolate Bar by Nassau Candy	560	4.0	68.0	28.0	ONB		25|25 g	43aw
+0613008740917	Arizona, Green Tea With Ginseng and Honey by Arizona	22	0.0	5.9	0.0	ONB		202|1 box	1u99
+0612884887129	Third Street, Organic Fair Trade Green Tea, Lemongrass by Third Street	19	0.0	4.7	0.0	ONB		236|236 ml	43j2
+0613881100037	Mediterranean Extra Virgin Olive Oil by Tippin's Gourmet Pies Llc	800	0.0	0.0	93.3	ONB		15|15 ml	43kh
+0618650599937	The Fresh Market, Deluxe Halloween Mix by The Fresh Market	372	0.0	86.0	4.7	ONB		43|43 g	43ph
+0616973011938	Colameco's, Primo Naturale Uncured Pancetta by Colameco's	357	21.4	0.0	28.6	ONB		14|14 g	43rj
+0617395959341	Thai Noodle Bowl by Farmer's Fridge	117	2.3	12.4	6.8	ONB		265|265 g	43vq
+0618650249184	Candy by The Fresh Market	400	2.5	80.0	10.0	ONB		40|40 g	33bx
+0611247353974	Sweet & Creamy Medium Roast Coffee by Green Mountain Coffee Roasters	348	0.0	65.2	10.9	ONB		23|23 g	43xg
+0614074000714	Organic Honey Chia by Alpine Valley	332	14.3	60.7	3.6	ONB		28|28 g	440t
+0612669333308	Organic Plant-based Burger by Laura's Lean Beef	283	18.6	27.4	9.7	ONB		113|113 g	443p
+0611269402186	Energy Drink, Blueberry by Red Bull	44	0.0	11.6	0.0	ONB		250|8.4 oz	4448
+0619360091537	Blackberry Chiptole Sauce by Terrapin Ridge Farms	200	0.0	51.4	0.0	ONB		35|2 tbsp	4476
+0615433180139	Maine Lobster Spread by Inland Market	236	10.9	16.4	14.6	ONB		55|2 oz	44fq
+0613008736958	Half Ice Tealemonade by Arizona	24	0.0	6.2	0.0	ONB		340|11.5 oz	44hj
+0619078457243	Alexandra's, Home Style Potato Pierogi by Alexandra's	232	7.1	42.4	4.0	ONB		99|99 g	44ic
+0618645298807	Love Mints by Nassau Candy	375	0.0	100.0	0.0	ONB		40|40 g	44kn
+0619128650259	Nature's Harvest, Raw Peanuts by Nature's Harvest	568	25.0	17.9	50.0	ONB		28|28 g	44rn
+0619140003583	Chocolate Gourmet Topping by Fsi Beverage Systems	400	0.0	100.0	0.0	ONB		3|3 g	44wj
+0616112541357	Classic Made With Hand-scooped Hass Avocado by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|57 g	451r
+0618645287771	Bunny Drops Milk Chocolate Caramel Bites by Nassau Candy	500	5.0	70.0	25.0	ONB		40|40 g	451x
+0616618011712	Ajvar by Marco Polo	141	3.1	12.5	12.5	ONB		32|2 tb	4542
+0616973711340	Hickory Smoked Uncured Pork Bacon by Colameco's	455	27.3	0.0	36.4	ONB		11|11 g	45c1
+0610696699947	Cheese Louise!, Jo's Original Wafers, Cheddar Peacn by M & P Plastics	500	14.3	17.9	39.3	ONB		28|28 g	45d6
+0615953456134	Beef Jerky by Lawless Jerky	286	39.3	25.0	3.6	ONB		28|28 g	39rw
+0611190480949	Little Temptations, Sour Watermelon Belts by Jnc International Inc.	400	2.5	80.0	3.8	ONB		40|40 g	45mv
+0619360090233	Tangerine & Soy Dressing by Terrapin Ridge Farms	109	3.1	21.9	0.0	ONB		32|32 g	4604
+0616029067476	Coconut Chocolate Almond Super Premium Ice Cream by Oberweis Dairy	313	3.6	30.1	20.5	ONB		83|83 g	461o
+0612681221720	Dark Chocolate Covered Cranberries & Pecans by Cape Cod Provisions	494	2.9	60.0	31.4	ONB		35|35 g	46ck
+0612669438850	Organic Ground Beef by Laura's Lean Beef	214	19.6	0.0	15.2	ONB		112|112 g	46dt
+0611508173754	Bubblepops Candy by Boston America Corp.	429	0.0	100.0	0.0	ONB		7|7 g	46f7
+0610232040905	Rice Paper. by Super	317	0.0	77.5	0.0	ONB		28.4|1 oz	46id
+0618645298821	Clever Candy, Milk Chocolate Lips by Nassau Candy	524	4.8	66.7	26.2	ONB		42|42 g	46k6
+0618650599913	The Fresh Market, Fall Gummi Pumpkins Candy by The Fresh Market	300	5.0	75.0	0.0	ONB		40|40 g	46lc
+0617526300486	Creole Seasoning by Targil	0	0.0	0.0	0.0	ONB		1|1 g	46ra
+0617353707717	Potato Chips by Gibble's Foods	464	7.1	64.3	25.0	ONB		28|28 g	3x32
+0612669931030	Beef Stew by Laura's Lean Beef	88	7.2	8.4	2.8	ONB		250|250 g	476l
+0610358991228	by Radio Systems Corporation	429	8.6	48.6	25.7	ONB		35|35 g	478l
+0610546450827	Mazapan by King Henry's Inc.	464	10.7	67.9	17.9	ONB		28|28 g	47ay
+0613008719548	Arizona Iced Tea - Diet Peach by Arizona	1	0.0	0.3	0.0	ONB		355|12 fl oz	47cz
+0616112284414	Classic Minis Cup by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|57 g	47gb
+0616973082204	Turkey Breakfast Link Sausage by Colameco's	196	17.6	5.9	9.8	ONB		51|51 g	47hh
+0615433300742	Maple Crusted Salmon by Inland Market	211	20.4	2.8	12.0	ONB		142|142 g	47k1
+0614906207953	Monse's Taste of El Salvador, Bean & Cheese Pupusas by Gotta' Love Garlic	197	8.4	24.6	7.8	ONB		142|142 g	47mb
+0614156061671	Corn & Potato Snacks, Hot Fries by Uncle Ray's	536	3.6	53.6	32.1	ONB		28|28 g	47nv
+0614832001717	Chocolate Covered Cheesecake Bites by Old World Provisions	412	5.9	38.2	26.5	ONB		34|2 bite	47pn
+0610585908556	Mamey Ice Cream by Lineberry Vine Company	177	2.6	26.6	7.1	ONB		113|4 oz	47zn
+0610232012285	Giant Bridge Brand, Prawn Crackers by Super	357	3.6	82.1	0.0	ONB		28|28 g	480y
+0619614000551	The Original Honey - Cinnamon Sprinkles by Hilltop Gardens	305	0.0	81.0	0.0	ONB		21|21 g	483h
+0612681218386	Milk Chocolate Covered Cherries by Cape Cod Provisions	460	2.9	68.6	20.0	ONB		35|35 g	4850
+0619801780068	Fruit & Yogurt Smoothie Strawberry Banana by La Vaquita	92	2.9	17.9	1.9	ONB		207|207 ml	48hh
+0615433300261	Cedar Plank Atlantic Salmon With Cracked Pepper & Brown Sugar by Inland Market	183	19.7	0.7	10.6	ONB		142|142 g	48im
+0616973783002	Smoked Fresh Turkey Kielbasa by Colameco's	196	21.4	1.8	10.7	ONB		56|56 g	48re
+0615984000658	Mexican Blend Shredded Cheese by Redner's Warehouse Markets	393	21.4	3.6	28.6	ONB		28|0.25 cup	48to
+0616973011099	Maple Bourbon Flavored Uncured Bacon by Colameco's	467	33.3	13.3	33.3	ONB		15|1 pan	48xr
+0616112028155	Classic Hand-scooped Hass Avocados by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|2 tbsp	48zf
+0616973001649	Wellshire, Original Jessie's Beef Snack Stick by Colameco's	520	24.0	4.0	44.0	ONB		25|25 g	491e
+0610764552198	Candy Apple Crisp by Bang	0	0.0	0.0	0.0	ONB		473|1 can	491m
+0613008715564	Combo Tray Nachos Chips Combo Tray by Arizona	292	4.6	35.4	13.8	ONB		65|65 g	495f
+0614074005221	Organic Hot Dog Buns by Alpine Valley	260	10.0	52.0	2.0	ONB		50|50 g	4978
+0616112028247	Hass Avocados by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|30 g	4991
+0610395940098	Swirls Cashew & Macadamia Nut Butter by Pine Tree Productions	562	12.5	34.4	46.9	ONB		32|32 g	49cv
+0610563197040	Mr. Green Tea, All Natural Ice Cream, Fortune Cookie by Peoples-Zebra Records	181	4.4	16.8	12.4	ONB		113|113 g	49jq
+0616112681503	Wholly Guacamole, Classic Minis by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|57 g	49r4
+0616112681527	Minis Guacamole Cups by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|57 g	4a23
+0617115020597	Lowell, Garlic Oil & Chilli Pepper Pesto by Lowell	400	6.7	13.3	33.3	ONB		15|15 g	4a41
+0613008746124	Flavored Sparkling Water + Minerals, Black Raspberry by Arizona	0	0.0	0.0	0.0	ONB		355|12 oz	4a5a
+0617389881351	Red Curry Chicken With Jasmine Rice by Clearly Cuisine	136	8.6	14.3	4.3	ONB		140|140 g	4a5e
+0611785106308	Nigerian Pounded Yam by Golden Tropics	370	7.0	83.0	1.0	ONB		100|100 g	4al2
+0614832000529	Certified Angus Beef, Frankfurters Beef by Old World Provisions	286	8.9	1.8	21.4	ONB		56|56 g	4amq
+0618547318849	Spring Impression Milk & Dark Chocolate by Ghirardelli Chocolate Company	538	7.7	57.7	34.6	ONB		26|26 g	4ant
+0616973020084	Uncured Turkey Ham by Colameco's	125	17.9	3.6	3.6	ONB		56|56 g	4aru
+0615433300551	Atlantic Salmon Boneless Fillets by Inland Market	243	20.4	3.5	16.2	ONB		142|142 g	4avw
+0613008719883	Fruit Juice Cocktail by Arizona	35	0.0	9.1	0.0	ONB		340|11.5 oz	237n
+0616618020103	Whole Weat Rusk Toast by Marco Polo	387	12.9	67.7	6.5	ONB		31|4 toast	4azo
+0611247352625	Cafe Escapes, Coffee, Cafe Caramel by Green Mountain Coffee Roasters	467	6.7	66.7	16.7	ONB		15|15 g	4bet
+0617762259081	Potato & Onion Pierogies by Mama Vicky's Food	190	5.0	40.0	1.5	ONB		100|100 g	4bgi
+0618645320935	Peter's, Solid Milk Chocolate Santa by Nassau Candy	548	7.1	57.1	31.0	ONB		42|42 g	4bpu
+0618650599807	The Fresh Market, Holiday Taffy by The Fresh Market	381	0.0	90.5	4.8	ONB		42|42 g	4cg6
+0619128682328	Nature's Harvest, Pumpkin Seeds - Roasted & Salted by Nature's Harvest	267	13.3	23.3	15.0	ONB		30|30 g	4cgo
+0614074001742	Whole Grain Bread by Alpine Valley	214	10.7	50.0	0.0	ONB		28|28 g	4coc
+0618650120407	Peppermint Sticks by The Fresh Market	375	0.0	93.8	0.0	ONB		16|16 g	4col
+0610395279198	Gorditas by Pine Tree Productions	284	3.7	27.5	18.4	ONB		109|109 g	4cqw
+0617115001930	Kaszubskie Herring Fillets by Lowell	321	12.5	0.5	32.1	ONB		56|56 g	4czk
+0616973007153	Genoa Uncured Salami by Colameco's	321	25.0	3.6	25.0	ONB		28|28 g	26lq
+0611247352670	Snapple, Black and Green Tea, Lemon by Green Mountain Coffee Roasters	333	8.3	83.3	0.0	ONB		12|12 g	4d5j
+0616806681642	Pizza and Cooking Sauce by Coppola	58	0.8	5.0	3.8	ONB		120|120 ml	4dac
+0618650692560	The Fresh Market, Christmas Deluxe Mix by The Fresh Market	372	2.3	79.1	7.0	ONB		43|43 g	4dja
+0614156010303	Cheese Flavored Puffers by Uncle Ray's	500	3.6	67.9	25.0	ONB		28|28 g	4djw
+0616112031964	Spicy Minis Guacamole, Spicy by Wholly Guacamole	193	1.8	10.5	15.8	ONB		57|1 mini	4dks
+0614156010938	Cheese Flavored Puffers by Uncle Ray's	500	3.6	67.9	25.0	ONB		28|28 g	4djw
+0619128662025	Cashews by Nature's Harvest	600	16.7	33.3	43.3	ONB		30|30 g	28kt
+0610079399587	Quinoa Smoothie With Strawberry by Nuwi	53	1.1	12.4	0.5	ONB		283|1 bottle	4e67
+0617526302374	Seafood Boil by Targil	0	0.0	0.0	0.0	ONB		1|1 g	4eb5
+0616043574431	Best Buffalo Sauce by Altek Corporation	62	0.0	6.2	3.1	ONB		16|1 tbsp	4edy
+0613008749446	Half&half Iced Tea by Arizona	21	0.0	5.8	0.0	ONB		240|240 ml	4eev
+0618650599920	The Fresh Market, Halloween Gummi Worms by The Fresh Market	300	5.0	72.5	0.0	ONB		40|40 g	4eey
+0617115024960	Black Currant Elderberry Jam by Lowell	150	0.0	35.0	0.0	ONB		20|1 tbsp	4efm
+0610358991129	Deerfields Bakery, Lemon Buttons Cookies by Radio Systems Corporation	371	2.9	60.0	12.9	ONB		35|35 g	4ega
+0616003615167	Margarita Mix by Zing Zang	76	0.0	20.3	0.0	ONB		118|118 ml	2dga
+0612884887259	Green Tea by Third Street	21	0.0	5.5	0.0	ONB		236|236 ml	4eoz
+0618547318832	Milk & White Chocolate by Ghirardelli Chocolate Company	538	7.7	57.7	34.6	ONB		26|26 g	4et5
+0618551600398	Red Dragon Fruit Chips, Red Dragon by Food Pantry	400	6.7	80.0	5.0	ONB		30|0.667 cup	4exn
+0610074453512	Feta Cheese Spread by Arizona Chile Pepper Co.	357	7.1	7.1	28.6	ONB		28|28 g	4eyh
+0619360091247	Apple Cider Maple Balsamic Vinaigrette by Terrapin Ridge Farms	333	0.0	26.7	23.3	ONB		30|2 tbsp	4f2c
+0619360090943	Cranberry Relish W Grand Marnier by Terrapin Ridge Farms	235	0.0	58.8	0.0	ONB		17|1 tsp	4fak
+0612781401503	Fruit Cobbler by Marie Callender's	310	2.6	38.9	14.2	ONB		113|0.125 cobbler	4fcz
+0618650294917	Jelly Hearts by The Fresh Market	333	0.0	79.5	0.0	ONB		39|4 piece	4flg
+0610696700049	Cheese Louise!, Shortbread Cookies, Lemon Zest by M & P Plastics	500	3.6	53.6	28.6	ONB		28|28 g	4fna
+0619360091278	Sea Salt Gourmet Crackers by Terrapin Ridge Farms	400	13.3	60.0	13.3	ONB		15|5 cracker	4foq
+0619801991068	Crema Salvadoreña by La Vaquita	179	0.0	0.0	17.9	ONB		28|1 oz	4fxa
+0610585434949	Pomegranate by Lineberry Vine Company	48	0.0	12.1	0.0	ONB		240|240 ml	4fy6
+0617215927512	Zesty Lemon Hummus by Baba Small Batch	181	6.9	21.4	8.3	ONB		36|36 g	4fzc
+0615565903002	Deep Dish Pie Shells by Handmade Pies By Upper Crust	462	7.7	57.7	19.2	ONB		26|26 g	4g64
+0616112272084	Hatch Chile Guacamole, Hatch Chile by Wholly Guacamole	167	3.3	10.0	11.7	ONB		30|30 g	2rag
+0612884887389	Third Street, Festivus Chai Nog by Third Street	67	0.0	15.8	0.0	ONB		120|120 ml	4gad
+0616320910402	Smokey Sienna's, Spicy Smoked Dills by Backyard Brine	18	0.0	3.6	0.0	ONB		28|28 g	4gjy
+0616639934373	Nuts for Drinks, Crunchy Coated Peanuts, Spicy Chutney by Latch Hook Fanatics	483	13.3	56.7	20.0	ONB		30|30 g	4gtt
+0613008719937	Lemonade With All Natural Flavors by Arizona	46	0.0	11.2	0.0	ONB		240|240 ml	4gwb
+0619360091155	Dill Pickle Mustard by Terrapin Ridge Farms	100	6.7	13.3	6.7	ONB		15|1 tbsp	4gwh
+0611269451238	The Coconut Edition by Red Bull	44	0.0	11.2	0.0	ONB		250|8.4 oz	4h26
+0613911140019	Paleo Trail Mix by Ostrim	372	18.6	32.6	23.3	ONB		43|43 g	4h3g
+0616618001478	Syrup by Marco Polo	367	0.0	86.7	0.0	ONB		30|2 tbsp	4h4v
+0614156060117	Crunchy Curls by Uncle Ray's	536	7.1	64.3	28.6	ONB		28|28 g	4h73
+0611247310885	Sports Hydration Mix Drink by Green Mountain Coffee Roasters	125	0.0	35.0	0.0	ONB		40|40 ml	4hb8
+0610192009899	Mustard by Aj's	400	0.0	20.0	30.0	ONB		5|1 tbsp	4hcv
+0610014095482	Juice by J&J Distributing	44	0.0	10.5	0.0	ONB		114|114 g	4hdl
+0615433300643	Maple Bourbon Atlantic Salmon by Inland Market	218	20.4	0.7	13.4	ONB		142|142 g	4hh8
+0615984000979	Pepper Jack / Monterey Jack Cheese by Redner's Warehouse Markets	393	25.0	0.0	28.6	ONB		28|28 g	4hph
+0617529519526	Guajillo & Red Jalapeno Aged Tangy Garlic Sauce by World Taste Corporation	100	0.0	20.0	0.0	ONB		5|5 g	4hr2
+0613008758974	Grean Tea Fruit Snacks by Arizona	333	3.3	76.7	0.0	ONB		30|30 g	4hvd
+0613008741570	Unsweet Tea by Arizona	0	0.0	0.4	0.0	ONB		240|240 ml	4i2e
+0618551100096	Aloha, Dry Roasted Mac Nuts With Sea Salt by Food Pantry	719	6.2	12.5	75.0	ONB		32|32 g	4i69
+0611247350775	The Original Donut Shop, Sweet & Creamy Medium Roast Coffee, Maple Cream by Green Mountain Coffee Roasters	364	0.0	63.6	11.4	ONB		22|22 g	4ia7
+0612820550032	Sunflower Seed Clusters Snack Bites, Sunflower Seed Clusters by Mrs. May's Naturals	567	13.3	36.7	40.0	ONB		30|8 piece	4in1
+0615433300827	Salmon Fillets by Inland Market	204	16.2	9.9	10.6	ONB		142|5 oz	4ine
+0613008735692	Arizona, Black Tea, Ginseng, Honey by Arizona	25	0.0	6.2	0.0	ONB		240|240 ml	4ipp
+0612681721015	Dark Chocolate Covered Cranberries by Cape Cod Provisions	454	2.9	68.6	22.9	ONB		35|35 g	4iqr
+0611247381311	Vanilla Latte by Green Mountain Coffee Roasters	476	9.5	61.9	21.4	ONB		21|21 g	4iya
+0614074001728	Organic Raisin Cinna-wheat Bread by Alpine Valley	250	10.7	53.6	1.8	ONB		28|28 g	4j8n
+0616973740456	Seasoned Uncured Ham Nugget by Colameco's	179	30.4	5.4	3.6	ONB		56|56 g	4jpi
+0615565801148	Blueberry Pie by Handmade Pies By Upper Crust	303	2.2	42.7	13.5	ONB		89|89 g	4jqt
+0610696541543	Picnic, Yogurt Cheese Spread, Tandoori Garlic by M & P Plastics	273	6.1	9.1	21.2	ONB		33|33 g	4juw
+0616973090216	Premium Uncured Beef Franks by Colameco's	250	12.5	1.8	19.6	ONB		56|1 frank	4jxs
+0616112877722	Wholly Guacamole by Wholly Guacamole	200	0.0	10.0	16.7	ONB		30|2 tbsp	4jy2
+0612669318862	Organic Ground Beef Patties by Laura's Lean Beef	214	19.6	0.0	15.2	ONB		112|112 g	4jzg
+0610330013757	Andy's Favorite Wieners, Baby Wieners by Andy's Deli & Mikolajczyk Sausage Shop	222	11.1	2.2	17.8	ONB		45|45 g	4kbq
+0611269151237	The Cherry Edition Energy Drink, Wild Cherry by Red Bull	0	0.4	0.4	0.0	ONB		250|8.4 oz	2bn4
+0619128672435	Nature's Harvest, Roasted & Salted Sunflower Seeds by Nature's Harvest	596	21.4	21.4	50.0	ONB		28|28 g	4kfw
+0613008725853	Half & Half, Iced Tea & Mango by Arizona	25	0.0	5.9	0.0	ONB		355|12 fl oz	4kpq
+0610546452203	King Henry's, Assorted Gummy Sharks by King Henry's Inc.	335	5.0	80.0	0.0	ONB		40|40 g	4kpx
+0611785108104	Golden Tropics, Plantain Fufu Flour by Golden Tropics	267	2.0	84.0	0.1	ONB		100|3.5 oz	4kq4
+0616003708777	Bloody Mary Mix Bottle by Zing Zang	22	1.1	4.5	0.0	ONB		89|89 ml	4kr0
+0611825503203	Pernigotii, Orogianuduia Nocciogioie by Pernigotti S.P.A.	571	8.6	45.7	40.0	ONB		35|35 g	4kt1
+0613008724191	Iced Tea Stix by Arizona	0	0.0	0.0	0.0	ONB		1.2|1.2 g	4ktx
+0618650192503	Jelly Belly Autumn Mix by The Fresh Market	350	0.0	92.5	0.0	ONB		40|40 g	4kwp
+0610370880692	Lucy's Pub Blend by Spirit Sales & Marketing	0	0.0	0.0	0.0	ONB		1|1 g	4kyw
+0610379725031	Breaded Tilapia Fillet by North Atlantic	212	14.1	15.0	9.7	ONB		113|113 g	4lfv
+0612510090961	Roast Beef & Horseradish Cheddar by Premo	194	10.6	20.0	7.1	ONB		170|170 g	4loh
+0612820113404	Cran-blueberry Almond Rice Sticks Snack Bites, Cran-blueberry Almond Rice Sticks by Mrs. May's Naturals	462	11.5	57.7	23.1	ONB		26|3 piece	4lvg
+0612669931047	Chicken Noodle Soup by Laura's Lean Beef	41	3.7	4.5	1.0	ONB		245|245 g	4mb2
+0617389897130	Rotini Pasta by Clearly Cuisine	114	3.9	21.8	1.2	ONB		280|280 g	4meo
+0617037565312	Dulces La Chona, Mangochonadas by Tierra Madre	400	0.0	92.5	0.0	ONB		40|40 g	4mg8
+0616639934410	Nuts for Drinks, Crunchy Coated Peanuts by Latch Hook Fanatics	483	13.3	56.7	20.0	ONB		30|30 g	3dp5
+0612884887396	Mystic Masala Spice Black Tea Latte Concentrate by Third Street	38	0.0	10.0	0.0	ONB		120|120 ml	4mj0
+0616003087018	Pina Colada Mix by Zing Zang	102	0.0	27.1	0.0	ONB		118|118 ml	4mm1
+0614156060186	Uncle Ray's, Potato Chips by Uncle Ray's	571	7.1	53.6	35.7	ONB		28|28 g	4mn8
+0610370113868	Marquis Energy Drink Mango Ginger by Spirit Sales & Marketing	0	0.0	2.5	0.0	ONB		355|12 fl oz	4mp7
+0618964743460	Squash Salad by Ita	107	3.6	7.1	7.1	ONB		28|28 g	4mrj
+0615565601342	Pecan Pie by Handmade Pies By Upper Crust	478	5.3	47.8	31.0	ONB		113|113 g	4mwj
+0618650294900	Three-layer Gummi Hearts by The Fresh Market	333	2.8	77.8	0.0	ONB		36|36 g	4mwn
+0619128672503	Nature's Harvest, Sesame Sticks by Nature's Harvest	571	10.7	46.4	39.3	ONB		28|28 g	4n37
+0616973004169	Chicken Apple, Sausage Patties by Colameco's	179	17.9	5.4	10.7	ONB		56|56 g	4ncf
+0618551600275	Marinade Everyday Teriyaki by Food Pantry	250	5.6	44.4	8.3	ONB		18|18 g	4ne8
+0612681228446	Cherries & Pistachios by Cape Cod Provisions	494	5.7	60.0	28.6	ONB		35|35 g	4nmf
+0610546451183	King Henry's, Aloha Trail Mix by King Henry's Inc.	429	7.1	64.3	16.1	ONB		28|1 oz	4npe
+0611247311363	Flynn's Soda Shop, Soda Mix, Vanilla Cream by Green Mountain Coffee Roasters	225	0.0	60.0	0.0	ONB		40|1 kold	4nsf
+0619360008153	Buffalo Ranch by Terrapin Ridge Farms	429	0.0	7.1	50.0	ONB		14|1 tbsp	4nyd
+0616639934489	Nuts for Drinks, Nuts for Stout - Coffee & Dark Chocolate Crunchy Coated Peanuts by Latch Hook Fanatics	483	13.3	56.7	20.0	ONB		30|30 g	4o01
+0616112181348	Wholly Avocado by Wholly Guacamole	193	1.8	10.5	15.8	ONB		57|1 mini	2e2l
+0615984503326	Gourmet Muffins by Redner's Warehouse Markets	360	4.0	44.0	18.0	ONB		50|50 g	4o8n
+0616112031988	Guacamole by Wholly Guacamole	211	1.8	8.8	19.3	ONB		57|1 mini	4ob9
+0616909813735	Organic Tea by Computer Companions	33	0.0	8.3	0.0	ONB		240|240 ml	4ol2
+0611247310786	Craft Soda by Green Mountain Coffee Roasters	250	0.0	62.5	0.0	ONB		40|40 ml	4olq
+0611190485142	Little Temptations, Gummy Watermelon by Jnc International Inc.	333	6.7	76.7	0.0	ONB		30|30 g	4ood
+0617928000250	The Original Stevia Sweetener by Stevita Co.	0	0.0	0.0	0.0	ONB		1|1 packet	4oqi
+0610563197019	Mr. Green Tea Ice Cream Co., Red Bean Ice Cream by Peoples-Zebra Records	204	7.1	14.2	12.4	ONB		113|113 g	4ovv
+0616973002868	Gluten Free Turkey Italian Style Meatballs by Colameco's	176	17.6	5.9	8.2	ONB		85|85 g	4owx
+0619128652471	Back Bay Rainbow Mix by Nature's Harvest	500	14.3	46.4	32.1	ONB		28|28 g	4p9e
+0610563197002	Mr. Green Tea, All Natural Ice Cream, Green Tea by Peoples-Zebra Records	186	4.4	13.3	12.4	ONB		113|113 g	4pcu
+0616003226233	All Natural Strawberry Daiquiri Mix Non-alcoholic Juice, Strawberry by Zing Zang	110	0.0	29.7	0.0	ONB		118|118 ml	4pg2
+0611247310823	Seraphine, Seltzer Mix, Persian Lime by Green Mountain Coffee Roasters	0	0.0	0.0	0.0	ONB		41|41 g	4pjb
+0611443325096	Chicken Stock for Cooking, Unsalted by Mccormick & Company	13	2.1	0.4	0.2	ONB		233|1 cup	4pno
+0614613259016	Cady Creek Farms, Havarti Cheese by Cady Creek Farms	393	21.4	0.0	32.1	ONB		28|28 g	4pny
+0618645315221	Nancy Adams, Dark Chocolate Sea Salt Caramels, Sea Salt Caramels by Nassau Candy	395	2.6	55.3	18.4	ONB		38|2 piece	4pur
+0613008738525	Green Tea With Ginseng by Arizona	0	0.0	0.4	0.0	ONB		240|240 ml	4pv8
+0617037958480	Sweet Potato Casserole by Tierra Madre	115	0.9	17.7	5.3	ONB		113|113 g	4pxs
+0616112272589	Three Chile Guacamole, Three Chile by Wholly Guacamole	167	3.3	10.0	11.7	ONB		30|30 g	32my
+0612322001452	Breakfast Oat Biscuits: Apple Cinnamon by Nairn's	475	7.5	65.0	22.5	ONB		40|3 cookie	4qaa
+0613008735012	Arizona - 65ml by Arizona	34	0.0	8.4	0.0	ONB		355|12 fl oz	4qaq
+0610696700025	Cheese Louise!, Toffee Almond Shortbread Cookies by M & P Plastics	500	3.6	53.6	28.6	ONB		28|4 slice	4qd0
+0619360008146	Everything Aioli by Terrapin Ridge Farms	429	7.1	7.1	42.9	ONB		14|14 g	4qtz
+0611247311356	Flynn's Soda Shop, Soda Mix, Root Beer by Green Mountain Coffee Roasters	250	0.0	65.0	0.0	ONB		40|1 kold	4r4f
+0612681900045	Sweet Obsessions, Tiramisu Truffles, Dark Chocolate by Cape Cod Provisions	452	0.0	61.9	28.6	ONB		21|21 g	4r4w
+0613008720711	Diet Green Tea With Ginseng by Arizona	0	0.0	0.4	0.0	ONB		240|8 oz	4r9o
+0614156061527	Uncle Ray's, Potato Chips by Uncle Ray's	571	7.1	53.6	35.7	ONB		28|28 g	4mn8
+0611269283402	The Pear Edition by Red Bull	4	0.3	0.6	0.0	ONB		355|12 oz	4rob
+0616594508206	Chona Cueritos Pickled Pork Skins by La Chona	107	14.3	1.8	4.5	ONB		56|56 g	4rpz
+0613008741723	Green Tea by Arizona	28	0.0	7.3	0.0	ONB		355|12 fl oz	37l9
+0618645255442	Nassau Candy, Milk Chocolate Peanut Butter Crisps by Nassau Candy	475	5.0	72.5	17.5	ONB		40|40 g	4rtk
+0616973711807	Lou's Naturals, Garrett Valley, Canadian Style Seasoned Uncured Bacon by Colameco's	125	21.4	0.0	4.5	ONB		56|56 g	4rv2
+0615565601021	Apple Pie by Handmade Pies By Upper Crust	274	2.6	38.9	12.4	ONB		113|113 g	4s0m
+0615565801520	Berry Supreme Pie by Handmade Pies By Upper Crust	270	4.5	42.7	9.0	ONB		89|89 g	4s32
+0615433080019	Original Seafood Cheese Spread, Original by Inland Market	241	11.1	11.1	18.5	ONB		27|27 g	4s67
+0610696541659	Picnic, Chipotle Sage - Yogurt Cheese Spread by M & P Plastics	300	6.7	6.7	23.3	ONB		30|30 g	4s9d
+0619309000668	Whole Wheat Everything Flatbread by Sophia	424	10.6	70.7	8.8	ONB		28.3|28.3 g	4sgb
+0619360091254	Apricot Ginger Teriyaki Glaze by Terrapin Ridge Farms	118	0.0	29.4	0.0	ONB		34|34 g	4siz
+0612524799218	Gluten Be Gone, Cookie Dough, Pecan Chocolate Chip by Imagebuilder Software	429	7.1	64.3	16.1	ONB		28|28 g	4ska
+0611190481151	Watermelon Fruit Drops, Watermelon by Jnc International Inc.	357	0.0	100.0	0.0	ONB		14|14 g	4sms
+0614156060698	Ripple Potato Chips by Uncle Ray's	571	7.1	53.6	35.7	ONB		28|28 g	4sv3
+0619360090424	Mango Habanero Jam by Terrapin Ridge Farms	237	0.0	63.2	0.0	ONB		19|19 g	4svf
+0612884887211	Unsweetened Green Tea by Third Street	0	0.0	0.0	0.0	ONB		236|236 ml	4sws
+0612681328535	Harvest Sweets, Cookie Snaps, Chocolate Cherry Almond by Cape Cod Provisions	350	10.0	70.0	7.5	ONB		20|20 g	4t66
+0617526303067	All Purpose Low Salt Seasoning by Targil	0	0.0	0.0	0.0	ONB		1|1 g	4t9b
+0612781101519	Marie Callender's Frozen Pie Dessert, Verry Berry, 42 Ounce by Marie Callender's	269	2.5	37.0	11.8	ONB		119|0.1 pie	4tae
+0611269001280	Strawberry Apricot by Red Bull	44	0.0	11.2	0.0	ONB		250|1 can	4tin
+0619360091360	Jalapeño Hatch Chili Jam by Terrapin Ridge Farms	176	0.0	47.1	0.0	ONB		17|1 tbsp	4tjp
+0613008739409	Arizona, Mucho Mango Drink by Arizona	42	0.0	11.2	0.0	ONB		240|240 ml	4tl5
+0616112031513	Spicy Minis Guacamole, Spicy by Wholly Guacamole	193	1.8	10.5	15.8	ONB		57|1 mini	4dks
+0619942301023	Red Piquin Hot Sauce by Don Victor	0	0.0	0.0	0.0	ONB		30|30 g	4trn
+0618645356729	Assorted Pretzels by Nassau Candy	472	5.6	75.0	19.4	ONB		36|36 g	4tvs
+0610098745471	Tessemae' S, Soy Ginger Dressing, Marinade and Dip by Tessemae' S Llc	690	0.0	0.0	69.0	ONB		14.5|14.5 g	4u55
+0619128672305	Nature's Harvest, Pumpkin Seed by Nature's Harvest	525	32.1	14.3	42.9	ONB		28|28 g	4uci
+0617762259852	Pierogies Cheese by Mama Vicky's Food	200	10.0	33.0	2.5	ONB		100|100 g	4ufv
+0610572102530	Sea-salt Caramel Popcorn by State Street Snacks	429	2.4	73.8	16.7	ONB		42|42 g	4ulx
+0613008734787	Lemonade by Arizona	29	0.0	7.9	0.0	ONB		240|240 ml	4up3
+0613008766191	Arizona Tea Peach Tea by Arizona	27	0.0	7.0	0.0	ONB		473|16 fl oz	4usl
+0619360090738	Meal Starter by Terrapin Ridge Farms	145	0.0	24.2	6.5	ONB		62|62 g	4uvq
+0617353708202	Old Fashioned Thin Pretzels by Gibble's Foods	393	10.7	78.6	5.4	ONB		28|28 g	4v9a
+0612524376303	Black Tea by Imagebuilder Software	0	0.0	0.0	0.0	ONB		500|500 ml	4vc3
+0616973011266	Wellshire, Square Cut Uncured Bacon by Colameco's	409	45.4	0.0	18.2	ONB		11|11 g	4vee
+0610764262837	Purple Kiddles by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	4vq3
+0617115023727	Nectar Carrot & Raspberry by Lowell	50	0.4	12.1	0.0	ONB		240|240 ml	4vsa
+0618551600329	Organic Sriracha Ranch Dressing, Sriracha Ranch by Food Pantry	300	3.3	13.3	30.0	ONB		30|30 ml	4vuq
+0619286901019	Organic Vermicelli Noodles by King Soba	358	9.1	78.2	1.8	ONB		55|55 g	4vve
+0611247358375	Hot Cocoa by Green Mountain Coffee Roasters	400	6.7	60.0	20.0	ONB		15|15 g	24cv
+0619360090882	Lemon Honey Vinaigrette by Terrapin Ridge Farms	333	0.0	20.0	30.0	ONB		30|30 ml	4vy4
+0616909688494	Chow Maine, Vegetarian Pad Thai by Computer Companions	105	2.1	20.5	1.8	ONB		283|283 g	4vzs
+0618650277330	Gummi Sharks by The Fresh Market	333	4.8	78.6	0.0	ONB		42|42 g	4w36
+0618645255411	Nassau Candy, Milk Chocolate Covered Malt Balls by Nassau Candy	500	5.0	72.5	20.0	ONB		40|40 g	4w7p
+0611443340266	Original Turkey Stock for Cooking by Mccormick & Company	8	1.2	0.4	0.0	ONB		240|1 cup	4wd0
+0612884887136	Organic Unsweetened Black Tea by Third Street	0	0.0	0.0	0.0	ONB		236|236 ml	4wd3
+0611247352182	Medium Roast Coffee by Green Mountain Coffee Roasters	348	0.0	60.9	10.9	ONB		23|23 g	4wju
+0613008735593	Arizona, Iced Tea, Lemon by Arizona	38	0.0	10.4	0.0	ONB		240|240 ml	2bgb
+0613911104172	Beef & Ostrich Jerky by Ostrim	200	33.3	6.7	5.0	ONB		30|30 g	3kc2
+0611269264814	Energy Drink, Acai Berry by Red Bull	4	0.4	0.8	0.0	ONB		250|8.4 oz	3bd0
+0615433210058	Inland Market Premium Foods, Prepared Horseradish by Inland Market	100	0.0	20.0	0.0	ONB		5|5 g	4wso
+0618645300371	Mini Milk Chocolate by Nassau Candy	371	2.9	54.3	14.3	ONB		35|35 g	4wud
+0610546452760	Snacks Belts by King Henry's Inc.	375	2.5	82.5	2.5	ONB		40|40 g	4wva
+0611269357042	Energy Drink, Cranberry by Red Bull	44	0.4	11.6	0.0	ONB		250|8.4 oz	3qi8
+0614156061541	Uncle Ray's, Beyond Good!, Potato Chips, Hot Piquante by Uncle Ray's	500	8.0	42.0	36.0	ONB		50|50 g	4x3v
+0612884887235	Slighitly Sweet Green Tea by Third Street	21	0.0	5.1	0.0	ONB		236|8 oz	4x6b
+0613008750046	Sparkling Water + Minerals by Arizona	0	0.0	0.0	0.0	ONB		355|12 oz	2oi6
+0617215927321	Roasted Garlic Hummus by Baba Small Batch	178	7.2	20.0	8.3	ONB		36|36 g	4xcm
+0618645447564	Honey Wheat Braided Pretzel Sticks by Nassau Candy	393	10.7	78.6	1.8	ONB		28|28 g	4xgh
+0612669515902	Natural Ground Beef by Laura's Lean Beef	179	19.6	0.0	9.8	ONB		112|112 g	4xod
+0618645300395	Malt Balls by Nassau Candy	500	2.5	70.0	22.5	ONB		40|40 g	4xsn
+0612681900021	Milk Chocolate Creme Brulee Truffles by Cape Cod Provisions	529	4.8	52.4	33.3	ONB		21|21 g	4xt2
+0616618400103	Original Authentic Hungarian Homemade Fine Egg Noodles by Marco Polo	393	14.3	76.8	5.4	ONB		56|56 g	4xu7
+0618645295813	Nassau Candy, Sea Salt English Toffee, Dark Chocolate by Nassau Candy	487	2.6	64.1	25.6	ONB		39|39 g	4xy5
+0616112881262	Classic Organic Guacamole by Wholly Guacamole	133	0.0	10.0	10.0	ONB		30|2 tbsp	4y09
+0611625100008	Ciabatta Squares by Knickerbocker Baking Company	327	11.5	62.5	1.9	ONB		104|104 g	4y3h
+0611508175550	Flavor Pallet by Boston America Corp.	375	0.0	91.7	0.0	ONB		24|24 g	4y3w
+0610074987789	Latta, Kombucha Naturally Carbonated Tea, Green Tea Lemon Balm by Arizona Chile Pepper Co.	18	0.4	2.9	0.0	ONB		240|240 ml	4y6q
+0615433180122	Blue Crab Spread, Blue Crab by Inland Market	227	9.1	14.6	14.6	ONB		55|2 oz	4yao
+0614074001575	Super Grains Organic Bread, Super Grains by Alpine Valley	250	10.7	50.0	3.6	ONB		28|28 g	4ydj
+0617762259135	Stuffed Chicken Cutlets by Mama Vicky's Food	151	16.0	6.2	7.1	ONB		225|225 g	2w5h
+0619309091000	Parmesan Cheese by Sophia	400	20.0	20.0	30.0	ONB		5|2 tbsp	4yke
+0619128680034	Nature's Harvest, California Silvered Almonds by Nature's Harvest	607	21.4	21.4	53.6	ONB		28|28 g	4ypm
+0613008720568	Diet Green Tea, Blueberry by Arizona	3	0.0	1.1	0.0	ONB		355|12 oz	4yse
+0613008734008	Golden Bear Lite Lemonadre by Arizona	21	0.0	5.4	0.0	ONB		240|8 fl oz	4yvd
+0615565601205	Bing Cherry Pie by Handmade Pies By Upper Crust	283	2.6	40.7	12.4	ONB		113|113 g	4yxz
+0612820557123	Mini Crunch by Mrs. May's Naturals	550	15.0	40.0	40.0	ONB		20|20 g	4yym
+0616112061466	Guacamole & Spicy Pico by Wholly Guacamole	117	0.0	6.7	10.0	ONB		30|2 tbsp	4z1w
+0619360091544	Smoky Maple Bacon Mustard by Terrapin Ridge Farms	235	2.9	47.1	1.5	ONB		34|2 tbsp	4z60
+0611340100031	Menz & Gasser, Orange Jam by Menz & Gasser Inc.	250	5.0	65.0	0.0	ONB		20|20 g	4z6g
+0611625102279	Old World Michigan Baked Bread by Knickerbocker Baking Company	354	8.3	52.1	12.5	ONB		48|1.7 oz	4z7g
+0610764882424	Mango Bango Bang Energy by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	4z8e
+0614294001478	Super Fresh! Foods, House Chopped Salad by Superfresh Foods	109	3.2	10.9	6.0	ONB		284|284 g	4z8j
+0614156061275	Uncle Ray's, Yellow Round Tortilla Chips by Uncle Ray's	500	7.1	67.9	21.4	ONB		28|28 g	4zby
+0619128652352	Nature's Harvest, Roasted Salted Extra Large Pistachios by Nature's Harvest	600	20.0	30.0	46.7	ONB		30|30 g	4ze5
+0611247352663	Diet Snapple, Sweetened Black and Green Tea, Peach Tea by Green Mountain Coffee Roasters	125	0.0	25.0	0.0	ONB		4|4 g	4zf0
+0616112289426	Organic Classic Guacamole by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|30 g	4zmc
+0612322029999	Original Oat Grahams by Nairn's	450	10.0	65.0	20.0	ONB		20|20 g	4zon
+0614583624234	Pana Pesca, Shrimp & Scallop Skewers by Panapesca	80	16.1	1.8	0.9	ONB		112|112 g	4zz7
+0610054510198	Ahi Tuna Steak by Oh-Ke Po-Ke	106	23.9	0.0	0.9	ONB		113|113 g	4zzi
+0610546453880	Kings Henry's, Snow White Pumpkin Seeds by King Henry's Inc.	561	28.6	10.7	46.4	ONB		28|1 oz	503f
+0615433300506	Atlantic Salmon Boneless Fillets by Inland Market	243	20.4	3.5	16.2	ONB		142|142 g	4avw
+0616112810330	Spicy Guacamole With Tortilla Chips, Hot by Wholly Guacamole	278	3.8	26.6	17.7	ONB		79|1 snack	50h4
+0617389854416	Baby Back Pork Ribs by Clearly Cuisine	171	10.0	14.3	8.6	ONB		140|140 g	50qv
+0617395959310	Pesto Pasta Bowl by Farmer's Fridge	130	5.1	13.8	9.5	ONB		253|1 jar	50vu
+0611825503227	Pernigotti, Orogianduia by Pernigotti S.P.A.	556	5.6	52.8	36.1	ONB		36|36 g	51av
+0614156061459	Uncle Ray's, Hot Fries Corn & Potato Snack by Uncle Ray's	536	3.6	53.6	32.1	ONB		28|28 g	51is
+0616029010939	Reduced Fat Milk by Oberweis Dairy	76	3.1	11.3	2.2	ONB		355|355 ml	2gi3
+0613008732288	Half & Half Iced Tea Lemanade, Raspberry by Arizona	21	0.0	5.8	0.0	ONB		240|8 fl oz	51q8
+0616112730324	Margarita Flavored Guacamole by Wholly Guacamole	219	3.1	9.4	18.8	ONB		32|2 tbsp	51qn
+0614991900104	Fresh Buffalo Mozzarella Cheese by Lioni Latticini Inc.	250	14.3	0.0	17.9	ONB		28|28 g	51rv
+0614074001674	Organic 12 Grains & Seeds Bread by Alpine Valley	250	10.7	50.0	3.6	ONB		28|28 g	51vy
+0616983330364	Nature's Fury Nutridrink by The Local Epicurean	33	0.0	8.3	0.0	ONB		240|8 oz	51wp
+0618650692553	The Fresh Market, Mini Licorice Candy Canes by The Fresh Market	375	2.5	82.5	5.0	ONB		40|40 g	51xq
+0618650692539	The Fresh Market, Christmas Tree Gummi by The Fresh Market	333	2.4	83.3	0.0	ONB		42|42 g	51yb
+0619128771004	California Apricots by Nature's Harvest	243	3.6	64.3	0.0	ONB		28|1 oz	51yc
+0613008732226	Green Tea by Arizona	28	0.0	7.3	0.0	ONB		355|12 fl oz	37l9
+0614156061534	Beyond Good!, Uncle Ray's, Potato Chips, Sour Cream & Onion by Uncle Ray's	572	8.0	42.0	40.0	ONB		50|50 g	526g
+0613008749347	Green Tea by Arizona	28	0.0	7.3	0.0	ONB		355|12 fl oz	37l9
+0615433330015	Wild Caught Sockeye Salmon Fillets Seasoned With a Flavorful Blend of Savory Garlic, Sea Salt, Black Pepper & Spices, Blend of Savory Garlic, Sea Salt, Black Pepper & Spices by Inland Market	113	15.5	0.0	4.9	ONB		142|142 g	52ac
+0617641012677	Energy Drink by Nor-Cal Beverage Co.	10	0.0	2.0	0.0	ONB		355|1 can	52ch
+0611269034585	Energy Drink, Lime by Red Bull	45	0.3	11.3	0.0	ONB		355|12 oz	52hh
+0611508174485	Fruity Gummies by Boston America Corp.	345	3.5	79.3	0.0	ONB		29|29 g	52rg
+0618650192473	Autumn Taffy by The Fresh Market	375	0.0	80.0	7.5	ONB		40|40 g	52w8
+0618645315252	Nancy Adams, Dark Chocolate Graham Crackers by Nassau Candy	536	7.1	64.3	28.6	ONB		28|28 g	2qaj
+0618650194064	Christmas Gummi Bears by The Fresh Market	300	3.3	70.0	0.0	ONB		30|30 g	531b
+0616983975275	Mushroom & Leek Soup Mix With Hand Made "infused" Dried Pasta by The Local Epicurean	388	15.6	65.6	6.2	ONB		32|32 g	531v
+0617115013810	Lowell, Home Style Pickled Beets in Ridged Slices by Lowell	67	1.7	15.8	0.0	ONB		120|120 g	538c
+0616112847282	Homestyle Chunky Guacamole, Medium by Wholly Guacamole	167	0.0	6.7	15.0	ONB		30|2 tbsp	539n
+0616453285804	Deaf Man's, Trail Mix, Honey by Deaf Man's	548	12.9	38.7	41.9	ONB		31|31 g	53b5
+0610764120472	Cherry Blade Lemonade Potent Brain and Body Fuel, Cherry Blade Lemonade by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	53ii
+0618650599951	Autumn Mix by The Fresh Market	375	2.5	90.0	0.0	ONB		40|40 g	53kg
+0612573100065	Toffee by Helen Grace Chocolates	558	9.3	44.2	44.2	ONB		43|1.5 oz	53qk
+0619078457236	Potato and Cheese by Alexandra's	192	8.1	29.3	5.0	ONB		99|3 pierogi	53ta
+0617353707731	Potato Chips by Gibble's Foods	464	7.1	64.3	25.0	ONB		28|28 g	3x32
+0611247354674	Hot Cocoa by Green Mountain Coffee Roasters	400	6.7	60.0	20.0	ONB		15|15 g	24cv
+0611269174526	Energy Drink, Cranberry by Red Bull	44	0.4	11.6	0.0	ONB		250|8.4 oz	3qi8
+0618645376925	Milk Chocolate Bar Kit by Nassau Candy	486	5.4	70.3	18.9	ONB		37|37 g	5489
+0610232028385	No. 1, Whole Abalone Mushroom by Super	8	1.0	1.0	0.0	ONB		100|100 g	54ag
+0610764022882	Bang Vooz by Bang	2	0.0	0.0	0.0	ONB		473|16 oz	54b6
+0610585864623	Balsamic Vinegar From Concentrate by Lineberry Vine Company	0	0.0	0.0	0.0	ONB		15|15 ml	54bz
+0616348824101	100% Pure Honey by Organic Matters Co	286	0.0	81.0	0.0	ONB		21|21 g	2t0g
+0616112271087	Medium Guacasalsa, Medium by Wholly Guacamole	117	0.0	6.7	10.0	ONB		30|30 g	30ck
+0616618002345	Kras, Napolitanke, Wafers With Chocolate Filling, Chocolate Cream by Marco Polo	500	5.0	55.0	30.0	ONB		20|4 piece	54n1
+0612669513908	Organic Grass Fed Ground Beef by Laura's Lean Beef	179	19.6	0.0	9.8	ONB		112|112 g	5512
+0614156061183	Uncle Ray's, Hot Flavored Potato Chips by Uncle Ray's	571	7.1	53.6	35.7	ONB		28|28 g	556w
+0618645300951	Gummy Fried Eggs by Nassau Candy	333	6.7	76.7	0.0	ONB		30|30 g	5594
+0619801991082	Panela by La Vaquita	286	17.9	7.1	21.4	ONB		28|1 oz	55eg
+0616973002981	Fully Cooked Turkey Maple Sausage Patties, Maple by Colameco's	214	17.9	5.4	12.5	ONB		56|56 g	55ip
+0615433300704	Citrus Herb Salmon by Inland Market	211	20.4	1.4	13.4	ONB		142|142 g	55j1
+0619360005572	Smokey Onion Mustard by Terrapin Ridge Farms	100	0.0	20.0	0.0	ONB		5|1 tsp	39zk
+0611029200045	Olde Brooklyn, Flatbush Orange Soda by Jerusalem Water Company	50	0.0	12.8	0.0	ONB		360|1 container	55zq
+0613219111056	Lily's, Vintage Dressing, Respberry Walnut Vinaigrette by Lily's Vintage Dressings	267	0.0	23.3	16.7	ONB		30|30 g	5627
+0619309070685	Kalamata Pitted Greek Olive by Sophia	250	1.4	2.1	28.6	ONB		14|7 olive	5667
+0616112289488	Made With Hand-scooped Hass Avocados by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|2 tbsp	56d4
+0618650692508	The Fresh Market, Gummi Bears by The Fresh Market	300	5.0	72.5	0.0	ONB		40|40 g	1st9
+0613103053110	Kieran's, Cajun Remoulade by Resource Dynamics Inc.	357	0.0	0.0	42.9	ONB		14|14 g	56fb
+0618645319472	Peppermint Cremes by Nassau Candy	429	0.0	81.0	10.7	ONB		42|42 g	56g4
+0610708181859	Glacier Smoothie by Elegant Music	107	4.7	24.8	0.7	ONB		149|149 g	56jt
+0616112849958	Wholly Organic Guacamole by Wholly Guacamole	211	1.8	10.5	17.5	ONB		57|1 mini	56l1
+0613008730499	Zero Half & Half Iced Tea Lemonade by Arizona	3	0.0	0.6	0.0	ONB		340|11.5 fl oz	56qa
+0613008743222	Arizona, Sun Brewed Style Iced Tea, Peach by Arizona	38	0.0	10.3	0.0	ONB		340|340 ml	56qs
+0612781101304	Marie Callenders Cherry Pie, 43 Oz by Marie Callender's	300	1.8	40.0	14.6	ONB		110|0.1 pie	570x
+0614156060377	Uncle Ray's, Cheese Curls, Hot Crunchy by Uncle Ray's	643	7.1	46.4	46.4	ONB		28|28 g	5717
+0616973111652	Organic Uncured Turkey Bacon by Colameco's	107	21.4	3.6	3.6	ONB		28|28 g	571r
+0619360090837	Apple & Horseradish Jam by Terrapin Ridge Farms	250	0.0	56.2	0.0	ONB		16|16 g	575i
+0616453285781	Deaf Man's, Santa Fe Trail Mix by Deaf Man's	519	14.8	48.2	33.3	ONB		27|27 g	577q
+0618645323264	Nancy Adams, Caramel Pretzels by Nassau Candy	419	3.2	58.1	19.4	ONB		31|2 piece	578c
+0616408739000	Fizzies, Holiday Edition Hot Cocoa by Amerilab Technologies Inc	250	0.0	75.0	0.0	ONB		4|1 tablet	57d8
+0619360006142	Spicy Chipotle by Terrapin Ridge Farms	400	0.0	13.3	40.0	ONB		15|15 g	57u6
+0618645295806	Sea Salt English Toffee by Nassau Candy	513	5.1	61.5	25.6	ONB		39|39 g	57v6
+0614583924020	Cooked Mussel Meats by Panapesca	80	15.0	1.0	2.0	ONB		100|100 g	57xe
+0611247382929	Swiss Miss Milk Chocolate Hot Cocoa Mix by Green Mountain Coffee Roasters	368	5.3	73.7	7.9	ONB		19|1 k	57xq
+0610395487425	Jdickey's, Blackberry Habanero, Homemade Bbq, Grilling & Marinade Sauce by Pine Tree Productions	167	0.0	40.0	0.0	ONB		30|30 g	5865
+0618650694236	The Fresh Market, Jelly Belly Jewel Spring Mix by The Fresh Market	350	0.0	90.0	0.0	ONB		40|40 g	58rb
+0616029032047	Sour Cream by Oberweis Dairy	214	3.6	7.1	17.9	ONB		28|2 tbsp	58sy
+0617529176736	Blackberry Bbq Sauce by World Taste Corporation	109	3.1	25.0	0.0	ONB		32|32 g	58uz
+0618645298814	Feeling Hot Cinnamon Mints by Nassau Candy	375	0.0	100.0	0.0	ONB		40|40 g	58v4
+0612669405128	Beef Ribeye Steak by Laura's Lean Beef	161	21.4	0.0	7.1	ONB		112|112 g	58xx
+0616639253443	Dark Chocolate by Latch Hook Fanatics	543	3.6	60.7	32.1	ONB		28|1 oz	593g
+0611443010152	Kitchen Basics, Roasted Vegetable & Herbs Stock Cubes Bouillon by Mccormick & Company	417	0.0	33.3	25.0	ONB		6|6 g	5945
+0614156061152	Uncle Ray's, Potato Chips by Uncle Ray's	571	7.1	53.6	35.7	ONB		28|28 g	4mn8
+0613008764722	Super Lxr Hero Hydration by Arizona	6	0.0	4.2	0.0	ONB		240|8 oz	5979
+0618645265991	Bunny Bait Milk Chocolate Bar by Nassau Candy	560	4.0	68.0	28.0	ONB		25|25 g	5990
+0613196051376	Seasoned Oil With Red Pepper and Garlic by Momoya	625	0.0	25.0	62.5	ONB		4|4 g	599y
+0612669316912	Ground Beef Homestyle Patties by Laura's Lean Beef	143	18.8	0.0	8.0	ONB		112|112 g	59dw
+0614156061411	Puffers, Cheese by Uncle Ray's	500	3.6	67.9	25.0	ONB		28|28 g	59f3
+0615433300247	Tuna Steaks by Inland Market	53	12.0	0.0	0.7	ONB		142|142 g	59fs
+0612820510067	Milk Chocolate Freeze-dried Strawberries Snack Bites, Milk Chocolate Freeze-dried Strawberries by Mrs. May's Naturals	500	3.3	66.7	26.7	ONB		30|30 g	59r7
+0611269001334	Strawberry Apricot by Red Bull	44	0.0	11.2	0.0	ONB		250|1 can	4tin
+0611247382936	Milk Chocolate by Green Mountain Coffee Roasters	368	5.3	73.7	7.9	ONB		19|19 g	3lvt
+0612781201004	Dish Pastry Pie Shells by Marie Callender's	464	7.1	46.4	28.6	ONB		28|0.125 crust	5a9w
+0611247363614	Hot Cocoa Mix by Green Mountain Coffee Roasters	400	6.7	73.3	16.7	ONB		15|15 g	5ahy
+0612820550025	Cashew Nut Clusters Snack Bites, Cashew Nut Clusters by Mrs. May's Naturals	533	13.3	43.3	36.7	ONB		30|8 piece	5ais
+0614583624159	Raw Argentine Red Shrimp by Panapesca	62	13.4	0.0	0.9	ONB		112|112 g	5ait
+0612510090978	Smoked Ham & Havarti by Premo	247	11.8	26.5	9.4	ONB		170|170 g	5auf
+0614156061398	Kettle Cooked Potato Chips by Uncle Ray's	500	7.1	53.6	32.1	ONB		28|28 g	2nlz
+0614156061602	Uncle Ray's, No Salt Added Potato Chips by Uncle Ray's	536	7.1	50.0	35.7	ONB		28|28 g	5b7s
+0614156062319	Maple Bacon Chips by Uncle Ray's	607	7.1	60.7	35.7	ONB		28|28 g	5bdo
+0616112284384	Classic Guacamole by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|30 g	2qm8
+0615433300841	Cedar Plank Salmon With Mesquite Bbq Seasoning by Inland Market	211	19.7	2.0	12.9	ONB		147|5 oz	5bh6
+0611269251814	Energy Drink, Kiwi Apple by Red Bull	44	0.4	11.2	0.0	ONB		250|8.4 oz	2tyc
+0610079999855	Chef Jaime Laurita, Extra Virgin Olive Oil by Nuwi	800	0.0	0.0	93.3	ONB		15|15 ml	5blx
+0612781102530	Marie Callenders Cherry Cobbler, 24.9 Oz by Marie Callender's	212	1.7	37.3	5.9	ONB		118|0.167 cobbler	5bth
+0610395972105	Wholee Granola by Pine Tree Productions	482	14.3	46.4	28.6	ONB		28|28 g	5btj
+0610764863577	Bang Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	5btt
+0619360008177	Coconut Curry Aioli by Terrapin Ridge Farms	571	0.0	7.1	57.1	ONB		14|1 tbsp	5c46
+0619801802142	Mantequilla Col Sal by La Vaquita	714	0.0	0.0	78.6	ONB		14|1 tbsp	5c4d
+0610373663711	Elderberry Jelly by Norm's Farms	293	6.7	66.7	0.0	ONB		15|15 g	5c8h
+0618645312848	Clever Candy, Gummy Chicken Feet & Gummy Fried Eggs by Nassau Candy	325	2.5	77.5	0.0	ONB		40|40 g	5cei
+0616112681510	Minis Guacamole by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|57 g	5clg
+0617389832520	Beef Stew With Vegetable by Clearly Cuisine	114	11.4	5.7	5.0	ONB		140|140 g	5cq1
+0616112031971	Guacamole Avocado Ranch Minis by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|57 g	5czp
+0618650694014	The Fresh Market, Mini Gummi Butterflies by The Fresh Market	300	5.0	75.0	0.0	ONB		40|40 g	5d40
+0615433330459	Wild Caught Succulent Swordfish Fillets Marinated in Tangy and Fragrant Lemon Basil Seasoning by Inland Market	204	15.5	1.4	15.5	ONB		142|5 oz	3b6d
+0619456387493	Slices by All American Nut & Candy Corp	353	0.0	86.7	0.0	ONB		30|0.25 cup	5dd2
+0616112730348	Guacamole by Wholly Guacamole	211	1.8	8.8	19.3	ONB		57|1 mini	4ob9
+0612759062071	Mixed Nuts by Army & Air Force Exchange Service (Aafes)	571	21.4	17.9	53.6	ONB		28|28 g	5dzm
+0616029067513	Cookies-n-cream Super Premium Ice Cream by Oberweis Dairy	270	2.7	25.7	17.6	ONB		74|0.5 cup	5e0f
+0616973001700	Wellshire, Matt's Select Pepperoni Snack Stick, Original by Colameco's	391	21.7	4.3	30.4	ONB		23|23 g	5e4g
+0615433330145	Wild-caught Flounder With Crabmeat Stuffing by Inland Market	115	15.3	5.9	2.9	ONB		170|170 g	5ee0
+0618645300418	Mini Red Velvet Caramels by Nassau Candy	389	2.8	55.6	16.7	ONB		36|36 g	5eiv
+0616316465497	Cappy’s Dry Rub All Purpose Seasoning Mild by Crestline Bagels Co	333	0.0	66.7	0.0	ONB		1.5|1.5 g	5ejl
+0614458514516	Creamy Coconut Milk by Kitchen Table Games	484	6.2	50.0	34.4	ONB		32|32 g	5eps
+0616983974278	Asiago Oregano Pasta by The Local Epicurean	402	18.2	64.6	8.1	ONB		49.5|49.5 g	5eqq
+0616973890205	Wellshire, Uncured Beef Franks by Colameco's	232	12.5	1.8	19.6	ONB		56|56 g	5ev9
+0611247395202	Sundae Fundae Latte by Green Mountain Coffee Roasters	410	10.3	56.4	20.5	ONB		19.5|19.5 g	5f1s
+0614294201052	Bean & Cheese Wrap by Superfresh Foods	181	8.7	24.2	6.7	ONB		149|149 g	5f7r
+0616639934472	Nut for Drinks, Nuts for Lager Crunchy Coated Peanuts, Spicy Chutney by Latch Hook Fanatics	483	13.3	56.7	20.0	ONB		30|30 g	5fjw
+0615433180467	Cajun Krab Dip by Inland Market	233	3.3	13.3	16.7	ONB		30|30 g	5fnc
+0616241244358	Breaded Chicken Breast Chunks With Rib Meat by Cedar Mountain Trading	213	20.0	13.3	8.0	ONB		75|75 g	5foa
+0613008739386	Arizona, Watermelon Fruit Juice Cocktail by Arizona	42	0.0	10.4	0.0	ONB		240|240 ml	5fpq
+0610395487418	Dickey's, Bourbon Homemade Bbq, Grilling & Marnade Sauce by Pine Tree Productions	200	0.0	46.7	0.0	ONB		30|30 g	5fss
+0613008758912	Green Tea Fruit Snacks by Arizona	314	3.9	78.4	0.0	ONB		25.5|1 pouch	39x2
+0615433160070	Wild Smoked Salmon Dip, Wild Smoked by Inland Market	467	10.0	3.3	50.0	ONB		30|2 tbsp	5ft2
+0615953456165	Beef Jerky by Lawless Jerky	286	39.3	25.0	3.6	ONB		28|28 g	39rw
+0617037829438	Bbq Sauce by Tierra Madre	83	0.0	16.7	0.0	ONB		24|24 g	5g02
+0611190642057	Little Temptations, Nut Bar, Candies, Crystalized Ginger by Jnc International Inc.	393	0.0	92.9	0.0	ONB		28|28 g	5g0i
+0615433180085	Reduced Fat Seafood Cheese Spread by Inland Market	148	11.1	11.1	7.4	ONB		27|27 g	5g14
+0610395931980	Hummus by Pine Tree Productions	150	6.7	16.7	6.7	ONB		30|30 g	5g5j
+0610395969242	Samba Salsa With Guava Fruit by Pine Tree Productions	33	0.0	6.7	0.0	ONB		30|30 g	5g6s
+0619286901002	Organic Pad Thai Noodles by King Soba	358	9.1	78.2	1.8	ONB		55|55 g	5gap
+0619360008108	Sriracha Mayo Garnishing Squeeze by Terrapin Ridge Farms	500	0.0	0.0	57.1	ONB		14|1 tbsp	5gdd
+0617237991041	Hardwood Smoked Chicken & Uncured Bacon Sausage, Chicken & Uncured Bacon by Big Fork	199	15.3	4.7	15.3	ONB		85|85 g	5geb
+0619309000972	Italian Polenta With Mushrooms by Sophia	353	9.4	65.9	4.7	ONB		42.5|42.5 g	5gev
+0610764863614	Power Punch by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	5gfr
+0619360005497	Wasabi Lime Mustard by Terrapin Ridge Farms	0	0.0	0.0	0.0	ONB		5|5 g	5ggh
+0614156001301	Ripple Potato Chips by Uncle Ray's	571	7.1	53.6	35.7	ONB		28|28 g	4sv3
+0614156061992	Popcorn by Uncle Ray's	643	3.6	35.7	53.6	ONB		28|28 g	5gl6
+0612820113428	Mango Strawberry Almond Rice Sticks Snack Bites, Mango Strawberry Almond Rice Sticks by Mrs. May's Naturals	462	11.5	57.7	23.1	ONB		26|3 piece	5gq1
+0611625101708	Bread by Knickerbocker Baking Company	279	7.0	48.8	7.0	ONB		43|43 g	5grn
+0610395279204	Gorditas De Chicharron by Pine Tree Productions	284	3.7	27.5	18.4	ONB		109|109 g	5gst
+0610358991921	Deefields Bakery, White Bread by Radio Systems Corporation	222	5.0	41.4	5.0	ONB		99|99 g	5h08
+0614156061893	Onion Rings, Onion by Uncle Ray's	643	3.6	35.7	53.6	ONB		28|28 g	5hbg
+0613008722210	Arizona Sweet Tea by Arizona	37	0.0	9.3	0.0	ONB		355|12 oz	5hdc
+0611269160239	Energy Drink, Plum Twist by Red Bull	44	0.4	11.2	0.0	ONB		250|8.4 oz	5hnx
+0617390359375	Gourmet Bread Crumbs by Nonna Antuzzi	387	12.9	71.0	4.8	ONB		31|31 g	2cq2
+0611443340310	Seafood Stock for Cooking, Original by Mccormick & Company	4	0.4	0.4	0.0	ONB		240|1 cup	5hvs
+0614360001012	Jocote Corona, Spanish Plums by Fdiaz	90	1.0	22.0	1.0	ONB		100|100 g	5hy8
+0611508176311	Blue Raspberry Fizzy Drink by Boston America Corp.	51	0.0	12.1	0.0	ONB		355|12 fl oz	5hze
+0616973002929	Wellshire, Fully Cooked Turkey Maple Sausage Skinless Links by Colameco's	214	17.9	7.1	12.5	ONB		28|1 cooked	5i0k
+0618650599906	Pumpkin Face Taffy by The Fresh Market	381	0.0	90.5	4.8	ONB		42|42 g	5i1f
+0610965235241	Pluto's, Carib-b-q Sauce, Hot by Pluto's Caribbean Bliss	100	0.0	23.3	0.0	ONB		30|30 g	5i2r
+0618650692614	The Fresh Market, Dark Chocolate Non Pareils by The Fresh Market	476	4.8	73.8	19.0	ONB		42|42 g	5i71
+0615660001054	D's Original, Bbq Sauce by Calisol Enterprise	130	2.0	31.0	0.7	ONB		100|100 g	5ict
+0617389897123	Pulled Pork in Savory Bbq Sauce and Roasted Sweet Potatoes by Clearly Cuisine	121	6.8	17.9	2.1	ONB		280|280 g	5isd
+0616112681541	Spicy Homestyle Minis by Wholly Guacamole	175	1.8	8.8	14.0	ONB		57|57 g	5isp
+0616973040419	Uncured Seasoned Ham by Colameco's	143	19.6	3.6	5.4	ONB		56|56 g	5iuf
+0611269001303	The Amber Edition: Strawberry Apricot by Red Bull	45	0.0	11.3	0.0	ONB		355|1 can	5izj
+0615433180160	Seafood Salad With Shrimp by Inland Market	175	12.0	11.0	10.0	ONB		100|100 g	5j2f
+0612820556300	Cashew Banana Nut Clusters Snack Bites, Cashew Banana Nut Clusters by Mrs. May's Naturals	533	10.0	50.0	33.3	ONB		30|8 piece	5j3q
+0616112141441	Wholly Guacamole by Wholly Guacamole	200	0.0	10.0	16.7	ONB		30|2 tbsp	4jy2
+0616639253207	Ecuador Midnight Chocolate Bar by Latch Hook Fanatics	600	7.1	46.4	42.9	ONB		28|28 g	5jcn
+0618645315238	Nancy Adams, Milk Chocolate, Sea Salt Caramels by Nassau Candy	395	2.6	57.9	15.8	ONB		38|38 g	5jh2
+0616973003421	Wellshire, Fully Cooked Pork Maple Sausage Skinless Links by Colameco's	321	14.3	3.6	28.6	ONB		28|28 g	5jie
+0611269432695	Sugarfree Red Bull by Red Bull	2	0.4	1.2	0.0	ONB		250|1 can	5jjc
+0618650776581	Egg Nol Almonds by The Fresh Market	550	10.0	50.0	37.5	ONB		40|40 g	5jv8
+0616973811576	Dry Rubbed Uncured Pork Bacon by Colameco's	107	14.3	0.0	5.4	ONB		56|56 g	5jx2
+0610764826114	Pina Colada Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	5k4k
+0615433210034	Lemon Dill Tartar Sauce by Inland Market	267	0.0	13.3	23.3	ONB		30|30 g	5kb7
+0618551600169	Tzatziki Dressing by Food Pantry	367	0.0	10.0	36.7	ONB		30|30 ml	5kru
+0611247386835	Swiss Miss Peppermint Hot Cocoa Mix Kcup by Green Mountain Coffee Roasters	400	6.7	60.0	20.0	ONB		15|15 g	5kty
+0610696150363	Classic Pesto by M & P Plastics	433	10.0	5.0	45.0	ONB		60|60 g	5kwz
+0613008764760	Arizona Super Lxr Açaí Blueberry by Arizona	6	0.0	4.2	0.0	ONB		240|8 oz	5ky5
+0615565801506	Pie by Handmade Pies By Upper Crust	227	2.7	36.4	7.3	ONB		110|110 g	5l1a
+0616973004121	Wellshire, Fully Cooked Chicken Apple Sausage Skinless Links by Colameco's	179	17.9	3.6	10.7	ONB		28|1 cooked	5l2z
+0614156062180	Potato Chips, Buffalo Wings by Uncle Ray's	607	7.1	60.7	35.7	ONB		28|28 g	5l5r
+0617115024649	Kosher Dill Pickles by Lowell	33	0.0	6.7	0.0	ONB		30|30 g	5l7s
+0619309100931	Squeezed Juice by Sophia	0	0.0	0.0	0.0	ONB		5|5 ml	5l9s
+0614906207984	Monse's Taste of El Salvador, Pupusas, Spicy Roasted Pepper & Cheese by Gotta' Love Garlic	161	9.1	17.7	6.5	ONB		186|186 g	5ljs
+0616112296082	Classic Guacamole by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|30 g	2qm8
+0619801990696	Queso Fresco by La Vaquita	286	21.4	3.6	25.0	ONB		28|1 oz	5lsr
+0618650294894	Valentine Hugs & Kisses by The Fresh Market	300	3.3	70.0	0.0	ONB		30|30 g	5ltg
+0619696010011	Multi-seed Rice Thin Crackers by Back To Nature	433	6.7	80.0	10.0	ONB		30|30 g	5luh
+0614458907240	Paleo Folks, Fluffy Pancake Mix by Kitchen Table Games	318	6.5	41.1	14.0	ONB		107|107 g	5m6w
+0614583624111	Panapesca, Hardshell Clams by Panapesca	178	24.0	6.0	2.0	ONB		50|50 g	5m7v
+0614156061510	Ripple Potato Chips by Uncle Ray's	571	7.1	53.6	35.7	ONB		28|28 g	4sv3
+0612781101083	Coconut Cream Pie Frozen Dessert by Marie Callender's	318	2.8	32.7	19.6	ONB		107|0.125 pie	5mfb
+0615433330329	Bourbon Sockeye Salmon Wild Caught Cedar Plank, Bourbon Sockeye Salmon by Inland Market	201	17.6	2.1	12.7	ONB		142|142 g	5mia
+0616112820902	Classic Guacamole by Wholly Guacamole	200	3.3	10.0	16.7	ONB		30|30 g	2qm8
+0612900735663	Vicolo, Corn Meal Pizza Crusts by Vicolo Wholesale	271	3.4	50.8	5.9	ONB		59|59 g	5mwe
+0612669316516	Laura's Lean Beef, Ground Beef Patties by Laura's Lean Beef	143	18.8	0.0	8.0	ONB		112|112 g	5mxk
+0619309000965	Polenta With Cheese by Sophia	376	9.4	65.9	7.1	ONB		42.5|42.5 g	5nat
+0613008713454	Arizona, Green Tea With Ginseng and Honey by Arizona	22	0.0	5.9	0.0	ONB		202|1 box	1u99
+0611508173327	Mystifying Mints by Boston America Corp.	435	0.0	87.0	0.0	ONB		2.3|5 piece	5nrh
+0619309001344	Italian Breadsticks by Sophia	433	13.3	66.7	13.3	ONB		15|15 g	5ntz
+0618645411688	Milk Chocolate Peanuts by Nassau Candy	600	13.3	43.3	40.0	ONB		30|2 tbsp	5nv1
+0616453285798	Deaf Man's, Hickory Smoked Trail Mix by Deaf Man's	500	14.3	42.9	35.7	ONB		28|28 g	5o0b
+0619128670307	Natural Raw Pumpkin Seed Kernels by Nature's Harvest	546	25.0	17.9	46.4	ONB		28|28 g	5o8m
+0613881001006	Arrabbiata Imported Tomato Sauce by Tippin's Gourmet Pies Llc	88	1.8	7.1	6.2	ONB		113|0.5 cup	5oj1
+0613008756451	Watermelon Fruit Juice by Arizona	38	0.0	9.2	0.0	ONB		240|8 fl oz	5oln
+0610715108115	Buckwheat Honey by Don Sausser Adiaries	286	0.0	81.0	0.0	ONB		21|21 g	5oq6
+0614906207977	Monse's Taste of El Salvador, Zucchini & Sweet Corn Papusas by Gotta' Love Garlic	192	11.0	18.7	8.2	ONB		182|182 g	5otp
+0619211533506	Tropical Fruit Salad in Light Syrup by Port Royal	64	0.0	16.0	0.0	ONB		125|125 g	5ozl
+0613196010083	Seasoned Seaweed by Momoya	133	6.7	26.7	0.0	ONB		15|15 g	5p0g
+0618650277323	Gummi Swirly Fish by The Fresh Market	333	4.8	78.6	0.0	ONB		42|42 g	5p0i
+0619309800138	Sophia, All Natural Israeli Pearl Couscous Tricolour by Sophia	380	12.0	80.0	1.0	ONB		50|50 g	5p1t
+0614156061480	Kettle Cooked Potato Chips by Uncle Ray's	500	7.1	53.6	32.1	ONB		28|28 g	2nlz
+0619309002006	Italian Pesto by Sophia	429	7.1	7.1	39.3	ONB		28|28 g	5p5r
+0617135999934	Mint Infused Lemonade by Moore Good Foods	30	0.0	9.7	0.0	ONB		237|237 ml	5p9r
+0616973090223	Old Fashioned Uncured Beef Franks by Colameco's	253	12.1	1.1	22.0	ONB		91|91 g	5ph7
+0614074001698	Organic Country White Bread by Alpine Valley	250	10.7	53.6	1.8	ONB		28|28 g	5puf
+0612524999991	Sweet-hot Sriracha Sauce by Imagebuilder Software	200	0.0	40.0	0.0	ONB		5|1 tsp	5puu
+0611247311677	Zero Calorie Cola Beverage Mix by Green Mountain Coffee Roasters	0	0.0	0.0	0.0	ONB		41|1.4 oz	5q0a
+0610572208270	State Street, Flavored Popcorn, Butter, Pecan, Caramel by State Street Snacks	516	3.2	71.0	25.8	ONB		31|0.5 cup	5q2b
+0613008741051	Arizona, Half & Half Iced Tea Lemonade by Arizona	33	0.0	9.2	0.0	ONB		240|8 fl oz	5q8q
+0616973060103	Smoked Andouille Sausage by Colameco's	247	16.5	1.2	18.8	ONB		85|85 g	5qf8
+0612510002025	Egg Salad Wedge by Premo	246	9.2	28.2	12.7	ONB		142|1 sandwich	5qgt
+0611269312751	Energy Drink, Tangerine by Red Bull	44	0.0	11.2	0.0	ONB		250|8.4 oz	1mli
+0616806681635	Artichoke Marinara Pizza and Cooking Sauce by Coppola	73	1.6	6.5	4.1	ONB		123|123 g	5qkj
+0612884887341	Third Street, Half & Half Green Lemonade by Third Street	30	0.0	7.2	0.0	ONB		236|236 ml	5qp1
+0616112029367	Guacamole by Wholly Guacamole	211	1.8	8.8	19.3	ONB		57|1 mini	4ob9
+0610764264640	Mocha Madness by Bang	32	4.5	1.4	0.6	ONB		443|15 oz	5qwf
+0615953456141	Beef Jerky by Lawless Jerky	286	39.3	25.0	3.6	ONB		28|28 g	39rw
+0616112698235	Organic Classic Guacamole Minis by Wholly Guacamole	211	1.8	10.5	17.5	ONB		57|1 mini	5rhb
+0611269271959	Energy Drink, Limeade by Red Bull	4	0.3	0.6	0.0	ONB		355|12 oz	1vah
+0612322000912	Breakfast Oat Biscuits by Nairn's	475	7.5	62.5	22.5	ONB		40|3 cookie	5rk8
+0612669513854	Organic Ground Beef by Laura's Lean Beef	214	19.6	0.0	15.2	ONB		112|112 g	46dt
+0616973007108	Colameco's, Primo Naturale, Genoa Uncured Salami by Colameco's	321	21.4	0.0	25.0	ONB		28|28 g	5rnm
+0613911150018	Ostrim, Chicken Snack Stick, Buffalo Wing by Ostrim	190	28.6	4.8	6.0	ONB		42|1 stick	5roc
+0617209895568	Peanuts by Pistachio Usa Inc.	536	21.4	21.4	46.4	ONB		28|28 g	5rvu
+0616112029381	Medium Avocados Dip by Wholly Guacamole	150	0.0	6.7	13.3	ONB		30|30 g	5rwu
+0619672100132	Sparkling Tea by Taylor's Tonics	27	0.0	7.9	0.0	ONB		355|355 ml	5rye
+0611625102026	Old World Michigan Baked Flax by Knickerbocker Baking Company	286	10.7	46.4	5.4	ONB		28|28 g	5s4m
+0615565602004	Pastry Shells by Handmade Pies By Upper Crust	486	5.7	48.6	28.6	ONB		35|35 g	5s7k
+0615433330367	Seasoned Mahi Burger by Inland Market	128	16.8	3.5	4.4	ONB		113|113 g	5sbb
+0610764024183	Noo Fuzion by Bang	1	0.0	0.0	0.0	ONB		473|16 oz	5se3
+0611269151473	The Cherry Edition Energy Drink, Wild Cherry by Red Bull	0	0.4	0.4	0.0	ONB		250|8.4 oz	2bn4
+0610696266477	Wild Blue Yonder Jam by M & P Plastics	207	0.4	52.9	0.0	ONB		14|14 g	5sh5
+0616973011952	Primo Naturale, Uncured Diced Pancetta by Colameco's	357	14.3	0.0	32.1	ONB		14|14 g	5svy
+0618645294045	Nassau Candy, Penguin Poop, Chocolate Caramel Drops by Nassau Candy	500	5.0	70.0	25.0	ONB		40|40 g	5sxr
+0615433300520	Cobia Boneless Fillets by Inland Market	243	15.5	12.0	14.1	ONB		142|142 g	5t1c
+0616806597936	Blenders, Bbq Marinade Simmer Dip by Coppola	125	3.1	31.2	0.0	ONB		32|32 g	5t62
+0617762259104	Koubah Stuffed Meatballs by Mama Vicky's Food	190	14.0	7.0	12.0	ONB		100|100 g	5t9z
+0619309800107	Sophia, Israeli Pearl Couscous Plain by Sophia	380	12.0	80.0	1.0	ONB		50|50 g	5tbt
+0611269001068	Pomegranate Energy Drink by Red Bull	44	0.0	11.2	0.0	ONB		250|1 can	5tc1
+0611269841237	Energy Drink, Plum Twist by Red Bull	44	0.4	11.2	0.0	ONB		250|8.4 oz	5hnx
+0610546451688	King Henry's, Roasted & Salted Pumpkin Seeds by King Henry's Inc.	561	28.6	10.7	46.4	ONB		28|28 g	5tjv
+0615565601649	Strawberry Peach Pie, Strawberry Peach by Handmade Pies By Upper Crust	230	2.6	36.3	10.6	ONB		113|113 g	5tre
+0611247373958	Cafe Caramel Coffee Beverage Mix, Cafe Caramel by Green Mountain Coffee Roasters	467	6.7	66.7	16.7	ONB		15|15 g	5tsh
+0611625102088	Bread by Knickerbocker Baking Company	279	7.0	48.8	7.0	ONB		43|43 g	5grn
+0616136000182	Delicious Fried or Baked Hushpuppies by Guidry's Catfish	245	4.1	36.7	9.2	ONB		49|3 hushpuppie	5tyx
+0611247390757	Classic Cappuccino by Green Mountain Coffee Roasters	450	10.0	60.0	22.5	ONB		20|20 g	2dz7
+0611785102553	Nigerian Pounded Yam by Golden Tropics	370	7.0	83.0	1.0	ONB		100|100 g	4al2
+0614156000205	Ripple Potato Chips by Uncle Ray's	571	7.1	53.6	35.7	ONB		28|28 g	4sv3
+0619286609076	King Soba, Organic Buckwheat Ramen Noodles by King Soba	311	14.3	60.0	2.4	ONB		70|70 g	5up5
+0614583624180	Panapesca, Scallops by Panapesca	89	17.0	2.7	0.9	ONB		112|112 g	5uyk
+0614074000585	Organic Multi Grain Loaves Bread by Alpine Valley	286	10.7	46.4	7.1	ONB		28|28 g	5uz8
+0610563083718	Mango Flavor Coconut Milk Drink by Peoples-Zebra Records	69	0.4	9.4	3.3	ONB		245|0.5 bottle	5v6e
+0617526501548	Poultry Rub by Targil	500	0.0	100.0	0.0	ONB		1|1 g	5va0
+0614583624258	Octopus by Panapesca	165	29.4	4.7	2.4	ONB		85|85 g	5vay
+0618645300401	Traditional English Toffee by Nassau Candy	525	5.0	60.0	30.0	ONB		40|40 g	5vf8
+0612322030124	Whole Grain Oat Crackers by Nairn's	455	9.1	63.6	18.2	ONB		11|11 g	5vff
+0612669405029	Lean Beef by Laura's Lean Beef	161	21.4	0.0	7.1	ONB		112|112 g	5vpt
+0618645315245	Nancy Adams, Milk Chocolate Graham Crackers, Milk Chocolate by Nassau Candy	531	6.2	65.6	25.0	ONB		32|32 g	5vv7
+0618645295615	Cinnamon Breath Mints by Nassau Candy	375	0.0	100.0	0.0	ONB		40|40 g	5vxo
+0615872396092	Spicy Guys, Pretzels With an Attitude, Extra Spicy by Cedar Knoll Farm	382	5.9	61.8	14.7	ONB		34|34 g	5vzi
+0614156062203	Potato Chips, Maple Bacon by Uncle Ray's	607	7.1	60.7	35.7	ONB		28|28 g	5w25
+0619360090622	Chipotle Aiolo by Terrapin Ridge Farms	533	3.3	6.7	56.7	ONB		30|30 g	5w46
+0614074000769	Organic Super Grains Bread by Alpine Valley	263	10.5	50.0	5.3	ONB		38|38 g	5w6s
+0618840008263	Cowboy Ike's, Spicy Cabernet Sauvisnon Wine Velly by Coast Kitchen And Cannery Foods	400	0.0	100.0	0.0	ONB		14|14 g	5w8g
+0611625102392	Onion Rye Bread by Knickerbocker Baking Company	281	9.4	53.1	0.0	ONB		32|32 g	5wj8
+0614156061800	Uncle Ray's, Potato Chips Croustilles by Uncle Ray's	536	8.0	54.0	36.0	ONB		50|50 g	5wjw
+0617115003125	Syrup With Lemon Extract by Lowell	333	0.0	83.3	0.0	ONB		30|30 ml	5wnm
+0616932130540	Florida Alligator Meat by Support Quest	97	24.8	0.0	2.6	ONB		113|113 g	5wpx
+0616639934496	Nuts for Drinks, Crunchy Coated Peanuts for Ipa, Aromatic Citrus by Latch Hook Fanatics	483	13.3	56.7	20.0	ONB		30|30 g	5wqe
+0618645354572	Traditional Peppermint Bark Trees by Nassau Candy	500	2.4	71.4	23.8	ONB		42|42 g	5wrc
+0616112027868	Homestyle Medium Chunky Guacamole by Wholly Guacamole	167	0.0	6.7	15.0	ONB		30|2 tbsp	5wri
+0617215927567	Baba Small Batch Pita Chips by Baba Small Batch	283	4.3	32.6	13.0	ONB		46|46 g	5wrs
+0613008763442	Sour Fruit Snacks Mixed Lemonade by Arizona	333	3.3	80.0	0.0	ONB		30|30 g	5wwi
+0611785108159	Potato Starch by Golden Tropics	344	0.0	84.4	0.0	ONB		32|32 g	5wys
+0611190485210	Little Temptations, Strawberries Sour Candy by Jnc International Inc.	357	3.6	78.6	0.0	ONB		28|28 g	5x0o
+0616241244181	Boneless, Skinless Chicken Breast Chunks With Rib Meat by Cedar Mountain Trading	221	20.8	15.6	7.8	ONB		77|77 g	5x55
+0616932083044	Sustainable Indulgence, Pecan Maple Bliss by Support Quest	471	5.9	64.7	23.5	ONB		34|34 g	5xd9
+0611443010909	Beef Bone Broth, Original by Mccormick & Company	21	4.3	0.4	0.4	ONB		233|1 package	5xfw
+0611269163575	Yellow Edition Tropical Punch Energy Drink by Red Bull	48	0.0	11.6	0.0	ONB		250|8.4 oz	5xgj
+0611625102071	Raisin Bread by Knickerbocker Baking Company	277	8.5	55.3	4.3	ONB		47|47 g	5xip
+0616973090100	Skinless Uncured Premium Franks by Colameco's	178	13.3	2.2	11.1	ONB		45|45 g	5xjd
+0613911110029	Ostrim, Turkey Snack Stick, Maple Brown Sugar by Ostrim	238	33.3	14.3	7.1	ONB		42|42 g	5xql
+0610014141790	Traditional Pesto by J&J Distributing	475	3.0	5.0	51.5	ONB		99|99 g	5xvd
+0617526501913	Buddy’s Cajun Spice by Targil	0	0.0	0.0	0.0	ONB		1|0.25 tsp	5xw5
+0612510091395	Garden Salad With Dressing by Premo	126	1.0	6.6	11.1	ONB		198|7 oz	5xx8
+0619313000081	Hot Sauce by Antonio Sanchez Salazar	0	0.0	0.0	0.0	ONB		5|5 g	5y4z
+0613008746247	Sparkling Water + Minerals by Arizona	0	0.0	0.0	0.0	ONB		355|12 oz	2oi6
+0611508175789	Schrute Farms Welcome Mints by Boston America Corp.	417	0.0	83.3	0.0	ONB		2.4|2.4 g	5y7s
+0618650776604	Candy Cane Pretzel Ball by The Fresh Market	475	5.0	70.0	22.5	ONB		40|40 g	5y88
+0619309000460	Sophia, Wafers With Hazelnut Cream Filling, No Cholesteroll! No Artificial Colors! No Preservatives! by Sophia	514	5.7	62.9	28.6	ONB		35|35 g	5yey
+0618551600534	Nacho Queso Dip by Food Pantry	91	0.0	9.1	7.6	ONB		33|2 tbsp	5yga
+0610764863638	Blue Razz Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|473 ml	5ypd
+0618645225933	Dark Chocolate by Nassau Candy	467	3.3	63.3	23.3	ONB		30|30 g	3aaf
+0610764264152	Miami Cola Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|473 ml	5z0d
+0610764264688	Cookies & Cream Craze High Protein Coffee by Bang	29	4.5	1.1	0.5	ONB		443|443 ml	5z9a
+0610764863119	Purple Guava Pear Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|473 ml	5zjt
+0611269283105	Peach-Nectarine Energy Drink by Red Bull	45	0.3	11.3	0.0	ONB		355|355 ml	5zog
+0613008751401	Sun Brewed Style Iced Tea with Peach Flavor by Arizona	42	0.0	10.4	0.0	ONB		240|240 ml	5zs0
+0611443340211	Heavy Whipping Cream by Mccormick & Company	10	0.0	2.5	0.0	ONB		240|1 cup	6090
+0616112031957	Mild Classic Guacamole Minis by Wholly Guacamole	211	1.8	7.0	19.3	ONB		57|57 g	60qr
+0610764863775	Black Cherry Vanilla Potent Brain and Body Fuel by Bang	0	0.0	0.0	0.0	ONB		473|473 ml	60qu
+0613008751241	Rx Energy Herbal Tonic by Arizona	42	0.0	10.8	0.0	ONB		240|240 ml	60sl
+0613008728571	Arnold Palmer Half & Half Iced Tea Lemonade Zero by Arizona	0	0.0	0.4	0.0	ONB		240|355 ml	60yq
+0616973007528	Prosciutto by Colameco's	214	28.6	3.6	10.7	ONB		28|1 oz	616a
+0611443010145	Kitchen Basics Roasted Garlic & Chicken Stock Cubes Bouillon by Mccormick & Company	417	16.7	33.3	25.0	ONB		6|0.5 cube	61e2
+0611269212457	Energy Drink, Kiwi Apple by Red Bull	44	0.4	11.2	0.0	ONB		250|8.4 oz	2tyc
+0613008724382	Sun Brewed Style With Raspberry Flavor Iced Tea by Arizona	39	0.0	9.6	0.0	ONB		355|355 ml	61jn
+0616112682524	Classic Organic Guacamole by Wholly Guacamole	133	0.0	10.0	10.0	ONB		30|2 tbsp	4y09
+0613008718459	Rx Energy Herbal Tonic by Arizona	42	0.0	10.8	0.0	ONB		240|240 ml	60sl
+0616973711159	Sliced Uncured Bacon by Colameco's	545	36.4	0.0	45.4	ONB		11|11 g	622p
+0613008717711	Sweet Southern Tea by Arizona	38	0.0	9.6	0.0	ONB		240|8 oz	6246
+0611443010770	Organic Beef Stock for Cooking by Mccormick & Company	15	2.1	0.8	0.2	ONB		240|1 cup	627y
+0618645225940	Dark Chocolate Sea Salt Caramels by Nassau Candy	395	2.6	55.3	15.8	ONB		38|2 piece	62a7
+0613008717810	Arizona, Diet Green Tea With Ginseng by Arizona	0	0.0	0.4	0.0	ONB		240|240 ml	2rdv
+0616112541388	Organic Guacamole Minis by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|57 g	62l8
+0611269818994	Red Bull Energy Drink by Red Bull	44	0.3	11.1	0.0	ONB		360|1 can	jcx
+0613008725914	Lite Half & Half by Arizona	24	0.0	5.6	0.0	ONB	arnold palmer iced tea lemonade	340|11.5 fl oz	jkh
+0616112031506	Classic Minis by Wholly Guacamole	211	1.8	7.0	19.3	ONB		57|1 mini cup	jrj
+0610764000316	Cotton Candy Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|1 can	jw7
+0613008715120	Ginseng and Honey Green Tea by Arizona	29	0.0	7.1	0.0	ONB		240|8 fl oz	jw8
+0613008715267	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0613008719791	Southern Style Sweet Tea by Arizona	38	0.0	9.2	0.0	ONB	real brewed	240|8 fl oz	k17
+0613008724221	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0613008714253	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0616003741361	Bloody Mary Mix by Zing Zang	22	1.1	4.4	0.0	ONB		90|3 oz	lai
+0617928000205	Liquid Stevia by Stevita	0	0.0	0.0	0.0	ONB	clear fz co	0.2|4 drops	lb1
+0610764863812	Peach Mango Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|1 can	ldu
+0613008735418	Mucho Mango Fruit Juice Cocktail by Arizona	46	0.0	10.8	0.0	ONB		240|8 fl oz	lgt
+0616112031544	Medium Chunky Guacamole by Wholly Guacamole	211	1.8	8.8	19.3	ONB	minis	57|1 mini cup	lhi
+0613008743734	Green Tea Ginseng & Honey by Arizona	25	0.0	7.1	0.0	ONB	with and	240|8 oz	lpt
+0611269113570	Energy Drink Tropical by Red Bull	45	0.3	11.8	0.0	ONB		355|	lwg
+0613008710194	Arizona Fruit Punch Fruit Juice Cocktail by Arizona	42	0.0	10.8	0.0	ONB		240|8 oz	m3q
+0613008756420	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0613008735470	Iced Tea with Raspberry Flavor by Arizona	38	0.0	9.6	0.0	ONB		240|	ma7
+0613008756482	Mucho Mango Fruit Juice Cocktail by Arizona	46	0.0	10.8	0.0	ONB		240|8 fl oz	lgt
+0613008759476	Arizona Fruit Snacks by Arizona	275	3.9	66.7	0.0	ONB		25.5|	mek
+0616594506936	Pasteurized Processed Sandwich Cheese Slices by La Chona	184	0.0	15.8	10.5	ONB		19|1 slice	mhq
+0611443345032	Unsalted Chicken Stock by Mccormick & Company	12	2.1	0.4	0.2	ONB		240|1 cup	mls
+0611443010787	Organic Free-Range Chicken Stock by Mccormick & Company	12	2.1	0.4	0.0	ONB		240|1 cup	mox
+0613008719302	Lite Half & Half Iced Tea Lemonade by Arizona	21	0.0	5.8	0.0	ONB		240|	mt7
+0611443010763	Organic Vegetable Stock for Cooking by Mccormick & Company	6	0.4	0.8	0.0	ONB		240|1 cup	muu
+0613008721770	Ginseng and Honey Green Tea by Arizona	29	0.0	7.1	0.0	ONB		240|8 fl oz	jw8
+0613008720858	Lite Half & Half Iced Tea Lemonade Lemonade by Arizona	23	0.0	5.6	0.0	ONB		355|	mvr
+0611269426724	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0614991900081	Burrata Cheese by Lioni Latticini Inc.	214	14.3	3.6	17.9	ONB		28|	n5v
+0619942101012	Orange Blossom Comb Honey Globe by Don Victor	286	0.0	81.0	0.0	ONB		21|1 tbsp	n7r
+0611443340013	Original Chicken Stock by Mccormick & Company	8	1.7	0.4	0.2	ONB		240|1 cup	nhq
+0613008730444	Half & Half Iced Tea Lemonade by Arizona	0	0.0	0.4	0.0	ONB		240|	nit
+0613008730895	Lite Half & Half Iced Tea Lemonade by Arizona	21	0.0	5.8	0.0	ONB		240|	mt7
+0613008720209	Watermelon Fruit Juice Cocktail by Arizona	38	0.0	9.6	0.0	ONB		240|	o9n
+0613008719845	Kiwi Strawberry Fruit Juice Cocktail by Arizona	42	0.0	10.0	0.0	ONB		240|	odr
+0613008719296	Grapeade Fruit Juice Cocktail by Arizona	42	0.0	10.0	0.0	ONB		240|	ol4
+0610764030054	Wyldin’ Watermelon Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	oos
+0611269182460	Blueberry Energy Drink by Red Bull	45	0.3	11.6	0.0	ONB		355|	ovi
+0613008741600	Sweet Tea by Arizona	29	0.0	7.9	0.0	ONB		240|	p49
+0613008751333	Mucho Mango Fruit Juice Cocktail by Arizona	46	0.0	10.8	0.0	ONB		240|8 fl oz	lgt
+0613008735432	Kiwi Strawberry Arizona by Arizona	42	0.0	10.0	0.0	ONB		240|	pem
+0613008751159	Green Tea with Ginseng Honey by Arizona	29	0.0	7.1	0.0	ONB		240|	ph8
+0613008756444	Arizona Rx Energy by Arizona	42	0.0	10.7	0.0	ONB		355|	pht
+0613008718763	Fruit Punch Beverage by Arizona	38	0.0	9.6	0.0	ONB		240|	pl1
+0611269001624	Juneberry Energy Drink by Red Bull	44	0.0	11.2	0.0	ONB		250|	pqn
+0611269431575	Red Bull Energy Drink by Red Bull	44	0.3	11.1	0.0	ONB		360|1 can	jcx
+0613008719814	Just Tea Unsweetened by Arizona	0	0.0	0.0	0.0	ONB		355|	pwg
+0610764863591	Champagne Potent Brain and Body Fuel by Bang	0	0.0	0.0	0.0	ONB		473|	qt7
+0613008735135	Iced Tea Lemon by Arizona	38	0.0	10.4	0.0	ONB		240|	qzf
+0611269133448	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0613008725792	Mucho Mango Fruit Juice Cocktail Mango by Arizona	42	0.0	11.2	0.0	ONB		240|	ra4
+0611443340112	Original Beef Stock for Cooking by Mccormick & Company	12	2.1	0.4	0.0	ONB		240|1 cup	rap
+0611269001648	Juneberry Energy Drink by Red Bull	44	0.0	11.2	0.0	ONB		250|	pqn
+0613008745370	Arizona Watermelon by Arizona	38	0.0	9.6	0.0	ONB		240|	rva
+0616973007078	Uncured Salami by Colameco's	321	21.4	0.0	25.0	ONB		28|1 oz	rvf
+0616112866702	Mild Classic Guacamole by Wholly Guacamole	233	3.3	6.7	20.0	ONB		30|2 tbsp	rzk
+0619360008122	Pesto Aioli by Terrapin Ridge Farms	500	0.0	0.0	57.1	ONB		14|1 tbsp	sc0
+0611443010893	Chicken Bone Broth Turmeric & Ginger with Lemongrass by Mccormick & Company	26	4.3	0.4	0.6	ONB		233|1 package	sce
+0613008740412	Arizona Watermelon by Arizona	38	0.0	9.6	0.0	ONB		240|	rva
+0610764863430	Sour Heads Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|	slp
+0611269733730	Sugar Free Energy Drink by Red Bull	4	0.0	0.8	0.0	ONB		250|	sme
+0616594507056	Mexican Part Skim Milk Cheese by La Chona	286	17.9	7.1	21.4	ONB		28|	su6
+0610764262288	Fros Ros Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|1 can	t13
+0616112061435	Avocado Verde Guacamole with Tomatillo Salsa by Wholly Guacamole	117	0.0	6.7	10.0	ONB		30|2 tbsp	t4x
+0619360091216	Garlic Kraut Mustard by Terrapin Ridge Farms	0	0.0	0.0	0.0	ONB		6|1 tsp	tcy
+0611443010800	Bone Broth Chicken Original by Mccormick & Company	21	4.3	0.4	0.0	ONB		233|1 package	tdc
+0611443320084	Chicken Stock for Cooking Original by Mccormick & Company	13	2.1	0.4	0.2	ONB		233|1 package	tj9
+0616112866719	Chunky Guacamole by Wholly Guacamole	200	0.0	6.7	16.7	ONB		30|2 tbsp	tlc
+0613008741662	Leaf Brewed Tea by Arizona	25	0.0	6.4	0.0	ONB		591|	tlu
+0613008735159	Iced Tea by Arizona	38	0.0	10.4	0.0	ONB		240|	u43
+0614074005238	Hamburger Buns by Alpine Valley	263	8.8	50.9	2.6	ONB		57|	uif
+0611269263732	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0616618002376	Hazelnut Napolitanke by Marco Polo	500	5.0	55.0	30.0	ONB		20|4 piece	ujr
+0616029067896	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0613008725716	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0613008724177	Arizona, Iced Tea Stix, Lemon by Arizona	0	0.0	0.0	0.0	ONB		1.1|	v1c
+0617389897000	Braised Beef by Clearly Cuisine	93	6.8	11.4	2.5	ONB		280|	v7s
+0612669611796	Ground Beef by Laura's Lean Beef	250	17.0	0.0	19.6	ONB		112|	v8r
+0610696431189	Original Raw Kombucha With Black Tea, Original by M & P Plastics	28	0.0	6.8	0.0	ONB		177|	vht
+0613440000136	Sweet & Savory Texas Barbecue by Clint's	125	0.0	25.0	3.6	ONB		28|	vqt
+0614074001025	Sprouted Honey Wheat With Flaxseed Bread by Alpine Valley	286	10.7	53.6	1.8	ONB		28|1 slice	vt9
+0611247391235	Red Velvet Latte by Green Mountain Coffee Roasters	500	10.0	60.0	22.5	ONB		20|	vvc
+0617389840860	Lemon Garlic Chicken, Lemon Garlic by Clearly Cuisine	118	12.9	10.6	2.4	ONB		170|1 chicken	w6b
+0619128672374	Nature's Harvest, Rich Cracker Party Mix by Nature's Harvest	511	17.9	53.6	25.0	ONB		28|	w80
+0610546451442	King Henry's, Sour Apple Rings, Fat Free by King Henry's Inc.	335	5.0	80.0	0.0	ONB		40|	w8e
+0611247311387	Tierney's Iced Tea Co, Black Tea Mix, Passion Fruit Raspberry by Green Mountain Coffee Roasters	100	0.0	25.0	0.0	ONB		40|	wjc
+0617215927659	Baba, Hummus by Baba Small Batch	178	7.2	20.0	8.3	ONB		36|	wpi
+0616029068008	Orange Sherbet by Oberweis Dairy	184	1.1	32.2	1.7	ONB		87|	wpz
+0611247352649	Swiss Miss, Classics Hot Cocoa, Chocolate by Green Mountain Coffee Roasters	400	6.7	73.3	16.7	ONB		15|1 cup	wti
+0616973711494	Dry Rubbed Center Cut Uncured Bacon Applewood Smoked by Colameco's	500	35.0	0.0	40.0	ONB		20|	wvf
+0611247352656	Diet Snapple, Green Mountain Keurig, Half N Half Tea & Lemonade by Green Mountain Coffee Roasters	286	0.0	57.1	0.0	ONB		3.5|	wwa
+0618645242244	Yogurt Pretzels by Nassau Candy	462	5.1	74.4	15.4	ONB		39|	wxt
+0616983975282	Zuppa Cipolla, Five Onion Soup Mix With Dried Pasta by The Local Epicurean	341	11.3	62.0	2.8	ONB		35.5|	x14
+0618650277613	Holiday Frosted Twist Pretzel by The Fresh Market	475	5.0	72.5	20.0	ONB		40|	x1b
+0617115024328	Multifruits Jam by Lowell	150	0.0	35.0	0.0	ONB		20|	x1j
+0618645300425	Jordan Almonds by Nassau Candy	475	12.5	40.0	30.0	ONB		40|	x2g
+0616316630284	Wheat Bagels by Crestline Bagels Co	244	9.0	50.0	1.3	ONB		78|2.75 oz	x90
+0616929999075	Yogurt by Bolani East & West Gourmet Food	78	6.2	15.6	1.6	ONB		32|	xde
+0619801659081	Queso Quesadilla by La Vaquita	357	21.4	3.6	28.6	ONB		28|0.25 cup	xj9
+0616029067032	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0614156062227	Uncle Rays, Potato Chips, Mesquite Bbq by Uncle Ray's	607	7.1	60.7	35.7	ONB		28|1 oz	xzx
+0612900099307	Corn Meal Crust Pizza by Vicolo Wholesale	333	10.4	36.3	16.3	ONB		135|	y00
+0617115014107	Traditional Polish Seasoned, Cured Minced Pork & Skin by Lowell	268	17.9	0.0	21.4	ONB		56|	y0b
+0611269044898	The Blue Edition Energy Drink by Red Bull	45	0.3	11.6	0.0	ONB		355|12 oz	y56
+0612781102400	Marie Callenders Key Lime Pie, 36 Oz by Marie Callender's	344	5.5	46.1	14.8	ONB		128|0.125 pie	y5r
+0618645263010	Nostalgia Candy by Nassau Candy	531	6.2	59.4	31.2	ONB		32|	ya8
+0618840007662	Cowboy Ike's, Grenache Wine Jelly by Coast Kitchen And Cannery Foods	250	0.0	64.3	0.0	ONB		14|0.5 oz	yc2
+0610079399563	Quinoa Smoothie With Apple by Nuwi	54	1.1	9.9	0.5	ONB		283|1 bottle	yfa
+0612820557116	Mrs. May's, Mini Crunch, Blueberry Almond by Mrs. May's Naturals	550	15.0	40.0	40.0	ONB		20|	yln
+0610764882462	Bang - Candy Apple Crisp Natural by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	yoz
+0613008745004	Half & Half by Arizona	276	0.0	75.9	0.0	ONB		29|	yx8
+0614156061176	Uncle Ray's, Potato Chips, Sour Cream & Onion by Uncle Ray's	571	7.1	57.1	35.7	ONB		28|	yz7
+0616029067186	Ice Cream by Oberweis Dairy	295	3.9	26.9	19.2	ONB		78|0.5 cup	z6m
+0613008725693	Arizona Iced Tea by Arizona	42	0.0	10.4	0.0	ONB		355|12 fl oz	z8m
+0616973020121	Uncured Corned Beef by Colameco's	161	26.8	0.0	5.4	ONB		56|	zah
+0619942301030	Green Piquin Hot Sauce by Don Victor	0	0.0	0.0	0.0	ONB		30|	zbz
+0612884887150	Slightly Sweet Black Tea by Third Street	21	0.0	5.1	0.0	ONB		236|	zgn
+0614583624210	Shrimp & Calamari Skewers by Panapesca	45	10.7	0.0	0.3	ONB		112|	zip
+0616973040471	Wellshire, Virginia Brand, Boneless Seasoned Uncured Honey Ham Nugget by Colameco's	125	21.4	1.8	2.7	ONB		56|	zlt
+0616029067025	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0618645298777	Sweet Gummy by Nassau Candy	286	2.9	71.4	0.0	ONB		35|	101z
+0613008749385	Watermelon Fruit Juice Cocktail by Arizona	38	0.0	9.6	0.0	ONB		240|	o9n
+0610563197057	Mr. Green Tea, All Natural Ice Cream, Black Sesame by Peoples-Zebra Records	212	5.3	16.8	15.9	ONB		113|4 oz	104z
+0612524799157	Gluten Be Gone, Delicious Chocolate Chip Cookie Dough by Imagebuilder Software	429	7.1	67.9	14.3	ONB		28|	10ds
+0611625102286	Homestyle Hot Dog Buns by Knickerbocker Baking Company	317	10.6	58.2	5.3	ONB		37.8|	10o8
+0613008759063	Fruit Snack Half Half by Arizona	333	3.3	76.7	0.0	ONB		30|	10oa
+0619360091148	Roasted Garlic Horesradish Dip by Terrapin Ridge Farms	571	0.0	7.1	60.7	ONB		28|2 tbsp	10t9
+0618645313906	Clever Candy, Easter Bunny Poop Assorted Jelly Beans by Nassau Candy	366	0.0	90.2	0.0	ONB		41|	10tr
+0611269226126	Sugarfree Energy Drink, Acai Berry by Red Bull	4	0.3	0.6	0.0	ONB		355|12 oz	10vd
+0616676092265	Gourmet Rice Snacks by Shearer's, Shearer's Foods	500	7.1	64.3	25.0	ONB		28|1 oz	10y9
+0610764025227	Bang by Bang	0	0.0	0.0	0.0	ONB		473|1 can	1107
+0616112296189	Dierbergs, Spicy Homestyle Guacamole by Wholly Guacamole	150	0.0	6.7	13.3	ONB		30|	1123
+0611190642071	Little Temptations, Tropical Blend Nut Bar by Jnc International Inc.	393	10.7	46.4	14.3	ONB		28|	11de
+0616973007054	Original Uncured Salami by Colameco's	321	21.4	0.0	25.0	ONB		28|	11dr
+0613008753146	Unsweetened 100% Natural Just Tea by Arizona	0	0.0	0.4	0.0	ONB		240|	11ey
+0617215927628	Artichoke & Kalamata Olive Hummus by Baba Small Batch	194	8.3	22.2	9.4	ONB		36|	11ob
+0613881001020	Tuscan Tomato Basil by Tippin's Gourmet Pies Llc	97	1.8	6.2	6.2	ONB		113|0.5 cup	11s1
+0611269000863	Watermelon by Red Bull	45	0.0	11.3	0.0	ONB		355|12 oz	11s6
+0619309000781	Italian Marinated Artichokes by Sophia	467	3.3	3.3	50.0	ONB		30|2 tbsp	11xh
+0619360090806	Mustard by Terrapin Ridge Farms	167	0.0	33.3	0.0	ONB		6|1 tsp	122j
+0616029067711	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0610074075806	Granola by Arizona Chile Pepper Co.	486	10.7	46.4	25.0	ONB		28|	12bb
+0610764863683	Sourheads by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	12h1
+0617215927246	Organic Cilantro & Jalapeno Hummus by Baba Small Batch	139	5.6	16.7	5.6	ONB		36|2 tbsp	12ih
+0619360090936	Farms Blueberry Bourbon Pecan Jam by Terrapin Ridge Farms	250	0.0	55.6	0.0	ONB		18|	12t3
+0616029067056	Lemon Sorbet by Oberweis Dairy	120	0.0	31.0	0.0	ONB		100|	12tn
+0613911103281	Ostrim, Beef and Ostrich Snack Stick, Natural Flavor by Ostrim	190	33.3	4.8	3.6	ONB		42|	12tu
+0616973711739	Lou's Naturals, Garret Valley, All Natural Classic Sliced Turkey by Colameco's	143	21.4	0.0	5.4	ONB		28|	12vh
+0611190481168	Cherry Fruit Drops, Cherry by Jnc International Inc.	357	0.0	100.0	0.0	ONB		14|	12z5
+0617389897031	Tomatillo Braised Pork by Clearly Cuisine	114	7.5	14.3	2.9	ONB		280|	135v
+0616973001656	Wellshire, Tom-toms, Turkey Snack Stick by Colameco's	348	34.8	8.7	19.6	ONB		23|	138p
+0613008751302	Arizona Fruit Punch by Arizona	38	0.0	9.6	0.0	ONB		240|	13ar
+0611269042450	The Yellow Edition Tropical by Red Bull	45	0.0	11.8	0.0	ONB		355|12 oz	13bf
+0611785108203	Iyan Pounded Yam by Golden Tropics	267	2.0	84.0	1.0	ONB		100|	13eg
+0610370880685	Totally Taco by Spirit Sales & Marketing	0	0.0	0.0	0.0	ONB		1|	13eq
+0610358991716	Cheesecake by Radio Systems Corporation	368	7.0	28.1	24.6	ONB		57|	13gt
+0617115023734	Buena Carrotena Nectar by Lowell	50	0.4	12.1	0.0	ONB		240|	13o0
+0619309091031	3 Cheese Blend by Sophia	480	40.0	0.0	32.0	ONB		5|	13t0
+0616320910419	Bbq Betty Lou's Handmade Artisan Pickles by Backyard Brine	107	0.0	25.0	0.0	ONB		28|	13z0
+0616973011471	Wellshire, All Natural Dry Rubbed Center Cut Uncured Bacon, Applewood Smoked by Colameco's	500	35.0	0.0	40.0	ONB		20|	14ck
+0611508174256	Shopkins, Sweet Crunchy Pop Candy Mix, Strawberry Poppin'crunch by Boston America Corp.	400	0.0	100.0	0.0	ONB		10|	14h3
+0612322000059	Nairns Nairns Gluten Free Stem Ginger and Oatmeal Cookies by Nairn's	450	7.5	67.5	20.0	ONB		40|4 cookie	14h7
+0618650599890	Fall Nonpareils by The Fresh Market	476	4.8	73.8	19.0	ONB		42|	14tk
+0619309000941	Quinoa & Vegetables by Sophia	364	10.9	61.8	5.5	ONB		55|	14xz
+0611247381335	Mocha Latter by Green Mountain Coffee Roasters	476	9.5	61.9	21.4	ONB		21|	152f
+0614156061701	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0616973011358	Bacon Bits by Colameco's	500	28.6	0.0	42.9	ONB		7|	1564
+0619128652451	Nature's Harvest, Trail Mix by Nature's Harvest	482	17.9	50.0	28.6	ONB		28|	158c
+0613008735302	Hal & Half Iced Tea Lemonade by Arizona	21	0.0	5.8	0.0	ONB		240|8 fl oz	158w
+0618645384272	Milk Chocolate Peanut Butter Cups by Nassau Candy	567	10.0	56.7	33.3	ONB		30|2 piece	159q
+0610715108108	Honey by Don Sausser Adiaries	286	0.0	81.0	0.0	ONB		21|	15bs
+0619801992850	Fresh Cheese by La Vaquita	286	21.4	3.6	25.0	ONB		28|1 oz	15i2
+0612681447533	Harvest Sweets, Dark Chocolate Covered Blueberries & Almonds by Cape Cod Provisions	497	5.7	57.1	31.4	ONB		35|	15l5
+0613008746186	Flavored Sparkling Water + Minerals, Orange Grapefruit by Arizona	0	0.0	0.0	0.0	ONB		355|12 oz	15uz
+0612669931023	Chicken & Corn Tortilla Soup by Laura's Lean Beef	57	4.1	7.3	1.4	ONB		245|	162e
+0619309000934	Butternut Squash Risotto by Sophia	351	10.5	66.7	4.4	ONB		57|	169h
+0619360008139	Squeeze Garnishing Sauce by Terrapin Ridge Farms	571	0.0	7.1	64.3	ONB		14|1 tbsp	16ct
+0615433300278	Atlantic Salmon With Garlic & Herbs by Inland Market	183	19.7	0.0	10.6	ONB		142|	16is
+0611625102330	Hoagies by Knickerbocker Baking Company	286	9.9	53.8	2.8	ONB		91|	16l3
+0619128670431	Nature's Harvest, Raw Sunflower Seeds by Nature's Harvest	575	21.4	17.9	50.0	ONB		28|	16ve
+0618645249212	Chick Magnet Milk Chocolate Bar by Nassau Candy	560	4.0	68.0	28.0	ONB		25|	16wm
+0611269321210	The Coconut Edition- Coconut Berry by Red Bull	45	0.3	11.3	0.0	ONB		355|12 oz	17i9
+0610696541451	Picnic, Herbed Goat Cheese Spread by M & P Plastics	273	9.1	6.1	21.2	ONB		33|	17vk
+0611269455120	Peach Energy Drink by Red Bull	44	0.0	11.2	0.0	ONB		250|1 can	185k
+0619286608000	Organic 100% Buckwheat Noodles by King Soba	364	12.7	70.9	2.7	ONB		55|1.9 oz	18cj
+0619360090639	Dip by Terrapin Ridge Farms	464	0.0	10.7	50.0	ONB		28|	18db
+0619140007956	Flavored Latte Foam by Fsi Beverage Systems	0	0.0	0.0	0.0	ONB		4.5|	18e7
+0612510090947	Turkey & Colby Jack by Premo	206	11.2	19.4	9.4	ONB		170|	18eu
+0610395931973	Zacca, Traditional Hummus by Pine Tree Productions	167	10.0	20.0	6.7	ONB		30|	18fa
+0617526502941	Cajun Seafood Fry by Targil	333	11.1	77.8	0.0	ONB		9|	18jf
+0610192099289	Sweet Onion Mustard by Aj's	200	0.0	40.0	0.0	ONB		5|1 tbsp	18lq
+0617135525645	Hot Salsa by Moore Good Foods	33	0.0	13.3	0.0	ONB		15|1 tbsp	18s1
+0619801672042	Cotija Polvo by La Vaquita	357	25.0	10.7	21.4	ONB		28|0.25 cup	18tl
+0611269917475	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0618650296881	Pastel Mint Non Pareils by The Fresh Market	514	2.9	71.4	25.7	ONB		35|	194j
+0619801806362	Mantequlla Sin Sal by La Vaquita	714	0.0	0.0	78.6	ONB		14|1 tbsp	195k
+0616112866740	Wholly Med Guacamole by Wholly Guacamole	200	0.0	6.7	16.7	ONB		30|2 tbsp	195q
+0610764262271	Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	1998
+0611785102454	Gari by Golden Tropics	339	1.8	78.6	1.8	ONB		56|	19gn
+0613008729158	Arnold Palmer by Arizona	396	0.0	101.0	0.0	ONB		22.7|	19h4
+0619360090950	Jam by Terrapin Ridge Farms	206	0.0	47.1	0.0	ONB		17|1 tbsp	19nu
+0616973007306	Uncured Pepperoni by Colameco's	357	28.6	3.6	25.0	ONB		28|	19rv
+0618650692799	The Fresh Market, Cherry Juju Hearts by The Fresh Market	359	0.0	87.2	0.0	ONB		39|	19xu
+0618551600374	Freeze-dried Fruit Mango by Food Pantry	382	2.9	91.2	0.0	ONB		34|1 bag	1a10
+0615565601564	Peach Pie by Handmade Pies By Upper Crust	239	3.5	38.0	8.0	ONB		113|	1a41
+0616618031598	Brushetta by Marco Polo	133	3.3	13.3	6.7	ONB		30|1 tbsp	1aa5
+0619360008207	Roasted Garlic Avo Aioli by Terrapin Ridge Farms	571	0.0	7.1	64.3	ONB		14|1 tbsp	1agh
+0611247312179	Fanta, Beverage Mix, Orange, Orange by Green Mountain Coffee Roasters	212	0.0	57.8	0.0	ONB		51.9|	1ak0
+0611443345131	Beef Stock for Cooking, Unsalted by Mccormick & Company	12	2.1	0.8	0.0	ONB		240|1 cup	1aw3
+0613008751364	Arizona Iced Tea Lemon Flavor by Arizona	42	0.0	10.4	0.0	ONB		355|	1ax0
+0613881100013	Italian Extra Virgin Olive Oil by Tippin's Gourmet Pies Llc	800	0.0	0.0	93.3	ONB		15|	1b0x
+0617762259203	Blintzes by Mama Vicky's Food	133	3.5	25.7	1.8	ONB		113|	1bft
+0610232040240	Super Brand, Dried Lily Flower by Super	318	0.0	63.6	0.0	ONB		11|	1bgk
+0619309100979	Sophia, Italian Drink, Squeezed Lime by Sophia	22	0.1	0.3	0.0	ONB		5|1 tsp	1bl9
+0610373663704	Norm's Farms, Elderberry Jam by Norm's Farms	293	6.7	66.7	0.0	ONB		15|	1bsl
+0613008728151	Southern Style Real Brewed Sweet Tea by Arizona	38	0.0	9.6	0.0	ONB		345|1 can	1c3u
+0616973007405	Colameco's, Primo Naturale, Dried Uncured Chorizo by Colameco's	321	21.4	0.0	25.0	ONB		28|	1c58
+0611247311370	Soda Mix by Green Mountain Coffee Roasters	225	0.0	60.0	0.0	ONB		40|	1cgv
+0611247311394	Tierney's Iced Tea Co., Iced Tea, Lemon Mint by Green Mountain Coffee Roasters	100	0.0	25.0	0.0	ONB		40|	1cqr
+0610129066308	Veggie Patch, Crispy Meatless Chik'n Nuggets by Veggie Patch	224	14.5	17.1	10.5	ONB		76|4 nugget	1cra
+0614133710011	Willow Creek Northwest, Red King Salmon by Willow Creek Northwest	152	21.4	1.8	7.1	ONB		56|	1cxo
+0613008724276	Tea by Arizona	30	0.0	7.4	0.0	ONB		473|16 oz	1cxx
+0618650599968	The Fresh Market, Fall Candy Corn by The Fresh Market	375	2.5	92.5	0.0	ONB		40|	1cyp
+0613008742256	Arizona, Energy Drink, Mucho Mango by Arizona	29	0.0	7.9	0.0	ONB		240|8 oz	1czf
+0616029012032	Oberweis Dairy, Lemonade From Concentrate, Lemonade by Oberweis Dairy	48	0.0	12.7	0.0	ONB		355|	1d1m
+0612781401206	Apple Crumb Cobbler by Marie Callender's	274	1.8	40.7	11.5	ONB		113|0.125 cobbler	1d23
+0616618001515	Marco Polo, Ajvar, Red Pepper Spread by Marco Polo	36	0.0	7.1	1.8	ONB		28|	1d2o
+0618645249175	Milk Chocolate Bar by Nassau Candy	560	4.0	68.0	28.0	ONB		25|	1d3o
+0615872396085	Spicy Guys, Extra Spicy Pretzels by Cedar Knoll Farm	395	7.0	60.5	16.3	ONB		43|	1de4
+0616973790291	Garrett Valley Farms All Natural Sugar Free Grass by Colameco's	190	16.7	0.0	11.9	ONB		42|	1dft
+0616316861121	Cake & Icing, Triple Chocolate by Crestline Bagels Co	386	4.5	42.0	25.0	ONB		88|	1dg3
+0619309101051	Italian Coarse Sea Salt Iodized by Sophia	0	0.0	0.0	0.0	ONB		1.2|0.25 tbsp	1dhp
+0611508174881	Gummy Bug Tape Candy by Boston America Corp.	347	5.6	83.3	0.0	ONB		36|	1dsa
+0619309101075	Sophia, Coarse Crystals by Sophia	0	0.0	0.0	0.0	ONB		1|0.25 tbsp	1dxn
+0611247351093	Sports Hydration Mix by Green Mountain Coffee Roasters	0	0.0	0.0	0.0	ONB		40|1 kold	1dyf
+0619360090691	Red Pepper & Pesto Dip by Terrapin Ridge Farms	100	3.3	13.3	5.0	ONB		30|	1e0k
+0615433300490	Peach Bourbon Atlantic Salmon by Inland Market	215	20.4	0.7	13.4	ONB		142|	1e5z
+0618645315191	Milk Chocolate Caramel Mini Pretzel by Nassau Candy	419	6.5	61.3	16.1	ONB		31|	1e6t
+0617115024342	Gooseberry Kiwi Jam by Lowell	150	0.0	35.0	0.0	ONB		20|	1ew8
+0613440000068	Texas Salsa by Clint's	18	0.0	3.6	0.0	ONB		28|2 tbsp	1f26
+0611247353301	Swiss Miss, Light Hot Cocoa Mix by Green Mountain Coffee Roasters	333	16.7	66.7	0.0	ONB		12|	1f3d
+0610585864456	Distilled White Vinegra by Lineberry Vine Company	0	0.0	0.0	0.0	ONB		15|	1fks
+0617395230822	Sugo Homemade Marinara by Farmer's Fridge	41	2.0	6.8	1.4	ONB		147|	1ful
+0616973760102	Garrett Valley, Smoked Andouille Sausage by Colameco's	247	16.5	1.2	18.8	ONB		85|	1fup
+0610395256557	The Original Garlic Dip by Pine Tree Productions	643	0.0	7.1	64.3	ONB		14|1 tbsp	1fvw
+0613008746155	Flavored Sparkling Water + Minerals, Lemon Lime by Arizona	0	0.0	0.0	0.0	ONB		355|12 oz	1g6l
+0610358991600	Triple Chocolate Brownie by Radio Systems Corporation	425	7.5	47.5	25.0	ONB		40|	1gbm
+0613219111032	Lily's, Balsamic Vinaigrette Vintage Dressing by Lily's Vintage Dressings	367	0.0	3.3	40.0	ONB		30|	1gdj
+0611269001464	Fig Apple by Red Bull	44	0.0	11.2	0.0	ONB		250|1 can	1gf4
+0619309001429	Italian Pasta With Truffle and Cheese Sauce by Sophia	378	13.5	60.8	8.1	ONB		74|	1gfd
+0617115002494	Sauerkraut by Lowell	21	0.8	3.3	0.0	ONB		120|0.5 cup	1gjt
+0613008741037	Arizona, Golden Bear Lemonade, Strawberry by Arizona	33	0.0	9.2	0.0	ONB		240|	1gmx
+0612669931085	Steak Chili With Red Beans by Laura's Lean Beef	91	7.9	9.1	2.8	ONB		254|	1gn2
+0619309000927	Wild Mushroom Risotto by Sophia	368	12.3	64.9	5.3	ONB		57|	1go1
+0616973008006	Traditional Sausage by Colameco's	250	14.3	0.0	21.4	ONB		28|1 cooked	1goz
+0616913832319	Marcona Almonds by Farlar International	643	21.4	17.9	60.7	ONB		28|	1gw2
+0616241128559	100% Whole Wheat Flatbread Stuffed With Spinach, Spinach by Cedar Mountain Trading	112	5.9	14.1	2.4	ONB		85|	1gw9
+0614583624166	Calamari Rings by Panapesca	40	9.0	1.0	0.7	ONB		100|	1gxz
+0611247382905	Milk Chocolate Hot Cocoa Mix by Green Mountain Coffee Roasters	368	5.3	73.7	7.9	ONB		19|	1h0r
+0616475004797	Bioitalia, Organic Navy Beans by Ranchero De Lux	100	7.7	14.6	0.8	ONB		130|0.5 cup	1h1j
+0610014163150	Garden Salad by J&J Distributing	151	4.8	9.0	11.2	ONB		312|	1h4v
+0618650168355	Non Pareils by The Fresh Market	476	2.4	54.8	26.2	ONB		42|	1h5j
+0616973040853	Boneless Uncured Seasoned Sliced Ham by Colameco's	125	19.6	1.8	3.6	ONB		56|	1h71
+0611269281453	Coconut Edition by Red Bull	44	0.0	11.2	0.0	ONB		250|8.4 oz	1h8q
+0619801992102	Queso Fresco Salvadoreno by La Vaquita	321	21.4	3.6	25.0	ONB		28|	1hij
+0611269766639	Sugar Free Soda by Red Bull	3	0.3	1.1	0.0	ONB		355|1 can	1hoe
+0616112032961	Spicy Guacamole by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|	1hxh
+0611247390733	The Original Donut Shop Coffee by Green Mountain Coffee Roasters	450	10.0	60.0	22.5	ONB		20|	1i10
+0612781102714	Marie Callenders Peanut Butter Cream Pie, 28 Oz by Marie Callender's	470	6.8	32.6	34.8	ONB		132|0.167 pie	1i6p
+0618645230029	Milk Chocolate Salt Caramels by Nassau Candy	395	2.6	55.3	18.4	ONB		38|	1ibj
+0611247351178	Milk Chocolate Flavored Hot Cocoa Mix K Cup Pods by Green Mountain Coffee Roasters	400	6.7	73.3	16.7	ONB		15|	1imt
+0616973011389	Black Forest Thick Sliced Dry Rubbed Uncured Bacon by Colameco's	500	33.3	16.7	33.3	ONB		12|	1ird
+0618645298258	Nassau Candy, Yogurt Covered Almonds by Nassau Candy	575	7.5	60.0	35.0	ONB		40|	1ix1
+0616973741804	Uncured Seasoned Deli Ham by Colameco's	125	19.6	3.6	3.6	ONB		56|	1iyr
+0614156061770	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0619309070463	Premium Pure Honey by Sophia	333	0.0	81.0	0.0	ONB		21|	1j8e
+0616029021751	Heavy Whipping Cream by Oberweis Dairy	333	6.7	6.7	33.3	ONB		15|	1jgq
+0615984503340	Double Chocolate Muffins by Redner's Warehouse Markets	380	6.0	46.0	20.0	ONB		50|	1jhs
+0619286609045	King Soba, Chilli Miso Ramen by King Soba	350	7.5	71.2	3.8	ONB		80|	1jog
+0616973007238	Dried Uncured Chorizo by Colameco's	321	21.4	0.0	25.0	ONB		28|	1jpm
+0618645288143	Nassau Candy, Mini Pretzels, Dark Chocolate by Nassau Candy	469	6.2	68.8	18.8	ONB		32|	1jrj
+0618645304928	Zombie Breath Mints by Nassau Candy	375	0.0	100.0	0.0	ONB		40|	1k1n
+0613008738549	Lite Half & Half Iced Tea Lemonade by Arizona	21	0.0	5.8	0.0	ONB		240|	mt7
+0617762259067	Beef Dumplings by Mama Vicky's Food	227	10.9	31.8	6.4	ONB		110|	1k5c
+0616029067797	Super Premiamos Ice Cream by Oberweis Dairy	255	2.7	29.1	13.6	ONB		110|0.667 cup	1k7b
+0619309070470	Premium Pure Honey by Sophia	333	0.0	81.0	0.0	ONB		21|	1j8e
+0611340100086	Menz & Gasser, Paima, Peach Peches by Menz & Gasser Inc.	250	0.0	65.0	0.0	ONB		20|	1keh
+0613008742768	Iced Tea, Peach by Arizona	42	0.0	10.4	0.0	ONB		355|12 oz	1kfe
+0610546453620	King Henry's, Habas Lima Beans With Chili and Lemon by King Henry's Inc.	438	15.6	56.2	15.6	ONB		32|	1kh9
+0611825503180	Soft Hazelnut and Almond Praline by Pernigotti S.P.A.	571	7.1	47.6	38.1	ONB		42|	1ky0
+0618650599869	The Fresh Market, Gummy Missing Body Parts by The Fresh Market	317	4.9	78.0	0.0	ONB		41|	1l5f
+0612681317034	Harvest Sweets, Cookie Snaps, Blueberry by Cape Cod Provisions	364	9.1	86.4	0.0	ONB		22|	1l9c
+0613008740382	Mucho Mango Fruit Juice Cocktail by Arizona	46	0.0	10.8	0.0	ONB		240|8 fl oz	lgt
+0616973111348	Sugar Free Dry Rubbed Uncured Bacon Ends & Pieces by Colameco's	545	36.4	0.0	45.4	ONB		11|	1lqv
+0615984080100	Grated Parmesan Cheese by Redner's Warehouse Markets	400	40.0	0.0	30.0	ONB		5|2 tsp	1lug
+0614156000403	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0616029067445	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0617762259166	Blintzes by Mama Vicky's Food	133	3.5	25.7	1.8	ONB		113|	1bft
+0613008751210	Sweet Tea by Arizona	29	0.0	7.9	0.0	ONB		240|	p49
+0616029067483	Ice Cream by Oberweis Dairy	295	3.9	26.9	19.2	ONB		78|0.5 cup	z6m
+0616003814225	Bloody Mary Mix by Zing Zang	22	1.1	4.4	0.0	ONB		90|3 oz	lai
+0613008745103	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0616973007160	Dried Uncured Chorizo by Colameco's	321	21.4	0.0	25.0	ONB		28|	1jpm
+0616029067339	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0619360090813	Dip by Terrapin Ridge Farms	464	0.0	10.7	50.0	ONB		28|	18db
+0611269546019	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0616029067452	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0613008735326	Iced Tea by Arizona	38	0.0	10.4	0.0	ONB		240|	u43
+0613008730147	Arizona Fruit Punch by Arizona	38	0.0	9.6	0.0	ONB		240|	13ar
+0614156061169	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0613008742287	Arizona, Golden Bear Lemonade, Strawberry by Arizona	33	0.0	9.2	0.0	ONB		240|	1gmx
+0616003559928	Bloody Mary Mix by Zing Zang	22	1.1	4.4	0.0	ONB		90|3 oz	lai
+0612669438928	Ground Beef by Laura's Lean Beef	250	17.0	0.0	19.6	ONB		112|	v8r
+0614156060711	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0610764263155	Bang by Bang	0	0.0	0.0	0.0	ONB		473|1 can	1107
+0619360090080	Mustard by Terrapin Ridge Farms	167	0.0	33.3	0.0	ONB		6|1 tsp	122j
+0613008745066	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0614156001202	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0610192099081	Sweet Onion Mustard by Aj's	200	0.0	40.0	0.0	ONB		5|1 tbsp	18lq
+0618645288891	Milk Chocolate Bar by Nassau Candy	560	4.0	68.0	28.0	ONB		25|	1d3o
+0613008743703	Iced Tea Lemon by Arizona	38	0.0	10.4	0.0	ONB		240|	qzf
+0616029067773	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0616029067605	Ice Cream by Oberweis Dairy	295	3.9	26.9	19.2	ONB		78|0.5 cup	z6m
+0613440000037	Texas Salsa by Clint's	18	0.0	3.6	0.0	ONB		28|2 tbsp	1f26
+0613008759650	Southern Style Sweet Tea by Arizona	38	0.0	9.2	0.0	ONB	real brewed	240|8 fl oz	k17
+0610192099685	Sweet Onion Mustard by Aj's	200	0.0	40.0	0.0	ONB		5|1 tbsp	18lq
+0614156061732	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0614156000502	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0616112027950	Mild Classic Guacamole by Wholly Guacamole	233	3.3	6.7	20.0	ONB		30|2 tbsp	rzk
+0614156061589	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0614156000359	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0616973040655	Boneless Uncured Seasoned Sliced Ham by Colameco's	125	19.6	1.8	3.6	ONB		56|	1h71
+0611269281361	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0613008751180	Half & Half Iced Tea Lemonade by Arizona	0	0.0	0.4	0.0	ONB		240|	nit
+0616112270585	Spicy Guacamole by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|	1hxh
+0613008751937	Arizona Fruit Snacks by Arizona	275	3.9	66.7	0.0	ONB		25.5|	mek
+0617762259180	Blintzes by Mama Vicky's Food	133	3.5	25.7	1.8	ONB		113|	1bft
+0614583111673	Calamari Rings by Panapesca	40	9.0	1.0	0.7	ONB		100|	1gxz
+0613008756437	Sweet Tea by Arizona	29	0.0	7.9	0.0	ONB		240|	p49
+0619360090851	Jam by Terrapin Ridge Farms	206	0.0	47.1	0.0	ONB		17|1 tbsp	19nu
+0613008719760	Iced Tea by Arizona	38	0.0	10.4	0.0	ONB		240|	u43
+0613008738501	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0616973020022	Uncured Seasoned Deli Ham by Colameco's	125	19.6	3.6	3.6	ONB		56|	1iyr
+0610764024220	Bang by Bang	0	0.0	0.0	0.0	ONB		473|1 can	1107
+0613008715854	Green Tea with Ginseng Honey by Arizona	29	0.0	7.1	0.0	ONB		240|	ph8
+0611269001402	Fig Apple by Red Bull	44	0.0	11.2	0.0	ONB		250|1 can	1gf4
+0613008756468	Arnold Palmer by Arizona	396	0.0	101.0	0.0	ONB		22.7|	19h4
+0611785102409	Gari by Golden Tropics	339	1.8	78.6	1.8	ONB		56|	19gn
+0613440000020	Texas Salsa by Clint's	18	0.0	3.6	0.0	ONB		28|2 tbsp	1f26
+0616029067421	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0618645288044	Milk Chocolate Bar by Nassau Candy	560	4.0	68.0	28.0	ONB		25|	1d3o
+0613008749361	Arizona Iced Tea by Arizona	42	0.0	10.4	0.0	ONB		355|12 fl oz	z8m
+0616112866757	Spicy Guacamole by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|	1hxh
+0613008738563	Southern Style Sweet Tea by Arizona	38	0.0	9.2	0.0	ONB	real brewed	240|8 fl oz	k17
+0614156061930	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0613008751272	Arizona Watermelon by Arizona	38	0.0	9.6	0.0	ONB		240|	rva
+0613008751593	Sweet Tea by Arizona	29	0.0	7.9	0.0	ONB		240|	p49
+0614156001721	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0611247374177	Milk Chocolate Hot Cocoa Mix by Green Mountain Coffee Roasters	368	5.3	73.7	7.9	ONB		19|	1h0r
+0614156060681	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0611269446883	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0616029067278	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0614156000700	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0611269546026	Sugar Free Energy Drink by Red Bull	4	0.0	0.8	0.0	ONB		250|	sme
+0613008759599	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0617762259197	Blintzes by Mama Vicky's Food	133	3.5	25.7	1.8	ONB		113|	1bft
+0616973007566	Dried Uncured Chorizo by Colameco's	321	21.4	0.0	25.0	ONB		28|	1jpm
+0614156060704	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0614156061725	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0613008759711	Watermelon Fruit Juice Cocktail by Arizona	38	0.0	9.6	0.0	ONB		240|	o9n
+0610764863461	Bang by Bang	0	0.0	0.0	0.0	ONB		473|1 can	1107
+0613008743765	Sweet Tea by Arizona	29	0.0	7.9	0.0	ONB		240|	p49
+0611247381359	The Original Donut Shop Coffee by Green Mountain Coffee Roasters	450	10.0	60.0	22.5	ONB		20|	1i10
+0615565601106	Peach Pie by Handmade Pies By Upper Crust	239	3.5	38.0	8.0	ONB		113|	1a41
+0611269623727	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0616029067094	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0613008715243	Green Tea with Ginseng and Honey by Arizona	29	0.0	7.5	0.0	ONB		240|8 fl oz	k05
+0613008730390	Sweet Tea by Arizona	29	0.0	7.9	0.0	ONB		240|	p49
+0611269623758	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0612900099406	Corn Meal Crust Pizza by Vicolo Wholesale	333	10.4	36.3	16.3	ONB		135|	y00
+0618645285340	Milk Chocolate Bar by Nassau Candy	560	4.0	68.0	28.0	ONB		25|	1d3o
+0614156062050	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0613881100006	Italian Extra Virgin Olive Oil by Tippin's Gourmet Pies Llc	800	0.0	0.0	93.3	ONB		15|	1b0x
+0610715108252	Honey by Don Sausser Adiaries	286	0.0	81.0	0.0	ONB		21|	15bs
+0614156061756	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0613008737092	Half & Half Iced Tea Lemonade by Arizona	0	0.0	0.4	0.0	ONB		240|	nit
+0613008732370	Southern Style Sweet Tea by Arizona	38	0.0	9.2	0.0	ONB	real brewed	240|8 fl oz	k17
+0617353707489	Gibble's, Potato Chips, Bar-b-q by Gibble's Foods	500	7.1	53.6	32.1	ONB		28|	1f31
+0613008745035	Southern Style Sweet Tea by Arizona	38	0.0	9.2	0.0	ONB	real brewed	240|8 fl oz	k17
+0616003737340	Bloody Mary Mix by Zing Zang	22	1.1	4.4	0.0	ONB		90|3 oz	lai
+0611443010855	Bone Broth Chicken Original by Mccormick & Company	21	4.3	0.4	0.0	ONB		233|1 package	tdc
+0611269623734	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0611269108026	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0616112027059	Spicy Guacamole by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|	1hxh
+0616029067636	Super Premium Ice Cream by Oberweis Dairy	333	6.0	32.1	21.4	ONB		84|	us6
+0613008738532	Half & Half Iced Tea Lemonade by Arizona	0	0.0	0.4	0.0	ONB		240|	nit
+0613008740955	Sweet Tea by Arizona	29	0.0	7.9	0.0	ONB		240|	p49
+0616029067735	Ice Cream by Oberweis Dairy	295	3.9	26.9	19.2	ONB		78|0.5 cup	z6m
+0611269102826	Energy Drink by Red Bull	44	0.0	11.6	0.0	ONB		250|	myw
+0619140007970	Flavored Latte Foam by Fsi Beverage Systems	0	0.0	0.0	0.0	ONB		4.5|	18e7
+0613008725730	Sweet Tea by Arizona	29	0.0	7.9	0.0	ONB		240|	p49
+0612669318923	Ground Beef by Laura's Lean Beef	250	17.0	0.0	19.6	ONB		112|	v8r
+0614991900036	Burrata Cheese by Lioni Latticini Inc.	214	14.3	3.6	17.9	ONB		28|	n5v
+0610764000767	Energy Drink by Bang	0	0.0	0.0	0.0	ONB		473|16 oz	1998
+0616029067087	Ice Cream by Oberweis Dairy	295	3.9	26.9	19.2	ONB		78|0.5 cup	z6m
+0616112279625	Spicy Guacamole by Wholly Guacamole	175	1.8	8.8	15.8	ONB		57|	1hxh
+0614156062005	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0614156000106	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0611247311905	Soda Mix by Green Mountain Coffee Roasters	225	0.0	60.0	0.0	ONB		40|	1cgv
+0614156062234	Potato Chips by Uncle Ray's	571	7.1	60.7	35.7	ONB		28|	153p
+0613008737078	Iced Tea by Arizona	38	0.0	10.4	0.0	ONB		240|	u43
+0611269206432	Red Bull Energy Drink by Red Bull	44	0.3	11.1	0.0	ONB		360|1 can	jcx
+0613008725921	Lite Half & Half Iced Tea Lemonade by Arizona	21	0.0	5.8	0.0	ONB		240|	mt7
+0614583624463	Calamari Rings by Panapesca	40	9.0	1.0	0.7	ONB		100|	1gxz
+0619801991624	Fresh Cheese by La Vaquita	286	21.4	3.6	25.0	ONB		28|1 oz	15i2
+0613008745134	Watermelon Fruit Juice Cocktail by Arizona	38	0.0	9.6	0.0	ONB		240|	o9n
+0611443320183	Original Beef Stock for Cooking by Mccormick & Company	12	2.1	0.4	0.0	ONB		240|1 cup	rap
+0611269109009	Sugar Free Energy Drink by Red Bull	4	0.0	0.8	0.0	ONB		250|	sme
+0613008727000	Arnold Palmer by Arizona	396	0.0	101.0	0.0	ONB		22.7|	19h4
+0613008742478	Mucho Mango Fruit Juice Cocktail by Arizona	46	0.0	10.8	0.0	ONB		240|8 fl oz	lgt
+0611269163452	Energy Drink Tropical by Red Bull	45	0.3	11.8	0.0	ONB		355|	lwg

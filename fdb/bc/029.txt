@@ -1,0 +1,19 @@
+0293089006906	Kroger, Smoked Pork Hocks by Kroger	247	16.5	0.0	20.0	ONB		85|3 oz	202h
+0291106492886	Signature Snacks, Cream Filled Mini Wafers, Vanilla by Signature	518	6.1	63.6	27.3	ONB		33|10 wafer	2avy
+0290009008163	Kroger, Smoked Turkey Drums by Kroger	133	18.6	0.0	6.2	ONB		113|4 oz	2bcs
+0290001419776	Wafers by Alma	515	4.6	70.8	23.5	ONB		13|1 unit	2di0
+0291106492800	Signature Snacks, Min Pointers Choco Biscuit, Chocolate by Signature	515	6.1	63.6	27.3	ONB		33|13 biscuit	2qdo
+0291106492985	Signature Snacks, Squarz Cream Filled Mini Wafers, Caramel by Signature	545	9.1	57.6	30.3	ONB		33|10 wafer	2v3l
+0291106492961	Signature Snacks, Mini Squarez Wafers, Hazelnut Cream by Signature	533	9.1	60.6	30.3	ONB		33|10 wafer	302o
+0290383005918	Foster Farms, Turkey Pastrani by Foster Farms	125	19.6	0.0	4.5	ONB		56|2 oz	38xp
+0291106492978	Signature Snacks, Squarz Peanut Butter Cream Filled Mini Wafers by Signature	530	12.1	54.6	27.3	ONB		33|10 wafer	3gsr
+0290017004430	Kroger, Smoked Turkey Necks by Kroger	124	19.5	0.0	5.3	ONB		113|4 oz	3zu8
+0297201602991	Sliced Pasteurized Process Yello American Cheese by Winco Foods	381	14.3	0.0	33.3	ONB		21|1 slice	40cs
+0291106492947	Signature Snacks, Squarz Cream Filled Mini Wafers, Vanilla by Signature	518	6.1	63.6	27.3	ONB		33|10 wafer	4vgx
+0290116014262	Kentucky Legend, Oven Roasted Turkey Breast Browned in Oil by Qfc	107	21.4	3.6	1.2	ONB		84|3 oz	5alp
+0297269704705	Winco Foods, Busseto Foods, Prosciutto Ham by Winco Foods	179	28.6	0.0	8.9	ONB		28|1 oz	5emh
+0295430010419	365 Everyday Value, Organic Boneless Skinless Chicken Breasts With Rib Meat by 365 Everyday Value	116	22.3	0.0	2.7	ONB		112|4 oz	5hei
+0297203002874	Deli, White American Cheese by Winco Foods	381	14.3	0.0	33.3	ONB		21|1 slice	5s6q
+0291007905348	Britannia, Punjabi Cookies by Britannia Industries Ltd	417	6.7	66.7	15.0	ONB		30|2 cookie	141l
+0297212303016	Biery, Sliced Muenster Cheese by Biery	357	21.4	0.0	28.6	ONB		28|1 oz	1err
+0295211602994	Imperial Valley Cheese, Spiced Monterey Jack Cheese, Hot Pepper by Imperial Valley Cheese	393	25.0	0.0	32.1	ONB		28|1 oz	1lm2

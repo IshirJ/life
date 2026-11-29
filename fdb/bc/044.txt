@@ -1,0 +1,19 @@
+0444444387721	Flave!, Assorted Fish by Flave!	333	0.0	81.0	0.0	ONB		42|7 piece	1tm7
+0444444388063	Flave!, Hot & Spicy Peanuts by Flave!	607	25.0	21.4	50.0	ONB		28|0.25 cup	2cyg
+0443009531500	Casa Lindo, Costa Rican Gourmet Ground Coffee With B Vitamin Complex by Casa Lindo	250	12.5	37.5	12.5	ONB		8|1 tbsp	2od9
+0444444387929	Flave!, Sunflower Seeds, Roasted and Salted by Flave!	650	22.5	25.0	50.0	ONB		40|40 g	2r83
+0444444387745	Flave!, Sour Neon Gummy Worms by Flave!	300	5.0	75.0	0.0	ONB		40|3 piece	2sjj
+0444100224285	Flave!, Jelly Beans by Liberty Procurement Co. Inc.	375	0.0	95.0	0.0	ONB		40|32 piece	356n
+0444444387981	Flave!, Assorted Gummy Bears, 12 Flavors by Flave!	300	5.0	72.5	0.0	ONB		40|12 piece	3b2j
+0444444387776	Flave!, California Dream Mix by Flave!	458	2.1	58.3	20.8	ONB		48|48 g	3f5m
+0443009531005	Casa Lindo, Gourmet Ground Coffee by Casa Lindo	250	12.5	37.5	12.5	ONB		8|1 tbsp	3igr
+0444100001404	Flave!, Coastal Delight Trail Mix by Liberty Procurement Co. Inc.	455	9.1	51.5	27.3	ONB		33|0.25 cup	3jqd
+0444444387790	Cap Cod, Falve! Crunch by Flave!	450	10.0	52.5	30.0	ONB		40|0.25 cup	3lkz
+0444444388049	Flave!, Cajun Mix by Flave!	536	10.7	53.6	28.6	ONB		28|28 g	3qm9
+0444444388056	Flave!, Wasabi Peas by Flave!	400	20.0	63.3	10.0	ONB		30|30 g	44wx
+0444444387752	Flave!, Tropical Trail Mix by Flave!	521	6.2	54.2	31.2	ONB		48|48 g	4dp2
+0444444387899	Flave!, Roasted Salted Peanuts by Flave!	607	25.0	21.4	50.0	ONB		28|0.25 cup	4eih
+0444444387882	Flave!, Fitness Mix by Flave!	600	14.3	25.7	45.7	ONB		35|0.25 cup	53lk
+0444444388032	Flave!, a Blend of Sesame Seeds and Peanuts Coated With a Sweet Honey Glaze, Honey Roasted Crunch by Flave!	607	14.3	39.3	39.3	ONB		28|28 g	5b2x
+0444100026742	Flave!, Unsalted Pistachios by Liberty Procurement Co. Inc.	567	20.0	30.0	43.3	ONB		30|0.25 cup	5kjb
+0444100001398	Flave!, Hikers Heaven Trail Mix by Liberty Procurement Co. Inc.	500	16.7	47.2	27.8	ONB		36|0.25 cup	196x

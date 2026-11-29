@@ -1,0 +1,20 @@
+0232044200003	Seltzer's, Sweet Lebanon Bologna, Lean Beef by Palmyra Bologna Co.	196	16.1	12.5	8.0	ONB		56|2 oz	1my8
+0233841823921	Kirkland Signature, Perdue, Fit & Easy Chicken Breasts by Kirkland Signature	107	23.2	0.0	0.9	ONB		112|4 oz	1xrd
+0233379105483	Holland Kroon, Premium Dutch Quality Cheese by Frieslandcampina	286	17.9	0.0	21.4	ONB		28|1 oz	1zon
+0235732407012	President, Brie Cheese by President	357	14.3	0.0	32.1	ONB		28|1 oz	2au0
+0238951005908	Supremas, Breaded Chicken Patties by Supremas	276	13.2	14.5	17.1	ONB		76|2.7 oz	2bfc
+0238951006325	Breaded Chicken Patties by Supremas	276	13.2	14.5	17.1	ONB		76|2.7 oz	2k24
+0231267210356	Roth, Zesty Garlic Cheese, Roasted Garlic by Roth	393	25.0	0.0	32.1	ONB		28|1 oz	2pv7
+0239707000000	Ahold, Boneless Ham by Ahold	119	14.3	6.0	3.0	ONB		84|3 oz	3doh
+0235656508390	Myzithra, Cheese by Myzithra	286	14.3	7.1	21.4	ONB		28|1 oz	3rp3
+0239715000009	Ahold, Center Slice Smoked Ham by Ahold	202	14.3	2.4	16.7	ONB		84|3 oz	3yba
+0238964005629	T&j Sausage Kitchen, Chicken Strips by T&J Sausage Kitchen	274	13.1	15.5	17.9	ONB		84|3 oz	4z9m
+0231542112863	Meijer, Sweet & Smokey Pork Tenderloin Wrapped in Applewood Bacon by Meijer	196	23.2	4.5	9.8	ONB		112|4 oz	59j3
+0233850510515	Food 4 Less, Mickleberry Sliced Ham by Food 4 Less	107	15.5	6.0	3.0	ONB		84|3 oz	5qwn
+0238950005794	Supremas, Chicken Nuggets by Supremas	274	13.1	15.5	17.9	ONB		84|3 oz	5sq1
+0233181904458	Dofino, Reserve Gouda by Arla Foods	393	25.0	0.0	32.1	ONB		28|1 oz	5w3s
+0236254308160	Face Rock Seasonal Cheddar by Face Rock Creamery	429	25.0	3.6	32.1	ONB		28|1 oz	5wl0
+0238595907002	Trapper's Creek, Smoked Salmon by Trapper's Creek	158	24.6	1.8	6.1	ONB		57|2 oz	17l0
+0233845814208	Perdue, Chicken Thighs by Perdue	214	17.0	0.0	15.2	ONB		112|4 oz	1bod
+0233311109517	Mifroma, Emmentaler by Mifroma	429	28.6	0.0	32.1	ONB		28|1 oz	1j0j
+0233852811795	Perdue, Chicken Drumsticks by Perdue	161	19.6	0.0	8.9	ONB		112|4 oz	1koa

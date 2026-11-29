@@ -1,0 +1,64 @@
+0311917201313	Original Nutritional Shake by Walgreens	93	3.8	14.4	2.1	ONB		237|8 oz	1s9r
+0317062004014	Nyakers, Peppar Kakor Swedish Gingersnap Cookies by Ab Nyakers Pepparkakor	467	6.7	70.0	16.7	ONB		30|6 cookie	1uk5
+0311917214542	Walgreens Liquid Coconut Oil by Walgreens	867	0.0	0.0	93.3	ONB		15|1 tbsp	21xc
+0311917152882	Electrolyte Solution by Walgreens	11	0.0	2.5	0.0	ONB		237|237 ml	234n
+0311917201283	Original Nutritional Shake by Walgreens	93	3.8	14.4	2.1	ONB		237|8 oz	1s9r
+0311917181943	Unrefined Coconut Oil by Walgreens	929	0.0	0.0	100.0	ONB		14|14 g	2egq
+0311917203966	Strawberry Cream Plus Protein Nutritional Shake by Walgreens	148	5.5	21.1	4.6	ONB		237|1 bottle	2hzd
+0311917169620	Electrolyte Solution by Walgreens	11	0.0	2.5	0.0	ONB		237|237 ml	234n
+0311917165417	Pediatric Shake by Walgreens	100	2.9	13.8	3.8	ONB		240|1 bottle	2o5a
+0311917212036	Electrolyte Solution by Walgreens	11	0.0	2.5	0.0	ONB		237|237 ml	234n
+0311917164861	Fiber Bar With Probiotics by Walgreens	375	22.5	57.5	11.2	ONB		40|40 g	2uz5
+0311917152981	Electrolyte Solution by Walgreens	11	0.0	2.5	0.0	ONB		237|237 ml	234n
+0311917167275	Glucose Liquid by Walgreens	117	0.0	26.7	0.0	ONB		60|60 ml	331e
+0311917152875	Electrolyte Solution by Walgreens	11	0.0	2.5	0.0	ONB		237|237 ml	234n
+0311844444418	Pizza Sauce Seasoning Mix by Cardillo	175	0.0	50.0	0.0	ONB		8|8 g	3ksn
+0311493002700	Bundaberg, Ginger Beer by Eastman Chemical Company	7	0.0	1.6	0.0	ONB		375|375 ml	3mv6
+0311917152998	Electrolyte Solution by Walgreens	11	0.0	2.5	0.0	ONB		237|237 ml	234n
+0311917213958	Electrolyte Solution by Walgreens	11	0.0	2.5	0.0	ONB		237|237 ml	234n
+0311917156347	Electrolyte Solution by Walgreens	11	0.0	2.5	0.0	ONB		237|237 ml	234n
+0311917174839	Flavor Enhancer by Walgreens	250	0.0	50.0	0.0	ONB		2|2 ml	43ml
+0310072028193	Arnott's, Tim Tam Cookies, Chewy Caramel by Arnott's	487	5.1	66.7	23.1	ONB		39|1.4 oz	45ng
+0311917156330	Electrolyte Solution Dye-free by Walgreens	11	0.0	2.5	0.0	ONB		237|237 ml	4jwg
+0311917219080	Dye-free Electrolyte Powder by Walgreens	294	0.0	70.6	0.0	ONB		8.5|8.5 g	4q60
+0311917162553	Glucose Liquid by Walgreens	117	0.0	26.7	0.0	ONB		60|60 ml	331e
+0311917164854	Fiber Bar With Probiotics by Walgreens	375	22.5	57.5	11.2	ONB		40|40 g	2uz5
+0311493002694	Bundaberg, Diet Ginger Beer by Eastman Chemical Company	7	0.0	1.6	0.0	ONB		375|375 ml	4vhl
+0311917181936	Coconut Oil by Walgreens	929	0.0	0.0	100.0	ONB		14|14 g	4vxo
+0311917204000	Strawberry Cream Gluten Free Regular Nutritional Shake by Walgreens	93	3.8	13.5	2.5	ONB		237|1 bottle	4yec
+0311917180823	Cold-milled Organic Flaxseeds by Walgreens	467	13.3	26.7	30.0	ONB		15|15 g	51ut
+0311844444432	Southern Pizza Sauce Seasoning Mix by Cardillo	175	0.0	50.0	0.0	ONB		8|8 g	5bcj
+0311917164847	Fiber Bar With Probiotics by Walgreens	375	22.5	57.5	11.2	ONB		40|40 g	2uz5
+0310072029251	Arnott's, Tim Tam, Cookies, Classic Dark by Arnott's	514	5.4	67.6	27.0	ONB		37|1.3 oz	5jvg
+0311917203225	Gluecose Gummies by Walgreens	333	0.0	83.3	0.0	ONB		12|3 gummie	5k4a
+0314419026811	Danny's, Peanut & Popcorn Crunch Bar by Danny's	443	8.3	60.6	17.7	ONB		35|1 bar	5q8e
+0311917174822	Flavor Enhancer by Walgreens	250	0.0	50.0	0.0	ONB		2|2 ml	43ml
+0311917165691	Glucose Powder Packets by Walgreens	348	0.0	87.0	0.0	ONB		11.5|11.5 g	5yd1
+0311917169446	Glucose Gel by Walgreens	182	0.0	45.4	0.0	ONB		33|	vvl
+0311917174976	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917167404	Glucose Tablets by Walgreens	375	0.0	100.0	0.0	ONB		4|	10h1
+0311150224728	Roundy's, Honey Wheat Braids Pretzels by Roundy's	400	6.7	83.3	3.3	ONB		30|	13ug
+0311917206684	Organic Apple Cider Vinegar by Walgreens	0	0.0	0.0	0.0	ONB		15|1 tbsp	14am
+0311917167411	Glucose Tablets by Walgreens	375	0.0	100.0	0.0	ONB		4|	10h1
+0311917175546	Nutritional Shake Chololate by Walgreens	83	4.2	13.3	2.1	ONB		120|1 bottle	1769
+0311917174952	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311493002717	Bundaberg, Sparkling Fruit Drink, Peach by Eastman Chemical Company	45	0.0	11.5	0.0	ONB		375|12.7 oz	1glh
+0311917183572	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917167442	Glucose Tablets, Raspberry by Walgreens	375	0.0	100.0	0.0	ONB		4|	1jvl
+0311917201375	Plus Protein Nutritional Shake by Walgreens	154	5.4	20.8	4.6	ONB		240|1 unit	1kvk
+0311917175539	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917167428	Glucose Tablets by Walgreens	375	0.0	100.0	0.0	ONB		4|	10h1
+0311917177205	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917167466	Glucose Tablets by Walgreens	375	0.0	100.0	0.0	ONB		4|	10h1
+0311917162911	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917201368	Plus Protein Nutritional Shake by Walgreens	154	5.4	20.8	4.6	ONB		240|1 unit	1kvk
+0311917201276	Plus Protein Nutritional Shake by Walgreens	154	5.4	20.8	4.6	ONB		240|1 unit	1kvk
+0311917173801	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917167435	Glucose Tablets by Walgreens	375	0.0	100.0	0.0	ONB		4|	10h1
+0311917183121	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917174969	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917169200	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917203997	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b
+0311917203935	Plus Protein Nutritional Shake by Walgreens	154	5.4	20.8	4.6	ONB		240|1 unit	1kvk
+0311917167459	Glucose Tablets by Walgreens	375	0.0	100.0	0.0	ONB		4|	10h1
+0311917183138	Nutritional Shake by Walgreens	146	5.4	20.8	4.6	ONB		240|1 bottle	y5b

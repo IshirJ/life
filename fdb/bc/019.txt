@@ -1,0 +1,1028 @@
+0194283550496	Chocolate Raisins by Circle K	432	2.7	70.3	18.9	ONB		37|0.25 cup	1mkb
+0194346000012	Caramel & Nougat Bat by Great Value	481	5.8	67.3	21.2	ONB		52|1 bar	1mxh
+0194346021420	Yummy Chow by Great Value	467	6.7	76.7	13.3	ONB		30|0.333 cup	1myf
+0194283101490	Chili Limon Pork Rinds by Circle K	571	57.1	7.1	32.1	ONB		14|0.5 oz	1ndv
+0194283100936	Sour Cream & Onion Flavored Potato Chips by Circle K	536	3.6	53.6	32.1	ONB		28|28 g	1ne0
+0194346002511	Great Value Chicken Nuggets by Great Value	169	16.9	14.3	4.5	ONB		77|3 piece	1nqa
+0193476000336	Pepper Jack Monterey Jack Cheese With Jalapeno Peppers, Pepper Jack by That's Smart!	357	25.0	3.6	28.6	ONB		28|28 g	1oac
+0194283103074	Vitality Mix by Circle K	433	10.0	53.3	23.3	ONB		30|30 g	1oj3
+0194575060306	Cornflake Chocolate Chip Marshmallow by Milk	285	3.1	30.8	16.9	ONB		130|0.667 cup	1ork
+0193968062040	Sour Cream by Member's Mark	167	3.3	6.7	20.0	ONB		30|2 tbsp	1oxc
+0191414004484	Hazelnut Chocolate Spread by Italione	568	5.4	56.8	37.8	ONB		37|2 tbsp	1oz6
+0193476003825	Thousand Island Dressing by That's Smart!	233	0.0	20.0	20.0	ONB		30|30 g	1p3b
+0194283104729	Hot Cheddar Circle K Pop Corn by Circle K	544	7.0	52.6	35.1	ONB		57|1 bag	1pgp
+0194575040902	Chocolate Confetti Cookies by Milk	500	4.3	65.2	17.4	ONB		46|2 cookie	1pk4
+0190569123590	Veggie Spirals, Carrot by Green Giant	35	1.2	8.2	0.0	ONB		85|1 cup	1pvh
+0193476003405	Cooked Ham by That's Smart!	105	10.5	7.0	4.4	ONB		57|57 g	1pwx
+0194346099320	Banana Nut Cake by Great Value	355	5.4	43.0	18.3	ONB		93|1 slice	1q1p
+0193476001647	Mushrooms Stems and Pieces by That's Smart!	30	2.6	3.5	0.0	ONB		115|1 container	1q7f
+0193476001883	Traditional Refried Beans by That's Smart!	85	4.6	12.3	1.9	ONB		130|130 g	1qwc
+0194346020119	Apple Hand Pies by Great Value	357	4.3	54.3	14.3	ONB		70|1 pie	1r7f
+0193476000015	Vitamin D Milk by That's Smart!	62	3.3	5.0	3.3	ONB		240|1 cup	1rko
+0193476002927	Vanilla Light Ice Cream by That's Smart!	167	4.8	26.2	4.8	ONB		84|84 g	1rmo
+0193476000589	Chocolate Chip Cookies, Chocolate Chip by That's Smart!	464	3.6	71.4	17.9	ONB		28|28 g	1rxr
+0193968135461	Jalapeno and Garlic Stuffed Greek Olives by Member's Mark	133	0.0	6.7	13.3	ONB		15|2 olive	1rze
+0194346020102	Cheery Hand Pies by Great Value	343	4.3	51.4	14.3	ONB		70|1 pie	1s6b
+0193476002033	Strawberry Apple Sauce by That's Smart!	80	0.0	20.4	0.0	ONB		113|4 oz	1sa1
+0193476001470	Deluxe Mac & Cheese Dinner With a Creamy Cheddar Cheese Sauce by That's Smart!	327	11.2	48.0	10.2	ONB		98|98 g	1sax
+0194346065028	Churro Flavored Trail Mix by Great Value	567	13.3	46.7	36.7	ONB		30|0.25 cup	1sca
+0193908002747	Coconut Chocolate by Rxbar	385	23.1	44.2	15.4	ONB		52|1 bar	1skl
+0194283300114	Raspberry Tea by Circle K	40	0.0	10.1	0.0	ONB		695|695 ml	1srn
+0194575050123	Birthday Truffle Crumb Cakes by Milk	455	3.0	66.7	18.2	ONB		33|1 cake	1ss9
+0193476002996	Fudge Swirl Light Ice Cream, Fudge Swirl by That's Smart!	167	3.6	28.6	4.8	ONB		84|0.667 cup	1tbj
+0193968051372	Amish Style Potato Salad by Member's Mark	143	1.4	20.0	5.7	ONB		140|0.667 cup	1tf1
+0194346003839	Bite Sized Candy Cookies by Great Value	429	3.6	64.3	16.1	ONB		28|4 cookie	1ton
+0193476004440	Enriched All-purpose Bleached Flour by That's Smart!	367	10.0	76.7	0.0	ONB		30|0.25 cup	1u6b
+0194283102688	Whole Natural Almonds by Circle K	580	20.0	22.0	50.0	ONB		50|1.75 oz	1uiw
+0194346001804	Pork Carnitas by Great Value	129	16.5	2.4	5.3	ONB		85|3 oz	1us8
+0193476000466	Shredded Imitation Mozzarella Cheese by That's Smart!	286	3.6	25.0	17.9	ONB		28|28 g	1vb9
+0193476004426	Spaghetti by That's Smart!	357	12.5	75.0	1.8	ONB		56|56 g	1vgm
+0190569124849	Four Cheese Pizza With Cauliflower Crust by Green Giant	212	8.0	24.1	8.8	ONB		137|0.5 pizza	1vni
+0196005550111	Organic Coconut Oil by Crisco	929	0.0	0.0	100.0	ONB		14|1 tbsp	1vo3
+0193476005614	Grape Jelly by That's Smart!	250	0.0	65.0	0.0	ONB		20|20 g	1vyk
+0191414003050	Red Wine Vinegar, Red Wine by Italione	27	0.0	0.0	0.0	ONB		15|15 mlt	1w1z
+0194283101537	Original Flavored Onion Rings by Circle K	429	3.6	64.3	17.9	ONB		28|28 g	1w2u
+0193908000811	Oats by Rxbar	400	18.2	60.0	9.1	ONB		55|1 packet	1w3s
+0193968030629	by Member's Mark	269	7.7	42.3	7.7	ONB		52|52 g	1w8l
+0190569123484	Veggie Tots by Green Giant	176	4.7	17.6	10.6	ONB		85|85 g	1wek
+0193476000961	Mild Salsa by That's Smart!	32	0.0	6.5	0.0	ONB		31|31 g	1wl8
+0193968074494	Mini Pizza Bagels by Member's Mark	231	11.0	29.7	7.7	ONB		91|91 g	1wx7
+0193968148089	Diced Peached by Member's Mark	62	0.9	15.0	0.0	ONB		113|1 cup	1xns
+0193476005027	White Bread by That's Smart!	280	8.0	52.0	2.0	ONB		25|25 g	1xpl
+0194575060207	Milk Bar Pie Ice Cream by Milk	256	3.2	27.2	14.4	ONB		125|0.667 cup	1xv0
+0193968149932	Meatballs by Member's Mark	212	18.8	2.4	14.1	ONB		85|85 g	1xze
+0194283102657	Sea Salt Roasted Almonds by Circle K	580	20.0	20.0	52.0	ONB		50|1.75 oz	1y19
+0193968026165	Blackened Atlantic Salmon by Member's Mark	212	20.4	1.8	13.3	ONB		113|4 oz	1y1g
+0193476002101	Pineapple Tidbits in Pineapple Juice by That's Smart!	53	0.0	12.8	0.0	ONB		227|227 g	1y27
+0195602025367	Cherry Sours by Nice!	375	0.0	92.5	0.0	ONB		40|40 g	1n9y
+0190569304531	Veggie Fries Broccoli and Cheese by Green Giant	200	5.9	24.7	9.4	ONB		85|11 frie	1yas
+0193968088927	Vegetable Meldey by Member's Mark	35	2.4	5.9	0.0	ONB		85|1 cup	1yp3
+0193476004228	Pure Cane Granulated Sugar by That's Smart!	375	0.0	100.0	0.0	ONB		8|8 g	1yu4
+0190569124887	Cauliflower Pizza Crust by Green Giant	234	4.3	40.4	6.4	ONB		47|0.333 crust	1yzd
+0194575050314	Choc Chip Truffle Crumb Cakes by Milk	455	3.0	66.7	18.2	ONB		33|1 cake	1zdb
+0193476001210	Instant Hot Cocoa Mix by That's Smart!	393	7.1	82.1	1.8	ONB		28|180 ml	1zm2
+0193476001456	Original Macaroni & Cheese Dinner by That's Smart!	357	11.4	71.4	1.4	ONB		70|70 g	1zoe
+0193908001030	Rx Nut Butter by Rxbar	594	28.1	18.8	50.0	ONB		32|1 pack	1zoz
+0194346002306	Vanilla Cake Pop by Great Value	342	3.3	52.5	14.2	ONB		120|120 g	1zxx
+0190298000469	Diced Jalapeno Peppers by Louisiana Brand	0	0.0	3.7	0.0	ONB		27|27 g	204l
+0194575040919	Chocolate Confetti Cookies by Milk	500	4.3	65.2	17.4	ONB		46|2 cookie	1pk4
+0190298002104	Louisiana Double Barrel Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|5 ml	20k9
+0190569124214	Butternut Squash Veggie Spirals by Green Giant	59	1.2	14.1	0.0	ONB		85|85 g	20qc
+0194283552049	Red Fish by Circle K	323	0.0	83.9	0.0	ONB		31|7 piece	213p
+0194346002337	Chocolate Cake Pop by Great Value	333	4.2	50.8	14.2	ONB		120|4.2 oz	215y
+0193476000695	Snickerdoodle Cookies by That's Smart!	440	4.0	72.0	16.0	ONB		25|25 g	21gc
+0194346064342	M&m Cookies by Great Value	425	5.0	62.5	15.0	ONB		40|1 cookie	21i9
+0190569522201	Green Giant Simply Steam Chopped Spinach No Sauce by Green Giant	24	3.5	3.5	0.0	ONB		85|85 g	21iy
+0193476003054	Bread by That's Smart!	280	10.0	52.0	2.0	ONB		50|1.8 oz	21ni
+0193476000763	Beef Ravioli in Tomato Sauce, Beef by That's Smart!	75	2.8	13.6	1.4	ONB		425|425 g	21zi
+0193968318871	Lobster Crostini by Member's Mark	224	11.8	15.3	12.9	ONB		85|5 piece	220d
+0194283102510	Sour Cream and Onion Chips by Circle K	536	3.6	57.1	35.7	ONB		28|1 oz	2252
+0194346002498	Maple Flavored Chicken Sausage Links by Great Value	203	17.0	3.4	11.9	ONB		59|3 link	22h5
+0195602016105	Milk Chocolate Hazelnut Truffles by Nice	538	7.7	42.3	38.5	ONB		26|2 piece	22ms
+0194346000616	Pumpkin Butter by Great Value	159	0.0	40.9	0.0	ONB		22|22 g	22pb
+0190912100049	Pure, Layered Fruit Bar, Pineapple by Pure Organic	333	0.0	83.3	0.0	ONB		18|18 g	231c
+0193968077228	Parmesan Crisps by Member's Mark	571	46.4	0.0	42.9	ONB		28|16 oz	23cg
+0193908070357	Rx Kids by Rxbar	394	15.2	54.6	12.1	ONB		33|1 bar	23gc
+0190569123347	Asian Style Harvest Protein Bowls by Green Giant	99	5.0	14.8	2.5	ONB		283|1 bowl	23y8
+0194283102459	Hot Flavored by Circle K	536	3.6	57.1	32.1	ONB		28|28 g	23z5
+0193476002620	Small Curd Low Fat Cottage Cheese by That's Smart!	53	7.1	4.4	0.9	ONB		113|0.5 cup	24bf
+0196852136902	Instant Skim Milk by Guama	360	36.0	56.0	0.0	ONB		25|25 g	24h6
+0190569123217	Roasted Veggies Cauliflower by Green Giant	24	2.4	3.5	0.0	ONB		85|85 g	259e
+0194346019823	Chocolate by Great Value	531	6.2	56.2	31.2	ONB		32|2 piece	25hn
+0193968023454	All in One Popping Kit by Member's Mark	471	5.9	52.9	29.4	ONB		34|2 tbsp	25lj
+0193476001562	Whole Kernel Golden Corn by That's Smart!	64	0.8	11.2	0.8	ONB		125|125 g	25pz
+0190569123330	Harvest Protein Bowls Vegetarian Bowls California Style by Green Giant	99	5.0	14.1	2.8	ONB		283|1 bowl	25tj
+0193968193324	Cinnamon Roll Flavored Pretzels by Member's Mark	500	13.3	53.3	26.7	ONB		30|10 pretzel	25uq
+0190569295853	Cauliflower Breadsticks by Green Giant	308	5.1	43.6	12.8	ONB		39|1 stick	25xb
+0193476000442	American Flavor Sandwich Slices by That's Smart!	184	0.0	21.0	10.5	ONB		19|19 g	260g
+0194575040513	Candy Cane Cornflakes Chocolate Chip Cookie by Milk	478	4.3	67.4	15.2	ONB		46|2 cookie	2637
+0193476003306	Broccoli Cuts by That's Smart!	24	2.4	4.7	0.0	ONB		85|1 cup	2715
+0193476001326	Whipped Dressing by That's Smart!	333	0.0	20.0	30.0	ONB		15|15 g	27dp
+0193968077594	Cookies & Cream Ice Cream by Member's Mark	241	4.6	29.9	11.5	ONB		87|0.667 cup	27fd
+0193968050771	Wild Caught Alaskan Sockeye Salmon by Member's Mark	129	22.4	0.0	4.7	ONB		170|1 fillet	27om
+0193908001405	Rxbar Layers by Rxbar	455	25.4	38.2	23.6	ONB		55|55 g	27sd
+0193908000187	Rx Cereal Strawberry by Rxbar	417	18.3	60.0	13.3	ONB		60|0.333 cup	27w9
+0190569304548	Veggie Rings by Green Giant	235	5.9	35.3	8.2	ONB		85|3 ring	282z
+0193476001005	Cheese Balls by That's Smart!	500	7.1	64.3	25.0	ONB		28|1 oz	2847
+0194575040209	Compost Cookies by Milk	500	4.3	65.2	17.4	ONB		46|2 cookie	28av
+0193968044275	Garlic Hummus by Member's Mark	250	7.1	17.9	17.9	ONB		28|2 tbsp	28cz
+0193476004471	Powdered Sugar by That's Smart!	400	0.0	100.0	0.0	ONB		30|30 g	28eu
+0191414009373	Wild Forest Honey by Italione	333	0.0	81.0	0.0	ONB		21|1 tbsp	290h
+0193908001344	Plant Protien Bar Chocolate Chip by Rxbar	404	19.2	50.0	15.4	ONB		52|1 bar	29lh
+0194346002283	Lemon Sliced Loaf Cake by Great Value	372	4.7	46.5	18.6	ONB		43|1 slice	29qw
+0193908070203	Protein Snack Bar by Rxbar	394	15.2	54.6	15.2	ONB		33|1 bar	29ye
+0193476002613	Small Curd Cottage Cheese by That's Smart!	97	10.6	4.4	4.4	ONB		113|0.5 cup	2a1y
+0193968105631	Wild Caught North Alantic Sea Scallops by Member's Mark	88	16.8	2.6	0.9	ONB		113|4 oz	2afz
+0193476002873	Enriched White Hot Dog Buns by That's Smart!	279	9.3	53.5	3.5	ONB		43|43 g	2amc
+0193476001777	Cream of Chicken Condensed Soup by That's Smart!	48	1.6	7.2	1.6	ONB		125|125 g	2apa
+0193968024802	Chicken Breast Meat, Mexican Style Rice, Fajita Style Vegetables, Black Beans, Cheese and Roasted Corn Fajita Bowl, Chicken by Member's Mark	188	15.9	19.1	5.2	ONB		346|1 bowl	2arb
+0193476001746	Apple Pie Filling, Apple by That's Smart!	141	1.2	34.1	0.0	ONB		85|0.333 cup	2at9
+0193968050726	Swai Fillets by Member's Mark	71	15.2	0.0	1.3	ONB		112|4 oz	2ats
+0193968155230	Mango Slices by Member's Mark	43	0.7	11.4	0.0	ONB		140|0.5 cup	2auj
+0194346002863	Cheese Enchilada by Great Value	184	9.0	12.9	11.4	ONB		255|1 package	2ax7
+0194346020126	Chocolate Cobbler by Great Value	488	4.8	57.6	27.2	ONB		125|0.2 cobbler	2bex
+0193968040260	French Vanilla Coffee Creamer by Member's Mark	233	0.0	33.3	10.0	ONB		15|15 ml	2bgj
+0192548300039	Tropical Punch by Clover Valley	14	0.0	3.9	0.0	ONB		178|178 ml	2blc
+0190104060540	Dark Chocolate With Orange Peel Bar by solen	533	6.7	60.0	26.7	ONB		30|30 g	2but
+0193968052812	Beef Base by Member's Mark	250	16.7	16.7	16.7	ONB		6|1 tsp	2bwo
+0190569100805	Whole Kernel Sweet Corn by Green Giant	56	2.4	12.8	0.8	ONB		125|0.5 cup	25kz
+0190569522249	Cauliflower & Cheese Sauce by Green Giant	51	2.0	5.1	3.1	ONB		98|0.5 cup	2cc0
+0195602024599	Nice Baked Round Crackers by Nice	500	6.2	62.5	25.0	ONB		16|5 cracker	2cmu
+0194283104521	White Cheddar Popcorn by Circle K	536	10.7	53.6	32.1	ONB		28|28 g	2cps
+0194283102473	Original Potato Chips by Circle K	571	3.6	53.6	35.7	ONB		28|1 oz	2csy
+0190646630119	Oat-milk Cocolate by Oatly	62	1.2	10.0	1.5	ONB		240|1 cup	2cu7
+0193968120634	Mixed Frutes by Member's Mark	43	0.7	12.1	0.0	ONB		140|1 cup	2cve
+0193476002590	Cultured Sour Cream by That's Smart!	214	3.6	7.1	17.9	ONB		28|2 tbsp	2d76
+0193476002002	Yellow Cling Sliced Peaches in Light Syrup by That's Smart!	56	0.8	14.3	0.0	ONB		126|0.5 cup	2dne
+0192548700020	Citrus Sunshine Super Smoothie by Clover Valley	60	0.4	14.4	0.0	ONB		250|1 bottle	2eft
+0193968088941	Stir Fry by Member's Mark	29	2.4	4.7	0.0	ONB		85|1 cup	2f4v
+0193908000484	Minis Chocate Sea Salt by Rxbar	385	23.1	46.2	15.4	ONB		26|26 g	2fik
+0191011000247	Peanut Butter Chocolate Chip Eat-it-raw Cookie Dough by Just	467	6.7	56.7	23.3	ONB		30|30 g	2fmn
+0194346000067	Holiday Shimmering Lights Trail Mix by Great Value	513	7.7	59.0	28.2	ONB		39|0.25 cup	2fmq
+0193968328511	Riced Cauliflower by Member's Mark	24	2.4	4.7	0.0	ONB		85|0.75 cup	2fqm
+0193476003023	Strawberry Swirl Artificially Flavored Vanilla With Strawberry Sauce, Strawberry Swirl by That's Smart!	172	2.3	27.6	5.8	ONB		87|87 g	2fz1
+0194346002160	Light Butter Flavored Microwave Popcorn by Great Value	393	7.1	60.7	14.3	ONB		28|2 tbsp	2g92
+0193476003139	Fruit Cocktail in Heavy Syrup by That's Smart!	78	0.0	20.3	0.0	ONB		128|0.5 cup	2gor
+0193476004518	Mild Cheddar Shredded Cheese, Mild Cheddar by That's Smart!	393	21.4	7.1	32.1	ONB		28|28 g	2gx4
+0194575041015	Strawberry Short Cake Cookies by Milk	478	4.3	63.0	17.4	ONB		46|2 cookie	2gzh
+0196852592968	Paneer Tikka Masala by Guama	150	4.4	16.7	7.0	ONB		227|8 oz	2h0n
+0193908003430	Chocolate Almond by Rxbar	411	21.4	58.9	14.3	ONB		56|1 cup	2h1y
+0193908001306	Peanut Butter Plant Protein Bar by Rxbar	404	19.2	48.1	17.3	ONB		52|1 bar	2hdj
+0190569504276	Riced Veggie Blen by Green Giant	112	4.7	12.9	4.1	ONB		170|1 cup	2hg3
+0194283102374	Barbecue Flavored Circle K Chips by Circle K	536	3.6	57.1	35.7	ONB		28|28 g	2hrl
+0190569619222	Restaurant Style Spinach Florentine, Brown Rice & Quinoa by Green Giant	78	3.5	11.0	2.1	ONB		283|1 package	2i81
+0192548700198	Citrus Sunshine Super Smoothie by Clover Valley	60	0.4	14.4	0.0	ONB		250|1 bottle	2eft
+0193968049126	Battered Mozzarella Sticks by Member's Mark	295	12.8	24.4	15.4	ONB		78|78 g	2ib1
+0193476000503	Assorted Sandwich Creme Cookies, Assorted by That's Smart!	462	3.9	73.1	19.2	ONB		26|2 cookie	2ie7
+0194283551868	Blue Shakes by Circle K	312	6.2	75.0	0.0	ONB		32|6 piece	2in4
+0193968053581	Colby Jack Cheese by Member's Mark	381	23.8	4.8	33.3	ONB		21|1 stick	2iqw
+0190646630218	Oat Ly! the Original Oat Non Dairy Frozen Dessert by Oatly	220	1.0	24.0	13.0	ONB		100|100 g	2j13
+0190569124061	Veggie Spirals, Beets by Green Giant	41	1.2	9.4	0.0	ONB		85|0.75 cup	2jf2
+0193968113636	Southwest Chopped Salad Kit by Member's Mark	160	3.0	11.0	12.0	ONB		100|1 cup	2jsb
+0193968022280	Bacon Wrapped Beef Tenderloin by Member's Mark	176	18.5	0.8	9.2	ONB		119|7 piece	2kmk
+0194283102770	Cashew Mix With Raisins & Almonds by Circle K	456	12.3	49.1	26.3	ONB		57|2 oz	2kpj
+0193476002453	Chicken Breast Nuggets by That's Smart!	293	13.3	18.7	17.3	ONB		75|75 g	2kq8
+0193476000206	Bran Flakes Cereal by That's Smart!	325	10.0	80.0	2.5	ONB		40|40 g	2kt0
+0190569123606	Green Giant Veggie Spirals Butternut Squash by Green Giant	59	1.2	14.1	0.0	ONB		85|0.75 cup	2lc0
+0193968043605	Cheddar Cheese by Member's Mark	393	21.4	3.6	32.1	ONB		28|0.25 cup	2ltn
+0194283104743	Hot Cheddar Flavored Popcorn by Circle K	536	3.6	53.6	35.7	ONB		28|28 g	2lwz
+0193476002354	Garlic Texas Toast, Garlic by That's Smart!	364	9.1	39.4	18.2	ONB		33|1 slice	2m4a
+0193968050740	Wild Caught Salmon by Member's Mark	129	22.4	0.0	4.7	ONB		170|1 fillet	2muc
+0190569124740	Simply Steam Riced Cauliflower Italian Style by Green Giant	54	1.8	4.5	4.0	ONB		112|1 cup	2mvb
+0194346053476	Atlantic Salmon by Great Value	223	20.5	0.0	16.1	ONB		112|112 g	2n1l
+0193476003832	Strawberry Preserves by That's Smart!	225	0.0	60.0	0.0	ONB		20|20 g	2nf9
+0193476003337	Brussels Sprouts by That's Smart!	41	3.5	8.2	0.0	ONB		85|85 g	2nib
+0190569123231	Roasted Veggies Corn by Green Giant	94	3.5	21.2	1.8	ONB		85|0.75 cup	2nth
+0194283104248	Cheese & Caramel Popcorn by Circle K	464	3.6	67.9	21.4	ONB		28|28 g	2o46
+0190569124528	Grilled Veggies Zucchini by Green Giant	44	3.3	7.8	0.6	ONB		90|0.2 package	2ocw
+0194346001972	Wild Blueberry French Tiast Bake by Great Value	211	3.5	28.1	8.8	ONB		114|1 cup	2owd
+0194283551561	Fruity Gummi Bears by Circle K	300	6.7	73.3	0.0	ONB		30|30 g	2oxr
+0193476001753	Cream of Mushroom by That's Smart!	56	0.8	7.2	2.4	ONB		125|125 g	2ozr
+0193968023195	Beer Battered Cod Fillets by Member's Mark	197	10.6	15.5	9.9	ONB		142|2 piece	2pgk
+0193908001047	Coconut Almond Butter by Rxbar	625	28.1	18.8	46.9	ONB		32|1 pack	2ph8
+0194575050116	Birthday Truffle Crumb Cakes by Milk	455	3.0	66.7	18.2	ONB		33|1 cake	1ss9
+0193968006945	Large Cooked Shrimp by Member's Mark	71	16.5	0.0	0.0	ONB		85|3 oz	2qhf
+0190569123125	Green Giant Riced Veggies Cauliflower Medley by Green Giant	29	2.4	5.9	0.0	ONB		85|0.75 cup	2qo3
+0190646630263	Oat-ly Chocolate Chip by Oatly	257	1.9	26.7	15.2	ONB		105|105 g	2qx9
+0193476003085	Chunk Light Tuna in Water by That's Smart!	88	19.5	0.9	0.9	ONB		113|113 g	2rfo
+0194346004027	Cheese Ravioli With Sauce by Great Value	74	3.0	10.8	2.2	ONB		269|1 package	2rzc
+0193968006891	Autumn Squash Soup by Member's Mark	98	1.2	12.2	4.9	ONB		245|245 g	2s9a
+0193476000480	Duplex Sandwich Creme Cookies by That's Smart!	486	5.7	74.3	17.1	ONB		35|35 g	2sj5
+0193476004372	Irregular Sliced Bartlett Pears in Light Syrup by That's Smart!	63	0.0	15.1	0.0	ONB		126|126 g	2sn1
+0194346001699	Tailgate Beef Meatballs by Great Value	243	7.9	26.4	10.7	ONB		140|5 oz	2sna
+0193968051396	Deviled Egg Potato Salad by Member's Mark	129	3.6	17.9	5.0	ONB		140|0.5 cup	2st8
+0193968328269	Beef Meatloaf With Bacon Jam by Member's Mark	211	13.4	14.8	11.3	ONB		142|5 oz	2szs
+0190646630485	Fudge Brownie Non-dairy Frozen Dessert by Oatly	238	1.9	31.4	11.4	ONB		105|105 g	2t49
+0193968020408	Microwaveable Tomato Basil Soup by Member's Mark	94	1.2	9.4	5.7	ONB		245|1 cup	2t6h
+0193476002828	Mini Corn on the Cob by That's Smart!	106	2.4	22.4	1.2	ONB		85|85 g	2t9w
+0194346019830	Strawberry Flavored White Chocolate Mini Grahams by Great Value	548	6.5	71.0	22.6	ONB		31|3 piece	2te4
+0193476001357	Meat Flavor Pasta Sauce by That's Smart!	35	1.6	6.2	0.8	ONB		128|128 g	2tsh
+0190569123255	Sweet Potato & Cauliflower Veggie Tots, Sweet Potato & Cauliflower by Green Giant	200	2.4	28.2	8.2	ONB		85|6 piece	2u0t
+0193476001234	Chicken Stuffing Mix by That's Smart!	393	10.7	75.0	3.6	ONB		28|28 g	2ubz
+0192548100400	7 Super Fruits by Clover Valley	58	0.0	14.6	0.0	ONB		240|0.25 bottle	2usk
+0193476005416	Salted in Shell Peanuts by That's Smart!	571	25.0	25.0	42.9	ONB		28|1 oz	2uv1
+0194346001712	Mediterranean Chicken by Great Value	100	9.3	6.4	4.3	ONB		140|5 oz	2v35
+0194346002924	Vegetable Lasagna by Great Value	156	9.3	19.3	4.1	ONB		269|1 package	2vl0
+0193476003412	Lean Cured White Turkey by That's Smart!	88	14.0	3.5	0.9	ONB		57|57 g	2w4b
+0195515031356	Whole Foods Black Pepper Beef by Whole Foods	144	5.6	24.4	2.9	ONB		340|1 container	2waz
+0193476000176	Silly Stars by That's Smart!	375	7.5	80.0	3.8	ONB		40|40 g	2we3
+0193908006110	Chocolate Cinnamon Brownie by Rxbar	404	23.1	44.2	17.3	ONB		52|1 bar	2wmm
+0193968091514	Beef Smoked Sausage by Member's Mark	283	15.0	1.8	23.0	ONB		113|113 g	2wn6
+0190569522287	Sweet Peas & Butter Sauce by Green Giant	71	4.4	12.4	1.3	ONB		113|0.75 cup	2wnf
+0193476003771	Crunchy Peanut Butter by That's Smart!	562	21.9	25.0	43.8	ONB		32|2 tbsp	2wzj
+0190484001478	Elbow Macaroni by Barilla	375	14.3	73.2	1.8	ONB		56|2 oz	2x7u
+0190569123293	Broccoli & Cheese Mashed Cauliflower, Broccoli & Cheese by Green Giant	75	2.5	6.7	4.2	ONB		120|120 g	2xcm
+0195515031387	Sichuan-style Eggplant by Whole Foods	188	2.9	21.8	10.0	ONB		340|1 container	2xe4
+0190298000780	Chipotle Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|5 ml	2xjd
+0193908003454	Vanilla Almond Cereal by Rxbar	438	18.8	57.8	17.2	ONB		64|1 cup	2xl6
+0193968050757	Wild Caught Aji Tuna by Member's Mark	115	25.7	0.0	0.9	ONB		113|4 oz	2xnh
+0193476006208	Vegetable Oil by That's Smart!	857	0.0	0.0	100.0	ONB		14|1 tbsp	2xzn
+0194575040308	Milk Bar Cornflake Cookies by Milk	478	4.3	67.4	15.2	ONB		46|2 cookie	2y7n
+0190569123286	Green Giant Riced Veggies Cauliflower Risotto Medley by Green Giant	24	2.4	4.7	0.0	ONB		85|0.75 cup	2y8f
+0190569123538	Veggie Tots Frozen Cauliflower by Green Giant	153	2.4	17.6	8.2	ONB		85|85 g	2y8v
+0193476000183	Corn Flakes Cereal by That's Smart!	350	5.0	75.0	0.0	ONB		40|40 g	2yfr
+0193968135447	Queen Olives by Member's Mark	143	0.0	7.1	14.3	ONB		14|2 olive	2yg5
+0194346002917	3 Cheese Kale Bake by Great Value	166	7.5	18.7	7.0	ONB		241|1 package	2ylq
+0190484001461	Spaghetti, Enriched Macaroni Product by Barilla	357	12.5	75.0	1.8	ONB		56|56 g	24qf
+0194575060405	Cereal Milk Ice Cream by Milk	252	0.9	24.3	15.9	ONB		107|0.667 cup	2z0c
+0194283104002	Circle K Grilled Hot Dog Chips by Circle K	571	3.6	53.6	35.7	ONB		28|1 oz	2z47
+0193908110091	A M Maple Oats by Rxbar	419	19.4	56.4	12.9	ONB		62|1 cup	2z4w
+0190646630416	Oatgurt by Oatly	107	2.0	12.7	5.3	ONB		150|1 container	2z7d
+0193476003702	Yellow Mustard by That's Smart!	0	0.0	0.0	0.0	ONB		5|5 g	2zbv
+0194575040605	Cocoa Mint Chip Cookies by Milk	500	4.3	63.0	19.6	ONB		46|2 cookie	2zln
+0193476001845	Light Corn Syrup by That's Smart!	400	0.0	100.0	0.0	ONB		30|2 tbsp	2zoq
+0194283551608	Milk Chocolate Almonds by Circle K	524	9.5	45.2	38.1	ONB		42|174 piece	2ztq
+0194575050611	Cocoa Mint Truffle Crumb Cakes by Milk	455	3.0	66.7	18.2	ONB		33|1 cake	2zww
+0193476004532	Lemon Sandwich Creme Cookies by That's Smart!	486	2.9	74.3	17.1	ONB		35|35 g	3022
+0190569304524	Veggie Fries by Green Giant	200	4.7	24.7	8.2	ONB		85|11 frie	309k
+0194283550533	Dark Chocolate Almonds by Circle K	526	13.2	39.5	42.1	ONB		38|0.25 cup	30wd
+0190569504252	Rice Veggie Blends Broccoli Cheddar by Green Giant	111	5.6	12.8	3.9	ONB		180|1 cup	3112
+0193476002910	Neapolitan Artificially Flavored Vanilla, Strawberry & Chocolate Light Ice Cream, Neapolitan by That's Smart!	167	4.8	26.2	4.8	ONB		84|84 g	315i
+0191011001022	Just Egg Chili Crisp by Just	150	8.0	6.2	10.6	ONB		113|1 cup	31ee
+0193968043629	Mild Cheddar 5lb Bag by Member's Mark	393	25.0	0.0	32.1	ONB		28|0.25 cup	31qy
+0193476000244	Frosted Fruit Sweetened Multi-grain Cereal, Frosted Fruit by That's Smart!	375	5.0	87.5	0.0	ONB		40|0.25 cup	31tz
+0193476002422	3 Cheese Pizza by That's Smart!	252	9.5	29.9	10.2	ONB		147|147 g	31zd
+0193968006983	Large Raw Shrimp by Member's Mark	71	15.9	0.0	0.0	ONB		113|4 oz	323n
+0194283101896	Mild Snack Stick by Circle K	481	22.2	7.4	40.7	ONB		27|1 pkg	324k
+0193476002835	Vanilla Light Ice Cream With Fudge Swirl by That's Smart!	184	3.5	32.2	4.6	ONB		87|87 g	32h4
+0193476002071	Peach Applesauce by That's Smart!	62	0.0	15.9	0.0	ONB		113|4 oz	32nt
+0193968122393	Uncured Canadian Bacon by Member's Mark	118	19.6	3.9	2.0	ONB		51|3 slice	32yg
+0190569124054	Riced Veggies Beets by Green Giant	41	1.2	9.4	0.0	ONB		85|85 g	33o0
+0193968284688	Fruit Punch Sports Drink by Member's Mark	24	0.0	5.8	0.0	ONB		591|1 bottle	33t1
+0190569123002	Cauliflower Veggie Tots by Green Giant	153	2.4	17.6	8.2	ONB		85|6 piece	33zq
+0193968107116	Homestyle Guacamole by Member's Mark	133	3.3	6.7	11.7	ONB		30|2 tbsp	341s
+0192548300022	Cranberry Dark Cherry by Clover Valley	49	0.0	12.6	0.0	ONB		247|247 ml	342s
+0193968049027	Beef Naturally Hardwood Smoked Sausage by Member's Mark	330	17.9	1.8	27.7	ONB		112|112 g	34dd
+0193476002316	That's Smart Vegetable Spread by That's Smart!	500	0.0	0.0	50.0	ONB		14|1 tbsp	34jm
+0194283551783	Fruity Gummi Bears by Circle K	300	6.7	73.3	0.0	ONB		30|30 g	2oxr
+0192548700013	Green Super Smoothie by Clover Valley	48	0.4	12.0	0.0	ONB		250|1 bottle	34ml
+0193968043636	Mexican Blend Cheese by Member's Mark	393	25.0	3.6	32.1	ONB		28|0.25 cup	35bo
+0190569123132	Cauliflower & Sweet Potato Riced Veggies, Cauliflower & Sweet Potato by Green Giant	59	2.4	12.9	0.0	ONB		85|0.75 cup	35et
+0194346002344	Vanilla Cake Pop by Great Value	342	3.3	52.5	14.2	ONB		120|120 g	1zxx
+0193908070418	Rx Kids by Rxbar	394	15.2	54.6	12.1	ONB		33|1 bar	23gc
+0193968326814	Pork by Member's Mark	282	21.2	1.2	21.2	ONB		85|3 oz	35lp
+0193476000022	2% Reduced Fat Milk by That's Smart!	50	3.3	5.0	2.1	ONB		240|1 cup	35te
+0193476002026	Cinnamon Apple Sauce by That's Smart!	62	0.0	16.8	0.0	ONB		113|4 oz	35ud
+0193968201876	Toasted Chiles & Cheese Cauliflower Dip by Member's Mark	167	6.7	6.7	15.0	ONB		30|2 tbsp	35v2
+0193968110154	Hardwood Smoked Pulled Chicken by Member's Mark	95	16.7	2.4	2.4	ONB		84|3 oz	35wo
+0193968102692	Sparkling Water Strawberry Lemonade by Member's Mark	0	0.0	0.2	0.0	ONB		503|1 bottle	35ym
+0193476000046	Fat Free Skim Milk by That's Smart!	33	3.3	5.0	0.0	ONB		240|1 cup	362q
+0193968051730	Pesto by Member's Mark	433	10.0	3.3	43.3	ONB		60|0.25 cup	363o
+0190569609865	Green Giant Veggies Alex Cauliflower and Cheese Sauce by Green Giant	35	2.4	5.9	0.9	ONB		170|1 package	36a2
+0194346002528	Chicken Strips by Great Value	165	16.5	14.1	4.1	ONB		85|2 piece	36lb
+0193476002798	Original Fully Cooked Sausage Patties, Original by That's Smart!	333	13.3	2.2	28.9	ONB		45|45 g	370j
+0194346050000	Chocolate Chip Energy Bar by Great Value	368	14.7	63.2	7.3	ONB		68|1 bar	37qs
+0192548100004	7 Super Fruits by Clover Valley	58	0.0	14.6	0.0	ONB		240|0.25 bottle	2usk
+0193476000565	Oatmeal Raisin Cookies by That's Smart!	440	4.0	68.0	16.0	ONB		25|25 g	385s
+0193476002392	3 Meat Pizza by That's Smart!	252	7.5	32.0	10.2	ONB		147|147 g	38ub
+0195602024711	Dino Egg by Nice	545	6.1	60.6	30.3	ONB		33|33 g	38w6
+0194575000050	Gooey Butter Cake Batter Bites by Milk	433	3.3	66.7	16.7	ONB		30|30 g	38xh
+0193968023072	Honey Bbq Boneless Chicken Bites by Member's Mark	190	13.1	21.4	6.0	ONB		84|84 g	39gt
+0196005992836	Aceite by Crisco	857	0.0	0.0	100.0	ONB		14|1 tbsp	39kt
+0193476000213	Frosted Flakes Sweetened Corn Cereal by That's Smart!	350	5.0	82.5	0.0	ONB		40|40 g	39pt
+0193968064853	Fully Cooked Beef Franks by Member's Mark	321	10.7	7.1	28.6	ONB		56|56 g	39sp
+0194346028245	Peanut Butter Fudge No Bake Cookies by Great Value	394	6.1	57.6	15.2	ONB		33|1 cookie	39x7
+0193968323196	Salted Caramel Granola by Member's Mark	429	5.7	60.0	17.1	ONB		35|0.333 cup	39zx
+0194346000289	Holiday North Pole Trail Mix by Great Value	529	11.8	50.0	35.3	ONB		34|0.25 cup	3a0v
+0193476001760	Chicken Noodle Condensed Soup by That's Smart!	48	2.4	6.4	1.2	ONB		125|125 g	3a59
+0194346001620	Orange Juice With Pineapple Juice by Great Value	46	0.4	11.2	0.0	ONB		240|8 fl oz	3ahb
+0194283250112	Peanut Butter Crispy Bar by Circle K	457	8.6	57.1	17.1	ONB		35|35 g	3awi
+0194283102596	Honey Roasted Peanuts by Circle K	500	14.3	46.4	32.1	ONB		28|28 g	3b2x
+0193476003351	Winter Mix With Broccoli & Cauliflower, Winter Mix by That's Smart!	24	2.4	4.7	0.0	ONB		85|85 g	3b4j
+0194575050413	Milk Barr by Milk	455	6.1	63.6	18.2	ONB		33|1 cake	3b58
+0193968031237	Parmesan Shredded Cheese by Member's Mark	393	32.1	3.6	28.6	ONB		28|0.25 cup	3bh5
+0190569504313	Mashed Cauliflower Cheddar With Bacon by Green Giant	64	2.4	5.6	4.0	ONB		125|0.5 cup	3bp1
+0193968096632	Liquid Egg Whites by Member's Mark	54	10.9	0.0	0.0	ONB		46|3 tbsp	3bpt
+0191414006433	Orgqnic Olive Oil by Italione	800	0.0	0.0	93.3	ONB		15|1 tbsp	3cim
+0193968228842	Toffee Truffle by Member's Mark	571	7.1	50.0	42.9	ONB		14|14 g	3crk
+0194346002993	Peppermint Bark by Great Value	536	7.1	60.7	35.7	ONB		28|1 oz	24v4
+0194346001651	Ribs by Great Value	221	10.0	14.3	12.9	ONB		140|5 oz	3dcw
+0194346002900	Pad Thai by Great Value	104	2.6	17.5	3.0	ONB		269|1 package	3dgv
+0194346002870	Mexican Style Casserole by Great Value	145	4.5	13.0	8.9	ONB		269|1 package	3dm6
+0193476004686	Chocolate Chip Muffin Mix, Chocolate Chip by That's Smart!	403	3.2	77.4	9.7	ONB		62|62 g	3dre
+0193968026486	Beef Pot Roast With Gravy, Beef by Member's Mark	179	13.6	4.3	11.4	ONB		140|140 g	3e2i
+0193476002903	Chocolate Light Ice Cream by That's Smart!	167	4.8	27.4	4.8	ONB		84|0.667 cup	3ear
+0193968340674	Ground Turmeric by Member's Mark	0	0.0	0.0	0.0	ONB		0.7|0.25 tsp	3eas
+0193476002774	Lemon Poppy Seed Muffin Mix by That's Smart!	402	5.8	73.6	9.2	ONB		87|87 g	3ehn
+0193937000974	A-sha Taro My Melody by A-Sha	52	0.7	10.3	1.0	ONB		310|1 can	3es9
+0194283102305	Kettle Cooked Sweet Mesquite by Circle K	536	7.1	60.7	28.6	ONB		28|28 g	3f8b
+0190569124085	Cauliflower Pizza Crust by Green Giant	234	4.3	40.4	6.4	ONB		47|0.333 crust	1yzd
+0193968053574	Natural Sharp Cheddar Cheese Sticks by Member's Mark	381	23.8	4.8	33.3	ONB		21|1 stick	3fsd
+0193476002491	Boneless Skinless Chicken Breasts With Rib Meat by That's Smart!	100	19.0	1.1	1.3	ONB		190|190 g	3fsi
+0194575040612	Cocoa Mint Chip Cookies by Milk	500	4.3	63.0	19.6	ONB		46|2 cookie	2zln
+0194283102275	Kettle Cooked Sea Salt and Malt Vinegar Flavored Potato Chips by Circle K	536	3.6	60.7	28.6	ONB		28|1 oz	3glh
+0193476001340	Garlic & Herb Pasta Sauce by That's Smart!	28	0.8	4.8	0.8	ONB		125|125 g	3glq
+0190569123316	Harvest Protein Bowls by Green Giant	99	4.2	19.1	1.2	ONB		283|1 bowl	3gso
+0193476004327	Hot Pork Sausage, Hot Pork by That's Smart!	429	14.3	0.0	41.1	ONB		56|2 oz	3gz2
+0195515031431	Bulgar Tabbouleh & Falafel by Whole Foods	164	5.2	17.1	8.2	ONB		269|1 container	3h85
+0190646630430	Salted Caramel Non Dairy Dessert by Oatly	219	0.9	31.4	9.5	ONB		105|105 g	3h9c
+0194283551820	Wriggly Sour Worms by Circle K	323	6.5	77.4	0.0	ONB		31|31 g	3hci
+0194283300015	Ginseng and Honey Green Tea by Circle K	30	0.0	7.5	0.0	ONB		695|695 ml	3hhr
+0190569522331	Brocolli and Zesty Cheese Sauce by Green Giant	55	2.8	7.3	2.3	ONB		109|109 g	3hsh
+0191414002589	Extra Virgin Olive Oil by Italione	800	0.0	0.0	93.3	ONB		15|1 tbsp	3hyt
+0193476000329	Finely Shredded Mexican Style 4 Cheese Blend of Monterey Jack by That's Smart!	393	21.4	3.6	28.6	ONB		28|28 g	3i29
+0193968049119	Blue Cheese by Member's Mark	533	3.3	3.3	53.3	ONB		30|2 tbsp	3icu
+0193476004303	Taco Shells by That's Smart!	455	6.1	57.6	24.2	ONB		33|33 g	3ifr
+0193968044411	Granulated Sugar by Member's Mark	375	0.0	100.0	0.0	ONB		8|8 g	3ifs
+0190569522270	Broccoli Cauliflower Carrots and Cheese by Green Giant	50	1.7	5.8	2.5	ONB		120|0.667 cup	3igd
+0194346020386	Fudge Brownie by Great Value	381	2.4	88.1	3.6	ONB		42|0.25 cup	3ilr
+0193476001012	Party Mix Plain & Bbq Corn Chips, Fried Cheese Curls, Nacho Cheese Tortilla Chips and Pretzels, Party Mix by That's Smart!	500	7.1	60.7	25.0	ONB		28|28 g	3ioe
+0193476001074	Tomato Juice by That's Smart!	19	0.8	4.2	0.0	ONB		240|8 oz	3iox
+0193476005140	Snacker Cracker by That's Smart!	500	6.2	62.5	25.0	ONB		16|16 g	3j3j
+0190104157523	Biscolata Orange by solen	440	4.0	68.0	16.0	ONB		25|0.88 oz	3j96
+0193476000534	Strawberry Sugar Wafers by That's Smart!	500	3.1	75.0	21.9	ONB		32|4 wafer	3jlf
+0190569124870	Veggie Hash Browns by Green Giant	154	5.5	13.2	8.8	ONB		91|2 pattie	3jp6
+0196852604302	Organic Sketchup for Kids by Guama	118	0.0	29.4	0.0	ONB		17|1 tbsp	3jsi
+0194283101971	Peanut Butter Pretzel Nuggets by Circle K	464	14.3	60.7	21.4	ONB		28|28 g	3k04
+0193968324315	Rocky Road by Member's Mark	500	5.0	55.0	30.0	ONB		20|1 piece	3k3u
+0194346002092	Instant Mashed Potatoes by Great Value	364	9.1	81.8	0.0	ONB		22|0.333 cup	3k42
+0195515024020	Penne Alla Vodka by Whole Foods	182	6.5	18.2	8.8	ONB		340|1 container	3kup
+0195372902905	Mushroom Jerkey by Just Ice Tea	88	3.5	24.6	0.0	ONB		57|1 package	3kvv
+0194346021215	Oatmeal Raisin Cookies by Great Value	350	5.0	57.5	15.0	ONB		40|1 cookie	3l1o
+0192548200070	Cranberry Mango Juice by Clover Valley	49	0.0	11.7	0.0	ONB		247|247 ml	3l2h
+0194346061457	Marketside Cookies and Cream Cake Pops by Great Value	367	3.3	58.3	13.3	ONB		60|1 cake	3l9u
+0193968082017	Italian Sausage by Member's Mark	339	17.9	3.6	26.8	ONB		56|2 oz	3ldg
+0193476001241	Homestyle Biscuits, Homestyle by That's Smart!	250	6.2	48.4	3.1	ONB		64|64 g	3lli
+0194283102718	Sea-salt Roasted Cashews by Circle K	561	15.8	28.1	45.6	ONB		57|57 g	3lm6
+0190646630157	Oat-mil Choco Late by Oatly	61	1.5	10.0	1.4	ONB		330|330 ml	3lsy
+0193476001487	Complete Buttermilk Pancake & Waffle Mix by That's Smart!	350	10.0	72.5	2.5	ONB		40|40 g	3m86
+0193476005133	Iced Oatmeal Cookies by That's Smart!	448	3.5	72.4	17.2	ONB		29|29 g	3md9
+0194283551905	Watermelon Sours by Circle K	333	0.0	84.8	0.0	ONB		33|9 piece	3mer
+0193476001975	Thats Smart by That's Smart!	56	0.8	14.3	0.0	ONB		126|0.5 cup	3mle
+0194283300091	Peach Tea by Circle K	40	0.0	10.1	0.0	ONB		695|23.5 oz	3mpi
+0193476003146	Pineapple Slices in Pineapple Juice by That's Smart!	53	0.0	12.7	0.0	ONB		150|0.667 cup	3mz3
+0193476001203	Cashew Pieces by That's Smart!	571	17.9	28.6	46.4	ONB		28|28 g	3mzf
+0193476000190	Crisp Rice Toasted Rice Cereal by That's Smart!	400	7.5	92.5	0.0	ONB		40|0.5 cup	3nct
+0193476000299	Cinnamon Bites by That's Smart!	415	7.3	78.0	11.0	ONB		41|41 g	3nl9
+0194575040100	Confetti Cookies by Milk	478	4.3	65.2	15.2	ONB		46|2 cookie	3nlt
+0193968099428	Spinach Artichoke Dip by Member's Mark	267	6.7	6.7	23.3	ONB		30|2 tbsp	3o8k
+0190646630201	Oatly! the Original Mint Chip Non Dairy Frozen Dessert by Oatly	248	1.9	25.7	15.2	ONB		105|0.667 cup	3osa
+0194346001934	Marketside Wild Mushroom Risotto by Great Value	154	2.2	20.0	7.0	ONB		454|1 tray	3p01
+0194283101452	Circle K Original Pork Rinds by Circle K	571	64.3	0.0	35.7	ONB		14|0.5 oz	3p6v
+0194346050017	Crunchy Peanut Butter Energy Bar by Great Value	382	19.1	57.4	10.3	ONB		68|1 bar	3p7r
+0193476004402	Sugar by That's Smart!	375	0.0	100.0	0.0	ONB		8|2 tsp	3pbt
+0193476003108	Vegetable Oil by That's Smart!	857	0.0	0.0	100.0	ONB		14|1 tbsp	2xzn
+0190569124078	Cauliflower Pizza Crust, Original by Green Giant	151	3.8	30.2	1.9	ONB		53|0.25 crust	3q2o
+0193476002385	Combination Pizza by That's Smart!	252	7.5	32.0	10.2	ONB		147|147 g	3qli
+0190104060533	Sweet Smiles by solen	533	6.7	60.0	26.7	ONB		30|30 g	3qsd
+0194283104262	Get up Trail Mix by Circle K	452	6.5	61.3	22.6	ONB		31|31 g	3rf3
+0191414003074	Vinegar Balsamic by Italione	33	0.0	13.3	0.0	ONB		15|15 ml	3rf5
+0194346000074	Holiday Christmas Cookie Trail Mix by Great Value	515	9.1	63.6	24.2	ONB		33|0.25 cup	3s15
+0193968022297	Bacon Wrapped Scallops by Member's Mark	129	11.8	3.5	7.1	ONB		85|5 piece	3s8h
+0193968023133	Chicken Bresat Tenderloins by Member's Mark	232	15.2	24.1	8.0	ONB		112|112 g	3sr1
+0190569124207	Cauliflower Medley by Green Giant	29	2.4	5.9	0.0	ONB		85|85 g	3st7
+0193476002989	Chocolate Chip Light Ice Cream by That's Smart!	184	3.5	29.9	6.9	ONB		87|87 g	3stf
+0190236000025	Candy - Chamoy With Plum by Altera Publicidada	145	1.8	34.6	0.0	ONB		55|55 g	3t0m
+0193476005515	Salt Water Taffy by That's Smart!	393	0.0	78.6	7.1	ONB		28|4 piece	3t6n
+0193476001364	Four Cheese Pasta Sauce by That's Smart!	36	1.6	7.9	0.8	ONB		126|126 g	3t9g
+0193908005342	Honey Cinnamon Peanut Butter Protein Bars by Rxbar	418	18.2	52.7	18.2	ONB		55|1 bar	3tfs
+0193968060145	Whole Kernel Sweet Corn by Member's Mark	40	0.8	7.2	0.4	ONB		125|0.5 cup	3tyf
+0193908070401	Double Chocolate Protein Snack Bar by Rxbar	394	15.2	51.5	15.2	ONB		33|1 bar	3u06
+0194346061464	Chocolate Cake Pop by Great Value	333	4.2	50.8	14.2	ONB		120|4.2 oz	215y
+0190298000285	Wing Sauce by Louisiana Brand	67	0.0	6.7	3.3	ONB		15|1 tbsp	3vo8
+0193968053567	String Cheese by Member's Mark	208	25.0	4.2	10.4	ONB		24|1 piece	3vvs
+0190912100278	Organic Fruit & Veggie Strip by Pure Organic	321	0.0	78.6	0.0	ONB		14|14 g	3vwh
+0194346001927	Cheesy Broccoli Bake With Rice by Great Value	165	4.8	11.9	10.4	ONB		454|1 tray	3vy7
+0190912100209	Fruit & Veggie Strips, Strawberry Apple by Pure Organic	321	0.0	78.6	0.0	ONB		14|14 g	3vzh
+0193968007072	Shortbread Cookies by Member's Mark	550	5.0	60.0	30.0	ONB		40|40 g	3w4f
+0190569124757	Simply Steam Riced Cauliflower Casserole With Green Beans by Green Giant	98	2.7	8.9	6.2	ONB		112|1 cup	3xfl
+0194346021437	Peanut Bark by Great Value	533	6.7	56.7	33.3	ONB		30|2 inch	3xgj
+0193476003009	Cookies 'n Cream Light Ice Cream, Cookies 'n Cream by That's Smart!	179	4.8	28.6	6.0	ONB		84|0.667 cup	3xoo
+0193476001081	Apple Juice Cocktail Flavored With Other Natural Flavors From Concentrate, Apple by That's Smart!	46	0.0	12.1	0.0	ONB		240|240 ml	3y1x
+0193968026240	Chicken Salad by Member's Mark	312	14.0	6.5	25.8	ONB		93|0.333 cup	3y9a
+0190569522324	Cheesy Rice and Broccoli by Green Giant	97	2.2	19.0	1.8	ONB		226|1 package	3ybf
+0193476001043	Instant Nonfat Dry Milk by That's Smart!	348	34.8	52.2	0.0	ONB		23|23 g	3ycx
+0193476000749	Oyster Crackers by That's Smart!	467	6.7	73.3	10.0	ONB		15|36 cracker	3yen
+0194283100912	Circle K Sour Cream and Cheddar Chips by Circle K	536	7.1	57.1	32.1	ONB		28|1 oz	3ykl
+0193476000794	Premium Chunk White Chicken by That's Smart!	131	21.4	1.2	4.8	ONB		84|84 g	3yvr
+0194346028221	Peanut Butter No Bake Cookies by Great Value	419	7.0	55.8	16.3	ONB		43|1 cookie	23wu
+0194283103036	Sweet and Spicy Mix by Circle K	500	13.3	46.7	33.3	ONB		30|30 g	3z8w
+0194283100752	Barbecue Flavored Potato Chips by Circle K	536	3.6	57.1	32.1	ONB		28|28 g	3zd2
+0190484001492	Enriched Macaroni Product by Barilla	375	14.3	73.2	1.8	ONB		56|2 oz	3zpa
+0194283552117	Milk Chocolate Almonds by Circle K	524	9.5	45.2	38.1	ONB		42|174 piece	2ztq
+0194346050895	Toaster Pastries by Great Value	385	4.2	69.8	9.4	ONB		96|2 pastrie	3zva
+0193968043599	Cheddar and Montery Jack Shredded Cheese by Member's Mark	393	25.0	0.0	32.1	ONB		28|0.25 cup	3zwl
+0194283101803	Real Bacon Jerkey by Circle K	429	39.3	3.6	25.0	ONB		28|28 g	3zxk
+0193968184230	Free Range Brown Grade a Large Eggs by Member's Mark	140	12.0	0.0	10.0	ONB		50|1 egg	40bu
+0196005708352	Bleneds by Crisco	929	0.0	0.0	100.0	ONB		14|1 tbsp	40e0
+0194346052776	Trail Mix Omega 3 by Great Value	562	15.6	31.2	45.3	ONB		64|1 package	40em
+0190569304586	Simoly Steam Lemon Pepper Vegetable Medley by Green Giant	56	2.5	6.2	3.1	ONB		81|0.75 cup	40q5
+0193476002811	Sliced Bacon by That's Smart!	533	33.3	0.0	40.0	ONB		15|15 g	40t0
+0194283101865	Original Snack Stick by Circle K	481	22.2	7.4	40.7	ONB		27|27 g	4173
+0193968073756	Hot Cocoa Drink Mix by Member's Mark	438	6.2	62.5	15.6	ONB		16|16 g	41ay
+0194283301289	Berry Blue by Circle K	17	0.0	4.0	0.0	ONB		296|1 bottle	41gq
+0194346000579	Rosemary Olive Oil Loaf by Great Value	211	8.8	40.4	2.6	ONB		57|2 oz	41ig
+0190569304951	Ruced Cauliflower Medley by Green Giant	29	2.4	5.9	0.0	ONB		85|0.75 cup	41n2
+0194346066858	Chocolate Chip Muffins by Great Value	374	5.0	47.5	18.2	ONB		99|1 muffin	42d0
+0194283101575	Original Pork Cracklings by Circle K	571	50.0	0.0	42.9	ONB		14|0.5 oz	433n
+0193476003733	Enriched Egg Noodle Product, Extra Wide Egg Noodles by That's Smart!	375	14.3	69.6	3.6	ONB		56|56 g	4395
+0190569123323	Harvest Protein Bowls by Green Giant	99	4.2	19.1	1.2	ONB		283|1 bowl	3gso
+0193476003894	Steak Sauce by That's Smart!	59	0.0	17.6	0.0	ONB		17|17 g	43gp
+0194283551929	Orange Slices by Circle K	333	0.0	85.2	0.0	ONB		27|2 piece	43h0
+0194346002313	Chocolate Cake Pop by Great Value	333	4.2	50.8	14.2	ONB		120|4.2 oz	215y
+0193476000282	Toasted Oats Cereal by That's Smart!	395	10.5	73.7	6.6	ONB		38|38 g	43ks
+0193968349509	Brioche Buns by Member's Mark	320	10.0	52.0	7.0	ONB		50|1 bun	43ra
+0193476000404	Finely Shredded Sharp Cheddar Cheese by That's Smart!	393	21.4	7.1	32.1	ONB		28|28 g	43zs
+0193476003757	Enriched Macaroni Product, Spaghetti by That's Smart!	357	12.5	73.2	0.9	ONB		56|56 g	440f
+0193968042981	Orange Chicken by Member's Mark	205	10.8	25.9	6.6	ONB		166|166 g	445n
+0199515900100	Daystar Desserts, Chocolate Truffle Crunch by Daystar Desserts	346	3.9	41.7	18.1	ONB		127|1 jar	4464
+0193476000152	Raisin Bran Crunchy Wheat Flake Cereal With Raisins, Raisin Bran by That's Smart!	333	6.7	76.7	1.7	ONB		60|60 g	449g
+0193476002897	Vanilla Light Ice Cream, Vanilla by That's Smart!	167	4.8	26.2	4.8	ONB		84|0.667 cup	44fs
+0194283551660	Chocolate Rasins by Circle K	432	2.7	70.3	18.9	ONB		37|174 piece	44j6
+0193476001739	Cherry Pie Filling, Cherry by That's Smart!	118	0.0	28.2	0.0	ONB		85|0.333 cup	44kg
+0193476000343	Blend of Colby & Monterey Jack Cheeses, Colby Jack by That's Smart!	393	25.0	0.0	32.1	ONB		28|1 oz	44p8
+0193476002507	Homestyle Waffles, Homestyle by That's Smart!	186	4.3	31.4	4.3	ONB		70|2 waffle	44r8
+0193476000527	Iced Oatmeal Cookies, Iced Oatmeal by That's Smart!	464	3.6	75.0	16.1	ONB		28|28 g	44t1
+0195602030613	Hot Cheddar Flavored Veggie Sticks by Nice	500	3.6	64.3	25.0	ONB		28|28 g	451u
+0193968066659	Mandarine Oranges by Member's Mark	62	0.9	14.2	0.0	ONB		113|1 container	457n
+0193476003726	Sliced Ripe Olives by That's Smart!	125	0.0	6.2	9.4	ONB		16|16 g	4584
+0193968024543	Hickory Smoked Boneless Pork Chops by Member's Mark	155	21.4	3.6	5.4	ONB		84|3 oz	45jq
+0193476001890	Assorted Flavors Freezer Pops, Assorted by That's Smart!	70	0.0	17.6	0.0	ONB		142|142 g	45n2
+0194283550410	Watermelon Sours by Circle K	333	0.0	84.8	0.0	ONB		33|9 piece	3mer
+0194283550472	Milk Chocolate Almonds by Circle K	524	9.5	45.2	38.1	ONB		42|174 piece	2ztq
+0191414014001	Waffle Cones by Italione	500	7.0	70.0	20.0	ONB		20|2 piece	46h8
+0190298000445	Habanero Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|5 ml	46kn
+0190569123170	Garlic & Herb Mashed Cauliflower, Garlic & Herb by Green Giant	67	2.5	6.7	3.8	ONB		120|0.5 cup	46sl
+0193476002552	Lowfat Chocolate Drink by That's Smart!	62	0.4	12.9	1.0	ONB		240|240 ml	474n
+0190569123019	Broccoli Veggie Tots, Broccoli by Green Giant	129	3.5	17.6	5.3	ONB		85|85 g	47cx
+0193476001128	100% Grape Juice by That's Smart!	67	0.0	16.7	0.0	ONB		240|240 ml	47kg
+0193476000039	1% Lowfat Milk by That's Smart!	42	3.3	5.0	1.0	ONB		240|1 cup	47nu
+0194575040506	Candy Cane Chocolate Chip Cornflake Cookies by Milk	478	4.3	67.4	15.2	ONB		46|2 cookie	47q2
+0190569504993	Garlic Parmesan Street Corn by Green Giant	109	3.3	20.6	2.7	ONB		92|0.667 cup	48ar
+0190912100568	Peanut Butter Chocolate Ancient Grain & Nut Crispy Bar, Peanut Butter Chocolate by Pure Organic	457	14.3	51.4	25.7	ONB		35|35 g	48j8
+0194283102565	Sea Salt Roasted Peanuts by Circle K	571	25.0	14.3	53.6	ONB		28|0.25 cup	48lj
+0193908070302	Rx Kids Protein Snack Bar by Rxbar	394	15.2	54.6	12.1	ONB		33|33 g	48lq
+0193476001494	Corn Muffin Mix by That's Smart!	421	5.3	72.4	11.8	ONB		76|76 g	48nr
+0193968064624	Jack Snack by Member's Mark	333	23.8	0.0	23.8	ONB		21|21 g	48pt
+0193968095871	Olive Oil Non-stick Cooking Spray by Member's Mark	0	0.0	0.0	0.0	ONB		0.2|0.25 g	49jc
+0194346000609	Red Enchilada Sauce by Great Value	33	0.0	5.0	0.0	ONB		60|60 g	49m3
+0190912100285	Fruit & Veggie Strip by Pure Organic	321	0.0	78.6	0.0	ONB		14|14 g	49r0
+0190569295846	Cauliflower Breadsticks by Green Giant	308	5.1	43.6	12.8	ONB		39|1 stick	25xb
+0193476002521	Whipped Topping by That's Smart!	278	0.0	33.3	16.7	ONB		9|9 g	49tc
+0193968043582	3 Cheese Blend by Member's Mark	357	25.0	3.6	25.0	ONB		28|0.25 cup	4a94
+0190569522317	Green Bean Casserole by Green Giant	101	1.8	9.2	5.5	ONB		109|109 g	336a
+0193968049058	Pork & Beef Original Smoked Sausage by Member's Mark	304	16.1	1.8	26.8	ONB		56|2 oz	4aqv
+0193476002804	Maple Sausage Links by That's Smart!	333	13.0	3.7	29.6	ONB		54|54 g	4as2
+0193968096656	Members Mark Liquid Egg Whites by Member's Mark	54	10.9	0.0	0.0	ONB		46|3 tbsp	4av5
+0190569351115	Whole White Potatoes by Green Giant	36	0.6	8.5	0.0	ONB		165|0.667 cup	4aye
+0190569304562	Southwest Chipotle Sweet Corn Blend by Green Giant	100	3.8	17.5	2.5	ONB		80|0.667 cup	4b5y
+0196005117390	Original No-stick Spray by Crisco	0	0.0	0.0	0.0	ONB		0.2|0.25 g	4b76
+0193908005168	Honey Cinnamon Peanut Butte by Rxbar	418	18.2	52.7	18.2	ONB		55|1 bar	4b9e
+0193968341176	Birthday Cake Flavored Drizzled Popcorn by Member's Mark	500	3.6	78.6	21.4	ONB		28|1 oz	4blx
+0193968320768	Cocoa Dusted Truffles by Member's Mark	633	3.3	46.7	40.0	ONB		30|4 truffle	4bql
+0196005241712	All - Vegetable Oil by Crisco	917	0.0	0.0	100.0	ONB		12|1 tbsp	4bvm
+0193476002934	Chocolate Light Ice Cream, Chocolate by That's Smart!	184	4.6	29.9	5.8	ONB		87|87 g	4cjq
+0193968072896	Milk by Member's Mark	33	3.3	5.0	0.0	ONB		240|1 cup	4cmj
+0194346003877	Chocolate & Vanilla Iced Mini Donuts by Great Value	386	5.3	49.1	17.5	ONB		57|3 doughnut	4czo
+0193968318895	Chesapeake Style Shrimp Flatbread by Member's Mark	256	8.9	26.7	12.2	ONB		90|90 g	4d48
+0194283101957	Beef Steal Strip Teriyaki by Circle K	263	28.1	17.5	8.8	ONB		57|1 package	4deq
+0196005251889	Shortening Sticks by Crisco	917	0.0	0.0	100.0	ONB		12|1 tbsp	4dg8
+0193476003887	Enriched Long Grain Rice by That's Smart!	356	6.7	80.0	0.0	ONB		45|0.25 cup	4dhi
+0194283550335	Wriggly Sour Worms by Circle K	323	6.5	77.4	0.0	ONB		31|31 g	3hci
+0193476000237	Honey Nut Toasted Oats Sweetened Toasted Whole Grain Oat Cereal With Real Honey and Almonds, Honey Nut Toasted Oats by That's Smart!	375	7.5	80.0	3.8	ONB		40|40 g	4dpp
+0190569303497	Grilled Veggies by Green Giant	40	1.0	9.1	0.0	ONB		99|0.25 package	4dro
+0194575060108	Milk Bar Birthday Cake Ice Cream by Milk	286	2.4	29.4	17.5	ONB		126|0.667 cup	4dum
+0194283101513	Chicharrones by Circle K	500	57.1	0.0	32.1	ONB		14|0.5 oz	4dzb
+0194346049912	Cotton Candy Cereal by Great Value	385	5.1	89.7	2.6	ONB		39|0.5 cup	4ehz
+0193908005250	Honey Cinnamon Peanut Butter by Rxbar	418	18.2	52.7	18.2	ONB		55|1 bar	4eiw
+0194346115044	Dinner Yeast Roll by Great Value	302	7.0	51.2	7.0	ONB		43|1 roll	4evc
+0193968020156	Pecorino Romano by Member's Mark	400	20.0	0.0	30.0	ONB		5|1 tbsp	4ex4
+0193968072155	Extra Fine Whole Green Beans by Member's Mark	29	1.2	5.9	0.0	ONB		85|0.75 cup	4f1n
+0193968320331	Hot Chocolate Bomb by Member's Mark	533	6.7	57.8	31.1	ONB		45|1 piece	4f35
+0193968020415	Lobster Bisque by Member's Mark	118	3.3	6.9	8.6	ONB		245|1 cup	4fyt
+0193476004334	Mild Pork Sausage, Mild by That's Smart!	429	14.3	0.0	41.1	ONB		56|56 g	4g37
+0193476003160	Original Non Dairy Coffee Creamer by That's Smart!	500	0.0	100.0	0.0	ONB		2|2 g	4g7t
+0190569123118	Cauliflower & Broccoli Riced Veggies, Cauliflower & Broccoli by Green Giant	24	2.4	4.7	0.0	ONB		85|0.75 cup	4gm6
+0193476001784	Tomato Condensed Soup by That's Smart!	64	0.8	12.8	0.8	ONB		125|125 g	4gta
+0190569304555	Three Cheese With Bacon Cauliflower Rings by Green Giant	247	5.9	35.3	9.4	ONB		85|3 ring	4h7g
+0193968049102	Chicken Hatch Green Chile Smoked Sausage by Member's Mark	161	17.0	3.6	8.9	ONB		112|112 g	4hf7
+0194283552025	Dark Chocolate Almonds by Circle K	526	13.2	39.5	42.1	ONB		38|0.25 cup	30wd
+0193476003382	Thats Smart Brown Sugar by That's Smart!	375	0.0	100.0	0.0	ONB		8|2 tsp	4i8b
+0193968048532	New England Clam Chowder by Member's Mark	127	4.5	7.3	9.0	ONB		245|1 cup	4ifd
+0194346050819	Gingerbread Cookies by Great Value	467	6.7	70.0	20.0	ONB		30|3 cookie	4ifn
+0193476005386	Country Trail Mix by That's Smart!	536	10.7	46.4	32.1	ONB		28|3 tbsp	4ike
+0193968077570	Vanilla Flavored Ice Cream by Member's Mark	195	3.5	21.8	10.3	ONB		87|0.667 cup	4isf
+0190569124559	Marinated Mushrooms by Green Giant	85	2.1	4.3	7.5	ONB		94|0.333 package	4j23
+0194346020256	Variety Cake by Great Value	408	4.0	55.3	19.7	ONB		76|0.1 cake	4j53
+0193476000459	Shredded Imitation Cheddar Cheese by That's Smart!	286	3.6	25.0	17.9	ONB		28|28 g	4j6q
+0193476000992	Bbq Flavored Fried Pork Skins, Bbq by That's Smart!	571	50.0	7.1	35.7	ONB		14|14 g	4jej
+0193476005409	Sportsmans Trail Mix by That's Smart!	606	21.2	27.3	45.4	ONB		33|0.25 cup	4jfk
+0193476002514	Original Cream Cheese, Original by That's Smart!	321	7.1	7.1	32.1	ONB		28|28 g	4jub
+0194346000548	Hoilday Merry Mix by Great Value	467	6.7	70.0	23.3	ONB		30|0.5 cup	4kic
+0190569504283	Mashed Cauliflower by Green Giant	56	1.6	5.6	3.2	ONB		125|0.5 cup	4kk3
+0193476002156	Fruit Cocktail in Light Syrup by That's Smart!	63	0.0	15.1	0.0	ONB		126|126 g	4ko5
+0195602060054	Vegetable by Nice	2	0.0	0.4	0.0	ONB		240|1 cup	4kpa
+0194346028207	Ultaimate Brownie by Great Value	452	6.5	51.6	25.8	ONB		31|1 piece	4l1x
+0190569124733	Simply Steam Riced Cauliflower by Green Giant	36	1.8	4.5	1.4	ONB		110|1 cup	4lna
+0193476003078	Sugar by That's Smart!	375	0.0	100.0	0.0	ONB		8|2 tsp	3pbt
+0193968344481	Grilled Cheese on Texas Toast by Member's Mark	336	11.2	35.3	16.4	ONB		116|1 sandwich	4lte
+0193476001029	Evaporated Filled Milk by That's Smart!	133	6.7	10.0	6.7	ONB		30|30 ml	4m9g
+0194575040407	Sugar Sugar Cookies by Milk	478	4.3	67.4	15.2	ONB		46|2 cookie	4n1b
+0193968097738	Beef Broth by Member's Mark	4	0.8	0.0	0.0	ONB		240|1 cup	4nt3
+0194346080984	Cinnamon Crunch Instant Oatmeal by Great Value	400	8.6	77.1	5.7	ONB		35|1 packet	4omu
+0190569522195	Baby Brussels Sprouts & Butter Sauce by Green Giant	48	2.9	7.7	1.4	ONB		104|104 g	4ov1
+0193476002750	Apple Cinnamon Muffin Mix by That's Smart!	408	5.3	75.0	9.2	ONB		76|76 g	4pn9
+0193968023614	Ultra-pasteurized Grade a Milk by Member's Mark	67	3.3	4.6	3.8	ONB		240|1 cup	4po3
+0193476002040	Pineapple Chunks in Pineapple Juice by That's Smart!	53	0.0	12.7	0.0	ONB		150|0.667 cup	4qrk
+0193968319908	Pineapple Jalapeño Popper Dip by Member's Mark	250	3.6	17.9	16.1	ONB		28|2 tbsp	4r8n
+0193476004525	Mozzarella Low-moisture Part-skim Shredded Cheese, Mozzarella by That's Smart!	286	21.4	7.1	21.4	ONB		28|28 g	4rl8
+0193476000541	Chocolate Chip Flavored Soft Baked Cookies by That's Smart!	480	4.0	68.0	18.0	ONB		25|25 g	4ro0
+0194346028900	Rainbow Sprinkles by Great Value	458	0.0	75.0	20.8	ONB		24|2 tbsp	4rrd
+0194283301241	Kids Koolers by Circle K	17	0.0	4.4	0.0	ONB		296|296 ml	4s91
+0193476000824	Corned Beef by That's Smart!	226	25.0	1.2	13.1	ONB		84|3 oz	4scd
+0193968102722	Honey Vanilla Almond Soft Baked Clusters by Member's Mark	429	8.6	57.1	20.0	ONB		35|0.333 cup	4syt
+0193968319106	Franks in a Blanket by Member's Mark	286	11.7	19.5	23.4	ONB		77|4 piece	4t3j
+0195602001682	Cherry Lime by Nice	0	0.0	0.3	0.0	ONB		360|360 ml	4tc0
+0194575040315	Cornflake Chocolate Chip Marshmallow Cookies by Milk	478	4.3	67.4	15.2	ONB		46|2 cookie	4tvp
+0194283102244	Kettle Cooked Hot Jalapeno by Circle K	536	7.1	60.7	28.6	ONB		28|28 g	4u4u
+0190569123224	Roasted Veggies Carrots by Green Giant	35	0.0	8.2	0.6	ONB		85|85 g	4u8l
+0190569509394	Riced Veggie by Green Giant	59	2.4	9.4	2.4	ONB		85|0.75 cup	4vhw
+0193476004341	California French Style Dressing, California French Style by That's Smart!	273	0.0	24.2	18.2	ONB		33|33 g	4w0i
+0190569123200	Roasted Broccoli by Green Giant	35	2.4	7.1	0.0	ONB		85|85 g	4w4a
+0190569351122	Sliced Potatoes by Green Giant	36	0.6	8.5	0.0	ONB		165|0.667 cup	4w6k
+0193476004709	Sweet Cream Butter Salted by That's Smart!	714	0.0	0.0	78.6	ONB		14|1 tbsp	4w9i
+0193476003719	Large Pitted Ripe Olives by That's Smart!	133	0.0	6.7	10.0	ONB		15|15 g	4wo2
+0194283102800	Mixed Nuts by Circle K	579	19.3	21.0	50.9	ONB		57|2 oz	4wvs
+0193908002617	Pecan Protein Bar by Rxbar	423	23.1	44.2	17.3	ONB		52|1 bar	4x20
+0194346020133	Pumpkin Hand Pies by Great Value	371	4.3	51.4	15.7	ONB		70|1 pie	4xil
+0193968321208	Cheese Stuffed Mushrooms by Member's Mark	138	7.5	6.4	9.6	ONB		94|5 piece	4xxu
+0191414012014	by Italione	500	7.0	70.0	20.0	ONB		20|2 piece	4y69
+0193476004389	Southern Style Brewed Sweet Tea, Southern Style by That's Smart!	25	0.0	6.4	0.0	ONB		360|12 oz	4yfj
+0193908001436	Chocolate Chip by Rxbar	404	19.2	50.0	15.4	ONB		52|1 bar	4z2l
+0193908002730	Blueberry Bar by Rxbar	404	23.1	46.2	13.5	ONB		52|1 bar	4z67
+0193476004419	Elbow Macaroni by That's Smart!	357	12.5	75.0	1.8	ONB		56|56 g	4zfw
+0193476001098	Cranberry Juice Cocktail by That's Smart!	46	0.0	12.9	0.0	ONB		240|8 oz	4zr2
+0193476002408	Supreme Pizza by That's Smart!	238	6.8	32.0	8.8	ONB		147|147 g	4zuo
+0192548100301	100% Pineapple Juice by Clover Valley	50	0.4	12.1	0.0	ONB		240|0.25 bottle	502u
+0193476002019	Unsweetened Apple Sauce by That's Smart!	56	0.0	13.5	0.0	ONB		126|0.5 cup	503b
+0193476002378	Cheese Pizza by That's Smart!	238	8.8	31.3	8.8	ONB		147|1 pizza	506g
+0191414003326	Bite Size Wafers With Hazelnut by Italione	478	5.0	70.0	18.9	ONB		18|18 g	50d7
+0193476003092	Pure Vegetable Oil by That's Smart!	857	0.0	0.0	100.0	ONB		14|14 g	50t9
+0190569522225	Creamed Spinach by Green Giant	60	3.0	8.3	1.9	ONB		133|133 g	50yt
+0193476003276	Cut Golden Corn by That's Smart!	111	3.3	23.3	0.6	ONB		90|90 g	511s
+0193476003016	Neapolitan Chocolate, Artificially Flavored Vanilla & Strawberry, Neapolitan by That's Smart!	161	2.3	23.0	5.8	ONB		87|0.667 cup	5139
+0196005169481	Pure Canola Oil by Crisco	929	0.0	0.0	100.0	ONB		14|1 tbsp	5151
+0193476000275	Sweetened Toasted Oat Cereal With Real Honey and Almonds by That's Smart!	375	7.5	80.0	3.8	ONB		40|1 cup	51e0
+0193476000596	Oatmeal Cookies, Oatmeal by That's Smart!	464	7.1	71.4	17.9	ONB		28|28 g	51iy
+0193908901002	Layered Protein Bar by Rxbar	455	27.3	36.4	25.4	ONB		55|55 g	51lo
+0195602066575	Vanilla Wafer Bites by Nice	517	3.5	69.0	24.1	ONB		29|8 cookie	51nl
+0191414004460	Hazelnut Chocolate Spread by Italione	568	5.4	56.8	37.8	ONB		37|2 tbsp	1oz6
+0193968006938	Cooked Shrimp by Member's Mark	59	15.3	0.0	0.0	ONB		85|3 oz	51xn
+0193968049041	Beef Cheddar Smoked Sausage by Member's Mark	348	20.5	2.7	27.7	ONB		112|112 g	522v
+0194346001637	Beef Brisket Burnt Ends by Great Value	221	10.7	12.9	14.3	ONB		140|5 oz	525s
+0195602032600	Hydration Drink Mix by Nice	281	0.0	68.8	0.0	ONB		16|1 stick	528r
+0193476000510	Peanut Butter Sandwich Creme Cookies by That's Smart!	462	3.9	73.1	19.2	ONB		26|2 cookie	529t
+0193476002149	Bartlett Pear Halves in Light Syrup, Bartlett Pear Halves by That's Smart!	63	0.0	15.1	0.0	ONB		126|126 g	529z
+0194283102749	Honey Roasted Cashews by Circle K	544	15.8	35.1	42.1	ONB		57|57 g	52jg
+0194283101926	Beef Steak Strip by Circle K	281	26.3	19.3	10.5	ONB		57|57 g	52l9
+0190298000452	Sliced Jalapeño Peppers by Louisiana Brand	0	0.0	3.2	0.0	ONB		31|31 g	52ut
+0193476005423	Walnuts by That's Smart!	679	14.3	14.3	64.3	ONB		28|0.25 cup	52y9
+0195515017930	Bean and Cheese Burrito by Whole Foods	215	10.4	26.8	7.0	ONB		298|1 burrito	52zf
+0196005242412	Crisco Butter Flavor by Crisco	917	0.0	0.0	100.0	ONB		12|1 tbsp	531y
+0193968320485	Elbow Noodles by Member's Mark	351	12.3	70.2	1.8	ONB		57|2 oz	535z
+0193968099985	Original Whipped Dairy Topping by Member's Mark	300	0.0	20.0	20.0	ONB		5|5 g	536w
+0193968075132	Chicken Breasy Tenderloins by Member's Mark	89	20.5	0.0	0.5	ONB		112|4 oz	538m
+0193968049232	Marinated Alaskan Salmon by Member's Mark	182	16.5	1.2	12.4	ONB		170|1 fillet	53dn
+0193476002866	Rainbow Sherbert by That's Smart!	130	0.9	30.4	0.9	ONB		115|115 g	53g7
+0193476000251	Honey Puffed Wheat by That's Smart!	381	7.1	90.5	0.0	ONB		42|42 g	53lm
+0194283103050	Tropical Mix by Circle K	400	3.3	70.0	13.3	ONB		30|0.25 cup	540l
+0194283104125	Buffalo Chicken Wing by Circle K	536	3.6	53.6	35.7	ONB		28|28 g	54g2
+0193968159054	Cage Free Eggs by Member's Mark	140	12.0	0.0	10.0	ONB		50|1 egg	54mz
+0190912100520	Pineapple Passionfruit Layered Fruit Bars, Pineapple Passionfruit by Pure Organic	333	0.0	83.3	0.0	ONB		18|18 g	54rq
+0193476001654	Light Red Kidney Beans by That's Smart!	100	6.2	20.8	0.8	ONB		130|130 g	54sj
+0193476001265	Vegetable Oil Cooking Spray by That's Smart!	0	0.0	0.0	0.0	ONB		0.2|0.25 sec	55cl
+0193968031145	Vegetable Medley by Member's Mark	35	1.2	7.1	0.0	ONB		85|1 cup	55cx
+0193476005362	Almonds by That's Smart!	571	21.4	21.4	50.0	ONB		28|3 tbsp	55he
+0195602003716	Yogurt Covered Pretzel by Nice	359	2.6	59.0	12.8	ONB		39|6 pretzel	55je
+0194283551547	Wriggly Sour Worms by Circle K	323	6.5	77.4	0.0	ONB		31|31 g	3hci
+0192548300046	Juice by Clover Valley	14	0.0	3.9	0.0	ONB		178|178 ml	55wf
+0190646630898	Oatly Chocolate Fudge by Oatly	324	2.7	33.8	21.6	ONB		74|1 bar	562l
+0193476002361	Pepperoni Pizza 5.2oz by That's Smart!	265	8.2	32.0	12.2	ONB		147|147 g	569t
+0190484001539	Yolk Free Ribbons by Barilla	375	14.3	75.0	1.8	ONB		56|2 oz	569y
+0193476000572	Chocolate Sugar Wafers by That's Smart!	500	3.1	75.0	18.8	ONB		32|32 g	56q8
+0193476001302	Crunchy Peanut Butter by That's Smart!	562	21.9	25.0	43.8	ONB		32|2 tbsp	2wzj
+0194283551943	Peppermint Starlight's by Circle K	400	0.0	100.0	0.0	ONB		15|15 g	56zm
+0193968096649	Liquid Egg Whites by Member's Mark	54	10.9	0.0	0.0	ONB		46|3 tbsp	3bpt
+0190484001485	Elbow Macaroni Enriched Macaroni Product by Barilla	375	14.3	73.2	1.8	ONB		56|2 oz	57ck
+0190912100926	Fruit and Veggie Bites by Pure Organic	300	0.0	85.0	0.0	ONB		20|20 g	57j6
+0194283250259	Circle K Sugar Cookie by Circle K	465	3.5	71.9	17.5	ONB		57|1 cookie	57jq
+0190569123194	Brussels Sprouts by Green Giant	35	2.4	7.1	0.0	ONB		85|0.75 cup	57sp
+0190912100643	Chocolate Brownie Fruit & Nut Bars, Chocolate Brownie by Pure Organic	417	8.3	56.2	18.8	ONB		48|48 g	57st
+0193968120610	Mixed Fruit by Member's Mark	50	0.7	11.4	0.0	ONB		140|1 cup	58jc
+0193476003801	Italian Dressing by That's Smart!	226	0.0	6.5	22.6	ONB		31|31 g	58mz
+0194283104286	Recharge Trail Mix by Circle K	484	12.9	45.2	32.3	ONB		31|0.25 cup	59c1
+0193968035853	Guacamole by Member's Mark	150	0.0	6.7	13.3	ONB		30|2 tbsp	59cw
+0193476000428	Sharp Cheddar Cheese, Sharp Cheddar by That's Smart!	393	21.4	3.6	32.1	ONB		28|28 g	59ke
+0193968013936	Sliced Enriched White Hamburger Buns by Member's Mark	283	9.4	54.7	4.7	ONB		53|1 bun	59lm
+0193476000091	All Purpose Enriched Flour Bleached by That's Smart!	367	10.0	76.7	0.0	ONB		30|30 g	5a5g
+0194283102978	Natural Whole Almonds by Circle K	579	21.0	21.0	50.0	ONB		38|0.25 cup	5ai7
+0194346021222	Chocolate Glavored Cip Cookies by Great Value	375	5.0	52.5	20.0	ONB		40|1 cookie	5ara
+0193476000671	Vanilla Wafers, Vanilla by That's Smart!	452	3.2	71.0	19.4	ONB		31|31 g	5be9
+0194346061310	Lemon Iced Donuts by Great Value	386	3.5	50.9	17.5	ONB		57|3 doughnut	5c4t
+0193476002781	Fully Cooked Original Sausage Links, Original by That's Smart!	333	13.0	3.7	29.6	ONB		54|54 g	5ccn
+0190569509400	Riced Veggie by Green Giant	59	2.4	9.4	2.4	ONB		85|0.75 cup	4vhw
+0196005720040	Butter Flavor No-stick Spray by Crisco	0	0.0	0.0	0.0	ONB		0.2|0.333 second	5cri
+0194283101599	Hot Abd Spicky Pork Cracklins by Circle K	571	50.0	0.0	42.9	ONB		14|0.5 oz	5d7k
+0190569522218	Green Giant Simply Steam Corn & Butter Sauce Lightly Sauced by Green Giant	81	2.4	16.3	1.6	ONB		123|0.667 cup	5dl4
+0194283104781	Movie Theater Butter Flavored Popcorn by Circle K	607	7.1	46.4	42.9	ONB		28|28 g	5dmt
+0193476000374	Swiss Sandwich Slices by That's Smart!	184	0.0	21.0	10.5	ONB		19|19 g	5dnq
+0193476000053	Orange Juice From Concentrate, Orange by That's Smart!	46	0.8	11.2	0.0	ONB		240|8 oz	5dqr
+0195602061785	Peach Rings by Nice	333	3.7	81.5	0.0	ONB		27|3 piece	5dxv
+0193476000367	Mozzarella Low-moisture Part-skim Cheese, Mozzarella by That's Smart!	286	25.0	7.1	21.4	ONB		28|28 g	5ebs
+0193908900609	Layers Layered Protein Bar by Rxbar	455	25.4	38.2	23.6	ONB		55|55 g	5fb2
+0190298000841	Whole Jalapeno Peppers by Louisiana Brand	0	0.0	3.3	0.0	ONB		30|2 piece	5fpu
+0194346001941	Sage Stuffing by Great Value	211	2.6	21.9	12.3	ONB		114|1 cup	5fpw
+0194575040117	Confetti Cookies by Milk	478	4.3	65.2	15.2	ONB		46|2 cookie	3nlt
+0193476000954	Bread & Butter Chips, Bread & Butter by That's Smart!	54	0.0	14.3	0.0	ONB		28|28 g	5gsl
+0193476002415	Cheeseburger Pizza, Cheeseburger by That's Smart!	252	8.8	32.0	10.2	ONB		147|147 g	5gtv
+0194346001095	Chocolate Flavored Dipped Madeleines by Great Value	500	4.2	54.2	29.2	ONB		24|1 cookie	4kpj
+0193476004433	Animal Cookies by That's Smart!	452	6.5	77.4	12.9	ONB		31|31 g	5h64
+0193476000756	Honey Graham Crackers by That's Smart!	400	6.7	80.0	8.3	ONB		30|30 g	5h77
+0194346053780	Mini Alphabet Cookies by Great Value	464	7.1	75.0	16.1	ONB		28|1 pack	5hb0
+0190569123163	Original Mashed Cauliflower, Original by Green Giant	56	1.6	5.6	3.2	ONB		125|0.5 cup	5hfo
+0193476004464	Dark Brown Sugar, Dark Brown by That's Smart!	375	0.0	100.0	0.0	ONB		8|2 tsp	5hkl
+0194283551882	Circle K Cherry Sours by Circle K	367	0.0	96.7	0.0	ONB		30|12 piece	5hrg
+0193476004501	Spanish Manzanilla Olives by That's Smart!	167	0.0	6.7	16.7	ONB		15|15 g	5hyu
+0193908001399	Rxbar Plant - Peanut Butter by Rxbar	404	19.2	48.1	17.3	ONB		52|1 bar	5iav
+0193908110015	A M Apple Cinnamon Oats by Rxbar	419	19.4	58.1	12.9	ONB		62|1 cup	5it9
+0193476000381	White American Sandwich Slices by That's Smart!	184	0.0	21.0	10.5	ONB		19|19 g	5iti
+0194346020393	Glazed Mini Cruller by Great Value	462	5.8	59.6	23.1	ONB		52|2 donut	5j29
+0191414004477	Hazelnut Chocolate Spread Duo by Italione	595	8.1	59.5	35.1	ONB		37|37 g	5jbf
+0193476000114	Berry Crunch Sweetened Corn & Oat Cereal by That's Smart!	405	4.8	90.5	1.2	ONB		42|42 g	5jsl
+0194283102626	K Hot Peanuts by Circle K	571	25.0	17.9	50.0	ONB		28|0.25 cup	5jt0
+0194346001026	Spechetti and Meatballs by Great Value	185	7.7	17.8	8.7	ONB		427|1 package	5jtu
+0194575050215	Chocolate Birthday Truffle Crumb Cakes by Milk	455	3.0	63.6	18.2	ONB		33|33 g	5k3v
+0193908001801	Rxbar Mixed Berry by Rxbar	404	23.1	46.2	13.5	ONB		52|1 bar	5k9l
+0193476005034	Wheat Bread by That's Smart!	280	8.0	56.0	4.0	ONB		25|0.9 oz	5kfs
+0193968006976	Jumbo Raw Shrimp by Member's Mark	71	15.9	0.0	0.0	ONB		113|4 oz	5kh5
+0194283300053	Half&half Lemonade Tea by Circle K	39	0.0	9.6	0.0	ONB		695|695 ml	5kiq
+0193476002859	Strawberry Swirl Light Ice Cream by That's Smart!	167	3.6	28.6	4.2	ONB		84|84 g	5kkp
+0193968184223	Cage Free Grade Aa Large Eggs by Member's Mark	140	12.0	0.0	10.0	ONB		50|1 egg	5kp2
+0193968320218	Uncured Honey Ham by Member's Mark	115	17.3	7.7	1.9	ONB		52|52 g	5kp9
+0194346020065	Blueberry Pie by Great Value	264	2.4	35.2	13.6	ONB		125|125 g	5hxs
+0193476002064	Crushed Pineapple in Pineapple Juice by That's Smart!	57	0.0	13.9	0.0	ONB		122|122 g	5l1e
+0193476005553	2% Reduced Fat Milk by That's Smart!	50	3.3	5.0	2.1	ONB		240|1 cup	35te
+0190569124856	Mozzarella, Diced Tomatoes, White Cheddar and Basil With Cauliflower Crust Pizza by Green Giant	189	7.0	23.1	7.7	ONB		143|0.5 pizza	5m6i
+0193476005539	Vit D Milk by That's Smart!	62	3.3	5.0	3.3	ONB		240|1 cup	5ml8
+0190569164876	Sliced Carrots by Green Giant	25	0.8	5.8	0.0	ONB		120|0.5 cup	5mmo
+0195602041343	Pastel Sprinkled Pretzels by Nice	467	6.7	73.3	20.0	ONB		30|6 piece	5mrh
+0193968035846	Shrimp by Member's Mark	142	10.6	23.9	0.9	ONB		113|4 oz	5myg
+0193968320287	Deli Style Pepperoni - Dry Cured by Member's Mark	484	19.4	3.2	41.9	ONB		31|6 slice	5n00
+0193476001708	Pork & Beans in Tomato Sauce, Tomato Sauce by That's Smart!	100	5.4	18.5	0.8	ONB		130|130 g	5n07
+0190569124863	Veggie Hash Brown Cauliflower Broccoli by Green Giant	154	5.5	13.2	8.8	ONB		91|2 pattie	5n7g
+0190569512561	Veggie Spiral Skillets Marinara by Green Giant	36	0.9	6.4	0.9	ONB		110|110 g	5n83
+0193476003856	Original Syrup by That's Smart!	400	0.0	96.7	0.0	ONB		30|2 tbsp	5nf3
+0194346003990	Crispy Saltine Crackers Fresh Packs by Great Value	452	9.7	80.6	9.7	ONB		31|5 cracker	5nfy
+0193476004839	Orange Juice by That's Smart!	50	0.8	12.1	0.0	ONB		240|8 oz	5no6
+0194346052387	Butter Seasoned Pretzel Twists by Great Value	393	7.1	64.3	12.5	ONB		28|1 oz	5nve
+0193968072544	Protein Shake by Member's Mark	49	9.2	1.5	0.9	ONB		325|1 shake	5nvf
+0190569124184	Garlic + Herb Mashed Cauliflower by Green Giant	67	2.5	7.5	3.8	ONB		120|0.5 cup	5ny1
+0195602020607	Chicken and Vegetable Potstickers by Nice	160	9.6	24.5	2.7	ONB		94|3 piece	5ok6
+0193476002880	Neapolitan Vanilla, Strawberry & Chocolate Light Ice Cream by That's Smart!	167	4.8	26.2	4.8	ONB		84|0.667 cup	5or2
+0194575040216	Compost Cookies by Milk	500	4.3	65.2	17.4	ONB		46|2 cookie	28av
+0195602024902	Crunchy Oat & Honey by Nice	452	9.5	71.4	14.3	ONB		42|2 bar	5ou5
+0193476002132	Crushed Pineapple by That's Smart!	53	0.0	12.8	0.0	ONB		227|227 g	5out
+0193968051761	Italian Sausage by Member's Mark	339	17.9	3.6	26.8	ONB		56|2 oz	3ldg
+0194283103944	Dill Pickle Chips by Circle K	536	3.6	57.1	35.7	ONB		28|1 oz	5p7k
+0194346028214	Peanut Butter Fudge No Bake Cookies by Great Value	394	6.1	57.6	15.2	ONB		33|1 cookie	39x7
+0196005708345	Pure Canola Oil by Crisco	929	0.0	0.0	100.0	ONB		14|1 tbsp	5151
+0193476000725	Oatmeal Cookies by That's Smart!	440	4.0	68.0	16.0	ONB		25|25 g	5phj
+0190298000711	Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|5 ml	5pvs
+0193968004606	Red Skin Potato Salad, Red Skin Potato by Member's Mark	250	1.4	10.7	22.9	ONB		140|140 g	5ql2
+0193968102012	Kansas City Style Seasoned Beef Briskey Burnt Ends by Member's Mark	225	11.3	10.6	14.8	ONB		142|5 oz	5qom
+0190569123248	Corn Veggie Tots, Corn by Green Giant	200	3.5	27.1	9.4	ONB		85|6 piece	5qpg
+0193476004563	Tomato Paste by That's Smart!	91	3.0	18.2	0.0	ONB		33|2 tbsp	5qth
+0190569537823	Green Giant Healthy Weight Lightly Sauced by Green Giant	82	4.5	11.8	2.3	ONB		110|1 cup	5r1c
+0190298000636	Jalapeno Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|5 ml	5r6p
+0192548100226	Apple Juice by Clover Valley	50	0.0	12.9	0.0	ONB		240|240 ml	4xp3
+0193968088958	Vegetable Medley by Member's Mark	35	1.2	7.1	0.0	ONB		85|1 cup	55cx
+0194346001682	Meatloaf by Great Value	212	14.2	3.5	15.9	ONB		113|4 oz	1se0
+0193476000350	Mild Cheddar Cheese, Mild Cheddar by That's Smart!	393	21.4	3.6	32.1	ONB		28|1 oz	5rdh
+0194346019847	Triple Chocolate Sandwich Cremes by Great Value	500	3.9	65.4	26.9	ONB		26|1 cookie	5rdn
+0193476002842	Cookies 'n Cream Light Ice Cream, Cookies 'n Cream by That's Smart!	179	4.8	28.6	6.0	ONB		84|0.667 cup	3xoo
+0195602001699	Sweetened Watermelon by Nice	0	0.0	0.0	0.0	ONB		360|12 oz	5rhw
+0193968043643	Colby and Monterey Jack Cheese by Member's Mark	357	25.0	3.6	28.6	ONB		28|0.25 cup	5s1c
+0193476000398	Colby Jack Cheese a Blend of Colby & Monterey by That's Smart!	393	25.0	3.6	28.6	ONB		28|28 g	5sjy
+0193968100766	Classic Guacamole Minis by Member's Mark	155	1.4	8.4	12.7	ONB		71|1 mini	5so4
+0193476004129	Apple Juice Cocktail From Concentrate by That's Smart!	46	0.0	12.1	0.0	ONB		240|8 oz	5suq
+0190236000018	Chunky, Sugar Candy Pop, Sour & Salt by Altera Publicidada	256	1.8	58.2	1.8	ONB		55|1.94 oz	5sxv
+0193968072919	Milk by Member's Mark	33	3.3	5.0	0.0	ONB		240|1 cup	4cmj
+0193476001333	Traditional Pasta Sauce by That's Smart!	35	0.8	6.2	0.8	ONB		128|128 g	5t61
+0193968319366	Nashville Style Hot Chicken Flavored Kettle Potato Chips by Member's Mark	500	7.1	64.3	25.0	ONB		28|1 oz	5tc4
+0193476001807	Onion Soup & Dip Mix by That's Smart!	286	0.0	57.1	7.1	ONB		7|7 g	5tf4
+0190569522256	Shoepeg White Corn and Butter Sauce by Green Giant	89	2.7	19.6	1.3	ONB		112|0.75 cup	5tho
+0194283551585	Fruity Wriggly Worms by Circle K	323	6.5	74.2	0.0	ONB		31|3 piece	5tnj
+0193476003368	Homestyle Apple Sauce by That's Smart!	63	0.0	16.7	0.0	ONB		126|0.5 cup	5tvk
+0193968101411	Penne Rigate by Member's Mark	357	12.5	75.0	0.9	ONB		56|0.75 cup	5u1s
+0193476000558	Fudge Sandwich Creme Cookies by That's Smart!	457	5.7	71.4	17.1	ONB		35|35 g	5u3v
+0195602024889	Pistachios by Nice!	567	20.0	30.0	43.3	ONB		30|30 g	4h1f
+0194346001866	Mapple Roasted Sweet Potatoes by Great Value	128	1.1	21.8	4.2	ONB		454|1 tray	5ur2
+0190569124542	Eggplant by Green Giant	57	1.6	5.7	2.4	ONB		123|0.333 package	5usf
+0193968102715	Sparkling Water Black Cherry Pomegranate by Member's Mark	0	0.0	0.0	0.0	ONB		355|1 can	5utl
+0193476003795	Creamy French Dressing, Creamy French by That's Smart!	433	0.0	23.3	36.7	ONB		30|30 ml	5vac
+0190298000315	Tabasco Peppers in Vinegar by Louisiana Brand	33	0.0	6.7	0.0	ONB		30|23 pepper	5vj4
+0194346001040	Hand Pulled Simply Seasoned Rotisserie Chicken by Great Value	118	20.0	1.2	3.5	ONB		85|85 g	5vsk
+0190912100216	Fruit & Veggie Strip, Wildberry Apple by Pure Organic	321	0.0	78.6	0.0	ONB		14|14 g	5wih
+0193476001791	Chicken Broth, Chicken by That's Smart!	4	0.2	0.2	0.1	ONB		411|411 g	5wwg
+0190569299455	Grilled Veggies by Green Giant	40	1.0	9.1	0.0	ONB		99|0.25 package	4dro
+0193476001661	Beans & Franks Beans & Sliced Chicken Franks by That's Smart!	122	6.6	15.0	4.2	ONB		213|213 g	5x4c
+0193476000787	Spaghetti Rings by That's Smart!	64	1.9	13.4	0.3	ONB		425|1 container	5y42
+0193476005492	Sour Gummi Crawlers by That's Smart!	312	6.2	71.9	0.0	ONB		32|7 piece	5y91
+0193968350383	Pork Cheddar Jalapeño Smoked Sausage by Member's Mark	351	17.5	2.6	29.8	ONB		114|1 link	5yd6
+0193968074579	Spicy Chicken Breast Fillet With Rib Meat by Member's Mark	188	16.5	17.1	5.9	ONB		170|170 g	5yl4
+0193476004365	Yellow Cling Irregular Sliced Peaches in Light Syrup by That's Smart!	56	0.8	14.3	0.0	ONB		126|126 g	5yld
+0193908001689	Chocolate Sea Salt by Rxbar	404	23.1	44.2	17.3	ONB		52|1 bar	5yn5
+0194283101629	Original Beef Jerky by Circle K	286	46.4	17.9	1.8	ONB		28|1 oz	5ys2
+0193937000301	Spicy Soy Noodles by A-Sha	347	11.6	66.3	4.7	ONB		95|1 package	5ys6
+0190646630393	Oatgurt Black Cherry Fruit on the Bottom by Oatly	113	2.0	16.0	4.7	ONB		150|1 container	5ysl
+0194346020362	Apple Fritter by Great Value	410	5.1	84.6	5.1	ONB		39|0.25 cup	5yvs
+0193968075217	Natural Triple Berry Blend by Member's Mark	57	0.7	14.3	0.7	ONB		140|1 cup	5zcv
+0193968318918	Maple Syrup by Member's Mark	367	0.0	86.7	0.0	ONB		30|30 ml	5zi6
+0190569124610	Original Cauliflower Gnocchi by Green Giant	147	5.3	30.0	1.0	ONB		150|1 cup	5zo7
+0190569124238	Riced Veggies Cauliflower by Green Giant	24	2.4	4.7	0.0	ONB		85|0.75 cup	5ztk
+0190569123026	Veggie Tots Broccoli & Cheese by Green Giant	176	4.7	17.6	10.6	ONB		85|6 piece	6099
+0193968066116	Wild Caught Mahi Mahi by Member's Mark	88	18.6	0.0	0.4	ONB		113|1 piece	609a
+0193968016890	Pulp Free Orange Juice by Member's Mark	46	0.8	10.8	0.0	ONB		240|240 ml	609o
+0190646641023	Low Fat Oat Milk by Oatly	38	1.2	6.7	0.4	ONB		240|1 cup	60hd
+0190569304517	Veggie Fries Zucchini Garlic & Parmesan by Green Giant	212	4.7	27.1	9.4	ONB		85|11 frie	60hs
+0190569124764	Cauliflower, Cheese & Bacon Veggie Tots by Green Giant	176	3.5	17.6	10.6	ONB		85|6 piece	60pw
+0193968023119	Buffalo-Style Boneless Chicken Bites by Member's Mark	179	13.1	17.9	6.0	ONB		84|3 oz	60t5
+0193937000042	Tainan Style Noodle by A-Sha	305	10.5	61.0	3.2	ONB		95|95 g	60xa
+0193968319687	Pecan Caramel Clusters by Member's Mark	474	5.3	52.6	31.6	ONB		19|1 piece	615d
+0190646630188	Oatly! Strawberry Non-Dairy Frozen Dessert by Oatly	200	1.0	25.0	10.0	ONB		100|2 cup	615n
+0195893458776	Spicy Harissa Pita Chips by Graza	464	7.1	64.3	17.9	ONB		28|1 oz	61b2
+0193968052997	Raspberry Lemonade Juice by Member's Mark	46	0.0	11.2	0.0	ONB		240|240 ml	61ir
+0191414004446	Creamy Cookie Butter by Italione	600	1.5	53.3	40.0	ONB		15|1 tbsp	61m5
+0190569123101	Cauliflower Riced Veggies by Green Giant	24	2.4	4.7	0.0	ONB		85|0.75 cup	61q0
+0190569124726	Riced Cauliflower & Cheese Sauce Veggies by Green Giant	36	1.8	4.5	1.4	ONB		110|1 cup	61q6
+0190646630447	Raspberry Swirl Non-Dairy Frozen Dessert by Oatly	210	0.9	26.7	11.4	ONB		105|2 cup	61te
+0193968013417	Minced Garlic by Member's Mark	100	0.0	20.0	0.0	ONB		5|1 tsp	621e
+0195893194391	Extra Virgin Olive Oil by Graza	800	0.0	0.0	93.3	ONB		15|1 tbsp	6292
+0190569124627	Cauliflower & Spinach Gnocchi by Green Giant	173	7.3	25.3	0.7	ONB		150|1 cup	62b2
+0193968052980	Strawberry Lemonade Juice by Member's Mark	46	0.0	11.2	0.0	ONB		240|240 ml	62dv
+0193968060138	Whole Kernel Sweet Corn by Member's Mark	40	0.8	7.2	0.4	ONB		125|0.5 cup	3tyf
+0191414005238	Lemon Wafers by Italione	478	0.0	66.7	16.7	ONB		18|1 wafer	62pj
+0190646630089	Full Fat Oat Milk by Oatly	67	1.2	6.2	3.8	ONB		240|1 cup	jax
+0190646641016	Original Oatmilk by Oatly!	50	1.2	6.7	2.1	ONB	the	240|1 cup	jay
+0193968201920	Dark Chocolate Sea Salt Nut Bar by Member's Mark	475	15.0	40.0	35.0	ONB	the better and	40|1.41 oz	jhe
+0191011000605	Just Egg by Just	159	11.4	2.3	11.4	ONB	plant based substitute	44|3 tbsp	jlt
+0190646650070	Original Barista Edition Oatmilk by Oatly	58	1.2	6.7	2.9	ONB		240|1 cup	jp1
+0194346053896	Apple Pie by Great Value	293	3.0	35.4	16.2	ONB		99|1 pie	k28
+0191011000872	Folded Plant-Based Eggs by Just EGG	175	12.3	5.3	12.3	ONB		57|1 piece	k7w
+0194346053575	Shredded Cheddar and Mozzarella Cheese Alternative by Great Value	321	0.0	21.4	25.0	ONB		28|0.25 cup	k8s
+0190646641030	Chocolate Oat Milk by Oatly	62	1.2	10.0	1.5	ONB		240|1 cup	k9f
+0196005708338	Pure Vegetable Oil by Crisco	857	0.0	0.0	100.0	ONB		14|1 tbsp	kcx
+0193908005199	Blueberry Protein Bars by Rxbar	418	18.2	52.7	16.4	ONB		55|1 bar	kfp
+0193908002204	Vanilla Almond Protein Bar by Rxbar	404	23.1	46.2	15.4	ONB		52|1 bar	ki7
+0190646640026	Oat Milk by Oatly	50	1.2	6.7	2.1	ONB		240|1 cup	kp7
+0193968006747	Unsweetened Vanilla Almond by Member's Mark	12	0.4	0.4	1.0	ONB		240|1 cup	kr3
+0190646630164	Vanilla Frozen Dessert by Oatly!	220	1.0	24.0	13.0	ONB	the original non dairy	100|0.67 cup	kxk
+0190104060526	Dark Chocolate by Solen	475	7.5	57.5	25.0	ONB		40|6 piece	laf
+0193968050689	Skinless Boneless Tilapia Fillet by Member's Mark	80	15.9	0.0	1.3	ONB	portions	113|4 oz	lcs
+0193968100797	Better Nut Bar by Member's Mark	475	15.0	40.0	35.0	ONB	the	40|1 bar	lji
+0193968072674	Petite Dill Pickles by Member's Mark	0	0.0	3.6	0.0	ONB		28|	lri
+0193968044268	Roasted Red Pepper Hummus by Member's Mark	214	7.1	17.9	16.1	ONB		28|2 tbsp	lum
+0190646630171	Oat Ly! Chocolate Non-Dairy Frozen Dessert by Oatly	210	2.0	24.0	11.0	ONB		100|2 cup	m0b
+0194346002153	Extra Butter Popcorn by Great Value	514	5.7	48.6	31.4	ONB		35|	m22
+0193476004136	100% Honey by That's Smart!	286	0.0	81.0	0.0	ONB		21|1 tbsp	mb4
+0193968031206	Diced Tomatoes by Member's Mark	21	0.8	4.1	0.0	ONB		121|0.5 cup	mct
+0190569304579	Simply Steam Garlic and Herb Vegetable Medley by Green Giant	74	2.5	9.9	3.1	ONB		81|0.75 cup	md1
+0190569522188	Broccoli and Cheese Sauce by Green Giant	55	2.7	5.5	2.7	ONB		112|4 oz	md4
+0194346050130	Peanut Butter Protein Granola by Great Value	431	15.4	64.6	12.3	ONB		65|0.67 cup	md9
+0190646631178	Cream Cheese by Oatly	233	3.3	10.0	20.0	ONB		30|2 tbsp	mi0
+0190569522263	Broccoli Spears & Butter Sauce by Green Giant	45	2.7	6.2	1.8	ONB		112|4 oz	mii
+0196005243952	Pure Vegetable Oil by Crisco	857	0.0	0.0	100.0	ONB		14|1 tbsp	kcx
+0194346000586	Sourdough Bread by Great Value	245	8.2	46.9	3.1	ONB		49|1 slice	mi8
+0193968023218	Shrimp Scampi by Member's Mark	248	11.5	2.6	22.1	ONB		113|8 shrimp	mqt
+0195372823903	Original Black Tea Unsweetened by Just Ice Tea	0	0.0	0.0	0.0	ONB		480|1 bottle	n66
+0190484001508	Angel Hair by Barilla	357	12.5	73.2	1.8	ONB		56|0.125 pkg	n6n
+0190569537816	Green Beans & Almonds by Green Giant	60	2.7	6.7	2.7	ONB		75|0.75 cup	nlz
+0193476000497	Vanilla Sandwich Creme Cookies by That's Smart!	457	2.9	74.3	17.1	ONB		35|3 cookie	nm7
+0193968099978	2% Lactose Free Milk by Member's Mark	50	3.3	5.0	1.9	ONB		240|	nns
+0193476002767	Wild Berry Flavored Muffin Mix by That's Smart!	410	5.1	76.9	9.0	ONB		78|0.5 cup	nqj
+0193908000729	Rxbar Minis by Rxbar	385	23.1	46.2	13.5	ONB		26|	nt4
+0193968009649	Southern Style Waffle Fries by Member's Mark	190	2.4	26.2	8.3	ONB		84|1 cup	nut
+0190569123583	Zucchini Veggie Spirals by Green Giant	18	1.2	2.4	0.0	ONB		85|0.75 cup	nzq
+0193968320386	Spaghetti by Member's Mark	351	12.3	70.2	1.8	ONB		57|2 oz	o0u
+0193968074265	Five Cheese Bacon Macaroni by Member's Mark	205	11.3	15.4	10.8	ONB		195|1 cup	o7f
+0190646630195	Oatly! Coffee Non-Dairy Frozen Dessert by Oatly	210	1.0	24.0	12.0	ONB		100|2 cup	ocy
+0194346061815	Dried Tangerine by Great Value	357	0.0	71.4	0.0	ONB		28|1 oz	of9
+0193968064655	Chocolate Protein Shake by Member's Mark	49	9.2	1.5	0.9	ONB		325|1 carton	oh7
+0193908000743	Coconut Chocolate Blueberry Minis Protein Bar by Rxbar	423	23.1	42.3	19.2	ONB		26|1 bar	oph
+0193968073916	Yukon Gold Mashed Potatoes by Member's Mark	97	4.0	14.5	4.8	ONB		124|0.5 cup	os3
+0193908001788	Vanilla Almond Protein Bars by Rxbar	404	23.1	46.2	15.4	ONB		52|	oto
+0193937000318	Tingly Chili Wavy Noodles by A-Sha	316	11.6	66.3	1.1	ONB		95|1 package	p14
+0194346009725	Lemon Pie by Great Value	313	3.0	37.4	16.2	ONB		99|1 pie	p1s
+0193908006400	Protein Granola by Rxbar	450	16.7	55.0	21.7	ONB		60|0.5 cup	p34
+0193908001764	Maple Sea Salt Protein Bars by Rxbar	423	23.1	42.3	17.3	ONB		52|1 bar	p5l
+0193968152956	Organic Cage Free Brown Eggs Large by Member's Mark	140	12.0	0.0	10.0	ONB		50|1 egg	p6y
+0194346020614	Olive Tapenade Hummus by Great Value	214	7.1	14.3	14.3	ONB		28|2 tbsp	pcx
+0194283551844	Perfectly Peachy Rings by Circle K	333	3.7	81.5	0.0	ONB		27|3 piece	po4
+0193968030605	Buffalo Style Chicken Dip by Member's Mark	200	13.3	6.7	13.3	ONB		30|2 tbsp	pry
+0193968023140	Homestyle Boneless Chicken Bites by Member's Mark	190	15.5	20.2	6.0	ONB		84|3 oz	pu4
+0193476002743	Blueberry Muffin Mix by That's Smart!	410	5.1	75.6	9.0	ONB		78|	pwa
+0194346002856	Zero Sugar Cranberry Black Cherry Cocktail by Great Value	2	0.0	0.4	0.0	ONB		240|	q03
+0193968319397	Cranberry and Pecan Topping by Member's Mark	450	0.0	70.0	20.0	ONB		10|1 tbsp	q4o
+0193968326326	Half and Half by Member's Mark	133	3.3	3.3	10.0	ONB		30|2 tbsp	q6k
+0193968194345	Fruity Snacks by Member's Mark	304	4.3	73.9	0.0	ONB		23|1 pouch	q8d
+0193476000107	Whole Grain Quick Oats by That's Smart!	375	12.5	67.5	6.2	ONB		40|0.5 cup	qba
+0193968159658	Italian Herb by Member's Mark	0	0.0	0.0	0.0	ONB		0.8|	qcv
+0193968013431	Lightly Salted Cashews by Member's Mark	643	17.9	25.0	53.6	ONB		28|1 oz	qju
+0196005242504	All-Vegetable Shortening by Crisco	917	0.0	0.0	100.0	ONB		12|1 tbsp	qjv
+0193908002518	Chocolate Raspberry Protein Bars by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	qqy
+0193968077730	Italian Style Beef Meatballs by Member's Mark	294	14.1	7.1	23.5	ONB		85|	quf
+0190646630522	Oatgurt Mixed Berry Fruit on the Bottom by Oatly	113	2.0	16.0	4.7	ONB		150|1 container	qvx
+0193968053628	Natural Blueberries by Member's Mark	58	0.7	13.6	0.7	ONB		155|1 cup	res
+0194346002412	Vanilla Dessert Shells by Great Value	250	4.2	58.3	0.0	ONB		24|1 shell	ric
+0190298000476	Red Rooster Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|1 tsp	riu
+0194346009527	Madeleines by Great Value	475	5.0	52.5	25.0	ONB		40|2 cookie	rom
+0193968321338	Animal Crackers by Member's Mark	400	6.7	80.0	6.7	ONB		30|16 cracker	rr8
+0191414012007	Milk Chocolate Waffle Cones by Italione	500	7.0	70.0	20.0	ONB		20|2 piece	rsq
+0193968087760	Oat Bites by Member's Mark	351	5.4	70.3	10.8	ONB		37|	rus
+0193908005113	Blueberry Protein Bar by Rxbar	404	23.1	46.2	13.5	ONB		52|1 bar	l1q
+0194346061785	Sweetened Dried Mangos by Great Value	325	2.5	80.0	0.0	ONB		40|6 slice	rwq
+0196005242344	All-Vegetable Shortening by Crisco	917	0.0	0.0	100.0	ONB		12|1 tbsp	qjv
+0193476000930	Pimento Stuffed Spanish Manzanilla Olives by That's Smart!	167	0.0	6.7	16.7	ONB		15|7 olive	s1m
+0193476000978	Medium Salsa by That's Smart!	32	0.0	6.5	0.0	ONB		31|2 tbsp	s5l
+0193476000732	Saltine Crackers by That's Smart!	467	6.7	73.3	10.0	ONB		15|5 cracker	scc
+0194346002931	Pesto Tortellini by Great Value	193	4.1	13.8	14.1	ONB		269|1 package	sd7
+0193476000985	Fried Pork Skins by That's Smart!	571	57.1	0.0	42.9	ONB		14|0.5 oz	si9
+0193968324964	Honey BBQ Beef Snack Sticks by Member's Mark	357	28.6	14.3	21.4	ONB		28|1 stick	sq0
+0193968159108	Praline Pecans by Member's Mark	559	5.9	52.9	38.2	ONB		34|0.25 cup	t0p
+0194346002504	Maple Flavored Chicken Sausage Patties by Great Value	212	18.2	3.0	12.1	ONB		33|1 piece	t91
+0190569505037	Street Corn Southwestern Style by Green Giant	88	2.2	16.5	2.8	ONB		91|0.67 cup	t9i
+0190569298960	Riced Veggies by Green Giant	360	20.0	64.0	4.0	ONB		50|0.25 cup	td1
+0193968148096	Jasmine Rice by Member's Mark	360	8.0	78.0	2.0	ONB		50|0.25 cup	tia
+0194346009732	Chocolate Creme Pie by Great Value	333	3.0	40.4	18.2	ONB		99|1 pie	tiw
+0193968155216	Pineapple Spears by Member's Mark	64	0.0	17.1	0.0	ONB		140|0.5 cup	tqb
+0194346050123	Birthday Cake Granola by Great Value	415	9.4	67.9	11.3	ONB		53|0.5 cup	tvm
+0194346000227	Yellow Popping Corn by Great Value	333	12.1	75.8	3.0	ONB		33|2 tbsp	u5q
+0193476003818	Ranch Dressing by That's Smart!	333	0.0	6.7	33.3	ONB		30|2 tbsp	u9s
+0194346009749	Strawberry Creme Pie by Great Value	313	3.0	40.4	15.2	ONB		99|1 pie	ug5
+0193968066123	Wild Caught Raw Argentine Red Shrimp by Member's Mark	71	16.8	0.0	0.4	ONB		113|4 oz	uj4
+0193476002439	Crinkle Cut French Fried Potatoes by That's Smart!	167	2.4	26.2	6.0	ONB		84|3 oz	v5q
+0190912100544	Organic Strawberry Banana Layered Fruit Bars by Pure Organic	333	0.0	83.3	0.0	ONB		18|	v5y
+0193908002778	Rxbar by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	vwx
+0191011001275	Just Egg by Just	159	11.4	2.3	11.4	ONB	plant based substitute	44|3 tbsp	jlt
+0193968072094	Pumpkin Pecan Soft Baked Clusters by Member's Mark	429	5.7	60.0	20.0	ONB		35|	wcz
+0194346019861	Red Velvet Almonds by Great Value	536	7.1	53.6	35.7	ONB		28|	wf5
+0193476003047	White Enriched Bread by That's Smart!	267	8.9	53.3	3.3	ONB		45|	wio
+0193968050672	Pacific Flounder by Member's Mark	71	15.0	0.0	0.4	ONB		113|4 oz	woo
+0193908002907	Plant Protein Bar by Rxbar	404	19.2	50.0	15.4	ONB		52|1 bar	wyn
+0193476001272	Creamy Peanut Butter by That's Smart!	562	21.9	25.0	46.9	ONB		32|	x50
+0194346054916	Pitted Prunes by Great Value	250	2.5	57.5	0.0	ONB		40|5 prune	xg9
+0193476002965	Vanilla Frozen Dessert, Vanilla by That's Smart!	161	2.3	24.1	6.9	ONB		87|	xn3
+0190569164852	Sliced Beets by Green Giant	25	0.8	5.0	0.0	ONB		120|0.5 cup	xoe
+0193968072537	Cream Cheese by Member's Mark	321	7.1	7.1	32.1	ONB		28|	xst
+0190569124252	Riced Cauliflower Stuffing by Green Giant	55	1.8	10.0	0.9	ONB		110|1 cup	xz6
+0193968013943	Sliced Enriched White Hot Dog Buns by Member's Mark	279	9.3	53.5	2.3	ONB		43|1 bun	xzo
+0193968024819	Five Cheese Macaroni, Five Cheese by Member's Mark	164	7.2	19.5	6.7	ONB		195|1 cup	yem
+0194283101766	Original Beef Herky by Circle K	286	46.4	17.9	1.8	ONB		28|1 oz	yhf
+0193908002877	Mixed Berry by Rxbar	404	23.1	46.2	13.5	ONB		52|	ykj
+0193476003900	Worcestershire Sauce by That's Smart!	100	0.0	20.0	0.0	ONB		5|	ymt
+0195602057429	Butter Cookies by Nice	500	6.7	60.0	26.7	ONB		30|3 cookie	z7o
+0193968110161	Pitmarster Seasoned Pulled Pork by Member's Mark	107	15.5	0.0	4.8	ONB		84|3 oz	z7w
+0193968013424	Rich Extra Virgin Olive Oil by Member's Mark	800	0.0	0.0	93.3	ONB		15|	z8s
+0193968072858	Hamm by Member's Mark	107	17.9	3.6	1.8	ONB		28|1 slice	zm8
+0190569124030	Riced Veggies by Green Giant	360	20.0	64.0	4.0	ONB		50|0.25 cup	td1
+0195602003709	Hot Chocolate Covered Pretzels by Nice	467	6.7	73.3	16.7	ONB		30|6 pretzel	100n
+0193476002118	Bartlett Pear Halves by That's Smart!	64	0.0	16.4	0.0	ONB		140|	105l
+0194283250082	Thick Marshmallow Crispy Bar by Circle K	395	2.6	76.3	7.9	ONB		38|0.333 bar	1097
+0193476003115	Canola Oil by That's Smart!	857	0.0	0.0	100.0	ONB		14|	10nn
+0193476001692	Short Cut Green Beans by That's Smart!	17	0.8	3.3	0.0	ONB		120|0.5 cup	10pa
+0193476001463	Shell Pasta With a Creamy Cheese Sauce Dinner by That's Smart!	319	11.5	44.2	10.6	ONB		113|	10qw
+0193908110060	Rx Am Chocolate Oats by Rxbar	403	19.4	54.8	14.5	ONB		62|1 cup	10v3
+0193476001678	Pinto Beans by That's Smart!	77	3.9	13.1	0.4	ONB		130|	10vk
+0193476000701	Lemon Artificially Flavored With Other Natural Flavors Cookies by That's Smart!	440	4.0	68.0	16.0	ONB		25|	11lq
+0194346020096	Mixed Berry Hand Pies by Great Value	357	4.3	51.4	14.3	ONB		70|1 pie	11o2
+0193476000435	Extra Sharp Cheddar Cheese, Extra Sharp Cheddar by That's Smart!	393	21.4	3.6	32.1	ONB		28|	11sa
+0190298000438	Louisiana Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|1 tsp	122e
+0194283101476	Hot and Spicy Pork Rinds by Circle K	500	57.1	0.0	32.1	ONB		14|0.5 oz	129v
+0193476000688	Fig Bars by That's Smart!	333	3.0	69.7	6.1	ONB		33|2 cookie	12o7
+0193476003269	Sweet Peas, Sweet by That's Smart!	79	5.6	13.5	0.0	ONB		89|0.667 cup	12z7
+0190912100018	Layered Fruit Bars by Pure Organic	333	0.0	83.3	0.0	ONB		18|	13a7
+0193476003863	Butter Syrup by That's Smart!	367	0.0	96.7	0.0	ONB		30|2 tbsp	1445
+0193968050016	Half and Half by Member's Mark	133	3.3	3.3	10.0	ONB		30|2 tbsp	q6k
+0194346020072	Cherry Pie by Great Value	331	2.2	39.0	18.4	ONB		136|0.2 pie	14o8
+0195515031394	Grilled Chicken & Paramsean by Whole Foods	121	8.5	17.6	2.4	ONB		340|1 container	14ot
+0194346002894	Roasted Poland Enchiladas by Great Value	143	5.4	17.8	6.2	ONB		258|1 package	14wx
+0193476002088	Raspberry Apple Sauce by That's Smart!	62	0.0	15.0	0.0	ONB		113|4 oz	15e4
+0193968023102	Chicken Patties by Member's Mark	224	13.2	15.8	13.2	ONB		76|1 piece	15jr
+0193968027278	Maraschino by Member's Mark	200	0.0	40.0	0.0	ONB		5|	15rl
+0190569609841	Broccoli and Cheese Sauce by Green Giant	55	2.7	5.5	2.7	ONB		112|4 oz	md4
+0190912100933	Peach and Carrot by Pure Organic	300	0.0	85.0	0.0	ONB		20|	16yc
+0190569124566	Veggie Spirals by Green Giant	18	1.2	2.4	0.0	ONB		85|0.75 cup	174e
+0194575060900	Ice Cream by Milk	347	5.7	33.1	21.8	ONB		124|0.667 cup	1757
+0193968031114	Broccoli Normandy by Member's Mark	29	2.4	5.9	0.0	ONB		85|1 cup	177z
+0190104060557	Milk Chocolate With Caramel & Sea Salt by solen	475	7.5	57.5	25.0	ONB		40|	17hx
+0193476000770	Spaghetti in Tomato Sauce With Meat, Meat by That's Smart!	66	2.6	9.4	2.1	ONB		425|	186y
+0190298000728	Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|	18i1
+0190569123279	Cauliflower With Lemon & Garlic Riced Veggies, Cauliflower With Lemon & Garlic by Green Giant	35	2.4	5.9	0.0	ONB		85|0.75 cup	18r9
+0190569522232	Honey Glazed Carrots by Green Giant	78	0.9	12.2	3.0	ONB		115|1 cup	19ch
+0193476003740	Elbow Enriched Macaroni Product by That's Smart!	369	13.8	73.8	0.8	ONB		65|0.5 cup	19wf
+0190646630423	The Original Oatly by Oatly	106	2.4	12.4	5.3	ONB		170|1 cup	1a67
+0193908070258	Rx Kids Protein Bars by Rxbar	394	15.2	54.6	15.2	ONB		33|	1a8g
+0193908005311	Chocolate Am by Rxbar	418	18.2	50.9	18.2	ONB		55|1 bar	1abf
+0195602024803	Fruit Snacks by Nice	323	3.2	77.4	0.0	ONB		31|14 piece	1ah5
+0194346001989	Salted Caramel Apple French Toast Bake by Great Value	211	3.5	27.2	10.5	ONB		114|1 cup	1am0
+0193968072902	Milk 1% by Member's Mark	42	3.3	5.4	1.0	ONB		240|1 cup	1atr
+0193968052973	Lemonade by Member's Mark	50	0.0	12.1	0.0	ONB		240|	1awo
+0190569610571	Green Giant Dino Veggies Tots by Green Giant	224	5.3	31.6	9.2	ONB		76|4 piece	1axm
+0194283101780	Teriyaki Beef Jerky by Circle K	286	46.4	21.4	3.6	ONB		28|	1b1g
+0193968155117	Praline Pecans by Member's Mark	559	5.9	52.9	38.2	ONB		34|0.25 cup	t0p
+0193476004457	Light Brown Sugar by That's Smart!	375	0.0	100.0	0.0	ONB		8|	1bdx
+0193968030599	Gouda Pimento Cheese Dip by Member's Mark	300	10.0	6.7	26.7	ONB		30|2 tbsp	1bur
+0193476004075	Black Tea Bags, Black by That's Smart!	0	0.0	0.0	0.0	ONB		1.8|	1c64
+0194346002887	Chili Relent Casserole by Great Value	129	4.3	14.1	5.9	ONB		255|1 package	1c8w
+0190569537809	Garden Vegetable Medley by Green Giant	71	2.0	14.1	0.5	ONB		99|1 cup	1ca0
+0190569123187	Cheddar & Bacon Mashed Cauliflower, Cheddar & Bacon by Green Giant	64	2.4	5.6	4.0	ONB		125|0.5 cup	1cga
+0190646630386	Oatgurt Peach by Oatly	107	2.0	15.3	4.7	ONB		150|	1cqu
+0193476000305	Maple and Brown Sugar by That's Smart!	372	9.3	74.4	4.7	ONB		43|1 packet	1cr2
+0194346002849	Zero Sugar Cranberry by Great Value	2	0.0	0.4	0.0	ONB		240|8 fl oz	1d2i
+0193937000257	Hello Kitty Chicken Noodle Soup by A-Sha	462	9.2	66.2	18.5	ONB		65|1 cup	1d3p
+0194346065035	Smores Trail Mix by Great Value	500	8.3	61.1	27.8	ONB		36|0.25 cup	1dfg
+0194346001965	Sweet Potato Souffle by Great Value	149	1.8	21.0	6.1	ONB		114|1 cup	1dp1
+0194575040810	Pancake Cookies by Milk	457	6.5	65.2	13.0	ONB		46|2 cookie	1e8x
+0193476000473	Vanilla Sugar Wafers by That's Smart!	500	3.1	75.0	21.9	ONB		32|4 wafer	1e8y
+0194346000005	Dark Chocolate With Almonds by Great Value	567	6.7	50.0	40.0	ONB		30|3 square	mdt
+0195515031424	Polenta, White Beans & Greens by Whole Foods	97	3.5	12.4	3.8	ONB		340|1 container	1ety
+0193476001036	Sweetened Condensed Milk by That's Smart!	410	7.7	56.4	9.0	ONB		39|	1euw
+0190099000262	Pure Plus, Aloe Vera Drink, Strawberry, Strawberry by Pure Plus	33	0.0	7.9	0.0	ONB		240|	1exs
+0193476001197	Mixed Nuts 80% Peanuts by That's Smart!	607	25.0	14.3	53.6	ONB		28|	1g6e
+0193968051747	Original Bratwurst by Member's Mark	337	18.6	3.5	26.7	ONB		86|1 grilled	1gdt
+0190484001522	Extra Wide Egg Noodles by Barilla	375	12.5	73.2	3.6	ONB		56|0.167 pkg	1glt
+0194575050710	Candy Cane Chocolate Truffle Crumb Cakes by Milk	455	3.0	66.7	18.2	ONB		33|	1gok
+0193908005137	Chocolate A.m. Bar by Rxbar	418	18.2	50.9	18.2	ONB		55|1 bar	1gqh
+0190104060519	Dollar General by solen	475	7.5	57.5	25.0	ONB		40|	1gur
+0194283550519	Chocolate Peanuts by Circle K	526	13.2	44.7	36.8	ONB		38|0.25 cup	1hac
+0193968072162	Mixed Vegetables by Member's Mark	60	2.4	13.2	0.0	ONB		83|0.667 cup	1hf0
+0193476001951	Diced Tomatoes by That's Smart!	21	0.8	4.1	0.0	ONB		121|0.5 cup	1hfz
+0193476002095	Yellow Cling Sliced Peaches in Heavy Syrup by That's Smart!	78	0.8	19.5	0.0	ONB		128|0.5 cup	1hlx
+0193968049096	Chicken Apple Smoked Sausage by Member's Mark	143	18.8	6.2	4.0	ONB		112|1 link	1is3
+0193476002705	Grape Flavored Drink, Grape by That's Smart!	6	0.0	1.7	0.0	ONB		240|	1isf
+0193476000121	Honey Nut Toasted Oats Sweetened Toasted Whole by That's Smart!	375	7.5	80.0	3.8	ONB		40|	1ito
+0193908001429	Layers by Rxbar	455	27.3	36.4	25.4	ONB		55|	1itx
+0194346080977	Birthday Cake Imstant Oatmeal by Great Value	371	8.6	77.1	5.7	ONB		35|1 packet	1j7i
+0191414006112	Preserves by Italione	250	0.0	65.0	0.0	ONB		20|	1jly
+0190104157530	Biscolata Pia by solen	440	4.0	60.0	20.0	ONB		25|0.88 oz	1jom
+0190569522300	Baby Vegetable Medley by Green Giant	49	1.9	8.7	1.0	ONB		103|0.75 cup	1jt7
+0193968059859	Spicy Chicken Sandwich by Member's Mark	218	14.5	18.6	9.3	ONB		193|1 sandwich	1jz5
+0193908002891	Rxbar by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	vwx
+0194575040414	Sugar Cookies by Milk	478	4.3	67.4	15.2	ONB		46|2 cookie	1k28
+0194346050178	Foidles by Great Value	417	5.6	69.4	12.5	ONB		36|1 decorated	1k2t
+0192548300060	Cranberry Black Cherry Juice by Clover Valley	50	0.0	12.9	0.0	ONB		240|0.125 bottle	1k6c
+0190569504269	Riced Vehgie Blends by Green Giant	100	4.7	10.6	4.1	ONB		170|1 cup	1kai
+0194346059386	Pitted Prunes by Great Value	250	2.5	57.5	0.0	ONB		40|5 prune	xg9
+0191414003081	Pomegranate Vinegar by Italione	27	0.0	0.0	0.0	ONB		15|	1kus
+0190569124221	Zucchini Veggie Spirals by Green Giant	18	1.2	2.4	0.0	ONB		85|0.75 cup	nzq
+0194346038664	Pineapple Coconut Cake Bites by Great Value	447	4.7	55.3	24.7	ONB		85|3 piece	1l2p
+0195602056415	White Chocolate Truffles by Nice	567	10.0	40.0	43.3	ONB		30|3 piece	1lej
+0193968024291	Pumpkin Pie Made With Real Dickinson Pumpkin, Cane Sugar & Real Cream, Pumpkin Pie by Member's Mark	281	3.9	31.2	15.6	ONB		128|0.125 pie	1lm1
+0190569124191	Riced Veggies by Green Giant	360	20.0	64.0	4.0	ONB		50|0.25 cup	td1
+0190569124023	Riced Veggies by Green Giant	360	20.0	64.0	4.0	ONB		50|0.25 cup	td1
+0194283552001	Chocolate Peanuts by Circle K	526	13.2	44.7	36.8	ONB		38|0.25 cup	1hac
+0193908002211	Rxbar by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	vwx
+0190569124245	Riced Veggies by Green Giant	360	20.0	64.0	4.0	ONB		50|0.25 cup	td1
+0190569124788	Veggie Spirals by Green Giant	18	1.2	2.4	0.0	ONB		85|0.75 cup	174e
+0193908000750	Rxbar Minis by Rxbar	385	23.1	46.2	13.5	ONB		26|	nt4
+0190484001454	Spaghetti by Barilla	357	12.5	75.0	1.8	ONB	pasta 16oz	56|2 oz	jiz
+0193968031213	Diced Tomatoes by Member's Mark	21	0.8	4.1	0.0	ONB		121|0.5 cup	mct
+0193908006493	Chocolate Sea Salt Protein Bar by Rxbar	385	23.1	44.2	15.4	ONB		52|1 bar	jby
+0193476002446	Crinkle Cut French Fried Potatoes by That's Smart!	167	2.4	26.2	6.0	ONB		84|3 oz	v5q
+0194346052783	Honey Roasted Peanuts by Great Value	633	20.0	26.7	50.0	ONB		30|0.25 cup	m1q
+0190298000230	Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|	18i1
+0190569108405	Cut Green Beans by Green Giant	17	0.8	3.3	0.0	ONB		120|0.5 cup	qwp
+0193908002501	Rxbar by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	vwx
+0190298000278	Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|	18i1
+0190298000247	Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|	18i1
+0193476004549	100% Honey by That's Smart!	286	0.0	81.0	0.0	ONB		21|1 tbsp	mb4
+0193908001269	Rxbar by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	vwx
+0194346000432	Sugar Cookies by Great Value	486	5.4	64.9	24.3	ONB		37|	uot
+0190569298953	Riced Veggies by Green Giant	360	20.0	64.0	4.0	ONB		50|0.25 cup	td1
+0193908006349	Rxbar by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	vwx
+0193908002754	Protein Bar by Rxbar	385	23.1	42.3	17.3	ONB		52|	snm
+0193968072148	Broccoli Normandy by Member's Mark	29	2.4	5.9	0.0	ONB		85|1 cup	177z
+0193476004631	White Enriched Bread by That's Smart!	267	8.9	53.3	3.3	ONB		45|	wio
+0193968091538	Chicken Apple Smoked Sausage by Member's Mark	143	18.8	6.2	4.0	ONB		112|1 link	1is3
+0190569124795	Veggie Spirals by Green Giant	18	1.2	2.4	0.0	ONB		85|0.75 cup	174e
+0193476004198	Light Brown Sugar by That's Smart!	375	0.0	100.0	0.0	ONB		8|	1bdx
+0193476003764	Creamy Peanut Butter by That's Smart!	562	21.9	25.0	46.9	ONB		32|	x50
+0194346000487	Assorted Cookies by Great Value	500	3.9	57.7	26.9	ONB		26|2 cookie	og8
+0193476004846	Bartlett Pear Halves by That's Smart!	64	0.0	16.4	0.0	ONB		140|	105l
+0194346003778	Pecan Pie by Great Value	424	4.3	54.4	21.7	ONB		92|1 pie	kx3
+0194283552193	Perfectly Peachy Rings by Circle K	333	3.7	81.5	0.0	ONB		27|3 piece	po4
+0190569124047	Riced Veggies by Green Giant	360	20.0	64.0	4.0	ONB		50|0.25 cup	td1
+0193908002761	Protein Bar by Rxbar	385	23.1	42.3	17.3	ONB		52|	snm
+0193476003689	Pinto Beans by That's Smart!	77	3.9	13.1	0.4	ONB		130|	10vk
+0190298001749	Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|	18i1
+0193908001696	Rxbar by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	vwx
+0190298000292	Louisiana Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|1 tsp	122e
+0193908005281	Rxbar by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	vwx
+0193908001672	Rxbar by Rxbar	404	23.1	44.2	15.4	ONB		52|1 bar	vwx
+0193908006264	Protein Granola by Rxbar	450	16.7	55.0	21.7	ONB		60|0.5 cup	p34
+0194283551646	Chocolate Peanuts by Circle K	526	13.2	44.7	36.8	ONB		38|0.25 cup	1hac
+0194346020560	Coleslaw by Great Value	160	1.0	15.0	11.0	ONB		100|0.5 cup	10ip
+0190569298946	Riced Veggies by Green Giant	360	20.0	64.0	4.0	ONB		50|0.25 cup	td1
+0194346053902	Apple Pie by Great Value	293	3.0	35.4	16.2	ONB		99|1 pie	k28
+0193908000774	Vanilla Almond Protein Bar by Rxbar	404	23.1	46.2	15.4	ONB		52|1 bar	ki7
+0190298000100	Hot Sauce by Louisiana Brand	0	0.0	0.0	0.0	ONB		5|	18i1

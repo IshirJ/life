@@ -1,0 +1,7 @@
+0529003600104	Halloumi Cheese by Charalambides Christis Ltd.	296	20.0	0.0	24.0	ONB		25|1 slice	1tdn
+0526330002007	La Chocolaterie De Provence, White & Coconut Chocolate, Coconut by La Chocolaterie De Provence	575	10.0	52.5	37.5	ONB		40|4 piece	2ers
+0526330001994	La Chocolaterie De Provence, Milk Chocolate by La Chocolaterie De Provence	550	7.5	57.5	35.0	ONB		40|4 piece	2w84
+0526330002045	La Chocolaterie De Provence, Dark & Orange Chocolate by La Chocolaterie De Provence	525	5.0	60.0	30.0	ONB		40|4 piece	3tcu
+0526330001987	La Chocolaterie De Provence, Gourmet Line White Chocolate by La Chocolaterie De Provence	550	10.0	60.0	32.5	ONB		40|4 piece	47ru
+0526330002052	La Chocolaterie De Provence, Dark Chocolate, Pomegranate by La Chocolaterie De Provence	525	5.0	60.0	30.0	ONB		40|4 piece	506y
+0526330001901	La Chocolaterie De Provence, Classic Line Milk Chocolate by La Chocolaterie De Provence	550	7.5	55.0	32.5	ONB		40|8 piece	1kvb

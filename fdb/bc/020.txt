@@ -1,0 +1,183 @@
+0205368203609	Key Food, Smoked Gouda Cheese by Key Food	321	28.6	3.6	25.0	ONB		28|1 oz	1mqk
+0206922006025	Yancey's Fancy, X-sharp Cheddar Cheese by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|1 oz	1nhm
+0202200708803	Swiss Cheeses by Face Rock Creamery	429	28.6	0.0	32.1	ONB		28|1 oz	1oes
+0208294211670	Hormel, Always Tender, Extra Lean Pork Tenderloin, Teriyaki by Hormel	116	17.0	4.5	3.6	ONB		112|4 oz	1qad
+0202200309802	Beecher's, Smoked Flagship Handmade Cheese by Face Rock Creamery	429	25.0	3.6	32.1	ONB		28|1 oz	1ruy
+0208600831042	Hormel, Cure 81, Classic Dinner Ham by Hormel	119	16.7	2.4	4.2	ONB		84|3 oz	1slw
+0207299006885	Cheddar Cheese - Extra Sharp by Great Lakes Cheese	393	25.0	3.6	32.1	ONB		28|1 oz	1szh
+0208974300007	Jarlsberg, Reduced Fat Swiss Cheese by Jarlsberg	250	32.1	0.0	12.5	ONB		28|1 oz	1t05
+0206832806456	Frico, Mild Edam Cheese by Frico	321	25.0	0.0	25.0	ONB		28|1 oz	1t49
+0208045007613	Red Hoop Cheddar Cheese by Wisconsin Farms	393	25.0	3.6	32.1	ONB		28|1 oz	1th6
+0206808310253	Canadian Cheddar Cheese - Sharp by Ottawa	429	21.4	0.0	35.7	ONB		28|1 oz	1u05
+0208530500001	Smoke Master, Black Forest Ham With Natural Juices by Boar's Head	107	17.9	3.6	1.8	ONB		56|2 oz	1uof
+0207909709281	Jennie-o, Over Roasted Turkey Breast by Jennie-O	107	21.4	1.8	0.9	ONB		56|2 oz	1uwo
+0202700906129	Pcc, Chicken Sausage, Mild Italian by Pcc	117	19.2	1.1	3.2	ONB		94|1 link	1zhf
+0205964208466	Flagship Handmade Cheese by Beecher's Handmade Cheese	429	25.0	3.6	32.1	ONB		28|1 oz	20g9
+0201360635929	7 Days, Bagel Chips by 7 Days	464	14.3	64.3	17.9	ONB		28|6 piece	2210
+0207299002948	Semi Soft Part-skim Cheese by Great Lakes Cheese	357	25.0	0.0	28.6	ONB		28|1 oz	24a2
+0207010403566	Shoprite, Muenster Cheese by Shoprite	357	25.0	3.6	28.6	ONB		28|1 oz	2590
+0205501522130	Butterball, Premium Young Turkey by Butterball	152	18.8	0.0	8.0	ONB		112|4 oz	25pm
+0205210004910	Key Food, Pepper Jack Cheese by Key Food	393	25.0	0.0	32.1	ONB		28|1 oz	25wg
+0203970510948	Silver Platter St. Louis Style Pork Spareribs by Kroger	214	15.2	0.0	17.0	ONB		112|4 oz	26ji
+0205300809463	Perdue, Fit & Easy, Chicken Breasts by Perdue	107	23.2	0.0	0.9	ONB		112|4 oz	28ma
+0207299005895	Hannah's Choice, Sharp Cheddar Cheese by Great Lakes Cheese	393	25.0	0.0	32.1	ONB		28|1 oz	2c1s
+0205964707921	Beecher's Handmade Cheese, Cheese by Beecher's Handmade Cheese	429	25.0	3.6	32.1	ONB		28|1 oz	2cjg
+0208295200000	Shady Brook Farms, Boneless Turkey Tenderloins by Cook's	116	25.0	0.0	0.5	ONB		112|4 oz	2dvw
+0205669309802	Belton Farm, Anco, Top Hat Cheddar Cheese by Belton Farm	411	25.0	0.0	35.7	ONB		28|1 oz	2gca
+0206419303170	Rumiano, Classic Cheddar Cheese by Rumiano Cheese Company	393	25.0	3.6	32.1	ONB		28|1 oz	2ggi
+0206320906125	Pcc, Breakfast Links Pork Sausage by Mondo & Sons	241	16.7	0.0	18.5	ONB		54|1 link	2gyb
+0207010004077	Shoprite, Muenster Cheese by Shoprite	357	25.0	3.6	28.6	ONB		28|1 oz	2590
+0206071612924	Organic Creamery, Organic Parmesan Cheese, Wisconsin Cheese by Organic Creamery	357	32.1	3.6	25.0	ONB		28|1 oz	2j8y
+0206330906122	Pcc, Turkey Sausage Breakfast Links by Pcc	130	22.2	0.0	3.7	ONB		54|1 link	2lcu
+0203293206498	Pcc, Mild Pork Sausage Bulk by Mondo & Sons	245	16.0	1.1	19.2	ONB		94|1 link	2ln1
+0205080706556	Breakfast Pork Sausage by Mondo & Sons Seattle	240	16.0	1.3	18.7	ONB		75|2.5 oz	2mwa
+0207104005492	Pineland Farms, Horseradish Cheddar Spreadable Cheese by Pineland Farms	214	10.7	7.1	16.1	ONB		28|1 oz	2nz5
+0206350407012	Pcc, Breakfast Turkey Sausage by Mondo & Sons	156	18.3	1.4	8.4	ONB		71|2.5 oz	2pvg
+0204734706997	Par Skim Milk Cheese by Chapala	286	25.0	0.0	21.4	ONB		28|1 oz	2r90
+0202200005704	Genuine Pecorino Romano by Face Rock Creamery	400	20.0	0.0	30.0	ONB		5|1 tbsp	2rak
+0208087400007	Grand Suisse, Emmentaler by Grand Suisse	393	28.6	0.0	32.1	ONB		28|1 oz	2vjo
+0202200805854	Aged Havarti Cheese by Face Rock Creamery	429	21.4	0.0	35.7	ONB		28|1 oz	2w2l
+0207299002825	Adams Reserve, New York Extra Sharp Cheddar by Great Lakes Cheese	393	25.0	3.6	32.1	ONB		28|1 oz	2wqr
+0206330106201	Pcc, Breakfast Links Turkey Sausage by Pcc	130	22.2	0.0	3.7	ONB		54|1 link	2wqt
+0201056000000	Prima Della, Sandwich Pepperoni by Prima Della	500	14.3	0.0	46.4	ONB		28|1 oz	2x6x
+0206068108638	Roundy's, Sun-dried Tomato, Chicken Flavored by Roundy's	107	19.6	2.7	1.3	ONB		112|4 oz	2xws
+0209742500001	Oven Roasted Turkey Breast by Butterball	125	25.0	1.8	1.8	ONB		56|56 g	259q
+0208320400009	Boar's Head, Sweet Slice, Boneless Smoked Ham With Natural Juices by Boar's Head	119	17.9	1.2	4.2	ONB		84|3 oz	31du
+0206687208467	Parrano, Original Cheese by Parrano	429	28.6	0.0	32.1	ONB		28|1 oz	3262
+0203150906127	Pcc, Mild Italian Pork Sausage by Pcc	245	16.0	1.1	19.2	ONB		94|1 link	32of
+0205323005583	Harvestland, Chicken Breast Tenderloins by Harvestland	107	23.2	0.0	0.9	ONB		112|4 oz	3330
+0208475300537	Giant, Grated Romano Cheese by Giant	393	28.6	0.0	28.6	ONB		28|1 oz	34hr
+0206871607748	Port Salut, Semi Soft Cheese by Port Salut	357	21.4	3.6	28.6	ONB		28|1 oz	34ie
+0207162704146	Il Giardino, Ricotta Salata Cheese, Sheep's Milk Cheese by Il Giardino	286	14.3	7.1	21.4	ONB		28|1 oz	34r4
+0203290206057	Pcc, Mild Italian Turkey Sausage by Mondo & Sons	128	21.3	1.1	4.3	ONB		94|1 link	35c4
+0206808309684	Ottawa, Canadian Cheddar Cheese by Ottawa	429	21.4	0.0	35.7	ONB		28|1 oz	360j
+0205267806895	Sharp Cheddar Cheese by Hannah's Choice	393	25.0	0.0	32.1	ONB		28|1 oz	36zc
+0202020403124	Provolone Cheese With Smoke Flavor by Saputo Cheese Usa Inc.	357	25.0	3.6	28.6	ONB		28|1 oz	374f
+0202594705396	Hummus by Bon D'Elie	96	3.6	7.1	7.1	ONB		28|1 oz	3896
+0201302618010	Meijer, Boneless Spiral Sliced Ham by Meijer	131	15.5	6.0	4.2	ONB		84|3 oz	3998
+0204055402035	Part-skim Ricotta Cheese by Los Altos Food Products Inc.	214	10.7	3.6	16.1	ONB		28|1 oz	39sz
+0206071813116	Pcc, Organic Creamery Parmesan Cheese by Organic Creamery	357	32.1	3.6	25.0	ONB		28|1 oz	3a9h
+0202200407737	Flagship Handmade Cheese by Face Rock Creamery	429	25.0	3.6	32.1	ONB		28|1 oz	3aeq
+0206886903293	Bashas', Bulk Cut Co-jack Cheese by Bashas'	393	25.0	3.6	32.1	ONB		28|1 oz	3ci2
+0202670106208	Chicken Sausage, Apple by Pcc	130	18.5	3.7	3.7	ONB		54|1 link	3eoi
+0207299006816	Belgioioso, Aged Asiago All Natural Cheese by Great Lakes Cheese	357	25.0	0.0	28.6	ONB		28|1 oz	3i90
+0202200706045	Greek Kefalotyri Cheese by Face Rock Creamery	304	21.4	3.6	25.0	ONB		28|1 oz	3iej
+0208876011995	Hormel, Classic Dinner Ham by Hormel	119	16.7	2.4	4.2	ONB		84|3 oz	3jyo
+0201139708809	Ford Farm, English Goat Cheddar Cheese by Ford Farm	393	21.4	0.0	32.1	ONB		28|1 oz	3kjk
+0202200107804	Cambazola, Soft Ripened Cheese by Face Rock Creamery	429	14.3	0.0	42.9	ONB		28|1 oz	3kxy
+0205295000005	Boar's Head, Turkey Breast by Boar's Head	107	23.2	0.0	1.8	ONB		56|2 oz	3lti
+0205210003470	Pepper Jack Cheese by Key Food	393	25.0	0.0	32.1	ONB		28|1 oz	3msc
+0202200108078	Traditional Halloumi by Face Rock Creamery	312	21.2	2.5	25.0	ONB		40|1 slice	3nn3
+0207906709567	Jennie-o, Hickory Smoked Sun Dried Tomato Turkey Breast by Jennie-O	107	21.4	1.8	1.8	ONB		56|2 oz	3olq
+0206828210359	Doux De Montagne, Creamy French Mountain Cheese by Doux De Montagne	321	21.4	0.0	25.0	ONB		28|1 oz	3orn
+0202200508168	Monterey Jack by Face Rock Creamery	429	25.0	3.6	32.1	ONB		28|1 oz	3p1h
+0207711546159	Pederson's, Uncured Smoked Boneless Ham by Pederson's	179	22.6	3.6	7.1	ONB		84|3 oz	3pci
+0205890110895	Beeler's, Incured Ham by Beeler's	143	20.2	1.2	6.0	ONB		84|3 oz	3r4o
+0201758107199	Lean Hot Italian Sausage Chicken Patties by Lupo's	143	16.1	1.8	8.0	ONB		112|4 oz	3ro3
+0208293912066	Hormel, Always Tender, Extra Lean Pork Center Cut Loin Filet, Honey Mustard by Hormel	125	17.9	3.6	4.5	ONB		112|4 oz	3tjx
+0207122900007	O Donnell's, Corned Beef Brisket by O Donnell's	179	13.4	0.0	13.4	ONB		112|112 g	3tz9
+0203722020435	Hormel, Cure 81, Classic Dinner Ham by Hormel	119	16.7	2.4	4.2	ONB		84|3 oz	1slw
+0202730707208	Pcc, Mild Italian Chicken Sausage by Mondo & Sons	117	19.2	1.1	3.2	ONB		94|1 link	3vhv
+0205371109394	Harvestland, Fresh Organic Chicken by Harvestland	143	19.6	0.0	7.1	ONB		112|4 oz	3w1x
+0207010603928	Shoprite, Muenster Cheese by Shoprite	357	25.0	3.6	28.6	ONB		28|1 oz	2590
+0203662806229	Hempler's, Canadian Style Bacon by Hempler's	143	19.6	1.8	5.4	ONB		56|2 oz	3x4t
+0201758997448	Lupo's, Chicken Patties, Lean Italian Sausage by Lupo's	143	17.0	1.8	8.0	ONB		112|4 oz	3xh0
+0208315900002	Ahold, Premium Pastrami by Ahold	125	21.4	0.0	3.6	ONB		56|2 oz	3xx2
+0203293006531	Pcc, Pork Sausage, Mild Italian by Mondo & Sons	245	16.0	1.1	19.2	ONB		94|94 g	3ye2
+0207299003907	Oro Del Tempo, Piave Cheese by Great Lakes Cheese	468	28.6	0.0	39.3	ONB		28|1 oz	418e
+0200574607180	Turkey Ham by Jennie-O	107	14.3	3.6	7.1	ONB		56|2 oz	4360
+0205526508393	Ocean Spray, Yorkshire Wensleydale Cheese With Cranberries by Ocean Spray	393	17.9	14.3	28.6	ONB		28|1 oz	450v
+0207323900004	Foodhold, Cooked Ham by Foodhold	107	16.1	1.8	3.6	ONB		56|2 oz	45tu
+0207926404954	Montchevre, Bucheron, Soft Ripened Goat Cheese by Betin Inc.	250	14.3	3.6	21.4	ONB		28|1 oz	47x6
+0207010604314	Muenster Cheese by Shoprite	357	21.4	0.0	28.6	ONB		28|28 g	3j5v
+0203300607690	Kentucky Legend, Smoked Pork Chops, Center Cut by Kentucky Legend	176	24.7	0.0	8.2	ONB		85|3 oz	4b6t
+0207299004799	Habco Sales, Sharp Cheddar Cheese by Great Lakes Cheese	393	25.0	0.0	32.1	ONB		28|1 oz	4bfc
+0202200408338	Spicy 3 Pepper Cheddar by Face Rock Creamery	429	25.0	3.6	32.1	ONB		28|1 oz	4c7h
+0205368011150	Harvestland, Fresh Organic Chicken by Key Food	116	21.4	0.0	2.7	ONB		112|4 oz	4e4n
+0202015902977	Myzithra by Marketime Foods	286	14.3	7.1	21.4	ONB		28|1 oz	4ggl
+0202791802911	R & P Food Processing, Fresh Cactus by R & P Food Processing	42	0.7	9.9	0.7	ONB		142|1 cup	4gsc
+0208466400000	Boar's Head Brand, Longhorn Colby All Natural Cheese by Boar's Head	393	25.0	3.6	32.1	ONB		28|1 oz	4jhr
+0207127004793	Shoprite, Longhorn Style Colby Cheese by Shoprite	393	25.0	3.6	32.1	ONB		28|1 oz	4k1w
+0207029203836	Cheddar Cheese - Extra Sharp by Shoprite	393	25.0	3.6	32.1	ONB		28|1 oz	4lt3
+0208285410877	Hormel, Always Tender, Extra Lean Pork Center Cut Loin Filet, Original by Hormel	116	17.0	0.9	4.5	ONB		112|4 oz	4m85
+0205303408984	Boneless Skinless Chicken Thigh Filets by Perdue	116	19.6	0.0	5.4	ONB		112|4 oz	4n7v
+0202200505921	Just Jack by Face Rock Creamery	393	25.0	0.0	35.7	ONB		28|1 oz	4nc2
+0201050000006	Prima Della, Genoa Salami by Prima Della	375	21.4	0.0	32.1	ONB		56|2 oz	4no5
+0202200710622	Aged Cheddar by Face Rock Creamery	429	25.0	3.6	32.1	ONB		28|1 oz	4nv1
+0207798507357	Vintage 5 Year, Aged 5 Years Gouda Cheese by Vintage	500	32.1	0.0	39.3	ONB		28|1 oz	4o5f
+0209910203765	Royal Hollandia, Smoked Processed Cheese by Royal	286	17.9	0.0	21.4	ONB		28|1 oz	4rgh
+0203150206050	Pcc, Mild Italian Pork Sausage by Pcc	245	16.0	1.1	19.2	ONB		94|1 link	32of
+0208302105991	La Panzanella, Multigrain Mini Croccantini by La Panzanella	400	12.0	76.0	6.0	ONB		25|5 cracker	4sa4
+0203795800569	Telula, Fruit Vegetable Juice Beverage by Telula	42	0.0	11.0	0.0	ONB		236|8 oz	4svx
+0205712607978	Ricotta Salata Cheese by Il Villaggio	250	17.9	0.0	17.9	ONB		28|1 oz	4tx3
+0209910403844	Cream Bay, Muenster Cheese by Royal	393	25.0	0.0	32.1	ONB		28|1 oz	4u5l
+0206871809531	Port Salut, Semi Soft Cheese by Port Salut	357	21.4	3.6	28.6	ONB		28|1 oz	34ie
+0208323208183	Semi Soft Part-skim Cheese by Tine Sa	357	25.0	0.0	28.6	ONB		28|1 oz	4vnh
+0202200910091	Grand Camebert, Soft Ripened Cheese by Face Rock Creamery	357	17.9	3.6	32.1	ONB		28|1 oz	4vz9
+0208525000004	Pepper Brand Ham by Boar's Head	107	17.9	3.6	1.8	ONB		56|2 oz	4wns
+0202940912294	Apple Wood Smoked Uncured Ham Steak With Natural Juices by Niman Ranch	119	19.0	1.2	4.2	ONB		84|3 oz	4xzi
+0208930812445	Jones Dairy Farm, Dainty Ham With Natural Juices by Jones Dairy Farm	119	17.9	2.4	4.8	ONB		84|3 oz	4zle
+0204330404006	Family Classic Pepperoni Sticks by Hempler's	451	25.5	9.8	43.1	ONB		51|1 stick	50a3
+0201360635745	7 Days, Bagel Chips, Cinnamon Raisin by 7 Days	464	10.7	67.9	17.9	ONB		28|6 piece	512q
+0205964408828	Beecher's Handmade Cheese, Flagship by Beecher's Handmade Cheese	429	25.0	3.6	32.1	ONB		28|1 oz	514w
+0206836304613	El Mexicano, Queso Panela Cheese by El Mexicano	321	21.4	0.0	25.0	ONB		28|1 oz	528c
+0207829609661	Beecher's Handmade Cheese, Extra Aged Handmade Flagship Cheese by Beecher's Handmade Cheese	429	25.0	3.6	32.1	ONB		28|1 oz	52ip
+0202625000001	Jennie-o, Turkey Wings by Jennie-O	161	20.5	0.9	8.9	ONB		112|4 oz	53qd
+0206678309685	Fol Epi Semisoft Cheese by Fol Epi	393	25.0	0.0	32.1	ONB		28|1 oz	549d
+0206330000004	Pasteurized Process American Cheese Slices, American by Pcc	368	21.0	5.3	31.6	ONB		19|1 slice	560a
+0208295205173	Cook's, Everyday Cuts, Ham Steak by Cook's	138	13.8	4.6	6.9	ONB		87|87 g	57c2
+0202963518602	All Natural Uncured Boneless Ham by Beeler's	107	17.9	1.8	4.5	ONB		56|2 oz	57iv
+0208526800009	Olive Loaf by Boar's Head	214	10.7	1.8	17.9	ONB		56|2 oz	58cy
+0203780710293	Ranger, the Free Range Chicken, Frying Chicken, Whole by Draper Valley Farms	214	18.8	0.0	15.2	ONB		112|4 oz	59iy
+0208290411197	Hormel, Pork Center Cut Loin Filet, Mesquite Barbecue by Hormel	107	17.0	1.8	3.6	ONB		112|4 oz	5ama
+0208978200006	American Deli Cheese by Land O' Lakes	357	17.9	7.1	28.6	ONB		28|1 oz	5axm
+0206878903294	Bashas', Bulk Cut Monterey Jack Cheese by Bashas'	393	25.0	0.0	32.1	ONB		28|1 oz	5ck2
+0208549400002	Wunderbar, German Brand, Bologna, Made With Pork, Chicken, Beef by Wunderbar	286	10.7	5.4	25.0	ONB		56|2 oz	5cot
+0206301909435	Rushing Waters Fisheries, Cajun Hickory Smoked Salmon by Rushing Waters Fisheries	228	24.6	0.0	14.0	ONB		57|2 oz	5cy7
+0206304707366	Rushing Waters, Hickory Smoked Salmon, Lemon Dill by Rushing Waters	228	24.6	0.0	14.0	ONB		57|2 oz	5ewz
+0203566406853	Smoked Turkey Wings by Roundy's	186	19.5	0.0	11.5	ONB		113|113 g	5feh
+0207299004584	Adams Reserve, New York Extra Sharp Cheddar Cheese by Great Lakes Cheese	393	25.0	3.6	32.1	ONB		28|1 oz	5gis
+0203518002379	Salt Pork Belly by Farmland	607	7.1	0.0	62.5	ONB		56|2 oz	5isl
+0205302305635	Perdue, Boneless Skinless Chicken, Chicken by Perdue	107	23.2	0.0	1.8	ONB		112|4 oz	5kgv
+0205365803444	Key Food, Gouda Cheese by Key Food	393	25.0	3.6	32.1	ONB		28|1 oz	5o5n
+0205767208465	Beecher's Handmade Cheese, Just Jack by Beecher's Handmade Cheese	393	25.0	0.0	35.7	ONB		28|1 oz	5oe8
+0205531605988	Lean Turkey Ham by Jennie-O	107	12.5	3.6	5.4	ONB		56|56 g	1z80
+0202011004637	Colby Cheese by Cady Creek Farms	393	25.0	3.6	32.1	ONB		28|1 oz	5rq2
+0206876703490	Bashas', Bulk Longhorn Colby Cheese by Bashas'	393	25.0	0.0	32.1	ONB		28|1 oz	5rql
+0201258805298	Markets of Meijer, Fresh Ground Beef by Markets Of Meijer	214	18.8	0.0	15.2	ONB		112|4 oz	5tb4
+0205364804558	Key Food, Fontina Cheese by Key Food	429	28.6	3.6	32.1	ONB		28|28 g	5tzg
+0202710106205	Pcc, Italian Chicken Sausage, Hot by Pcc	117	19.2	1.1	4.3	ONB		94|1 link	5ubo
+0206925908111	Yancey's Fancy, Smoked Cheese by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|1 oz	5ull
+0204020805908	Pcc, Hot Italian Turkey Sausage by Pcc	128	21.3	1.1	4.3	ONB		94|1 link	5ump
+0205360505596	Key Food, Edam Cheese by Key Food	357	28.6	3.6	25.0	ONB		28|1 oz	5ux2
+0206876803442	Bashas', Bulk Longhorn Colby Cheese by Bashas'	393	25.0	0.0	32.1	ONB		28|1 oz	5rql
+0205322909158	Harvestland, Fresh Chicken Breasts, Boneless, Skinless by Harvestland	107	23.2	0.0	0.9	ONB		112|4 oz	5y53
+0206909404004	Pcc, Myzithra by Pcc	286	14.3	7.1	21.4	ONB		28|1 oz	ure
+0206880003241	Bashas', Bulk Cut Pepper Jack Cheese by Bashas'	393	21.4	0.0	32.1	ONB		28|1 oz	vnt
+0208927900001	Ahold, German Brand Bologna by Ahold	286	12.5	3.6	23.2	ONB		56|2 oz	vpe
+0202200509608	"vampire Slayer" Garlic Cheddar by Face Rock Creamery	429	25.0	3.6	32.1	ONB			wvx
+0202002903901	Scandic Farmer Cheese by Marketime Foods	357	25.0	0.0	25.0	ONB		28|1 oz	10gc
+0206711216376	Alta Langa, Latur Cheese by Caseificio Dell'Alta Langa	282	12.9	1.8	24.6	ONB		28|1 oz	13hw
+0206838404724	El Mexicano, Queso Casero Whole Milk Fresh Cheese by El Mexicano	321	21.4	0.0	28.6	ONB		28|1 oz	13p1
+0203180000000	Turkey Breakfast Sausage Links by Jennie.O	135	16.7	0.0	8.3	ONB		48|2 link	14bl
+0200098502091	El Mexicano, Part Skim Milk Cheese by El Mexicano	321	21.4	0.0	28.6	ONB		28|1 oz	16zf
+0206032308873	Palazzina, Hand Wrapped Smoked Mozzarella Cheese by Palazzina,Suprema,Savencia	321	21.4	3.6	25.0	ONB		28|1 oz	193y
+0207103003604	Boar's Head, Creamy Blue Cheese Crumbles by Boar's Head	321	21.4	0.0	28.6	ONB		28|0.25 cup	1azy
+0201872517003	Kentucky Legend, Oven Roasted Turkey Breast Browned in Oil by Kentucky Legend	107	17.9	3.6	1.8	ONB		56|2 oz	1cnj
+0208357100002	Giant, Shredded Parmesan Cheese by Giant	321	32.1	3.6	21.4	ONB		28|1 oz	1dn1
+0202014909434	Gruyere Cheese by Mifroma	429	28.6	0.0	32.1	ONB		28|1 oz	1dv1
+0206792203760	Key Food, Blue Cheese by Key Food	357	28.6	0.0	28.6	ONB		28|1 oz	1ely
+0205525411243	Wensleydale Creamery, Real Yorkshire Wensleydale Cheese With Apricots by Wensleydale Creamery	357	17.9	17.9	25.0	ONB		28|1 oz	1f55
+0208824000002	Jennie-o, Sun Dried Tomato Turkey Breast by Jennie-O	89	21.4	1.8	0.9	ONB		56|2 oz	1g9m
+0202200107682	Raw Milk Cheddar Cheese by Face Rock Creamery	429	25.0	3.6	32.1	ONB		28|1 oz	1ggj
+0207000007132	Shoprite, Swiss Cheese by Shoprite	357	28.6	3.6	28.6	ONB		28|1 oz	1ggw
+0205322808703	Harvestland, Chicken Breasts by Harvestland	107	23.2	0.0	0.9	ONB		112|4 oz	1gkq
+0203710705399	Farmland, Half Boneless Hickory Smoked Ham by Farmland	143	11.9	8.3	6.0	ONB		84|3 oz	1kqf
+0206909004402	Pcc, Myzithra by Pcc	286	14.3	7.1	21.4	ONB		28|1 oz	ure
+0204169908270	Belgioioso, Vegetarian Parmesan Cheese by Belgioioso	393	35.7	0.0	25.0	ONB		28|	1joa
+0201872711012	Kentucky Legend, Oven Roasted Turkey Breast Browned in Oil by Kentucky Legend	107	17.9	3.6	1.8	ONB		56|2 oz	1cnj
+0206672905036	Swiss Cheese by Jarlsberg	250	32.1	0.0	12.5	ONB		28|	18ki
+0206909303505	Pcc, Myzithra by Pcc	286	14.3	7.1	21.4	ONB		28|1 oz	ure
+0207005806501	Shoprite, Swiss Cheese by Shoprite	357	28.6	3.6	28.6	ONB		28|1 oz	1ggw
+0206909203607	Pcc, Myzithra by Pcc	286	14.3	7.1	21.4	ONB		28|1 oz	ure
+0204169706838	Belgioioso, Vegetarian Parmesan Cheese by Belgioioso	393	35.7	0.0	25.0	ONB		28|	1joa

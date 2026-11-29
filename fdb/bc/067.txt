@@ -1,0 +1,804 @@
+0675684122128	100% Pure Organic Maple Syrup by great northern, Great Northern Maple Products	357	0.0	88.3	0.0	ONB		60|0.25 cup	1mf6
+0679844104658	De Waflebakkers Chocolate Chip Pancakes by De Wafelbakkers	239	4.3	41.9	5.1	ONB		117|3 pancake	1mg9
+0678523070550	Glutino, Crispy Cookie Thins, Cranberry Orange by Glutino	467	3.3	46.7	20.0	ONB		30|2 cookie	1mvs
+0673803042814	Imported Cheese by Finlandia	393	28.6	0.0	28.6	ONB		28|1 oz	1n25
+0671372800026	Cocoa Snap Cookies by Shasha	467	6.7	73.3	15.0	ONB		30|30 g	1naw
+0673803042678	Finlandia, Gruyere Cheese by Finlandia	393	25.0	0.0	32.1	ONB		28|1 oz	1nj8
+0678926923125	Yellow Cling Sliced Peaches by Gabriela	50	0.7	12.1	0.0	ONB		140|140 g	1nza
+0670433092035	Hot Smoked Uncured Organic Chicken Sausage, Hot Smoked by Smart Chicken	141	17.6	2.4	7.1	ONB		85|85 g	1okv
+0672824122017	Gourmet Biscotti by Biscotti Brothers Bakery	480	8.0	68.0	20.0	ONB		25|25 g	1opd
+0679844109127	European Style Waffles by De Wafelbakkers	465	7.0	53.5	23.3	ONB		43|43 g	1p4l
+0670579466677	Fruiti-o, Chia Seed Drink, Coconut by Scripture Creations	48	0.0	11.7	0.0	ONB		290|290 ml	1p9n
+0674438699695	Brown Glazed Butternut Squash by Burnett	182	1.8	23.6	10.0	ONB		110|0.667 cup	1par
+0679757500103	Crackers by Ktm Services	494	7.1	68.2	21.2	ONB		42.5|42.5 g	1pb1
+0673367204505	Asian Taste, Coconut Milk by Walong Marketing	222	2.2	1.1	23.3	ONB		90|90 ml	1pfw
+0672583430118	Ivy's Vintage Reserve Cheddar Cheese by Jana Foods	429	25.0	0.0	35.7	ONB		28|28 g	1phs
+0679757691504	Sour Watermelons by Ktm Services	350	6.7	80.0	0.0	ONB		30|30 g	1q8q
+0674503001163	Unrefined Cane Sugar by Billington's	375	0.0	100.0	0.0	ONB		4|1 tsp	1qqc
+0672640007901	Genovese Pesto With Truffles by Selezione Tartufi	417	5.0	5.0	41.7	ONB		60|60 g	1qr3
+0678523070451	Glutino, Gluten Free Cookies, Double Chocolate Chip by Glutino	429	3.6	67.9	21.4	ONB		28|28 g	1rjm
+0672583334041	100% Goat's Milk Goat Cheese by Jana Foods	429	21.4	0.0	35.7	ONB		28|28 g	1s0t
+0674806009033	Jugo De Zanahoria by Rp Foods Llc.	43	0.0	10.7	0.0	ONB		140|140 ml	1s1m
+0674971198068	Dancing Deer, Chocolate Sea Salt Stars Shortbread Cookies by Dancing Deer Baking Company	500	7.1	57.1	28.6	ONB		28|28 g	1skd
+0679948101645	Great Day Garbanzo Beans by Nature's Earthly Choice	92	5.4	15.4	1.5	ONB		130|0.5 cup	1t3q
+0673538061388	Belveder, Beetroot Salad With Onions (grated) by Belveder	40	1.0	8.0	0.0	ONB		100|100 g	1t9p
+0670433092042	Cooked Sweet Italian Uncured Chicken Sausage by Smart Chicken	143	17.9	1.2	8.3	ONB		84|3 oz	1v5k
+0674971545046	Chocolate Peppermint Truffle Dessert Bites by Dancing Deer Baking Company	429	4.8	57.1	23.8	ONB		42|42 g	1vg9
+0672824122024	Chocolate Almond Bites & Bits Gourmet Biscotti by Biscotti Brothers Bakery	480	12.0	68.0	18.0	ONB		25|25 g	1vox
+0670433091328	Roasted Red Pepper and Tomato Soup by Smart Chicken	65	2.0	5.3	4.5	ONB		245|245 g	1vyn
+0677636000089	Buffalo Chicken Pizza by Cape Cod Cafe Pizza	211	11.8	19.7	8.6	ONB		152|2 slice	1w1q
+0671372700043	Shasha Co., Buckwheat Snack, Ginger & Cinnamon by Shasha	400	12.7	69.1	9.1	ONB		55|55 g	1w7v
+0673803080007	Swiss Premium Cheese Slices by Finlandia	350	30.0	5.0	30.0	ONB		20|1 slice	1wnj
+0673367534800	Masagana, Sardines in Tomato Sauce Chili Added by Walong Marketing	100	12.0	2.0	5.0	ONB		100|100 g	1wuw
+0674174003626	Salsa by Backwoods Food Mfg.	36	0.0	7.1	0.0	ONB		28|1 oz	1wvu
+0679948100532	Red & White Quinoa Organic Grain Blend by Nature's Earthly Choice	175	5.8	25.8	5.0	ONB		120|0.5 cup	1y6x
+0677294991125	Tomato Basil Pasta Sauce Non Gmo by Cucina Antica	40	1.8	6.2	0.9	ONB		113|0.5 cup	1ydg
+0675941003559	Protein Drink by New Whey Nutrition	24	2.0	4.1	0.0	ONB		591|591 ml	1yff
+0679948100242	Organic Sprouted Blend by Nature's Earthly Choice	372	9.3	72.1	4.7	ONB		43|0.25 cup	1zdf
+0670171882332	Crunchin' Kernels, White Cheddar, Half-popped Popcorn by Kernel Season's	607	7.1	60.7	32.1	ONB		28|28 g	1zps
+0671372501008	Organic Spelt Bread Crumbs by Shasha	367	13.3	73.3	3.3	ONB		30|30 g	205y
+0678523038529	Glutino, Premium Squares Gluten Free Table Cracker, Original by Glutino	471	5.9	73.5	17.6	ONB		34|3 cracker	209x
+0679757800159	Coconut Crunch Candy by Ktm Services	320	10.0	60.0	10.0	ONB		10|2 pc	20cl
+0672824122031	Gourmet Biscotti Bites & Bits by Biscotti Brothers Bakery	480	12.0	68.0	18.0	ONB		25|25 g	212s
+0673166006546	Bacon Horseradish Dip & Spread by Dutch Valley Food Distributors	281	6.2	12.5	25.0	ONB		32|32 g	21jp
+0678523038598	Glutino, Gluten Free Snack Crackers, Sea Salt by Glutino	452	9.7	67.7	16.1	ONB		31|31 g	21os
+0671372700807	Original Gingerbread Cookies by Shasha	433	6.7	73.3	13.3	ONB		30|3 cookie	21vr
+0671959000023	Organic Corn Thins by Real Foods Pty Ltd	383	8.3	66.7	8.3	ONB		12|12 g	22c6
+0679844104429	Buttermilk Mini Pancakes, Buttermilk by De Wafelbakkers	218	4.5	40.0	4.5	ONB		110|11 pancake	22fm
+0675714700067	Cavalier, Milk Cocoa Bar With Broken Hazelnuts Sweetened With Steviol Glycosides, Milk Hazelnuts by Cavalier Nv	465	9.3	41.9	37.2	ONB		43|43 g	23wm
+0678108144539	Aloe Drink by Jayone	46	0.0	11.2	0.0	ONB		240|8 oz	2414
+0672640205000	Black Winter Truffle Oil by Selezione Tartufi	900	0.0	0.0	100.0	ONB		5|5 ml	24b5
+0672890202002	Chili Mixins by Munster Specialty Products Llc	348	8.7	65.2	6.5	ONB		23|23 g	24f6
+0671521410502	Wide Sliced Bread by Little northen backhouse	258	1.5	51.5	5.3	ONB		66|66 g	24fa
+0671372500032	Cocoa Snaps Cookies, Cocoa Snaps by Shasha	467	6.7	73.3	15.0	ONB		30|30 g	24w1
+0670541871416	Delpozzo, Yodka Sauce by Media Galleries	92	1.7	5.0	7.5	ONB		120|120 ml	25do
+0672361000311	African Peri Peri Rub by Rub With Love	167	0.0	33.3	0.0	ONB		3|3 g	25gb
+0673259307222	Samarco's Bakery, White Bread by Samarco's Bakery	250	7.8	46.9	3.9	ONB		64|64 g	25q9
+0673367002705	Crispy Rice Bar by Walong Marketing	510	4.0	60.0	24.0	ONB		50|50 g	2627
+0670541619063	Grimaldi Candies, Chocolate Covered Potato Chips by Media Galleries	525	7.5	57.5	30.0	ONB		40|40 g	26gw
+0677294997301	Organic Balsamico Dressing by Cucina Antica	333	0.0	6.7	36.7	ONB		30|30 g	26v5
+0677294998032	Organic Spicy Marinara Pasta Sauce, Spicy Marinara by Cucina Antica	40	1.8	5.3	1.3	ONB		113|0.5 cup	26y2
+0675260250955	Gaslamp Popcorn Co, Flavored Popcorn, Sweet Fiesta Lime by Gaslamp Popcorn Company	500	7.1	53.6	32.1	ONB		28|28 g	26yz
+0674971546050	Baking co Chocolate Chunk Brownies by Dancing Deer Baking Company	408	5.6	54.9	22.5	ONB		71|71 g	272t
+0672724790200	Buffalo Style Hot Wings by Kountry Boys Sausage	181	16.0	3.2	12.8	ONB		94|94 g	27f1
+0679844105303	Unicorn Funfetti Mini Pancakes by De Wafelbakkers	227	4.5	40.9	4.5	ONB		110|11 pancake	27m6
+0670579465700	Isabela, 1005 Instant Coffee by Scripture Creations	280	5.0	65.0	0.0	ONB		2|2 g	27ov
+0670433092806	Chicken Breast Tenders by Smart Chicken	269	16.7	11.5	16.7	ONB		78|78 g	2870
+0678523043073	Gluten Free Toaster Pastry, Frosted Blueberry by Glutino	339	1.6	64.5	9.7	ONB		62|62 g	28f0
+0674971533043	Dancing Deer Baking Co, Dessert Bites, Zesty Lemon by Dancing Deer Baking Company	405	4.8	66.7	11.9	ONB		42|42 g	28r0
+0675625102035	Organic Sprouted Wheat Kernels by One Degree Organic Foods	233	10.0	40.0	1.7	ONB		30|30 g	28rq
+0672640256002	Black Truffle Salt 5% by Selezione Tartufi	0	0.0	0.0	0.0	ONB		1|1 g	28wq
+0675941003474	Pomegranate Acai, Blueberry Protein Sports Drink by New Whey Nutrition	24	2.0	4.1	0.0	ONB		591|1 bottle	29fl
+0678629850070	Kii Naturals, Rock Creek, Crisps Raw Almond With Apricot by Kii Naturals	400	10.0	65.0	12.5	ONB		20|20 g	29ie
+0670452700812	Bento Express, Soy Wrapped California Roll by Bento Express	165	3.5	24.0	6.0	ONB		200|200 g	29p4
+0670541344361	Brioche Dinner Rolls by Media Galleries	286	9.5	52.4	3.6	ONB		42|42 g	2a0t
+0678523036174	Glutino, Gluten Free Seeded Bread by Glutino	276	3.5	44.8	10.3	ONB		29|29 g	2a3o
+0678523040430	Glutino, Buffalo Style Pretzels by Glutino	433	3.3	73.3	16.7	ONB		30|30 g	2afy
+0675260109000	Gaslamp Popcorn Co, Kettle Corn, Sweet and Salty by Gaslamp Popcorn Company	464	3.6	78.6	16.1	ONB		28|28 g	2al6
+0674563551110	Redstone's, Belgian Chocolate by Redstone Foods Inc.	535	7.0	55.8	32.6	ONB		43|0.5 bar	2aq6
+0675625325182	Sprouted Steel Cut Oats by One Degree Organic Foods	400	17.8	66.7	6.7	ONB		45|45 g	2asj
+0675941003467	Sports Drink by New Whey Nutrition	24	2.0	4.1	0.0	ONB		591|1 bottle	2bct
+0675625201004	Veganic Lentil Grain Bread by One Degree Organic Foods	189	10.8	40.5	1.4	ONB		37|1 slice	2bwv
+0672010875048	Good Eats, Kickin' Turkey Chili With Beans by New England Country Foods Llc	102	6.3	12.6	3.1	ONB		254|254 g	2cc8
+0676502188883	Agave Lemonade by Big Island Organics	28	0.0	7.1	0.0	ONB		240|8 oz	2ce0
+0673367160085	Pepper Paste, Gochu-jang by Walong Marketing	100	5.0	20.0	0.0	ONB		20|20 g	2cw3
+0670541343708	The Baker's Wife, Rustic Sourdough Baguette by Media Galleries	214	7.1	42.9	0.0	ONB		28|28 g	2cxb
+0678108160034	Organic Chestnut by Jayone	200	4.0	40.0	2.5	ONB		100|100 g	2d0z
+0672713999270	Cold Brew Coffee by Funtastic Games	1	0.0	0.0	0.0	ONB		237|237 ml	2d1c
+0679224446019	Chunks of Milk Chocolate by Kimmie Candy Company	512	4.7	67.4	25.6	ONB		43|43 g	2de4
+0672642000757	Apple Cider Vinegar by Monari Federzoni	222	0.0	50.0	0.0	ONB		18|18 g	2dhu
+0677210090987	Coconut Clusters by Inno Foods	571	7.1	46.4	42.9	ONB		28|28 g	2dmj
+0674971180063	Dancing Deer Baking Co., Chocolate Almond Toffee by Dancing Deer Baking Company	480	4.0	60.0	24.0	ONB		25|25 g	2ej1
+0678523038611	Glutino, Gluten Free Snack Crackers, Rosemary & Olive Oil by Glutino	452	9.7	67.7	16.1	ONB		31|31 g	2euh
+0672824160163	Biscotti Brothers, Biscottini Cookies, Strawberry by Biscotti Brothers Bakery	462	7.7	76.9	13.5	ONB		26|26 g	2f8z
+0671521401203	Millet & Chia Buns, Millet & Chia by Little northen backhouse	275	1.2	55.0	6.2	ONB		80|1 bun	2fm3
+0679948100150	Basmati Rice by Nature's Earthly Choice	364	7.3	76.4	0.0	ONB		55|55 g	2fpv
+0670452700850	Philadelphia Roll by Bento Express	170	7.0	20.5	6.5	ONB		200|200 g	2g1i
+0679948738735	Nature's Earthly Choice, Raw Chia Seed by Nature's Earthly Choice	500	15.6	43.8	31.2	ONB		32|32 g	2gb3
+0679757688092	Li Hing Gummy Bears by Ktm Services	327	7.3	76.7	0.0	ONB		30|30 g	2gg3
+0675260108737	Popcorn by Gaslamp Popcorn Company	500	7.1	57.1	25.0	ONB		28|28 g	2git
+0674806007640	Coconut Water by Rp Foods Llc.	41	0.0	9.7	0.2	ONB		290|1 bottle	2heo
+0671896310193	Burning Bush Maple Sriracha Sauce by Zagers	100	0.0	20.0	0.0	ONB		5|5 ml	2hp4
+0677294999015	Garlic Marinara Pasta Sauce, Garlic Marinara by Cucina Antica	44	1.8	7.1	1.3	ONB		113|0.5 cup	2i5f
+0670452104344	Edamame by Bento Express	150	11.0	14.0	5.0	ONB		100|100 g	2i76
+0673803080052	Finlandia, Deli Slices Havarti Cheese by Finlandia	350	25.0	0.0	30.0	ONB		20|1 slice	2i8q
+0679757138016	Sour Lychee by Ktm Services	350	5.0	80.0	0.0	ONB		30|1 oz	2ic5
+0678430333052	Plantain Chips by Marcas Food Distributors/Mareli Corporation	536	3.6	67.9	28.6	ONB		28|28 g	2ic7
+0675565709066	Stromboli, Philly Style Beef & Cheese Wrapped in Dough by Bravo	250	11.7	35.7	7.1	ONB		196|196 g	2j03
+0672361000021	Chicken Rub by Rub With Love	333	0.0	66.7	0.0	ONB		3|3 g	2jvh
+0679757139846	Mini Gummy Bears by Ktm Services	350	7.1	80.4	0.0	ONB		28|28 g	2jwg
+0670171885005	Drizzle Brittle Popcorn Topping by Kernel Season's	322	0.0	82.9	0.0	ONB		41|41 g	2k3u
+0672640211001	Black Truffle Oil by Selezione Tartufi	900	0.0	0.0	100.0	ONB		5|5 ml	2kda
+0671606000291	Pulo, Small Island Marinade, Pineapple Tamarind by Pulo	100	0.0	20.0	0.0	ONB		15|15 g	2kf7
+0679757691528	Assorted Sour Candy by Ktm Services	350	6.7	80.0	0.0	ONB		30|30 g	2l8v
+0675625113017	Organic Hemp Seeds by One Degree Organic Foods	600	32.0	8.0	48.0	ONB		50|4 tbsp	2m7h
+0679224273844	Sunbursts, Sunflower Kernels Candy Coated Chocolatey by Kimmie Candy Company	523	9.3	55.8	32.6	ONB		43|43 g	2met
+0672890855635	Gourmet Oils by Munster Specialty Products Llc	857	0.0	0.0	100.0	ONB		14|14 g	2mlr
+0679757169201	Coconut Cookies by Ktm Services	500	10.0	60.0	30.0	ONB		10|1 cookie	2n27
+0676670004039	Macaron Multiflavor by Delizza Patisserie	455	9.1	57.6	24.2	ONB		33|3 macaron	2nmw
+0676181300897	Gourment Milk Chocolate With Hops by Firebird Chocolate	571	7.1	46.4	39.3	ONB		28|28 g	2ns0
+0679948101249	Riced Broccoli by Nature's Earthly Choice	29	1.7	5.8	0.0	ONB		120|0.5 cup	2o0x
+0672824115798	Italian Waffle Cookie by Biscotti Brothers Bakery	440	8.0	64.0	18.0	ONB		25|25 g	2o15
+0677294991163	Puttanesca Cooking Sauce by Cucina Antica	40	0.9	6.2	1.8	ONB		113|113 g	2o8j
+0670171119957	Popcorn Seasoning by Kernel Season's	500	0.0	100.0	0.0	ONB		1|1 g	2ok0
+0672890855628	Naturals Italiano by Munster Specialty Products Llc	857	0.0	0.0	100.0	ONB		14|1 tbsp	2om8
+0679948100884	Earthly Choice Farro Organic Italian Wheat by Nature's Earthly Choice	150	5.0	26.7	2.9	ONB		120|0.5 cup	2oqd
+0675625108631	Organic Sprouted Spelt Flour by One Degree Organic Foods	351	13.5	70.3	2.7	ONB		37|0.25 cup	2p5w
+0679757120417	Cracker by Ktm Services	464	7.1	67.9	23.2	ONB		28|28 g	2p8d
+0679757691610	Mix Arare by Ktm Services	367	6.7	86.7	0.0	ONB		30|30 g	2pba
+0671890101322	Mountain Fruit Co., Rhubarb & Berry Fruit Spread, Rhubarb & Strawberries by Mountain Fruit Co.	100	0.0	30.0	0.0	ONB		20|20 g	2pbq
+0674806008524	Fredhly Squeezed Kuii by Rp Foods Llc.	43	0.0	10.8	0.0	ONB		500|16.9 oz	2pu6
+0672642000733	Glaze With Balsamic Vinegar of Modena by Monari Federzoni	176	0.0	41.2	0.0	ONB		17|17 g	2pxt
+0678108144553	Aloe Drink by Jayone	46	0.0	11.2	0.0	ONB		240|8 oz	2414
+0675625374012	Sprouted Cacao O's by One Degree Organic Foods	400	13.3	73.3	8.3	ONB		30|0.75 cup	2q2q
+0678523010372	Glutino, Gluten Free Chocolate Covered Wafer Bites by Glutino	533	3.3	66.7	26.7	ONB		30|30 g	2q5i
+0675625454028	Sprouted Corn Tortillas by One Degree Organic Foods	286	10.7	46.4	7.1	ONB		28|1 tortilla	2qgj
+0674806009019	Carrot Juice With Mango Pulp by Rp Foods Llc.	43	0.0	11.4	0.0	ONB		140|140 ml	2qk1
+0678926960243	Tomato Ketchup by Gabriela	118	0.0	29.4	0.0	ONB		17|17 g	2qnm
+0678108144607	Instant Coffee Packet by Jayone	417	0.0	83.3	8.3	ONB		12|1 packet	2qta
+0679948100730	Tri-color Quinoa by Nature's Earthly Choice	372	14.0	62.8	5.8	ONB		43|0.25 cup	2rc5
+0677294999039	Spicy Marinara Pasta Sauce by Cucina Antica	44	1.8	7.1	1.3	ONB		113|0.5 cup	2rxa
+0670452700829	Bento Express, Vegetable California Roll by Bento Express	135	3.5	22.0	4.0	ONB		200|200 g	2s8j
+0676176024234	Tilapia Fillets by Ocean Bliss	97	20.4	0.0	1.8	ONB		113|113 g	2sbf
+0670579467421	Premium Raspberry Preserves, Raspberry by Scripture Creations	250	0.0	65.0	0.0	ONB		20|20 g	2ss4
+0678523040263	Glutino, Gluten Free Covered Pretzels Peppermint Yogurt by Glutino	467	0.0	73.3	20.0	ONB		30|30 g	2su7
+0679757688108	Li Hing Strawberry Sour Belts by Ktm Services	400	3.3	83.3	3.3	ONB		30|30 g	2sxl
+0673367616643	Taisun, Grass Jelly Drink, Coconut by Walong Marketing	38	0.0	9.4	0.0	ONB		319|10.8 oz	2szl
+0679757121728	3d Gummy Pineapple by Ktm Services	312	6.2	75.0	0.0	ONB		32|4 pc	2t05
+0673803042562	Cheese Wheel by Finlandia	321	25.0	0.0	28.6	ONB		28|28 g	2tag
+0677294998049	Organic Kale Tomato Basil Pasta Sauce, Kale Tomato Basil by Cucina Antica	40	1.8	5.3	1.3	ONB		113|0.5 cup	2tzr
+0670171886002	Crunchin' Kernels, Original, Half-popped Popcorn by Kernel Season's	571	3.6	57.1	28.6	ONB		28|0.5 cup	2ub9
+0674806008562	Mango Juice by Rp Foods Llc.	34	0.0	8.4	0.0	ONB		500|500 ml	2ui2
+0671372700203	Blueberry Almond Organic Clusters, Blueberry Almond by Shasha	400	12.7	67.3	9.1	ONB		55|55 g	2utj
+0675625372186	Sprouted Quick Oats by One Degree Organic Foods	400	17.1	65.7	7.1	ONB		35|35 g	2uuj
+0678452141017	Organic Brown Rice Angel Hair Pasta by Bgreen Food	345	7.3	72.7	1.8	ONB		55|55 g	2vch
+0672724730749	Smoked Pork Sausage With Garlic by Kountry Boys Sausage	268	17.9	1.8	19.6	ONB		56|2 oz	2vic
+0670433092097	Sweet Apple Uncured Organic Chicken Sausage, Sweet Apple by Smart Chicken	165	16.5	7.1	7.1	ONB		85|85 g	2vmk
+0674971486905	Classic Sugar Cookie Mix by Dancing Deer Baking Company	364	9.1	81.8	0.0	ONB		22|22 g	2vrt
+0672640211018	Italian-products, Black Truffle Oil by Selezione Tartufi	900	0.0	0.0	100.0	ONB		5|5 ml	2wpz
+0678523011072	Glutino, Gluten Free Breadcrumbs, Original by Glutino	367	10.0	76.7	3.3	ONB		30|30 g	2wrt
+0674971176066	Savory Shortbread by Dancing Deer Baking Company	500	7.1	53.6	28.6	ONB		28|28 g	2wye
+0675260108805	Popcorn by Gaslamp Popcorn Company	500	7.1	57.1	25.0	ONB		28|28 g	2git
+0670171202536	Blueberries & Cream Oatmeal Mix-ins by Kernel Season's	312	0.0	93.8	0.0	ONB		3.2|3.2 g	2xt4
+0670433091007	Organic Classic Chicken Bone Broth by Smart Chicken	25	4.2	0.4	0.8	ONB		240|8 oz	2y4d
+0678108404534	Organic Aloe Drink, Pomegranate by Jayone	22	0.3	5.0	0.0	ONB		360|12 oz	2y5s
+0675684122135	Great Northern, Organic Maple Syrup by great northern, Great Northern Maple Products	357	0.0	88.3	0.0	ONB		60|60 ml	2y8w
+0673803100262	Imported Butter Bars by Finlandia	714	0.0	0.0	78.6	ONB		14|1 tbsp	2yev
+0670433093209	Chicken 99% Lean Ground Chicken Breast by Smart Chicken	98	23.2	0.9	0.9	ONB		112|112 g	2z7u
+0675260108812	Authentic Kettle Corn by Gaslamp Popcorn Company	464	3.6	78.6	16.1	ONB		28|28 g	2z8z
+0673166007284	Darrenkamp's, Dip & Spread by Dutch Valley Food Distributors	312	6.2	15.6	25.0	ONB		32|32 g	2za0
+0674563551059	Redstone's, Dark Chocolate by Redstone Foods Inc.	512	7.0	44.2	46.5	ONB		43|0.5 bar	2zhj
+0671890101506	Boysenberries Jam by Mountain Fruit Co.	100	0.0	30.0	0.0	ONB		20|20 g	2zhq
+0673538062750	Polish Dill Pickles by Belveder	26	1.0	6.0	0.0	ONB		100|100 g	2zs5
+0674503001262	Unrefined Cane Sugar by Billington's	375	0.0	100.0	0.0	ONB		4|1 tsp	1qqc
+0677294991095	Puttanesca Cooking Sauce by Cucina Antica	40	0.9	6.2	1.8	ONB		113|113 g	2o8j
+0678108144133	Crunchy Rice Snack by Jayone	400	0.0	90.0	0.0	ONB		10|10 g	2zy0
+0675191220102	Red Raspberry Puree by The Perfect Puree Of Napa Valley	89	0.0	17.9	0.0	ONB		28|28 g	302t
+0678523043059	Glutino, Gluten Free Toaster Pastry, Strawberry, Strawberry by Glutino	339	1.6	64.5	9.7	ONB		62|62 g	306d
+0679948100136	Cilantro Lime Basmati Rice by Nature's Earthly Choice	364	7.3	76.4	0.0	ONB		55|55 g	30gs
+0672890855604	Oil Roasted Garlic by Munster Specialty Products Llc	733	0.0	6.7	80.0	ONB		15|15 ml	30mk
+0673367615356	Grass Jelly Drink by Walong Marketing	40	0.0	10.0	0.0	ONB		240|240 ml	30w9
+0675625351020	Veganic Sprouted Ancient Grain O's by One Degree Organic Foods	367	10.0	70.0	1.7	ONB		30|0.667 cup	30zz
+0671372700012	Cocoa Vanilla Organic Clusters, Cocoa Vanilla by Shasha	400	12.7	69.1	9.1	ONB		55|0.333 cup	318k
+0676670004022	Belgian Mini Chocolate Dipped Cream Puffs by Delizza Patisserie	300	5.0	27.5	18.8	ONB		80|6 puff	31b8
+0671720000061	Fruit Chew Pops by Tootsie	353	0.0	88.2	0.0	ONB		17|17 g	31lb
+0678523010310	Glutino, Wafer Bites, Hazelnut by Glutino	500	3.3	70.0	23.3	ONB		30|30 g	32qa
+0675625107030	Organic Spelt Flour by One Degree Organic Foods	333	13.3	70.0	1.7	ONB		30|30 g	33y8
+0675625451010	Sprouted Whole Grain Tortillas by One Degree Organic Foods	279	11.6	46.5	5.8	ONB		43|1 tortilla	343t
+0678108221629	Sliced Dried Shiitake Mushroom by Jayone	350	20.0	65.0	0.0	ONB		20|20 g	3515
+0675191627802	Lemon Zest by The Perfect Puree Of Napa Valley	214	0.0	53.6	0.0	ONB		28|1 oz	351o
+0679224475200	Natural Hot Rocks Chocorocks, Dark Chocolate With Chili Spices by Kimmie Candy Company	465	4.7	67.4	25.6	ONB		43|43 g	35j0
+0672824002074	Biscotti Brothers, Lemon Pizzelle, Lemon by Biscotti Brothers Bakery	500	6.2	62.5	21.9	ONB		16|16 g	3616
+0670579465410	Isabela, Premium Preserves, Strawberry by Scripture Creations	240	0.0	60.0	0.0	ONB		20|20 g	364c
+0678523030813	Glutino, Gluten Free Breakfast Bars, Strawberry by Glutino	375	5.0	72.5	8.8	ONB		40|1 bar	3678
+0679385000327	Rosemary Jelly by Rosebud Farm	267	6.7	66.7	0.0	ONB		15|15 g	36yl
+0675625356018	Sprouted Khorasan Honey O's by One Degree Organic Foods	333	10.0	70.0	3.3	ONB		30|0.667 cup	36zm
+0672824160125	Biscotti Brothers, Traditional Italian Biscottini, Lemon by Biscotti Brothers Bakery	462	7.7	73.1	13.5	ONB		26|26 g	374g
+0670433091304	Organic White Chicken Chili by Smart Chicken	106	7.8	9.4	4.9	ONB		245|245 g	379i
+0679948738827	Earthly Choice, Chia Goodness, Superfood Cereal, Chocolate Almond by Nature's Earthly Choice	433	16.7	46.7	23.3	ONB		30|30 g	37ev
+0670171884558	Crunchin' Kernels, Nacho Cheddar, Half-popped Popcorn by Kernel Season's	550	3.6	57.1	28.6	ONB		28|28 g	37pd
+0673803100101	Spreadable Butter With Canola Oil by Finlandia	643	0.0	0.0	71.4	ONB		14|1 tbsp	38ek
+0678523038079	Glutino, Macaroni Style Enriched Pasta by Glutino	364	7.3	74.6	0.9	ONB		55|55 g	38ev
+0678108147813	Scallion Korean Pancake by Jayone	212	4.7	27.1	9.4	ONB		85|3 oz	38ou
+0679948101508	Chocolate Superfood Blend by Nature's Earthly Choice	369	10.8	64.6	9.2	ONB		65|65 g	393m
+0673803045068	Finlandia, Heavenly Light, Swiss Cheese by Finlandia	286	28.6	3.6	14.3	ONB		28|28 g	397g
+0673497009124	Fat Bombs by Extraordinary bites	393	10.7	25.0	32.1	ONB		28|28 g	39kx
+0678108231550	Korean Kimchi Hot Sauce by Jayone	150	5.0	35.0	0.0	ONB		20|1 tbsp	39r1
+0676670008815	Mini Cream Puffs by Delizza Patisserie	312	8.0	18.0	26.0	ONB		50|4 cream	39vp
+0674438521323	Sliced Pastrami by Burnett	125	19.6	3.6	3.6	ONB		56|56 g	39zi
+0670541619070	Grimaldi Candies, Chips 'n Chocolate, Chocolate Covered Potato Chips by Media Galleries	500	5.0	57.5	32.5	ONB		40|40 g	3a7u
+0670433092028	Andouille Uncured Organic Chicken Sausage, Andouille by Smart Chicken	141	18.8	1.2	7.1	ONB		85|85 g	3ack
+0679948101638	Lentils by Nature's Earthly Choice	62	3.9	10.8	0.0	ONB		130|0.5 cup	3b9d
+0677294998216	Organic Imported Italian Passata, Strained Tomatoes by Cucina Antica	28	1.6	5.6	0.0	ONB		125|0.5 cup	3bh6
+0671372700401	Shasha, Organic Clusters, Buleberry, Almond by Shasha	400	12.7	67.3	9.1	ONB		55|55 g	3ceg
+0678523036150	Glutino, Gluten Free Bread, Cinnamon Raisin by Glutino	276	3.5	44.8	8.6	ONB		29|1 slice	3cm4
+0679757691511	Gummy Bears by Ktm Services	350	6.7	80.0	0.0	ONB		30|30 g	3d2u
+0675714700043	Milk Cocoa Bar, With Sweeteners From Stevia by Cavalier Nv	488	9.3	48.8	37.2	ONB		43|43 g	3d76
+0674806008364	Coconut Milk Drink by Rp Foods Llc.	55	0.3	7.6	2.8	ONB		290|1 bottle	3db5
+0672890876418	Toasted Sesame Seed Oil by Munster Specialty Products Llc	857	0.0	0.0	100.0	ONB		14|1 tbsp	3dd4
+0675625204005	Veganic Sesame Sunflower by One Degree Organic Foods	229	11.4	40.0	2.9	ONB		35|1 slice	3dwb
+0678926000451	Gabriela, Premium Popcorn Kettle Corn by Gabriela	471	8.8	55.9	26.5	ONB		34|34 g	3e5f
+0678523040485	Glutino, Peppermint Fudge Covered Pretzels by Glutino	467	3.3	73.3	20.0	ONB		30|30 g	3e94
+0679948100945	Mild, Nutty Flavor Maca Powder, Mild, Nutty by Nature's Earthly Choice	400	20.0	80.0	0.0	ONB		5|1 tsp	3eyd
+0675260108928	Gaslamp Popcorn Co, Malibu Mix Popcorn by Gaslamp Popcorn Company	500	7.1	71.4	17.9	ONB		28|1 oz	3f09
+0679948100518	Seven Grain Organic Grain Blend by Nature's Earthly Choice	150	3.3	23.3	5.0	ONB		120|0.5 cup	3f7v
+0679757188332	Li Hing Sour Pineapple Rings by Ktm Services	350	5.0	83.3	0.0	ONB		30|30 g	3fae
+0678523040515	Glutino, Gluten Free Big Pretzels by Glutino	400	3.3	80.0	8.3	ONB		30|3 pretzel	3fis
+0678629850087	Kii Naturals, Rock Creek Crisps, Moroccan Rosemary With Raisin by Kii Naturals	300	10.0	70.0	10.0	ONB		20|20 g	3fry
+0670171229854	Kernel Season's, Popped Popcorn, Lightly Salted by Kernel Season's	514	8.6	60.0	25.7	ONB		35|35 g	3g7n
+0675625105036	Organic Spelt Kernels by One Degree Organic Foods	333	13.3	70.0	1.7	ONB		30|30 g	3g9s
+0673316036584	Soft Pretzel Sausage Buns by Pretzilla	270	6.8	50.0	5.4	ONB		74|1 bun	3ge5
+0672824002029	Pizzelle Cookie by Biscotti Brothers Bakery	480	8.0	64.0	20.0	ONB		25|2 piece	3gn1
+0679948100129	Premium Quinoa by Nature's Earthly Choice	360	14.0	67.4	5.8	ONB		43|43 g	3gp7
+0679757168471	Premium Animal Cracker by Ktm Services	533	6.7	66.7	26.7	ONB		30|30 g	3guc
+0678523070369	Italian Creme Filled Cookie by Glutino	462	3.9	76.9	17.3	ONB		26|26 g	3hhf
+0675260250702	Gaslamp Popcorn Co, Holiday Cookie, Popcorn by Gaslamp Popcorn Company	500	7.1	57.1	28.6	ONB		28|28 g	3hx5
+0675260108720	Popcorn by Gaslamp Popcorn Company	500	7.1	57.1	25.0	ONB		28|28 g	2git
+0678452142786	Macaroni Sorghum by Bgreen Food	321	14.3	62.5	1.8	ONB		56|20 z	3ic8
+0674563551202	Redstone's, Belgian Dark Chocolate, Sea Salt Caramel by Redstone Foods Inc.	500	4.0	50.0	32.0	ONB		50|1 bar	3id9
+0675714700012	Cavalier, Milk Chocolate by Cavalier Nv	477	9.1	50.0	36.4	ONB		44|44 g	3idy
+0670579465717	Decafe Coffee by Scripture Creations	280	5.0	65.0	0.0	ONB		2|2 g	3iis
+0678452141024	Organic White Rice Angel Hair Pasta by Bgreen Food	345	7.3	72.7	1.8	ONB		55|55 g	3irf
+0678523070376	Italian Creme Filled Cookie by Glutino	462	3.9	76.9	17.3	ONB		26|26 g	3hhf
+0673538500184	Blackcurrant Syrup by Belveder	367	0.0	86.7	0.0	ONB		30|2 tbsp	3jat
+0670171129857	Popcorn Salt by Kernel Season's	0	0.0	0.0	0.0	ONB		1.2|0.25 tsp	3jaw
+0672361000052	Steak Rub by Rub With Love	333	0.0	66.7	0.0	ONB		3|3 g	3jjg
+0678452142762	Ramen Sorghum by Bgreen Food	343	11.4	68.6	2.9	ONB		70|2.4 oz	3jk7
+0672583441480	Cotija by Jana Foods	393	28.6	7.1	28.6	ONB		28|1 oz	3jl0
+0673367964973	Cooked Color Sweet Corn by Walong Marketing	108	3.4	25.0	1.2	ONB		140|140 g	3jmt
+0675783000914	Bickford's, Traditional Soda, Creamy Soda by Bickford's	40	0.0	10.2	0.0	ONB		275|1 bottle	3jxo
+0672640009301	Cream of Peppers & Eggplant by Selezione Tartufi	167	1.7	5.0	15.0	ONB		60|60 g	3k1w
+0678629900065	Cracker Rosemary and Pumpkin Seed Organic by Kii Naturals	400	15.0	65.0	10.0	ONB		20|20 g	3kab
+0671372601043	Bio-bud, Sprouted Mung Beans by Shasha	360	25.0	62.0	1.0	ONB		100|0.75 cup	3kcg
+0671372600015	Original Ginger Snaps Cookies by Shasha	467	6.7	76.7	13.3	ONB		30|30 g	3l06
+0675260108744	Popcorn by Gaslamp Popcorn Company	500	7.1	57.1	25.0	ONB		28|28 g	2git
+0676181250079	Firebird Chocolate, Dark Chocolate Bar, Espresso by Firebird Chocolate	543	5.7	34.3	42.9	ONB		35|35 g	3lbu
+0671372602002	Shasha Co, Cocoa Snaps Cookies by Shasha	467	6.7	73.3	15.0	ONB		30|30 g	3lem
+0675625119019	Organic Flax Seeds by One Degree Organic Foods	550	20.0	30.0	40.0	ONB		20|20 g	3ljx
+0675260108836	Popcorn by Gaslamp Popcorn Company	500	7.1	57.1	25.0	ONB		28|28 g	2git
+0670433091335	Organic Chicken Noodle Soup by Smart Chicken	37	2.9	4.9	0.4	ONB		245|245 g	3mdq
+0670541341001	Sortasausage, Breakfast Patties by Media Galleries	211	5.3	31.6	7.0	ONB		57|57 g	3mv4
+0678523040386	Gluten Free Pretzel Twists by Glutino	357	3.6	71.4	7.1	ONB		28|1 bag	3n9u
+0673803080205	Premium Cheese Slices Swiss by Finlandia	400	30.0	0.0	30.0	ONB		20|1 slice	3nev
+0679757688085	Li Hing Sour Watermelons by Ktm Services	350	2.7	90.0	0.0	ONB		30|30 g	3nfl
+0673367086897	Kimbo, Chicken Broth by Walong Marketing	5	1.5	0.5	0.2	ONB		198|198 g	3nmx
+0671372500025	Spelt Ginger Snaps Cookies, Ginger Snaps by Shasha	433	10.0	76.7	10.0	ONB		30|30 g	3nxa
+0676181300910	Porter Pub Collection Gourmet Chocolate Bar by Firebird Chocolate	518	7.1	46.4	32.1	ONB		28|28 g	3o63
+0671896030213	Almond Butter With Chia Hemp Flax by Zagers	594	21.9	18.8	53.1	ONB		32|32 g	3o8u
+0675714700180	Cavalier, Belgian Chocolate, Milk Caramel by Cavalier Nv	500	7.5	50.0	37.5	ONB		40|40 g	3obg
+0672583332634	Gouda Vincent Cheese by Jana Foods	393	28.6	0.0	32.1	ONB		28|28 g	3ohi
+0675625106033	Organic Sprouted Spelt Kernels by One Degree Organic Foods	333	13.3	70.0	1.7	ONB		30|30 g	3onn
+0675625203008	Veganic Flax & Spelt Bread by One Degree Organic Foods	206	11.8	38.2	2.9	ONB		34|1 slice	3ovy
+0671896031500	Pepita Sun Seed Butter by Zagers	469	15.6	28.1	34.4	ONB		32|32 g	3p17
+0677294991194	Spinach Marinara Premium Cooking Sauce, Spinach Marinara by Cucina Antica	40	0.9	6.2	0.9	ONB		113|0.5 cup	3pal
+0678523010426	Gluten Free Wafers, Vanilla, Milk Chocolate by Glutino	533	3.3	70.0	26.7	ONB		30|4 wafer	3pbk
+0671890101032	Southern Peach, Fruit Spread by Mountain Fruit Co.	100	0.0	30.0	0.0	ONB		20|20 g	3pi1
+0674174000977	Augusto's, Spicy Dip by Backwoods Food Mfg.	467	0.0	6.7	46.7	ONB		15|15 g	3pzy
+0671606000284	Pulo, Marinade, Mango Chili by Pulo	100	0.0	26.7	0.0	ONB		15|15 ml	3qnt
+0671896030077	Vanilla Peanut Butter by Zagers	562	21.9	31.2	43.8	ONB		32|32 g	3qw8
+0673803021031	Creamy Gourmet Cheese by Finlandia	267	6.7	16.7	20.0	ONB		30|30 g	3r5a
+0670433093100	Ground Chicken by Smart Chicken	133	18.6	0.0	7.1	ONB		113|113 g	3r7d
+0673513112555	Beet Chips by Naturally Homegrown Foods Ltd.	464	1.4	10.7	46.4	ONB		28|16 chip	3rfi
+0679844104559	Blueberry Pancakes by De Wafelbakkers	222	4.3	40.2	4.3	ONB		117|117 g	3s68
+0670620000102	Juan O'sullivan's, Double Hot Habanero Salsa by Juan O'sullivan's Gourmet Salsa	33	0.0	6.7	0.0	ONB		30|2 tbsp	3s6m
+0676670001076	Belgium Mini Cream Puffs by Delizza Patisserie	360	5.3	21.3	28.0	ONB		75|75 g	3s6p
+0674752000252	Original Almond Milk by Jasper Products	25	0.3	3.4	0.9	ONB		325|325 ml	3s8q
+0677591000087	Nourishing Indulgence Frozen Dairy Dessert by Nutricopia	160	6.0	19.0	7.0	ONB		100|0.5 cup	3s9o
+0672890856120	Spicy Sriracha Oil by Munster Specialty Products Llc	800	0.0	0.0	93.3	ONB		15|15 ml	3sj8
+0672890855581	Mediterranean Garlic Oil by Munster Specialty Products Llc	857	0.0	0.0	100.0	ONB		14|14 g	3slv
+0679757138115	Gummy Pineapple Fun Packs by Ktm Services	312	6.2	75.0	0.0	ONB		32|32 g	3ssl
+0676670009966	Double Chocolate Mini Eclairs by Delizza Patisserie	386	5.7	30.0	27.1	ONB		70|5 eclair	3sxw
+0670541169926	Multigrain Flatbread & Pizza Crust Mix by Media Galleries	424	12.1	72.7	1.5	ONB		33|33 g	3szm
+0672824161009	Biscotti Brothers, Cranberry Pistachio Biscottini by Biscotti Brothers Bakery	462	7.7	73.1	15.4	ONB		26|26 g	3t3u
+0678523375471	Glutino, Multigrain English Muffins by Glutino	238	6.2	40.0	5.6	ONB		80|1 english	3t65
+0673538579678	Belveder, Sweet Pickled Red Peppers by Belveder	27	1.0	7.0	0.0	ONB		100|100 g	3tf6
+0670171411006	Dark Cocoa Dusted Espresso Bean Seasoning by Kernel Season's	500	0.0	100.0	0.0	ONB		1|1 g	3tpd
+0678108144751	Cold & Hot Grapefruit Tea by Jayone	245	0.0	60.5	0.0	ONB		20|0.7 oz	3tw8
+0674752030167	Liquid Coffee Creamer by Jasper Products	233	0.0	33.3	10.0	ONB		15|15 ml	3u4w
+0677636000003	Frozen Pizza by Cape Cod Cafe Pizza	251	11.8	20.4	12.6	ONB		128|128 g	3ubz
+0672640158603	Panettone With Orange and Chocolate by Selezione Tartufi	400	6.0	57.6	15.6	ONB		83.3|83.3 g	3uec
+0678452142625	Ramen Millet by Bgreen Food	357	11.4	68.6	2.9	ONB		70|2.4 oz	3uz6
+0675783000945	Bickford's, Sarsaparilla Traditional Soda by Bickford's	40	0.0	10.2	0.0	ONB		275|1 bottle	3vjh
+0675625358067	Sprouted Oat Vanilla Chia Granola by One Degree Organic Foods	432	10.8	70.3	12.2	ONB		37|0.333 cup	3vrk
+0677294999022	Gluten Free Tomato Basil Pasta Sauce, Tomato Basil by Cucina Antica	44	1.8	7.1	1.3	ONB		113|0.5 cup	3vv9
+0673513031504	Handcrafted Potato Chips by Naturally Homegrown Foods Ltd.	500	7.1	57.1	28.6	ONB		28|14 chip	3w1c
+0678108147837	Kimchi Korean Pancake by Jayone	212	4.7	27.1	9.4	ONB		85|3 oz	3w1u
+0679948100952	Antioxidant Powder by Nature's Earthly Choice	333	55.6	27.8	2.8	ONB		18|2 tbsp	3w1w
+0672824121263	Brothers Bakery, Crunchy Biscotti Pieces, Pumpkin by Biscotti Brothers Bakery	440	8.0	72.0	16.0	ONB		25|25 g	3wck
+0673538061609	Belveder, Sauerkraut by Belveder	19	1.0	4.0	0.0	ONB		100|100 g	3ws8
+0673316065157	Soft Pretzel Bread Bites by Pretzilla	261	5.8	40.6	8.7	ONB		69|69 g	3wy9
+0675625135637	Organic Sprouted Red Fife Flour by One Degree Organic Foods	333	13.3	66.7	3.3	ONB		30|30 g	3xc6
+0674563551219	Belgian White Chocolate by Redstone Foods Inc.	560	6.0	58.0	32.0	ONB		50|1 bar	3xkx
+0673367410319	Squid Tubes by Walong Marketing	97	15.9	2.6	1.8	ONB		113|113 g	3y0r
+0670171881229	Crunchin' Kernels, Cheesy Jalapeno, Half-popped Popcorn by Kernel Season's	561	7.1	60.7	32.1	ONB		28|28 g	3y2x
+0678452142618	Penne Buckwheat by Bgreen Food	321	14.3	60.7	1.8	ONB		56|2 oz	3y3t
+0679224230434	Colorful Chocolate Sunflower Seeds Candy by Kimmie Candy Company	512	9.3	55.8	32.6	ONB		43|43 g	3y6w
+0679757120851	Yam Cookies, Taro Cookies by Ktm Services	511	7.0	63.5	24.7	ONB		28.4|28.4 g	3yj0
+0672890876401	100% Pure Avocado Oil by Munster Specialty Products Llc	857	0.0	0.0	100.0	ONB		14|1 tbsp	3ym2
+0677026010018	The "bbq- Marinade- Dipping" Sauce by The Old Mule Co.	177	0.0	50.0	0.0	ONB		30|30 ml	3ymk
+0678108107855	Mixed 7 Grains by Jayone	356	13.3	73.3	2.2	ONB		45|0.25 cup	3zwr
+0674806004892	Perfect Bite Tostadas by Rp Foods Llc.	518	9.4	60.0	26.8	ONB		34|34 g	402d
+0670579466233	Isabela, Cream Pie, Chocolate Vanilla by Scripture Creations	510	4.8	57.7	28.9	ONB		20|20 g	40ko
+0672640203099	Truffle Sauce by Selezione Tartufi	500	0.0	0.0	50.0	ONB		5|5 g	40vu
+0672640314016	Condimento All' "aceto Balsamico Di Modena Igp" by Selezione Tartufi	260	0.0	60.0	0.0	ONB		15|1 tbsp	412y
+0673259307062	Plain Hamburger Bun by Samarco's Bakery	211	8.8	42.1	0.9	ONB		57|57 g	41b1
+0679948100112	Bamboo Rice by Nature's Earthly Choice	356	8.9	82.2	0.0	ONB		45|45 g	41bt
+0672583430095	Wyke Farms, Vintage Reserve Cheddar Cheese by Jana Foods	407	25.0	0.0	34.3	ONB		28|28 g	41et
+0670171881403	Movie Theater Butter by Kernel Season's	867	0.0	0.0	93.3	ONB		15|15 ml	41g5
+0670541871638	Delpozzo, Sunday Sauce by Media Galleries	67	0.8	5.8	4.2	ONB		120|120 ml	41q1
+0673497003023	Sugar Cookie Dough Keto Snack, Sugar Cookie Dough by Extraordinary bites	679	7.1	25.0	64.3	ONB		28|1 fat	41sj
+0675260250788	Gaslamp Popcorn Co, Flavored Popcorn, Peppermint Candy by Gaslamp Popcorn Company	429	3.6	85.7	8.9	ONB		28|28 g	4288
+0675625362064	Veganic Sprouted Red Fife Raisin Bran by One Degree Organic Foods	333	10.0	76.7	3.3	ONB		30|0.666 cup	43n5
+0679844109554	Wafelbakkers Blueberry Pancakes by De Wafelbakkers	222	4.3	41.0	4.3	ONB		117|117 g	43q0
+0671606000314	Pulo, Coconut Adobo Cooking Sauce by Pulo	168	1.6	9.6	12.8	ONB		125|125 ml	43z6
+0670541344194	7 Grain Loaf by Media Galleries	295	9.1	52.3	5.7	ONB		44|44 g	44w7
+0670171229755	Kernel Season's, Kettle Popcorn by Kernel Season's	536	7.1	64.3	28.6	ONB		28|2 cup	4517
+0677294999046	Vodka Pasta Sauce by Cucina Antica	53	1.8	7.1	2.6	ONB		113|0.5 cup	45p1
+0679757358612	Sea Animal Crackers With Nori Flakes by Ktm Services	500	10.0	63.3	23.3	ONB		30|30 g	45qv
+0679948100785	Paleo Flour by Nature's Earthly Choice	433	13.3	56.7	20.0	ONB		30|0.333 cup	45vb
+0678108200129	Ajumma Republic Korean Bbq Sauce by Jayone	219	6.2	37.5	6.2	ONB		16|16 g	45w8
+0678523070512	Chocolate Chip Gluten Free Crispy Cookie Thins, Chocolate Chip by Glutino	467	3.3	70.0	20.0	ONB		30|30 g	46sf
+0670171404336	Aged White Cheddar Truffle by Kernel Season's	25	0.0	6.2	0.0	ONB		8|0.25 tsp	46u6
+0679948101652	Great Day Bean Medley by Nature's Earthly Choice	108	6.9	19.2	0.0	ONB		130|0.5 cup	4706
+0671521470520	Sprouted 7 Grain Gluten Free Bread by Little northen backhouse	267	3.3	53.3	6.7	ONB		30|1 slice	47ex
+0673497012117	Fat Bombs Snickerdoodle Cookie Dough Keto Snack by Extraordinary bites	679	7.1	25.0	64.3	ONB		28|1 fat	47ji
+0671521410403	White Wide Slice Bread by Little northen backhouse	258	1.5	53.0	6.1	ONB		66|66 g	47vh
+0671372800002	Ginger Snaps by Shasha	467	6.7	73.3	13.3	ONB		30|30 g	482z
+0671372602309	Shasha Co, Spelt Lemon Snaps Cookies by Shasha	433	6.7	73.3	13.3	ONB		30|30 g	48e4
+0675714700326	Cavalier, Belgian Dar Cocoa Bar, Dark Mocha by Cavalier Nv	442	7.0	44.2	37.2	ONB		43|43 g	48it
+0679948101492	Espresso Maca Mulberry by Nature's Earthly Choice	354	10.8	58.5	7.7	ONB		65|65 g	48my
+0679948100457	Organic Chia by Nature's Earthly Choice	500	15.6	43.8	31.2	ONB		32|32 g	48wa
+0675625369087	Veganic Sprouted Brown Rice Cacao Crisps by One Degree Organic Foods	300	6.7	66.7	3.3	ONB		30|0.667 cup	48zx
+0672640315501	Classic Panettone by Selezione Tartufi	372	6.0	56.4	14.4	ONB		83.3|83.3 g	493n
+0673538500153	Rasberry Syrop by Belveder	367	0.0	86.7	0.0	ONB		30|2 tbsp	49eu
+0670433094008	Air-chilled Uncured Organic Chicken Frankfurters Sausages, Chicken by Smart Chicken	153	17.6	2.4	8.2	ONB		85|85 g	4aq1
+0674971189066	Dancing Deer Baking Co, Pie Rounds Shortbread Cookies, Cinnamon & Apple Bits by Dancing Deer Baking Company	500	7.1	60.7	25.0	ONB		28|28 g	4avp
+0675674925630	Tortillas by La Perla	173	11.5	36.5	1.9	ONB		52|2 tortilla	4b4b
+0674563551103	Redstone's, Belgian Chocolate by Redstone Foods Inc.	535	7.0	55.8	32.6	ONB		43|0.5 bar	2aq6
+0674752002102	Almondmilk by Jasper Products	38	0.4	6.7	1.0	ONB		240|240 ml	4bpz
+0674971199065	Dancing Deer Baking Co, Shortbread Cookies, Peppermint Trees by Dancing Deer Baking Company	500	7.1	60.7	25.0	ONB		28|28 g	4bvb
+0672724740533	Seasoned Meats by Kountry Boys Sausage	133	16.8	0.9	7.1	ONB		113|113 g	4bz5
+0672824160132	Biscotti Brothers, Traditional Italian Biscottini, Pumpkin Pecan by Biscotti Brothers Bakery	500	7.7	69.2	19.2	ONB		26|26 g	4c16
+0670433091311	Creamy Chicken and Mushroom Soup by Smart Chicken	82	3.7	6.5	4.9	ONB		245|245 g	4c90
+0675637002347	Ranchero Tex-mex Salsa by Paco	17	0.0	6.7	0.0	ONB		30|30 g	4c9e
+0678523040300	Glutino, Gluten Free Pretzels, Honey Mustard by Glutino	433	3.3	66.7	13.3	ONB		30|30 g	4car
+0675260108706	Kettle Corn Popcorn by Gaslamp Popcorn Company	500	7.1	64.3	25.0	ONB		28|28 g	4cee
+0679844105334	Mini Pancakes by De Wafelbakkers	227	4.5	40.9	4.5	ONB		110|11 pancake	4cnp
+0672010875031	Good Eats, Kickin' Vegetarian Chili by New England Country Foods Llc	92	4.0	14.8	1.8	ONB		250|250 g	4dsx
+0678926108096	Gabriela, the Finest Tea Biscuit by Gabriela	433	6.7	80.0	10.0	ONB		30|30 g	4dx0
+0672824160071	Traditional Italian Biscottini by Biscotti Brothers Bakery	462	7.7	73.1	13.5	ONB		26|26 g	4e33
+0678108144485	Aloe Drink by Jayone	46	0.0	11.2	0.0	ONB		240|8 oz	2414
+0671372300083	Organic Multigrain Bread Pain by Shasha	250	8.3	50.0	2.5	ONB		60|60 g	4efi
+0678523040348	Pretzels Bars by Glutino	393	0.0	78.6	10.7	ONB		28|28 g	4evn
+0676181250024	Organic Cacao Butter by Firebird Chocolate	929	0.0	0.0	100.0	ONB		14|14 g	4f9n
+0670097885301	Fully Cooked Lobster Meat by Cozy Harbor Seafood Inc	89	21.0	1.0	0.9	ONB		100|3.5 oz	4fff
+0679224424208	Edible Chunks of Chocolate in a Candy Shell by Kimmie Candy Company	500	2.5	65.0	27.5	ONB		40|40 g	4fnd
+0674942021630	Hachez, Superior Dark Chocolate, Mango-chili by Hachez	575	10.0	25.0	47.5	ONB		40|40 g	4fr8
+0670579466646	Chia Seed Drink by Scripture Creations	55	0.3	13.1	0.0	ONB		290|290 ml	4fwn
+0676181300903	Pub Collection Dark Chocolate by Firebird Chocolate	536	7.1	46.4	35.7	ONB		28|28 g	4fyb
+0674806007541	Power Drink by Rp Foods Llc.	15	0.0	3.8	0.0	ONB		240|240 ml	4fz9
+0670097886117	Cozy Harbor, Maine Lobster by Cozy Harbor Seafood Inc	98	20.4	0.9	0.6	ONB		113|113 g	4g60
+0670452700362	Bento Express, Spicy California Roll by Bento Express	155	3.0	24.0	4.5	ONB		200|200 g	4g6n
+0678629900072	Cracker Cranberry and Cashew Organic by Kii Naturals	350	15.0	70.0	2.5	ONB		20|20 g	4gim
+0673803021062	Creamy Gourmet Cheese by Finlandia	267	6.7	16.7	20.0	ONB		30|30 g	3r5a
+0675714110026	Cavalier, Dark Belgian Chocolatier by Cavalier Nv	419	4.7	41.9	32.6	ONB		43|43 g	4gmw
+0673367656281	Sweetened Condensed Creamer by Walong Marketing	331	2.6	59.0	10.3	ONB		39|39 g	4gpa
+0672640315600	Panettone With Orange and Chocolate by Selezione Tartufi	400	6.0	57.6	15.6	ONB		83.3|83.3 g	3uec
+0672640210011	Dalla Terra, White Truffle Oil by Selezione Tartufi	800	0.0	0.0	100.0	ONB		5|5 ml	4hud
+0678108212030	Sea Crisps Seaweed Kelp Snack by Jayone	533	6.7	56.7	30.0	ONB		30|30 g	4ibx
+0675260108713	Authentic Cheese Flavored Popcorn by Gaslamp Popcorn Company	500	14.3	50.0	28.6	ONB		28|1 oz	4idi
+0670433092066	Air-chilled Uncured Organic Chicken Sausage, Country Breakfast by Smart Chicken	147	17.6	1.5	7.3	ONB		68|68 g	4ieu
+0679844106294	Whole Grain Mini Pancakes by De Wafelbakkers	235	5.9	43.5	4.7	ONB		85|85 g	4ihz
+0672724790040	Jalapeno & Cheese Summer Sausage by Kountry Boys Sausage	321	21.4	1.8	25.0	ONB		56|56 g	4ija
+0670579466974	Sliced Dill Pickles by Scripture Creations	21	0.0	7.1	0.0	ONB		28|28 g	4iuk
+0673803021000	Classic Creamy Gourmet Cheese by Finlandia	267	6.7	3.3	26.7	ONB		30|30 g	4iv2
+0675625103032	Organic Whole Wheat Flour by One Degree Organic Foods	333	13.3	66.7	3.3	ONB		30|30 g	4j2d
+0678108144430	Aloe Drink by Jayone	46	0.0	11.2	0.0	ONB		240|8 oz	2414
+0678926000420	Gabriela, Microwave Popcorn, Butter by Gabriela	433	10.0	63.3	16.7	ONB		30|2 tbsp	4kgf
+0675565709035	Stromboli by Bravo	316	14.0	30.7	14.0	ONB		114|114 g	4kk7
+0679786358317	Muse Gelato, Gelato, Chocolate Ganache by Muse Gelato	194	4.2	26.4	8.3	ONB		72|72 g	4krx
+0673367200835	Longan in Syrup by Walong Marketing	86	0.7	17.9	0.7	ONB		140|140 g	4kyi
+0670579468756	100% Pure Honey by Scripture Creations	286	0.0	81.0	0.0	ONB		21|1 tbsp	4l23
+0672824160187	Biscotti Brothers, Biscottini Cookies, Blueberry by Biscotti Brothers Bakery	462	7.7	76.9	13.5	ONB		26|26 g	4l7j
+0674942021609	Hachez, Classic Premier Cru 88% Cocoa Superior Bitter Chocolate by Hachez	700	10.0	15.0	57.5	ONB		40|40 g	4liv
+0677591000070	Brio, Frozen Dairy Dessert, Spring Strawberry by Nutricopia	160	5.8	22.3	5.8	ONB		103|0.5 cup	4ljk
+0678108107190	Sweet Rice by Jayone	333	8.9	88.9	0.0	ONB		45|45 g	4lk6
+0678108144461	Aloe Drink by Jayone	46	0.0	11.2	0.0	ONB		240|8 oz	2414
+0675625364013	Sprouted Oat Honey O's Organic Honey-sweetened Whole-grain Cereal by One Degree Organic Foods	412	13.7	76.5	6.9	ONB		51|0.75 cup	4lph
+0675571879128	Prairie Grove Farms, Apple Gouda Uncured Sausage by Prairie Grove Farms	247	16.5	3.5	24.7	ONB		85|85 g	4m9y
+0679757138290	Gummy Bears Flavored With Lemon Peel by Ktm Services	333	6.7	76.7	0.0	ONB		30|30 g	4ma1
+0672642001396	Glaze With Italian Apple Cider Vinegar by Monari Federzoni	233	0.0	53.3	0.0	ONB		15|1 tbsp	4mhj
+0678452141000	Organic Millet Angerl Hair Pasta by Bgreen Food	327	10.9	63.6	3.6	ONB		55|55 g	4mpr
+0671372501053	Sprouted Lentils by Shasha	360	26.0	61.0	1.5	ONB		100|0.75 cup	4n1w
+0672642000849	Balsamic Vinegar by Monari Federzoni	133	0.0	26.7	0.0	ONB		15|15 ml	4ne4
+0678430100135	Coyoles Baby Coconuts by Marcas Food Distributors/Mareli Corporation	223	2.6	32.2	9.6	ONB		115|115 g	4ngm
+0675941003481	Protein Sports Drink by New Whey Nutrition	24	2.0	4.1	0.0	ONB		591|1 bottle	4nq8
+0670171841056	Movie Theater Butter by Kernel Season's	867	0.0	0.0	93.3	ONB		15|15 ml	41g5
+0674971524041	Dancing Deer Baking Co, Dessert Bites, Caramel Apple by Dancing Deer Baking Company	405	4.8	64.3	11.9	ONB		42|3 bite	4ooc
+0675625390272	Sprouted Coconut Sugar & Spice Instant Oatmeal by One Degree Organic Foods	389	13.9	69.4	5.6	ONB		36|36 g	4p1g
+0678523010624	Glutino, Gluten Free Pizza, Duo Cheese by Glutino	251	7.4	33.1	9.7	ONB		175|175 g	4pbd
+0672824002012	Pizzelle Cookie by Biscotti Brothers Bakery	480	8.0	64.0	20.0	ONB		25|2 piece	3gn1
+0677294993105	Cranberry Sauce by Cucina Antica	150	0.0	38.3	0.0	ONB		60|60 g	4pcy
+0674971172068	Dancing Deer Baking Co, Sweet Shortbread, Espresso Chocolate Chip by Dancing Deer Baking Company	500	7.1	57.1	28.6	ONB		28|28 g	4pk9
+0671372602200	Shasha Co, Traveler's Friend, Ginger Snaps Spelt by Shasha	433	10.0	76.7	10.0	ONB		30|30 g	4py7
+0672824030084	Biscotti Brothers, Odds & Ends Crunchy Biscotti Pieces, Cranberry Pistachio by Biscotti Brothers Bakery	480	8.0	72.0	16.0	ONB		25|25 g	4qvh
+0678629050029	Crisp Date and Walnut by Kii Naturals	350	10.0	70.0	7.5	ONB		20|20 g	4qyl
+0675714700029	Belgian Chocolate, With Sweeteners From Stevia by Cavalier Nv	425	5.0	52.5	35.0	ONB		40|40 g	4r1o
+0679757691627	Enjoy Li Hing Mango Lbs by Ktm Services	183	0.0	43.3	0.0	ONB		30|1 oz	4r45
+0675625367038	Veganic Sprouted Spelt Flakes by One Degree Organic Foods	367	13.3	76.7	3.3	ONB		30|0.667 cup	4s8t
+0672361000335	Smoked Paprika by Rub With Love	0	0.0	0.0	0.0	ONB		1|1 g	4shw
+0678108144638	Premium Arabica Instant Coffee Packet by Jayone	417	0.0	83.3	8.3	ONB		12|12 g	4sla
+0671521400305	Cinnamon & Raisin Loaf by Little northen backhouse	233	3.3	53.3	5.0	ONB		30|30 g	4t09
+0674806008371	Kuii by Rp Foods Llc.	56	0.2	7.4	2.7	ONB		485|1 bottle	4t50
+0679757138771	Guava Chewy Candy by Ktm Services	116	0.0	25.0	3.1	ONB		32|32 g	4tkr
+0679948731378	Chia Goodness by Nature's Earthly Choice	467	20.0	46.7	26.7	ONB		30|30 g	4tlz
+0675260250801	Gaslamp Popcorn Co, Flavored Popcorn, Pumpkin Spice Pie by Gaslamp Popcorn Company	500	7.1	57.1	28.6	ONB		28|28 g	4to9
+0674563551141	Redstone's, White Chocolate Cheesecake by Redstone Foods Inc.	558	7.0	58.1	32.6	ONB		43|0.5 bar	4tqm
+0679757358506	Hot Kakinotane by Ktm Services	367	6.7	86.7	1.7	ONB		30|30 g	4ttu
+0677294998094	Delicate Recipe Organic Pasta Sauce by Cucina Antica	40	1.8	5.3	1.3	ONB		113|0.5 cup	4txh
+0671372500100	Organic Spelt Lemon Snap Cookies by Shasha	433	6.7	73.3	13.3	ONB		30|30 g	4u0y
+0679757691566	Assorted Li Hing Sour Candy by Ktm Services	350	2.7	90.0	0.0	ONB		30|30 g	4uab
+0675191623606	White Peach Puree by The Perfect Puree Of Napa Valley	71	0.0	17.9	0.0	ONB		28|28 g	4ue7
+0679757138597	3d Gummy Fruits by Ktm Services	312	6.2	71.9	0.0	ONB		32|32 g	4ulp
+0678523030554	Gluten Free Bagels by Glutino	305	4.2	58.5	5.9	ONB		118|118 g	4umy
+0677294997400	Cucina Antica, Organic Fat Free Tuscany Herb Dressing by Cucina Antica	33	0.0	6.7	0.0	ONB		30|30 g	4uzg
+0677294998186	Organic Chopped Tomatoes by Cucina Antica	1	0.1	0.2	0.0	ONB		3750|0.5 cup	4v7m
+0678523070536	Glutino, Crispy Cookie Thins, Double Chocolate Chip by Glutino	467	3.3	46.7	23.3	ONB		30|30 g	4vdl
+0675625133633	Veganic Sprouted Rye Flour by One Degree Organic Foods	333	13.3	70.0	3.3	ONB		30|30 g	4vn3
+0679844105563	Hunger Jack Minis Pancakes by De Wafelbakkers	227	5.5	40.0	4.5	ONB		110|11 pancake	4vu6
+0673803090310	All Natural Cheese Snacks by Finlandia	381	23.8	0.0	28.6	ONB		21|21 g	4vxc
+0675625101038	Organic Wheat Kernels by One Degree Organic Foods	233	10.0	40.0	1.7	ONB		30|30 g	4w51
+0672724780249	Sausage Kolache by Kountry Boys Sausage	262	10.5	27.9	15.7	ONB		86|1 kolache	4w5s
+0673259307284	Wheat Bread Sl 1/2" by Samarco's Bakery	214	8.9	41.1	1.8	ONB		56|56 g	4wkx
+0674971485908	Dancing Deer Baking Co, Gingerbread Cookie Mix by Dancing Deer Baking Company	357	7.1	82.1	0.0	ONB		28|28 g	4ww6
+0673367530345	Masagana, Mackerel in Natural Oil by Walong Marketing	120	9.0	7.0	6.0	ONB		100|100 g	4wxs
+0677210090215	Coconut Clusters With Organic Super Seeds by Inno Foods	533	10.0	36.7	43.3	ONB		30|30 g	4x8p
+0670433092073	Uncured Organic Polish Chicken Sausage by Smart Chicken	153	17.6	1.2	8.2	ONB		85|85 g	4xc9
+0671866149990	Kolson's, Cut Vermicelli by Kolson's	382	9.1	85.4	0.9	ONB		55|0.5 cup	4xcw
+0675625104633	Sprouted Whole Wheat Flour by One Degree Organic Foods	317	14.6	68.3	2.4	ONB		41|0.25 cup	4yb8
+0675625108037	Organic Sprouted Spelt Flour by One Degree Organic Foods	351	13.5	70.3	2.7	ONB		37|0.25 cup	2p5w
+0671959000054	Rice Cakes by Real Foods Pty Ltd	383	8.3	80.0	0.0	ONB		12|2 slice	4ynr
+0670171202499	Peaches & Creme Oatmeal Mix-ins by Kernel Season's	312	0.0	93.8	0.0	ONB		3.2|3.2 g	4yuk
+0679948100105	Red Rice by Nature's Earthly Choice	356	8.9	82.2	0.0	ONB		45|45 g	4z89
+0671951114612	Shelled Walnuts by Cal-Best	679	14.3	14.3	64.3	ONB		28|28 g	50c1
+0670579466240	Isabela, Cream Pie, Chocolate Marshmallow Cocoa by Scripture Creations	422	5.0	64.0	16.2	ONB		20|20 g	50iw
+0675625104039	Organic Sprouted Whole Wheat Flour by One Degree Organic Foods	317	14.6	68.3	2.4	ONB		41|0.25 cup	50j0
+0670541344439	Deli Rolls by Media Galleries	232	8.1	42.4	3.0	ONB		99|99 g	50jp
+0673538061722	Belveder, Whole Petite Beets by Belveder	35	1.0	7.0	0.0	ONB		100|100 g	50kg
+0672361000410	Teriyaki Sauce by Rub With Love	179	0.0	42.9	0.0	ONB		14|14 g	50v3
+0673367266626	Raw Shelled Peanuts by Walong Marketing	618	26.4	15.8	50.0	ONB		85|85 g	50vw
+0673367626055	Tea by Walong Marketing	250	0.0	60.0	0.0	ONB		20|20 g	50vx
+0676670010009	Chocolate Macarons by Delizza Patisserie	455	9.1	57.6	21.2	ONB		33|3 macaron	518e
+0679948101485	Great Day Goji Cacao by Nature's Earthly Choice	354	13.8	64.6	6.2	ONB		65|1 cup	51ao
+0673538579876	Pickled Champignons by Belveder	26	3.0	4.0	0.0	ONB		100|100 g	51jt
+0677210092134	Keto Coconut Clusters by Inno Foods	571	10.7	28.6	50.0	ONB		28|6 piece	527d
+0673316036539	Soft Pretzel Mini Buns by Pretzilla	204	5.6	37.0	3.7	ONB		54|1 bun	52be
+0679757169812	Red Iso Peanuts by Ktm Services	467	16.7	50.0	23.3	ONB		30|1 oz	52fz
+0673538579791	Belveder, Mixed Vegetable Salad by Belveder	21	1.0	5.0	0.0	ONB		100|100 g	52rv
+0671959000047	Organic Sesame by Real Foods Pty Ltd	383	8.3	66.7	0.0	ONB		12|12 g	52vi
+0673538579838	Belveder, Cucumber Salad by Belveder	19	1.0	5.0	0.0	ONB		100|100 g	532p
+0674563551158	Redstone's, Belgian Chocolate by Redstone Foods Inc.	535	7.0	55.8	32.6	ONB		43|0.5 bar	2aq6
+0673538061616	Sauerkraut With Carrot by Belveder	19	1.0	4.0	0.0	ONB		100|100 g	53d3
+0670452700416	Fuji Combo by Bento Express	195	5.0	32.0	4.5	ONB		200|200 g	53jf
+0672824160064	Almond Biscottini by Biscotti Brothers Bakery	500	7.7	65.4	19.2	ONB		26|26 g	53pf
+0678523038055	Glutino, Penne Enriched Pasta by Glutino	364	7.3	74.6	0.9	ONB		55|55 g	53pq
+0670579465724	Isabela, Instant Coffee, French Vanilla by Scripture Creations	280	5.0	65.0	0.0	ONB		2|2 g	53u9
+0674563553039	Red Stone's, Chocolate Memories Premium Milk Chocolate by Redstone Foods Inc.	558	4.7	60.5	32.6	ONB		43|0.5 bar	5447
+0674971174062	Dancing Deer Baking Co, All-natural Savory Shortbread, Rosemary & Pink Sea Salt by Dancing Deer Baking Company	536	7.1	53.6	32.1	ONB		28|28 g	54ap
+0676502200004	Gingerade Mate by Big Island Organics	28	0.0	7.1	0.0	ONB		240|8 oz	54gz
+0678523038154	Glutino, Rotini Enriched Pasta by Glutino	364	7.3	74.6	0.9	ONB		55|55 g	54ks
+0678926943123	Yellow Cling Sliced Peaches in Light Syrup by Gabriela	50	0.7	12.1	0.0	ONB		140|0.5 cup	54mk
+0679948100549	Quinoa & Barley by Nature's Earthly Choice	175	5.0	29.2	4.2	ONB		120|0.5 cup	54o5
+0674971141064	Dancing Deer, Crunchy Cookies by Dancing Deer Baking Company	440	4.0	60.0	20.0	ONB		25|25 g	54rx
+0672824390010	Biscotti Brothers, Traditional Italian Biscotti Cookies With Classic Almond by Biscotti Brothers Bakery	480	8.0	68.0	18.0	ONB		25|25 g	54yo
+0674971125064	Dancing Deer Baking Co, Shortbread Cookies, Raspberry Blossom by Dancing Deer Baking Company	500	7.1	57.1	28.6	ONB		28|28 g	5572
+0672824122000	Gourmet Biscotti Bites & Bits by Biscotti Brothers Bakery	480	12.0	68.0	18.0	ONB		25|25 g	212s
+0678523038482	Glutino, Gluten Free Crackers, Vegetable by Glutino	433	3.3	73.3	15.0	ONB		30|8 cracker	55a1
+0671372800019	Ginger Snaps Cookies, Ginger Snaps by Shasha	433	10.0	76.7	10.0	ONB		30|30 g	55ew
+0672824390164	Chocolate Dipped Cherry Biscotti by Biscotti Brothers Bakery	438	6.2	75.0	14.1	ONB		32|32 g	55ou
+0673803080151	American Cheese by Finlandia	393	21.4	0.0	32.1	ONB		28|28 g	5633
+0670541583289	Jersey Italian Gravy, Jersey Italian Gravy, the Original by Media Galleries	68	1.7	10.2	2.5	ONB		118|118 g	5648
+0677294991071	Cucina Antica, All Natural Tomato Basil Cooking Sauce by Cucina Antica	40	1.8	6.2	0.9	ONB		113|0.5 cup	56ap
+0679948100235	Organic Super Grain Blend by Nature's Earthly Choice	367	12.2	69.4	4.1	ONB		49|0.25 cup	56b6
+0678629050104	Artisan Crisps by Kii Naturals	350	10.0	75.0	5.0	ONB		20|20 g	56q3
+0675625352034	Veganic Sprouted Ancient Grain Flakes by One Degree Organic Foods	367	10.0	73.3	1.7	ONB		30|0.667 cup	56qy
+0679844105440	Pancakes Butter Milk by De Wafelbakkers	219	4.8	39.0	4.3	ONB		105|3 pancake	56ts
+0672640201002	White Truffle Oil by Selezione Tartufi	800	0.0	0.0	100.0	ONB		5|5 ml	5713
+0675625118012	Organic Green Lentils by One Degree Organic Foods	356	24.4	64.4	0.0	ONB		45|0.25 cup	5729
+0679948100662	Organic Chia by Nature's Earthly Choice	500	15.6	43.8	31.2	ONB		32|32 g	48wa
+0677294997202	Organic Caesar Dressing by Cucina Antica	167	3.3	6.7	16.7	ONB		30|30 g	57xo
+0676670009881	Gluten Free Mini Eclairs by Delizza Patisserie	349	3.5	23.3	26.7	ONB		86|6 eclair	57xv
+0671372501046	Sprouted Adzuki Beans by Shasha	350	23.0	63.0	1.0	ONB		100|100 g	58na
+0673803100095	Spreadable Butter by Finlandia	500	0.0	0.0	57.1	ONB		14|1 tbsp	58z9
+0672724740540	Seasoned Chicken Breast for Fajitas by Kountry Boys Sausage	97	18.6	0.9	0.9	ONB		113|113 g	592d
+0678108210548	Seaweed Seasoning by Jayone	500	12.5	37.5	31.2	ONB		8|8 g	5977
+0679224251200	Colorful Chocolate Sunflower Seeds by Kimmie Candy Company	512	2.3	69.8	23.3	ONB		43|43 g	599u
+0673803042746	Keisarinna the Empress Cheese by Finlandia	357	25.0	0.0	28.6	ONB		28|1 oz	599z
+0679844109578	Frozen Buttermilk Pancakes by De Wafelbakkers	222	5.1	41.0	4.3	ONB		117|117 g	59q6
+0679948100228	Organic Einkorn by Nature's Earthly Choice	333	16.7	64.6	2.1	ONB		48|48 g	5a1s
+0679948101133	Acai Powder by Nature's Earthly Choice	667	0.0	33.3	50.0	ONB		3|1.5 tsp	5a3h
+0670579465557	Isabela, Ice Cream Cones by Scripture Creations	325	7.5	50.0	5.0	ONB		4|4 g	5a9c
+0672640301009	Compagnia Del Montale, Vigna Oro, Balsamic Vinegar by Selezione Tartufi	213	0.0	46.7	0.0	ONB		15|1 tbsp	5akb
+0679844105136	Hungry Jack Buttermilk by De Wafelbakkers	229	5.7	34.3	8.6	ONB		70|70 g	5aq7
+0672640531017	Whole Mini Yellow Datterino Tomatoes by Selezione Tartufi	33	0.0	8.3	0.0	ONB		60|60 g	5b4y
+0677294991460	Nonna’s Recipe Homemade Flavor by Cucina Antica	40	0.8	7.2	1.2	ONB		125|0.5 cup	5b80
+0670171259752	Kettle Popcorn by Kernel Season's	417	0.0	83.3	0.0	ONB		1.2|1.2 g	5bav
+0679385000501	Seville Orange & Whisky Marmalade by Rosebud Farm	253	0.0	66.7	0.0	ONB		15|15 g	5bsr
+0679757138344	Xd Gummy Apples by Ktm Services	312	6.2	71.9	0.0	ONB		32|32 g	5byy
+0670433091038	Smart Chicken by Smart Chicken	25	4.2	0.8	0.6	ONB		240|8 oz	5bzo
+0679757691498	Sour Apples by Ktm Services	350	6.7	80.0	0.0	ONB		30|30 g	5c85
+0676181250048	Firebird Chocolate, Dark Chocolate Bar, Sea Salt & Almond by Firebird Chocolate	451	5.7	34.3	42.9	ONB		35|35 g	5caa
+0670433092059	Breakfast Maple Uncured Organic Chicken Sausage, Breakfast Maple by Smart Chicken	162	17.6	4.4	7.3	ONB		68|68 g	5crr
+0671041137316	Bucatini-10 Traditional Home Style Pasta by Mediterranean Classics Campagna	375	10.7	76.8	1.8	ONB		56|56 g	5d3l
+0670171767240	Popping Corn by Kernel Season's	364	12.1	72.7	1.5	ONB		33|33 g	5d8b
+0679948100051	Teff by Nature's Earthly Choice	383	12.8	74.5	3.2	ONB		47|47 g	5dyq
+0675625121036	Organic Quick Oats by One Degree Organic Foods	375	14.6	66.7	7.3	ONB		48|48 g	5eod
+0679224435044	Chocorocks, Salted Caramel by Kimmie Candy Company	512	2.3	69.8	25.6	ONB		43|43 g	5epd
+0670171881007	Spicy Movie Theater Brother by Kernel Season's	840	0.0	0.0	93.3	ONB		15|15 ml	5er2
+0679844105242	Mini Pancakes by De Wafelbakkers	227	4.5	40.9	4.5	ONB		110|11 pancake	4cnp
+0670171202475	Apple & Cinnamon Oatmeal Mix-ins by Kernel Season's	312	0.0	93.8	0.0	ONB		3.2|1 tsp	5exw
+0672361000526	Delicious Roasted Turkey by Rub With Love	333	0.0	66.7	0.0	ONB		3|3 g	5fuo
+0679757128888	Sweet Potato Chips by Ktm Services	444	3.7	74.1	16.7	ONB		27|27 g	5g5y
+0678108144119	Sweet Crunchy Rice Snack by Jayone	360	0.0	100.0	0.0	ONB		10|10 g	5g8d
+0672824390041	Biscotti Brothers, Biscotti Cookies, Chocolate Dipped Almond by Biscotti Brothers Bakery	486	8.6	68.6	20.0	ONB		35|35 g	5g99
+0675714700241	Cavalier, Bar, Dark Berries by Cavalier Nv	372	4.7	51.2	30.2	ONB		43|43 g	5gie
+0672890203009	Chipotle Chili Mixins by Munster Specialty Products Llc	357	10.3	60.7	7.8	ONB		23|23 g	5gr3
+0672890855611	Siciliano Garlic Oil by Munster Specialty Products Llc	733	0.0	6.7	80.0	ONB		15|15 ml	5hbx
+0675260108829	Popcorn by Gaslamp Popcorn Company	500	7.1	57.1	25.0	ONB		28|28 g	2git
+0674806008517	Kuii Soursop Guanabana Juice Power Drink With Pulp by Rp Foods Llc.	45	0.0	11.2	0.0	ONB		500|500 ml	5i3m
+0675260250757	Gaslamp Popcorn Co, Flavored Popcorn, Apple Crumble Pie by Gaslamp Popcorn Company	536	7.1	53.6	32.1	ONB		28|28 g	5i3x
+0679844103460	Protein Pancakes by De Wafelbakkers	193	13.8	24.8	3.2	ONB		109|3 pancake	5i8x
+0670452888077	Soy Sauce by Bento Express	100	6.7	20.0	0.0	ONB		15|1 tbsp	5iki
+0672824121218	Odds & Ends Crunchy Biscotti Pieces by Biscotti Brothers Bakery	480	8.0	68.0	20.0	ONB		25|25 g	5ipf
+0671521471312	Plain Bagels by Little northen backhouse	260	1.0	53.0	6.0	ONB		100|100 g	5j0a
+0670452700386	Bento Express, Red Dragon Roll by Bento Express	170	5.5	22.0	6.5	ONB		200|200 g	5j0v
+0678523010792	Glutino, Uncured Peperoni Pizza by Glutino	257	8.0	33.1	10.3	ONB		175|1 pizza	5j1a
+0671372700005	Ginger Cinnamon Organic Clusters, Ginger Cinnamon by Shasha	400	12.7	69.1	9.1	ONB		55|55 g	5j2k
+0672642000603	Monari Federzoni, Rosemary Balsamic by Monari Federzoni	100	0.0	20.0	0.0	ONB		15|15 ml	5j7w
+0674971188069	Dancing Deer Baking Co, Crispy Cookies, Sweet Lemon by Dancing Deer Baking Company	440	4.0	60.0	20.0	ONB		25|25 g	5jav
+0672361000014	Salmon Rub by Rub With Love	333	0.0	66.7	0.0	ONB		3|3 g	5jgn
+0678452142748	Rotini Sorghum by Bgreen Food	321	14.3	62.5	1.8	ONB		56|20 z	5jq9
+0679224433446	Choco Rocks, Choco Rocks by Kimmie Candy Company	512	4.7	65.1	27.9	ONB		43|43 g	5k1e
+0670541344231	Loaf by Media Galleries	250	9.1	43.2	4.5	ONB		44|44 g	5k4p
+0678430333045	Plantain Chips by Marcas Food Distributors/Mareli Corporation	536	3.6	67.9	28.6	ONB		28|28 g	2ic7
+0671521400107	Millet & Chia Gluten Free Bread, Millet & Chia by Little northen backhouse	250	3.6	53.6	7.1	ONB		28|28 g	5kii
+0678452140546	Extraordinary Organic Black Rice by Bgreen Food	361	8.8	73.7	3.5	ONB		57|0.333 cup	5kw2
+0675625353024	Sprouted Ancient Maize Flakes by One Degree Organic Foods	383	6.4	83.0	4.3	ONB		47|0.75 cup	5kwc
+0675571879241	Prairie Grove Farms, Center Cut Maple Uncured Bacon by Prairie Grove Farms	467	13.3	6.7	46.7	ONB		15|15 g	5kwv
+0675571879319	Prairie Grove Farms, Sweet Italian Sausage by Prairie Grove Farms	286	16.7	2.4	22.6	ONB		84|84 g	5lbi
+0678629050012	Crisp Cranberry Pumpkin Seed by Kii Naturals	400	15.0	60.0	12.5	ONB		20|20 g	5ldi
+0674806008302	Kuii by Rp Foods Llc.	56	0.2	7.4	2.7	ONB		485|1 bottle	4t50
+0670541871621	Depozzo, All Natural Tomato Sauce, Cherry Tomato by Media Galleries	67	0.8	5.8	4.2	ONB		120|120 ml	5lqy
+0674752000238	Almondmilk by Jasper Products	38	0.4	6.7	1.0	ONB		240|240 ml	4bpz
+0673538061265	Red Cabbage With Apple by Belveder	35	1.0	7.0	0.0	ONB		100|100 g	5mev
+0677591000094	Brio, Frozen Dairy Dessert, Tropical Mango by Nutricopia	160	5.8	22.3	5.8	ONB		103|0.5 cup	5mhg
+0676670004114	Delizza, Belgian Mini Eclairs, Strawberry by Delizza Patisserie	286	3.6	32.1	15.5	ONB		84|84 g	5mt7
+0673259307758	Hot Dog Bun by Samarco's Bakery	213	8.5	42.6	1.1	ONB		47|47 g	5n9t
+0674971520074	Peppermint Chocolate Chunk Brownie Bar, Peppermint Chocolate Chunk by Dancing Deer Baking Company	420	6.0	56.0	22.0	ONB		50|50 g	5ng5
+0678108404510	Organic Aloe Drink, Original by Jayone	22	0.3	5.0	0.0	ONB		360|360 ml	5nza
+0679844106287	Whole Grain Mini Pancakes by De Wafelbakkers	235	5.9	43.5	4.7	ONB		85|85 g	4ihz
+0675625127632	Organic Sprouted Brown Rice Flour by One Degree Organic Foods	367	6.7	76.7	3.3	ONB		30|0.25 cup	5o4s
+0678108204073	Crunchy Rice Roll by Jayone	400	0.0	90.0	0.0	ONB		10|10 g	5ol4
+0672640157606	Classic Panettone by Selezione Tartufi	372	6.0	56.4	14.4	ONB		83.3|83.3 g	493n
+0675714110019	Cavalier, Milk Chocolate by Cavalier Nv	477	9.1	50.0	36.4	ONB		44|44 g	3idy
+0678629850117	Cranberry & Sea Salt With Golden Flax Seeds by Kii Naturals	350	10.0	65.0	7.5	ONB		20|20 g	5ou6
+0673803080120	Deli Slices Sharp Cheddar Cheese by Finlandia	350	25.0	0.0	25.0	ONB		20|1 slice	5ov8
+0678108171016	Roasted Seaweed Snack by Jayone	600	20.0	20.0	40.0	ONB		5|5 g	5p0x
+0673367024967	Taiwan Plain Noodles by Walong Marketing	352	14.3	69.6	1.8	ONB		56|2 oz	5p6i
+0677294998056	Organico Bello, Organic Pizza & Pasta Sauce by Cucina Antica	31	0.9	4.4	1.3	ONB		113|113 g	5p82
+0671896030039	Honey Roasted Cinnamon Peanut Butter by Zagers	547	20.3	31.2	40.6	ONB		32|2 tbsp	5p8p
+0673367418148	Organic Roasted Chestnuts by Walong Marketing	200	4.0	40.0	2.0	ONB		100|100 g	5pmr
+0676502144445	Big Island Organics, Hawaiian Noni Lemonade by Big Island Organics	28	0.0	7.1	0.0	ONB		240|240 ml	5pw2
+0673316010577	Miller Baking Co, Marble Snack Rye Bread by Pretzilla	250	7.1	50.0	0.0	ONB		14|14 g	5q53
+0679948100013	Organic Amaranth by Nature's Earthly Choice	370	14.0	64.0	6.0	ONB		50|50 g	5qn5
+0671372200093	Organic Sprouted Spelt Bread Pain by Shasha	233	8.3	46.7	1.7	ONB		60|60 g	5qxn
+0678523070475	Original Animal Crackers by Glutino	433	3.3	80.0	10.0	ONB		30|9 cracker	5qzd
+0679757120875	Coconut Cookies by Ktm Services	500	10.0	60.0	30.0	ONB		10|1 cookie	2n27
+0676502199995	Gingerade Mate by Big Island Organics	28	0.0	7.1	0.0	ONB		240|8 oz	54gz
+0670171202437	Berry, Berry Cherry Oatmeal Mix-ins by Kernel Season's	312	0.0	93.8	0.0	ONB		3.2|3.2 g	5rae
+0672361000618	Veggie Rub by Rub With Love	167	0.0	33.3	0.0	ONB		3|3 g	5rmc
+0676670007016	Mini Chocolate Mousse With Real Belgian Chocolate by Delizza Patisserie	267	6.7	26.7	15.0	ONB		60|2 mini	5ro7
+0679948101454	Great Day Beet Powder by Nature's Earthly Choice	350	10.0	80.0	10.0	ONB		10|1 tbsp	5ru8
+0673367140414	Chinkiang Vinegar by Walong Marketing	60	6.7	6.7	0.0	ONB		15|15 g	5rx1
+0679844106256	Whole Grain Mini Pancakes by De Wafelbakkers	235	5.9	43.5	4.7	ONB		85|85 g	4ihz
+0678523030905	Organic Bars by Glutino	321	3.6	71.4	5.4	ONB		28|28 g	5sa4
+0679757121766	Pineapple Chewy Candy by Ktm Services	433	0.0	70.0	10.0	ONB		30|1 oz	5sss
+0672890876753	Benissimo Culinary Organic Avocado Oil by Munster Specialty Products Llc	857	0.0	0.0	100.0	ONB		14|1 tbsp	5syh
+0674971174215	Savory Shortbread Cookie by Dancing Deer Baking Company	536	7.1	53.6	32.1	ONB		28|28 g	5t0v
+0672824160088	Traditional Italian Biscottini by Biscotti Brothers Bakery	462	7.7	73.1	13.5	ONB		26|26 g	4e33
+0672361000038	Pork Rub by Rub With Love	333	0.0	66.7	0.0	ONB		3|3 g	5tp5
+0679757803372	Mini Golden Koi Pineapple Cookies by Ktm Services	433	6.7	76.7	10.0	ONB		30|30 g	5v1v
+0670579465830	Premium Syrup by Scripture Creations	207	0.0	53.3	0.0	ONB		15|15 ml	5v37
+0674752030211	Coffee Creamer by Jasper Products	233	0.0	33.3	10.0	ONB		15|15 ml	5vrl
+0679948100143	Chicken Herb Basmati Rice by Nature's Earthly Choice	364	7.3	76.4	0.0	ONB		55|55 g	5vso
+0679757128390	Gummy Bears Flavored With Lemon Peel by Ktm Services	333	6.7	76.7	0.0	ONB		30|30 g	4ma1
+0679948100259	Organic Whole Wheat Couscous by Nature's Earthly Choice	372	14.0	72.1	2.3	ONB		43|43 g	5x2m
+0670452700836	California Roll Combo by Bento Express	150	3.0	23.0	5.0	ONB		200|200 g	5ye7
+0677210090352	Almond Nuggets in Dark Chocolate by Inno Foods	571	14.3	42.9	39.3	ONB		28|1 oz	5zmv
+0673803080069	Gouda Imported Premium Cheese Slices by Finlandia	350	25.0	0.0	25.0	ONB		20|1 slice	5zrk
+0670171880505	Movie Theater Butter Flavored Spritzer Popcorn by Kernel Season's	0	0.0	0.0	0.0	ONB		0.5|0.5 tsp	609d
+0675625357060	Sprouted Cinnamon Flax Granola by One Degree Organic Foods	424	12.1	72.7	10.6	ONB		33|0.333 cup	60b0
+0677294993006	La Pizza Premium Cooking Sauce by Cucina Antica	36	1.8	7.1	0.0	ONB		56|0.25 cup	60dn
+0677294991149	Marinara Garlic Premium Cooking Sauce by Cucina Antica	40	0.9	6.2	0.9	ONB		113|0.5 cup	60dw
+0678523040089	Gluten Free Pretzel Twists by Glutino	357	3.6	71.4	7.1	ONB		28|1 bag	3n9u
+0678523375488	English Muffins - Original by Glutino	225	5.0	47.5	1.9	ONB		80|80 g	60gq
+0675625365010	Sprouted Oat O's by One Degree Organic Foods	423	15.4	73.1	5.8	ONB		26|0.75 cup	60u4
+0677294991156	Spicy Arrabbiata Premium Cooking Sauce by Cucina Antica	40	1.8	6.2	0.9	ONB		113|0.5 cup	60zh
+0678523040065	Gluten Free Pretzel Twists by Glutino	357	3.6	71.4	7.1	ONB		28|1 bag	3n9u
+0671372200130	Organic Sprouted 8 Grain Ezekiel Bread Pain by Shasha	233	10.0	46.7	1.7	ONB		60|2 slice	626o
+0677294998025	Organic Marinara Pasta Sauce by Cucina Antica	40	1.6	5.6	1.2	ONB		125|0.5 cup	62b0
+0675625371189	Sprouted Rolled Oats by One Degree Organic Foods	400	17.1	65.7	7.1	ONB		35|0.333 cup	jgs
+0671959000016	Organic Original Corn Thins by Real Foods	383	8.3	75.0	0.0	ONB		12|2 slice	jpz
+0675625371073	Sprouted Rolled Oats by One Degree Organic Foods	400	17.1	65.7	7.1	ONB		35|0.333 cup	jgs
+0675625372070	Gluten Free Sprouted Quick Oats by One Degree	400	17.1	65.7	7.1	ONB		35|0.33 cup	k2k
+0678523010402	Gluten Free Chocolate Covered Wafers by Glutino	533	3.3	66.7	30.0	ONB	wafer	30|4 wafers	kbf
+0678523010419	Gluten Free Lemon Wafers by Glutino	533	0.0	76.7	23.3	ONB	with	30|3 wafer	kkz
+0677210091366	Coconut Keto Clusters by Innofoods	571	10.7	28.6	50.0	ONB	organic	28|1 oz	l44
+0672642000429	Balsamic Glaze of Modena by Monari Federzoni	222	0.0	50.0	0.0	ONB	with vinegar	18|1 tbsp	lay
+0678523070314	Vanilla Creme Cookies by Glutino	483	3.5	79.3	17.2	ONB	gluten free	29|2 cookie	lfd
+0675625371196	Sprouted Rolled Oats by One Degree Organic Foods	400	17.1	65.7	7.1	ONB		35|0.333 cup	jgs
+0675625355011	Sprouted Brown Rice Cacao Crisps by One Degree Organic Foods	400	5.7	80.0	5.7	ONB		35|0.75 cup	mjh
+0679339000601	Crunchy Roasted Fava Beans Sea Salt by three farmers	367	26.7	60.0	3.3	ONB		30|0.25 cup	n2z
+0671521400206	Seeds & Grains Bread by Little northen backhouse	267	3.3	50.0	8.3	ONB		30|	nbs
+0677636000072	Onion & Pepper Pizza by Cape Cod Cafe Pizza	259	11.8	24.3	11.8	ONB		127.5|2 slice	ngg
+0670433094107	Organic Ground Chicken by Smart Chicken	124	19.5	0.0	5.3	ONB		113|4 oz	nw2
+0670171119759	Kettle Corn Popcorn Seasoning by Kernel Season's	417	0.0	83.3	0.0	ONB		1.2|0.25 tsp	nwg
+0671372602101	Ginger Snaps Cookies by Shasha	467	6.7	73.3	13.3	ONB		30|14 cookie	nxg
+0677294991132	Cooking Sauce by Cucina Antica	44	1.8	4.4	2.6	ONB		113|0.25 cup	nyb
+0678523070468	Chocolate Vanilla Creme Super Stuffed Cookies by Glutino	486	2.9	77.1	20.0	ONB		35|2 cookie	o2v
+0675625359064	Sprouted Quinoa Cacao Granola by One Degree Organic Foods	444	11.1	74.1	11.1	ONB		27|0.333 cup	ogh
+0679844104634	Chocolate Chip Pancakes by De Wafelbakkers	239	4.3	41.9	5.1	ONB		117|3 pancake	opv
+0678523040126	Gluten Free Pretzel Sticks by Glutino	400	0.0	80.0	10.0	ONB		33|33 pretzel	osx
+0678523070352	Chocolate Chip Cookies by Glutino	500	3.6	75.0	17.9	ONB		28|2 cookie	pqh
+0670171202505	Strawberries & Cream Flavored Oatmeal Mix-Ins by Kernel Season's	312	0.0	93.8	0.0	ONB		3.2|0.5 tsp	q1e
+0673316036560	Soft Pretzel Burger Buns by Pretzilla	278	6.7	50.0	5.0	ONB		90|1 bun	q4t
+0677210090710	Coconut Love Clusters by Inno Foods	536	14.3	42.9	35.7	ONB		28|	qb9
+0678523038505	Gluten Free Crackers - Original by Glutino	467	3.3	76.7	15.0	ONB		30|8 cracker	qcn
+0678523030714	Gluten Free Breakfast Bars by Glutino	375	5.0	70.0	8.8	ONB		40|1 bar	qdw
+0677294998018	Organic Tomato Basil Pasta Sauce by Cucina Antica	40	1.6	5.6	1.2	ONB		125|0.5 cup	qhx
+0678523070499	Animal Crackers - Graham Flavored by Glutino	433	3.3	80.0	10.0	ONB		30|9 cracker	qsm
+0678108231536	Gochujang Korean Fermented Chili Sauce by Jayone	225	5.0	50.0	0.0	ONB		20|1 tbsp	qtd
+0678523040256	Yogurt Covered Pretzels by Glutino	467	3.3	66.7	20.0	ONB		30|6 pretzel	r5q
+0673803052417	Viola Original Pasteurized Process Cheese Spread by Finlandia	300	10.0	3.3	26.7	ONB		30|2 tbsp	r8o
+0678523070338	Chocolate Vanilla Creme Cookies by Glutino	483	3.5	79.3	17.2	ONB		29|2 cookie	rla
+0679844104573	Buttermilk Pancakes by De Wafelbakkers	222	5.1	39.3	4.3	ONB		117|3 pancake	s8k
+0670433092608	Chicken Breast Nuggets by Smart Chicken	274	16.7	11.9	17.9	ONB		84|4 piece	svp
+0679844105112	Hungry Jack Mini Pancakes by De Wafelbakkers	218	4.5	39.1	4.5	ONB		110|11 pancake	sw4
+0675625373077	Gluten Free Sprouted Steel Cut Oats by One Degree Organic Foods	400	17.8	66.7	6.7	ONB		45|0.25 cup	swg
+0675625360060	Sprouted Honey Hemp Granola by One Degree Organic Foods	432	10.8	70.3	12.2	ONB		37|0.333 cup	sws
+0675625354014	Gluten Free Sprouted Brown Rice Crisps by One Degree Organic Foods	393	7.1	85.7	3.6	ONB		28|0.75 cup	thq
+0673803100019	Imported Butter by Finlandia	714	0.0	0.0	78.6	ONB		14|1 tbsp	trx
+0678523040232	Chocolate Fudge Covered Pretzels by Glutino	467	3.3	70.0	20.0	ONB		30|6 pretzel	tst
+0670433091021	Organic Garlic Rosemary Chicken Bone Broth by Smart Chicken	25	4.2	0.4	0.6	ONB		240|8 oz	uix
+0678523036129	Glutino, Gluten Free White Sandwich Bread by Glutino	276	3.5	41.4	12.1	ONB		29|	unc
+0673803090303	Finlandia, All Natural Cheese Snack, Sharp Cheddar by Finlandia	381	23.8	0.0	33.3	ONB		21|	uo3
+0678108143174	Roasted Black Rice Snack by Jayone	508	6.7	63.3	26.7	ONB		60|	uqd
+0677294998209	Organic Whole Peeled Tomatoes by Cucina Antica	28	1.6	5.6	0.0	ONB		125|0.5 cup	urv
+0675625375033	Sprouted Corn Flakes by One Degree Organic Foods	395	7.0	83.7	3.5	ONB		43|0.75 cup	uyn
+0672824390157	Orange Pecan Biscotti, Orange Pecan by Biscotti Brothers Bakery	480	8.0	68.0	20.0	ONB		25|	uzu
+0672640602274	Tagliatelle Artisan Egg Pasta by Selezione Tartufi	378	14.4	70.4	4.0	ONB		62.5|2.2 oz	v8b
+0671372501039	Haricots Mungo Germés by Shasha	360	25.0	62.0	1.0	ONB		100|	ve2
+0670742001018	Smoked Sausage by V & V	304	14.3	1.8	26.8	ONB		56|	w8b
+0679757138047	Lava Bears by Ktm Services	317	7.0	70.6	0.0	ONB		28.4|1 oz	wbs
+0671372200024	Organic Chia & Poppy Seed Spelt Bread by Shasha	200	6.7	33.3	1.7	ONB		60|	wnj
+0678523043035	Gluten Free Toaster Pastry by Glutino	327	1.9	59.6	11.5	ONB		52|	wz7
+0677591000049	Frozen Dairy Dessert Nourishing Indulgence by Nutricopia	160	5.8	22.3	5.8	ONB		103|4 oz	xmx
+0678452142656	Ramen Buckwheat by Bgreen Food	343	11.4	65.7	2.9	ONB		70|2.4 oz	y20
+0670171885012	Popcorn Topping by Kernel Season's	351	0.0	85.4	0.0	ONB		41|	y4c
+0677294998278	Tomato Basil Organic Pasta Sauce by Cucina Antica	40	1.8	5.3	1.3	ONB		113|0.5 cup	y4m
+0672824160170	Biscotti Brothers, Biscottini Cookies, Chocolate Chunk Walnut by Biscotti Brothers Bakery	462	7.7	61.5	17.3	ONB		26|	y5u
+0679224273448	Sunbursts, Candy Coated Chocolatey Sunflower Kernels by Kimmie Candy Company	512	11.6	55.8	27.9	ONB		43|	ykd
+0673497501000	Chunky Salsa by Extraordinary bites	30	0.0	6.1	0.0	ONB		33|	z98
+0679224274810	Salted Caramel Covered Sunflower Kernels, Salted Caramel by Kimmie Candy Company	523	9.3	58.1	30.2	ONB		43|	zcf
+0673497600505	Spring Roll Wrappers by Extraordinary bites	353	5.9	76.5	0.0	ONB		17|2 wrapper	zd5
+0672583331699	Rembrandt, Extra Aged Gouda Cheese by Jana Foods	464	28.6	0.0	35.7	ONB		28|	zpu
+0673803100231	Imported Butter by Finlandia	714	0.0	0.0	78.6	ONB		14|1 tbsp	trx
+0672642001143	Organic Red Wine Vinegar by Monari Federzoni	0	0.0	0.0	0.0	ONB		15|	102s
+0675571879586	Pulled Pork With Smoky Chipotle Barbecue Sauce by Prairie Grove Farms	136	10.2	18.6	3.4	ONB		59|	10cm
+0671890101049	A Natural Fruit Spread by Mountain Fruit Co.	125	0.0	30.0	0.0	ONB		20|	10ej
+0677294998193	Organic Whole Peeled Tomatoes by Cucina Antica	28	1.6	5.6	0.0	ONB		125|0.5 cup	urv
+0678523040331	Pretzels by Glutino	357	3.6	71.4	7.1	ONB		28|1 bag	10mg
+0676670003100	Cream Puffs by Delizza Patisserie	227	4.0	29.3	16.0	ONB		75|	10s1
+0670452700348	Bento Express, California Roll by Bento Express	170	3.5	23.5	7.0	ONB		200|	10t8
+0673803080021	Premium Cheese Slices by Finlandia	250	30.0	0.0	15.0	ONB		20|1 slice	10v5
+0674563551035	Red Stone's, Dark Belgian Chocolate, Red Chili With Curry by Redstone Foods Inc.	535	7.0	44.2	44.2	ONB		43|0.5 bar	117b
+0674971179067	Dancing Deer Baking Co, Thin & Crispy Cookies, Dark Chocolate Macadamia Nut by Dancing Deer Baking Company	500	5.0	65.0	25.0	ONB		20|	11mi
+0671890101018	Mountain Fruit Co., a Natural Fruit Spread, Always Apricot by Mountain Fruit Co.	100	0.0	25.0	0.0	ONB		20|	11zg
+0679224430544	Chocolatey Chunks by Kimmie Candy Company	512	4.7	62.8	30.2	ONB		43|	11zw
+0676502196741	Big Island Organics, Hawaiian Gingerade by Big Island Organics	28	0.0	7.1	0.0	ONB		240|	124p
+0679948737998	Earthly Choice, Chia Goodness, Apple Almond Cnnamon by Nature's Earthly Choice	433	13.3	53.3	20.0	ONB		30|	12h4
+0672361000441	Barbecue Sauce by Rub With Love	161	0.0	39.3	0.0	ONB		28|	12mc
+0675941003801	Skinny Liquid Protein by New Whey Nutrition	102	25.4	0.0	0.0	ONB		59|1 pouch	12zg
+0672724714527	Sausage by Kountry Boys Sausage	214	14.3	5.4	16.1	ONB		56|	138m
+0672890876425	Grapeseed Oil by Munster Specialty Products Llc	857	0.0	0.0	100.0	ONB		14|1 tbsp	1440
+0674806008241	Coconut Milk Drink With Nata De Coco by Rp Foods Llc.	49	0.2	6.2	2.7	ONB		485|1 bottle	14g4
+0678926443128	Fruit Cocktail by Gabriela	36	0.0	8.6	0.0	ONB		140|	14lq
+0672640005501	Italian Products, Black Olive Pate by Selezione Tartufi	300	3.3	3.3	30.0	ONB		30|	14oa
+0671155105102	Nothin' but Apples by Auvil Fruit Company	50	0.0	12.5	0.0	ONB		240|	14rl
+0679757804874	Premium Red Li Hing Mui by Ktm Services	200	10.0	40.0	0.0	ONB		10|0.4 oz	15yh
+0678523041031	Glutino, Gluten Free Bagel Chips, Parmesan & Garlic by Glutino	433	3.3	70.0	16.7	ONB		30|	16rr
+0674752030174	Hazelnut, Liquid Coffee Creamer by Jasper Products	233	0.0	33.3	10.0	ONB		15|	16ug
+0679224439547	Kimmie Candy Company, Black Coal Choco Rocks, Chocolatey Chunks by Kimmie Candy Company	512	4.7	65.1	27.9	ONB		43|	16uw
+0673922711677	Bayrisch Dumplings Mix by Mecklenburger Kartooffelveredlung Gmbh	321	3.6	75.0	0.0	ONB		28|	178k
+0672890955809	Reserva Sherry Vinegar by Munster Specialty Products Llc	40	0.0	13.3	0.0	ONB		15|	17nb
+0678523041017	Glutino, Gluten Free Bagel Chips by Glutino	433	3.3	73.3	16.7	ONB		30|	17o9
+0678452140171	Spring Farm, Boiled Bracken by Bgreen Food	57	3.7	10.7	0.0	ONB		300|10.5 oz	17v4
+0675783001003	Bickford's, Traditional Soda, Ginger Beer, Ginger Beer by Bickford's	40	0.0	10.2	0.0	ONB		275|1 bottle	183z
+0673803042685	Swiss Cheese by Finlandia	393	28.6	0.0	28.6	ONB		28|	186r
+0673513011506	Hardbite, Handcrafted Potato Chips, Smokin' Bbq by Naturally Homegrown Foods Ltd.	500	7.1	53.6	28.6	ONB		28|19 chip	187f
+0670579466288	Isabela, Choco Marshmallow Pie by Scripture Creations	451	5.6	64.3	19.0	ONB		18|	18iv
+0677294997004	Organic Low Fat Italiano Dressing by Cucina Antica	100	0.0	3.3	8.3	ONB		30|	18k7
+0676670008006	Belgian Mini Cream Puffs Filled With Fresh Vanilla Flavored Whipped Cream, Fresh Vanilla by Delizza Patisserie	373	4.0	21.3	30.7	ONB		75|	18oh
+0679757138788	Pineapple Candy by Ktm Services	367	0.0	93.3	0.0	ONB		30|1 oz	18vy
+0672361000533	Smoky Bbq Rub Sauce by Rub With Love	333	0.0	66.7	0.0	ONB		3|	190r
+0675625202001	Veganic Ancient Whole Wheat by One Degree Organic Foods	231	12.8	41.0	1.3	ONB		39|1 slice	194k
+0679948100068	Organic Lentil Trio by Nature's Earthly Choice	361	25.0	61.1	1.4	ONB		36|	19d7
+0679757139037	Li Hing Fruit Rings by Ktm Services	375	5.4	89.3	0.0	ONB		28|	19gg
+0677294991200	Tuscany Pumpkin Premium Pasta Sauce, Tuscany Pumpkin by Cucina Antica	75	0.8	8.3	5.0	ONB		120|	19su
+0679844104597	Pancakes by De Wafelbakkers	239	4.3	44.4	4.3	ONB		117|	1ak9
+0676670001069	Belgian Custard Cream by Delizza Patisserie	310	4.8	28.6	19.0	ONB		84|6 eclair	1axj
+0672824160101	Biscotti Brothers, Biscottini Cookies, Chocolate Hazelnut by Biscotti Brothers Bakery	462	7.7	65.4	19.2	ONB		26|	1axn
+0678523040270	Gluten Free Pretzel Chips by Glutino	400	0.0	80.0	10.0	ONB		30|	1b2a
+0672890855598	Oil by Munster Specialty Products Llc	533	0.0	6.7	60.0	ONB		15|1 tbsp	1b51
+0675625452017	Heritage Flour Tortillas by One Degree Organic Foods	302	9.3	53.5	4.7	ONB		43|1 tortilla	1btc
+0679844105211	Funfetti Mini Pancakes by De Wafelbakkers	227	4.5	40.9	4.5	ONB		110|	1bw5
+0678523038468	Glutino, Gluten Free Crackers, Multigrain by Glutino	433	3.3	76.7	15.0	ONB		30|8 cracker	1cfc
+0678523038444	Glutino, Gluten Free Crackers, Cheddar by Glutino	467	3.3	70.0	16.7	ONB		30|8 cracker	1cvy
+0678926108065	Gabriela, Sesame & Honey Cookies by Gabriela	467	6.7	63.3	20.0	ONB		30|	1czb
+0679385000440	Traditional English Mint Sauce by Rosebud Farm	20	0.0	6.7	0.0	ONB		15|	1dfk
+0670452700423	Assorted California Roll Boat by Bento Express	150	3.0	23.0	5.0	ONB		200|	1dj9
+0673803100026	Imported Butter by Finlandia	714	0.0	0.0	78.6	ONB		14|1 tbsp	trx
+0679786450714	Muse Gelato, Sorbet, Strawberry Honey by Muse Gelato	113	0.0	31.0	0.0	ONB		71|	1dom
+0670579465731	Isabela, 100% Instant Coffee, Hazelnut by Scripture Creations	280	5.0	65.0	0.0	ONB		2|	1dyx
+0675625112638	Organic Sprouted Khorasan Flour by One Degree Organic Foods	333	13.3	70.0	1.7	ONB		30|	1e6c
+0678523010334	Glutino, Gluten Free Wafers Bites, Lemon by Glutino	500	0.0	76.7	20.0	ONB		30|	1f39
+0673367650692	Casa Nagasaki Honey Milk Green Tea by Walong Marketing	440	0.0	84.0	12.0	ONB		25|1 packet	1fb2
+0675191150102	Blood Orange (concentrate)* by The Perfect Puree Of Napa Valley	161	3.6	35.7	0.0	ONB		28|	1fdf
+0671959000153	Popped Corn Cakes by Real Foods Pty Ltd	424	15.2	75.8	7.6	ONB		6.6|	1fdh
+0678108143136	Shrimp Chips by Jayone	536	1.8	60.7	32.1	ONB		56|1.97 oz	1g31
+0671372200031	Ezekiel Organic Chia & Sunflower Seed Bread Pain, Organic Chia & Sunflower Seed Ezekiel by Shasha	183	8.3	31.7	3.3	ONB		60|2 slice	1g4c
+0678523040416	Glutino, Salted Caramel Covered Pretzels by Glutino	467	3.3	66.7	23.3	ONB		30|8 pretzel	1gfc
+0672824390065	Biscotti Brothers, Cranberry Pistachio Biscotti by Biscotti Brothers Bakery	480	8.0	72.0	16.0	ONB		25|1 piece	1gkp
+0679948100044	Organic Buckwheat by Nature's Earthly Choice	333	13.3	64.4	3.3	ONB		45|	1gxl
+0670171880406	Movie Theater Butter Spritzer by Kernel Season's	0	0.0	0.0	0.0	ONB		0.2|	1h4a
+0675625453014	Sprouted Turmeric Tortillas by One Degree Organic Foods	279	11.6	48.8	4.7	ONB		43|1 tortilla	1hvz
+0674806007503	Tortilla Chips by Rp Foods Llc.	423	7.7	61.5	19.2	ONB		26|	1hwn
+0678523010716	Glutino, Gluten Free Pizza, Spinach & Feta by Glutino	229	6.3	32.6	9.1	ONB		175|	1i1p
+0671372300168	Sprouted Chickpeas by Shasha	343	25.7	60.0	5.7	ONB		35|	1ic0
+0670433098013	Roasted Chicken Breast by Smart Chicken	107	21.4	1.8	0.9	ONB		56|	1ief
+0678523038550	Graham Style Cracker by Glutino	452	3.2	77.4	14.5	ONB		31|	1iko
+0671521470513	Sprouted Honey Oat by Little northen backhouse	267	3.3	60.0	5.0	ONB		30|1 slice	1ioc
+0673803090181	Imported Cheese Sticks by Finlandia	381	23.8	0.0	28.6	ONB		21|1 stick	1itn
+0678629050050	Rosemary Pistachio Crisps by Kii Naturals	350	15.0	55.0	10.0	ONB		20|	1jbx
+0679948100525	Barley & Lentils Organic Blend by Nature's Earthly Choice	133	3.3	16.7	5.8	ONB		120|0.5 cup	1jlf
+0674971162014	Cranberry Orange Cookies by Dancing Deer Baking Company	469	6.2	62.5	21.9	ONB		32|	1k3n
+0678108212016	Sea Crisps Seaweed Nori Snack by Jayone	533	10.0	56.7	30.0	ONB		30|	1kcm
+0671372500049	Spelt Lemon Snaps Cookies, Lemon Snaps by Shasha	433	6.7	73.3	13.3	ONB		30|	1kru
+0671521471329	Delicious Everything Bagels Gluten Free by Little northen backhouse	270	2.0	52.0	7.0	ONB		100|	1kvx
+0679224273943	Kimmie, Sunbursts, Candy Coasted Chocolate by Kimmie Candy Company	523	9.3	55.8	32.6	ONB		43|	1kw5
+0679757139662	Good Luck Candy by Ktm Services	333	0.0	93.3	0.0	ONB		30|	1kza
+0671896030121	Cherry Butter Toffee by Zagers	562	21.9	31.2	40.6	ONB		32|	1kzc
+0679786350915	Muse Gelato, Gelato, Vanilla Citrus by Muse Gelato	181	4.2	23.6	8.3	ONB		72|	1luj
+0672361002001	Barbecue Sauce by Rub With Love	161	0.0	39.3	0.0	ONB		28|	12mc
+0678523030837	Gluten Free Breakfast Bars by Glutino	375	5.0	70.0	8.8	ONB		40|1 bar	qdw
+0673803090211	Imported Cheese Sticks by Finlandia	381	23.8	0.0	28.6	ONB		21|1 stick	1itn
+0679224273240	Sunbursts, Candy Coated Chocolatey Sunflower Kernels by Kimmie Candy Company	512	11.6	55.8	27.9	ONB		43|	ykd
+0678523038543	Graham Style Cracker by Glutino	452	3.2	77.4	14.5	ONB		31|	1iko
+0673803080038	Premium Cheese Slices by Finlandia	250	30.0	0.0	15.0	ONB		20|1 slice	10v5
+0672361002018	Barbecue Sauce by Rub With Love	161	0.0	39.3	0.0	ONB		28|	12mc
+0678926108072	Gabriela, Sesame & Honey Cookies by Gabriela	467	6.7	63.3	20.0	ONB		30|	1czb
+0678523030707	Gluten Free Breakfast Bars by Glutino	375	5.0	70.0	8.8	ONB		40|1 bar	qdw
+0676502196383	Big Island Organics, Hawaiian Gingerade by Big Island Organics	28	0.0	7.1	0.0	ONB		240|	124p
+0673803080519	Premium Cheese Slices by Finlandia	250	30.0	0.0	15.0	ONB		20|1 slice	10v5
+0674806008258	Coconut Milk Drink With Nata De Coco by Rp Foods Llc.	49	0.2	6.2	2.7	ONB		485|1 bottle	14g4
+0674806007527	Tortilla Chips by Rp Foods Llc.	423	7.7	61.5	19.2	ONB		26|	1hwn
+0671959000160	Popped Corn Cakes by Real Foods Pty Ltd	424	15.2	75.8	7.6	ONB		6.6|	1fdh
+0679224273295	Sunbursts, Candy Coated Chocolatey Sunflower Kernels by Kimmie Candy Company	512	11.6	55.8	27.9	ONB		43|	ykd
+0673803090198	Imported Cheese Sticks by Finlandia	381	23.8	0.0	28.6	ONB		21|1 stick	1itn
+0679757138030	Lava Bears by Ktm Services	317	7.0	70.6	0.0	ONB		28.4|1 oz	wbs
+0673803100224	Imported Butter by Finlandia	714	0.0	0.0	78.6	ONB		14|1 tbsp	trx
+0674806008265	Coconut Milk Drink With Nata De Coco by Rp Foods Llc.	49	0.2	6.2	2.7	ONB		485|1 bottle	14g4
+0672642001198	Balsamic Vinegar Of Modena by Monari Federzoni	100	0.0	20.0	0.0	ONB		15|1 tbsp	ogp
+0673803054480	Swiss Cheese by Finlandia	393	28.6	0.0	28.6	ONB		28|	186r
+0678523043011	Gluten Free Toaster Pastry by Glutino	327	1.9	59.6	11.5	ONB		52|	wz7
+0678523040102	Gluten Free Pretzel Sticks by Glutino	400	0.0	80.0	10.0	ONB		33|33 pretzel	osx

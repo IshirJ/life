@@ -1,0 +1,11 @@
+0348603000400	Coco Joy, Natural Coconut Water by Coco Joy	23	0.0	5.6	0.0	ONB		250|8.3 oz	2f78
+0342391100014	Extra Virgin Olive Oil by Olio Carli	929	0.0	0.0	100.0	ONB		14|1 tbsp	2fer
+0344454381019	Strawberry Organic Twisted Fruit Rope, Strawberry by Clif	350	0.0	85.0	0.0	ONB		20|1 piece	3bm7
+0348603002459	Pure Coconut Water by Coco Joy	24	0.0	6.0	0.0	ONB		250|8.3 oz	2jfs
+0348603002831	Coco Joy, Coconut Chips by Coco Joy	450	5.0	52.5	25.0	ONB		40|1 pack	3mar
+0340224006671	Chia Pod by The Chia Co.	94	1.8	8.2	5.3	ONB		170|6 oz	4bn9
+0348603001070	Marvel, Coconut Water by Coco Joy	23	0.0	5.6	0.0	ONB		250|8.3 oz	59t5
+0347286081058	French Butter Biscuits by La Mere Poulard	504	6.4	69.4	22.9	ONB		62.5|62.5 g	5ty4
+0348603000004	Coco Joy, Pure Coconut Water by Coco Joy	23	0.0	5.6	0.0	ONB		250|8.3 oz	1cr5
+0348603000974	Coco Joy, Pure Coconut Water by Coco Joy	23	0.0	5.6	0.0	ONB		250|8.3 oz	1cr5
+0348603000912	Coco Joy, Pure Coconut Water by Coco Joy	23	0.0	5.6	0.0	ONB		250|8.3 oz	1cr5

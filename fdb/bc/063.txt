@@ -1,0 +1,1995 @@
+0636910500066	Vegan Sweet Chili Chicken Bites by Sunneen	184	14.3	25.9	2.7	ONB		112|112 g	1meu
+0637480002073	Double Fudge Brownie Bar by Atkins	375	31.2	37.5	20.8	ONB		48|1 bar	1mh2
+0639713216233	Brazil Nuts Raw by Casa Silguero	657	14.3	10.7	67.9	ONB		28|0.25 cup	1mjq
+0632181346655	Chocolate Cinnachip Scones by Any River Entertainment	378	6.8	52.7	16.2	ONB		74|74 g	1mob
+0630003999560	Black Bear of the Black Forest, Swiss Cheese by Black Bear	429	28.6	0.0	33.3	ONB		21|21 g	1moq
+0633920608829	West Liberty Foods, Uncured Applewood Smoked Ham by West Liberty Foods	107	17.9	1.8	2.7	ONB		56|56 g	1mte
+0638102561367	Organic Protein Powder by Zone Perfect	400	22.2	53.3	11.1	ONB		45|45 g	1mzg
+0639246060105	Vinegar by Wine Country Kitchens	67	0.0	13.3	0.0	ONB		15|15 ml	1n1y
+0635519118412	Flapjack Mix by Urban Accents	345	9.1	76.4	0.9	ONB		55|55 g	1n3k
+0634660205644	Colby Cheese by The Deli Source	393	25.0	3.6	32.1	ONB		28|1 oz	1n3s
+0638102628787	Kidz Zone Perfect, Fudge Brownie Bar by Zone Perfect	389	13.9	58.3	12.5	ONB		36|36 g	1n4c
+0639713984491	Salsa by Casa Silguero	33	0.0	6.7	0.0	ONB		30|30 g	1n5e
+0636910501032	Spicy Chipotle Cheese Crisps by Sunneen	500	21.4	50.0	25.0	ONB		28|28 g	1nha
+0635519211250	Spicy Chili Lime by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.6 g	1nj6
+0636880001518	Tilapia Fillet by Seafood Wholesalers	87	18.6	0.0	0.9	ONB		113|4 oz	1nsy
+0632674855602	Snack Bar by Nutrisystem	395	18.4	50.0	18.4	ONB		38|38 g	1nu4
+0639759000193	Palirria, My Greek Meze, Eggplants by Palirria	136	0.9	7.3	11.8	ONB		110|110 g	1o2l
+0637480091435	Mexican-style Chicken & Vegetables Grilled White Meat Chicken With Bell Peppers, Onions and a Blend of Two Cheeses in a Enchilada Sauce by Atkins	125	12.2	3.9	7.1	ONB		255|255 g	1o8l
+0637776431198	Uncured Applewood Smoked Bacon by River Road Productions	469	9.4	0.0	46.9	ONB		32|32 g	1ocu
+0634660396489	Naturals Colby Jack Cheese by The Deli Source	393	25.0	3.6	32.1	ONB		28|1 oz	1og1
+0639277775825	5% Distilled White Vinegar by Breckenridge Farms	0	0.0	0.0	0.0	ONB		15|15 ml	1oj6
+0634660396441	Monterey Jack Cheese by The Deli Source	357	25.0	3.6	28.6	ONB		28|1 oz	1okz
+0632181499634	Flamin' Blue Buffalo Chicken Snack Sticks by Any River Entertainment	179	28.6	0.0	7.1	ONB		14|14 g	1oqj
+0633625100314	Pickled Hungarian by Mama	600	0.0	10.0	63.3	ONB		30|0.125 cup	1ovs
+0639277620378	Greenbrier, Original Saltines Salted Crackers by Breckenridge Farms	429	7.1	71.4	10.7	ONB		14|14 g	1p3j
+0631723182201	Kalamata Olives, Pitted by Divina	300	0.0	1.5	30.0	ONB		15|4 olive	1p6a
+0631782001512	Rubicon Bakers, Handcrafted Carrot Muffins by Rubicon Enterprises	394	5.6	56.3	18.3	ONB		71|71 g	1p6y
+0636289110934	Mild and Tender Australian Ground Lamb by Strauss	195	17.7	0.0	14.2	ONB		113|113 g	1pbm
+0631656560541	Mission 1 Clean Protein Bar by Purely Inspired	333	35.0	36.7	11.7	ONB		60|60 g	1pg5
+0634294589523	Authentic Mexican Salsa by Mommal's	21	1.1	5.0	0.4	ONB		28|28 g	1ph9
+0632687051206	Raspberry Jalapeno Jam by Granny's Kitchen	250	0.0	65.0	0.0	ONB		20|20 g	1pnf
+0638882210806	Stahlbush Island Farms, Butternut Squash by Stahlbush	41	1.2	10.6	0.0	ONB		85|0.5 cup	1ppa
+0638102646781	Bars by Zone Perfect	422	13.3	51.1	20.0	ONB		45|45 g	1pwo
+0633131566536	Barbeque Sauce by Big Carl's	130	3.7	29.6	0.0	ONB		27|27 g	1pxf
+0634994219539	Garlic Basil Fusilli by Sunrise Deli	106	2.9	15.4	1.0	ONB		104|3.67 oz	1q3t
+0639001461208	Acme Markets, Florida Tangerine Juice by Blue Lake Citrus Products Llc	53	0.4	12.7	0.0	ONB		355|1 container	1q51
+0639713984507	Salsa by Casa Silguero	33	0.0	6.7	0.0	ONB		30|30 g	1n5e
+0639246020666	Bar-b-q Sauce by Wine Country Kitchens	200	0.0	48.6	0.0	ONB		35|35 g	1qan
+0634660403606	Colby Jack Cheese by The Deli Source	357	21.4	0.0	32.1	ONB		28|1 oz	1qdp
+0634660396601	Sharp Cheddar Cheese Ball by The Deli Source	393	17.9	28.6	32.1	ONB		28|1 oz	1qf6
+0639999185506	Linea Oro Italian Peeled Tomatoes by La Fiammante	20	1.2	5.3	0.5	ONB		122|122 g	1qfj
+0635519140918	Urban Accents, Corn on the Cob Chipotle Parmesan Seasoning by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.6 g	1qg3
+0639511200052	Old Chatham Sheepherding Company, Hudson Valley Camembert Soft Ripened Cheese by Old Chatham Sheepherding Company	357	7.1	0.0	35.7	ONB		28|28 g	1qks
+0635683000025	Caesar Dressing by The Hopkins Inn	367	0.0	3.3	36.7	ONB		30|1 oz	1qsw
+0637480064125	Meal Shake by Atkins	48	4.6	1.4	2.8	ONB		500|16.9 oz	1r5e
+0633456050109	Coconut Rice Pudding by Raymundo s	115	2.6	21.2	2.2	ONB		113|1 cup	1r6g
+0638102660435	Peppermint Bark Nutrition Bars by Zone Perfect	425	25.0	45.0	17.5	ONB		40|40 g	1r8g
+0633422125459	Mycobrew Mocha by Host Defense	400	13.3	73.3	6.7	ONB		15|1 packet	1rgp
+0639138527631	Rugen Fisch, Herring Fillets by Rugen Fisch Ag	540	24.0	8.0	44.0	ONB		50|1.7 oz	1rh0
+0635519115275	Punjab Red Tandoori, Medium Heat Indian Seasoning by Urban Accents	0	0.0	0.0	0.0	ONB		0.7|0.7 g	1rkg
+0633622555698	Pasteurized Process Aalsbruk Cheese by Yancey's Fancy Inc.	393	21.4	3.6	28.6	ONB		28|28 g	1rmd
+0632210015095	Chocolate Chip Cookies by Csm Bakery Products Na	442	4.7	62.8	20.9	ONB		43|1 cookie	1rt6
+0634994219553	Spinach Rotini by Sunrise Deli	106	2.9	15.4	1.0	ONB		104|3.67 oz	1rtg
+0634608003127	Culinary Reserve, Carb Meat by North Coast Seafoods	94	21.2	0.0	1.2	ONB		85|85 g	1s29
+0630003129097	Black Bear, Honey Cured Turkey Breast by Black Bear	125	21.4	3.6	1.8	ONB		56|2 oz	1sbw
+0639246020383	Grill Sauce by Wine Country Kitchens	200	0.0	48.6	0.0	ONB		35|35 g	1sf5
+0636046700323	Organic Lemonade & Tea Juice Drink by Harney & Sons Tea Corp.	42	0.0	12.1	0.0	ONB		240|8 oz	1sjq
+0639192850133	Rock Sugar by Khong Guan Corporation	400	0.0	100.0	0.0	ONB		15|15 g	1sma
+0634924321028	Tea by Barry's Tea	0	0.0	0.0	0.0	ONB		3.1|3.12 g	1sss
+0636276221100	Fiesta Pico, Fruit Slices Candy by Trade Segment Management	350	0.0	85.0	0.0	ONB		40|40 g	1st1
+0635104181197	Peppermint Cookie by Enstrom Candies Inc.	467	6.7	57.8	31.1	ONB		45|45 g	1stj
+0638102204769	Zone Perfect, Nutrition Bars, Chocolate Caramel Cluster by Zone Perfect	420	28.0	48.0	12.0	ONB		50|50 g	1swk
+0637480065146	Protein - Rich Shake by Atkins	49	4.6	2.5	2.8	ONB		325|1 shake	1t3r
+0635381000396	Soft French Bread by New French Bakery	263	8.8	52.6	1.8	ONB		57|57 g	1t4g
+0637480064422	Atkins, Creamy Chocolate Shake, Chocolate by Atkins	43	3.1	3.1	2.8	ONB		325|11 oz	1tam
+0630557810021	Alaska Wild Caught by Copper River Seafoods	88	18.2	0.0	1.5	ONB		170|170 g	1tdq
+0635104104172	Almond Toffee Dark Chocolate by Enstrom Candies Inc.	494	4.7	44.7	37.6	ONB		42.5|42.5 g	1tus
+0639277188649	Cashews Pieces by Breckenridge Farms	571	17.9	32.1	50.0	ONB		28|28 g	1u90
+0632351004101	Miller's Five Grain by Companion	228	8.8	45.6	3.5	ONB		57|2 oz	1ub5
+0639001461062	Noble, Blood Orange - Orange Juice by Blue Lake Citrus Products Llc	46	0.4	10.8	0.0	ONB		240|240 ml	1ug0
+0639246061010	Vinaigrette by Wine Country Kitchens	171	0.0	6.8	17.1	ONB		14.6|14.6 g	1uj8
+0630003772125	Black Bear, Provolone, Sliced Provolon Cheese by Black Bear	381	23.8	0.0	28.6	ONB		21|21 g	1ujd
+0636628080089	Pocky by Wasabi	500	10.0	66.7	20.0	ONB		30|15 piece	1ujp
+0632432000503	Traditional Yerba Mate Bags by Guayaki	167	0.0	33.3	0.0	ONB		3|1 mate	1upy
+0631782004353	Vanilla Layer Cake by Rubicon Enterprises	436	3.9	53.8	24.4	ONB		78|78 g	1v03
+0634680143780	Premium Cake Mix by Gartner Studios	436	5.1	87.2	7.7	ONB		39|39 g	1v3b
+0635519115374	Tzatziki Dill 7 Garic Dip, Salad & Seafood Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.5|0.5 g	1v3u
+0632674855435	Bbq Seasoned Chicken by Nutrisystem	133	12.4	9.7	5.3	ONB		113|113 g	1v5a
+0639192651068	Gourmet Dipping Soy Sauce by Khong Guan Corporation	113	13.3	20.0	0.0	ONB		15|15 ml	1vel
+0634319200105	Mild Cheddar Shredded Cheese by Sherwood Food Distributors Llc	393	25.0	3.6	32.1	ONB		28|28 g	1vho
+0635381000099	French Dinner Roll by New French Bakery	263	8.8	54.4	0.0	ONB		57|57 g	1vjm
+0634002004232	Awesome Sauce by Burley Bbq	113	0.0	30.0	0.0	ONB		30|30 ml	1vs3
+0634418524454	Albanese Gummi Bear Cubs by Albanese	321	7.1	71.4	0.0	ONB		14|1 bag	1vvf
+0630855113107	Raindrops, Mini Candy Pizza by Gilha International	325	5.0	75.0	0.0	ONB		40|40 g	1vx6
+0631656500653	Protein Energy Bar by Purely Inspired	369	33.8	36.9	10.8	ONB		65|1 bar	1vyj
+0634680724132	Tie-dye Premium Cake Mix by Gartner Studios	395	2.3	81.4	7.0	ONB		43|43 g	1vz7
+0639277278531	Creamy Peanut Butter by Breckenridge Farms	562	21.9	26.6	46.9	ONB		32|32 g	1w0k
+0639737315981	Handmade Candies by Keeler & Dunkel	375	0.0	92.5	2.5	ONB		40|40 g	1w3i
+0634608003332	Special Crab Meat by North Coast Seafoods	94	21.2	0.0	1.2	ONB		85|85 g	1w3l
+0636647130062	The Jewel Date Co, 100% Organic Pecan Date Rolls by The Jewel Date Co.	367	3.3	70.0	10.0	ONB		30|30 g	1wd5
+0632365625095	Taffy Chewy Bites by A & A Global Industries	385	0.0	89.2	3.1	ONB		65|65 g	1wjj
+0639192653512	Fish Balls by Khong Guan Corporation	178	13.3	12.2	7.8	ONB		90|90 g	1wlt
+0639372021209	Peanut Butter Crunch by Supreme Protein	453	34.9	30.2	20.9	ONB		86|1 bar	1wmy
+0638170389269	Greta's Blend,granola by Slipstream	457	10.7	39.3	32.1	ONB		28|28 g	1wp5
+0637480009010	Meat Lasagna by Atkins	161	15.3	8.6	9.0	ONB		255|255 g	1wto
+0637480045087	Peanut Fudge Granola Bar by Atkins	438	33.3	33.3	22.9	ONB		48|48 g	1x1e
+0639372025023	Supreme Protein, High Protein Bar, Caramel Nut Chocolate by Supreme Protein	406	31.2	37.5	15.6	ONB		96|1 bar	1xyn
+0636711902854	Naturally Flavored Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		240|240 ml	1y0r
+0638632199986	Nacho Nutcheese by Life Is Life Llc.	293	0.0	21.4	25.0	ONB		28|28 g	1y2f
+0639192850232	Pro Fusion, Black Bean With Green Kernel by Khong Guan Corporation	433	36.7	33.3	16.7	ONB		30|30 g	1y9j
+0639001461017	Seminole Pride Noble, Mint Lemonade, Aloe Mint by Blue Lake Citrus Products Llc	54	0.0	14.1	0.0	ONB		355|355 ml	1yd9
+0639277724038	Breckenridge Farms Kosher Dills 17oz (502ml) (pack of 2) by Breckenridge Farms	18	0.0	3.6	0.0	ONB		28|28 g	1yh5
+0630003752127	Mustard by Black Bear	323	0.0	64.5	0.0	ONB		6.2|6.2 g	1yjj
+0636276221162	Fiesta Pico, Pica Fresa Candy by Trade Segment Management	333	0.0	83.3	0.0	ONB		6|6 g	1ykn
+0639277663825	Gummy Blocks Fruity Flavors by Breckenridge Farms	333	6.7	73.3	0.0	ONB		30|30 g	1yob
+0631602102535	Pork Cracklins by El Charro	571	50.0	0.0	42.9	ONB		14|14 g	1yp4
+0639277200785	Cashew Pieces by Breckenridge Farms	571	17.9	32.1	50.0	ONB		28|28 g	1ywg
+0634319200013	Pepper Jack by Sherwood Food Distributors Llc	357	25.0	3.6	28.6	ONB		28|28 g	1z2g
+0637776431211	Uncured Applewood Smoked Ham Steak by River Road Productions	274	13.1	1.2	23.8	ONB		84|84 g	1zhd
+0639246020345	Grill Sauce by Wine Country Kitchens	200	0.0	48.6	0.0	ONB		35|35 g	1sf5
+0630003099024	Garlic Herb Cheese Food by Black Bear	355	19.4	3.2	29.0	ONB		31|2 tbsp	2003
+0635104181241	Almond Toffee Milk Chocolate by Enstrom Candies Inc.	512	4.7	46.5	37.2	ONB		43|43 g	202z
+0635519132500	Fire Roasted Arrabbiata Pizza Sauce by Urban Accents	71	1.8	5.4	5.4	ONB		56|56 g	20ks
+0638102635075	Zone Perfect, Nutrition Bars, Salted Caramel Brownie, Salted Caramel Brownie by Zone Perfect	444	22.2	44.4	20.0	ONB		45|45 g	20pi
+0634994213117	Traditional Fettuccini by Sunrise Deli	281	10.5	57.9	1.8	ONB		57|57 g	20rb
+0631656714890	Plantopia by Purely Inspired	360	36.0	40.0	8.0	ONB		50|1 scoop	20wr
+0633600502348	Lightly Smoked Portuguese Sardines in Lemon Flavored Extra Virgin Olive Oil by Bela	236	21.8	0.0	16.4	ONB		55|55 g	2161
+0631782003004	Handcrafted Cupcakes Filled With Vanilla Cream by Rubicon Enterprises	352	4.2	49.3	16.9	ONB		71|71 g	21dl
+0634608003929	North Coast Naked Cod Wild Atlantic Cod by North Coast Seafoods	77	17.6	0.0	0.7	ONB		142|5 oz	21en
+0637480071437	Chew Bar by Atkins	382	14.7	47.1	23.5	ONB		34|1 bar	21k1
+0630855160040	Sour Belts by Gilha International	333	3.0	81.8	0.0	ONB		33|3 piece	21ll
+0635519115206	Mushroom Truffle Hunt by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.6 g	21oo
+0639123020154	Garden Wrap by Shirakiku	86	1.4	15.0	3.2	ONB		140|5 oz	21pa
+0635104181340	Mint Meltaway by Enstrom Candies Inc.	467	6.7	53.3	28.9	ONB		45|5 piece	21rl
+0637960000360	Bread Crumbs by America's Bakery	385	12.8	74.4	3.9	ONB		39|0.25 cup	21ts
+0631782001130	Red Velvet Cupcakes by Rubicon Enterprises	408	4.2	47.9	22.5	ONB		71|71 g	21x0
+0634660104756	American Cheese, American by The Deli Source	357	21.4	3.6	32.1	ONB		28|1 oz	2224
+0638102660350	Oatmeal Chocolate Chunk Nutrition Bars by Zone Perfect	450	25.0	45.0	20.0	ONB		40|1 bar	226o
+0639737315967	Granlund's, Gummi Peachie O's by Keeler & Dunkel	302	0.0	74.4	4.7	ONB		43|43 g	22dm
+0630003917120	Hoagie Dressing by Black Bear	667	0.0	0.0	73.3	ONB		15|1 tbsp	22e5
+0639192650207	Drink by Khong Guan Corporation	55	2.5	7.8	1.6	ONB		320|320 ml	22f4
+0639001461536	Fruit Punch by Blue Lake Citrus Products Llc	46	0.6	11.8	0.0	ONB		355|12 oz	22x5
+0636841012201	Peaches by Remlinger Farms	92	0.7	23.9	0.0	ONB		142|142 g	22xc
+0639001461307	Noble, Organic Ginseng Mango Supreme Juice Beverage by Blue Lake Citrus Products Llc	28	0.3	6.8	0.0	ONB		355|355 ml	22zf
+0639759000155	Dolma Vine Leaves Stuffed With Rice and Dill by Palirria	145	1.8	18.2	6.4	ONB		110|0.5 cup	238x
+0630614000099	Sea Crunchies With Almonds by Rising Tide Sea Vegetables	514	17.9	25.0	39.3	ONB		28|28 g	23ca
+0636910500974	Flour Tortilla Chips by Sunneen	300	6.7	53.3	6.7	ONB		30|30 g	23dz
+0639689072802	Vanini, Milk Chocolate by Icam Spa	606	9.1	39.4	42.4	ONB		33|33 g	23sw
+0637480073752	Atkins, Endulge, Chocolate Peanut Candies by Atkins	441	11.8	52.9	32.4	ONB		34|34 g	2416
+0635519132203	Korean Bbq Taco Simmer Sauce by Urban Accents	132	0.0	29.4	0.0	ONB		34|34 g	2418
+0633622405191	Pasteurized Process Aged Cheddar Cheese by Yancey's Fancy Inc.	393	21.4	0.0	32.1	ONB		28|28 g	249i
+0639277787927	Caesar Dressing by Breckenridge Farms	103	1.7	10.0	6.7	ONB		30|2 tbsp	249u
+0634356010699	Unsulphured Papaya Spears by D & C Distributing Co.	350	0.0	87.5	0.0	ONB		40|40 g	24cn
+0634039000689	Organic Extra Virgin Olive Oil by O Olive Oil	800	0.0	0.0	93.3	ONB		15|15 ml	24cr
+0638102204646	Nutrition Bar, Chocolate Almond Raisin by Zone Perfect	420	30.0	46.0	14.0	ONB		50|50 g	24oc
+0630614000198	Rising Tide Sea Vegetables, Organic Raw Sushi Nori by Rising Tide Sea Vegetables	400	40.0	40.0	0.0	ONB		2.5|1 sheet	24ok
+0639001461239	Acme Markets, 100% Juice, Tangerine, Guava, Mango by Blue Lake Citrus Products Llc	55	0.3	13.5	0.0	ONB		355|355 ml	24tb
+0632674855831	Thick Crust Pizza by Nutrisystem	226	9.4	34.0	5.7	ONB		106|106 g	24wz
+0639123891563	Rice Bowl by Shirakiku	149	8.7	23.8	1.6	ONB		623|623 g	250c
+0636092105882	Wine Lover's Chocolate, Milk Chocolate Drops by Bridge International Co.	550	7.5	50.0	37.5	ONB		40|40 g	250m
+0632930231522	Artisan Almond Cheeze Spread by Silva	286	17.9	21.4	14.3	ONB		28|28 g	2545
+0630557598806	Wild Alaska Halibut Portions by Copper River Seafoods	112	20.6	0.0	2.4	ONB		170|170 g	25a0
+0637152500043	Louisiana Rool by Sushi House	163	5.7	21.1	5.7	ONB		123|5 piece	25da
+0639277357243	Roasted & Salted Peanuts, Roasted & Salted by Breckenridge Farms	607	28.6	14.3	53.6	ONB		28|28 g	25fz
+0631830000054	Darr, Energy Drink by Hollandia Nursery	2	0.0	0.4	0.0	ONB		240|8 oz	25kg
+0639511523427	Black Sheep Yogurt, Sheep Milk Yogurt, Vanilla Bean by Old Chatham Sheepherding Company	106	5.9	8.8	5.3	ONB		170|170 g	25of
+0636711115223	Strawberry & Cream Soda by Cascade Ice	38	0.0	9.2	0.0	ONB		240|240 ml	25q5
+0637480062015	Lift Protein Drink by Atkins	18	3.9	0.2	0.0	ONB		507|1 bottle	25yo
+0636625003548	Triple Creme Brie by Mama Antonina	454	17.9	3.6	42.9	ONB		28|28 g	25z7
+0636711903660	Cascade Ice, Sparkling Water, Organic Blueberry, Organic Blueberry by Cascade Ice	0	0.0	0.0	0.0	ONB		240|240 ml	2602
+0633148177541	Clasico Seasoning by Tajin	0	0.0	0.0	0.0	ONB		1|1 g	260t
+0634319200433	Amish Valley, Provolone Cheese Deli Slices by Sherwood Food Distributors Llc	348	26.1	0.0	26.1	ONB		23|23 g	2618
+0638632199955	Sharp Cheddar Style by Life Is Life Llc.	293	0.0	21.4	25.0	ONB		28|28 g	2643
+0639246060143	Champagne Pear Vinegar by Wine Country Kitchens	67	0.0	13.3	0.0	ONB		15|15 ml	26c7
+0637480054706	Chocolate Caramel Fudge Bar by Atkins	382	20.6	47.1	20.6	ONB		34|1 bar	26gb
+0639277716989	Mountain Trail Mix by Breckenridge Farms	500	14.3	46.4	32.1	ONB		28|28 g	26la
+0631782000553	Rubicon Bakers, Double Chocolate Layer Cake by Rubicon Enterprises	333	3.9	50.0	16.7	ONB		78|78 g	26n4
+0639713990317	Co Himalayan Salt Refillable Shaker by Casa Silguero	0	0.0	0.0	0.0	ONB		0.8|0.125 tsp	26pq
+0632593131153	Parmesan Shredded Cheese by Sartori	357	28.6	7.1	25.0	ONB		28|0.25 cup	271z
+0638102646682	Irresistible Dark Chocolate Bar by Zone Perfect	444	11.1	53.3	22.2	ONB		45|45 g	273w
+0630557610041	Zesty Grill Wild Alaska Marinated Sockeye Salmon by Copper River Seafoods	188	17.1	1.2	12.9	ONB		170|170 g	274i
+0638882000919	Chopped Curly Kale by Stahlbush	31	3.1	4.6	0.0	ONB		65|65 g	277j
+0635104250060	Enstrom, Milk Chocolate Truffles by Enstrom Candies Inc.	483	6.9	55.2	31.0	ONB		29|29 g	278w
+0634098425942	Nature's Rancher, Cooking & Grilling Sauce, Black Pepper by Nature's Rancher	100	0.0	26.7	0.0	ONB		15|15 ml	27az
+0638102675088	Zone Perfect Macros Fruity Cereal Bars by Zone Perfect	420	30.0	42.0	14.0	ONB		50|50 g	27io
+0636511204066	Cola by Day's Beverages Inc.	45	0.0	12.4	0.0	ONB		355|1 can	27my
+0636289054955	Chorizo Authentico by Strauss	257	15.9	2.6	19.5	ONB		113|113 g	27rl
+0639277718990	Family Size Macaroni & Cheese by Breckenridge Farms	353	11.8	72.9	2.4	ONB		85|85 g	27wk
+0633090376535	Steckler Grassfed, Meadow Gold, Organic Monterey Jack Cheese by Lantern Post Company	393	25.0	0.0	32.1	ONB		28|28 g	284u
+0637480590235	Chicken Marsala Grilled White Meat Chicken With Mushrooms in a Marsala Wine Sauce and Green Beans by Atkins	86	9.8	3.9	3.1	ONB		255|255 g	287e
+0635617000220	Wicked Jalapeno Relish by Wickles	133	0.0	26.7	0.0	ONB		15|1 tbsp	28gd
+0632674855640	Nut Bar Snack by Nutrisystem	500	15.0	40.0	32.5	ONB		40|40 g	28jd
+0632181145081	Pickled Asparagus by Any River Entertainment	40	0.9	7.1	0.0	ONB		113|113 g	28ne
+0634680715659	Frosting Cakes by Gartner Studios	424	0.0	66.7	18.2	ONB		33|2 tbsp	28rz
+0638102672797	Chocolate Marshmallow Carb Wise Shake, Chocolate Marshmallow by Zone Perfect	45	9.1	1.8	0.3	ONB		330|330 ml	28xa
+0636289171089	Grass Fed Beef Ground Beef by Strauss	177	20.4	0.0	9.7	ONB		113|113 g	291r
+0635617000183	Wicked Jalapeno Sliced by Wickles	125	0.0	28.6	0.0	ONB		28|28 g	29aw
+0639192710314	Whole Wheat Chapati by Khong Guan Corporation	292	6.7	45.0	8.3	ONB		60|60 g	29f3
+0638102627469	Chocolate Mint Nutrition Bars, Chocolate Mint by Zone Perfect	420	28.0	48.0	14.0	ONB		50|50 g	29m4
+0639277990075	Paprika by Breckenridge Farms	0	0.0	0.0	0.0	ONB		0.5|0.5 g	29z4
+0635104184105	Dark Chocolate by Enstrom Candies Inc.	500	4.8	45.2	38.1	ONB		42|42 g	2a0k
+0634418523754	Sour Mini Neon Gummi Worms by Albanese	300	5.0	75.0	0.0	ONB		40|40 g	2a0r
+0634660396106	Colby Cheese by The Deli Source	393	25.0	3.6	32.1	ONB		28|1 oz	1n3s
+0639277924063	Sugar Wafers by Breckenridge Farms	464	3.6	75.0	21.4	ONB		28|28 g	2a7j
+0637480062220	Atkins, Lift Protein Drink, Berry Naturally Flavored by Atkins	18	3.9	0.4	0.0	ONB		507|1 bottle	2a87
+0630003998716	Organic Cheddar Cheese by Black Bear	381	23.8	0.0	33.3	ONB		21|21 g	2acn
+0631723203814	Orange Fig Spread by Divina	300	0.0	70.0	0.0	ONB		20|20 g	2ad8
+0631723203869	Divina - Chili Fig Spread, 9oz (255g) Jar by Divina	300	0.0	75.0	0.0	ONB		20|20 g	2ajj
+0639246040725	Salad Dressing by Wine Country Kitchens	300	3.3	3.3	30.0	ONB		30|30 ml	2all
+0634660180019	Burger Slices Pepper Jack Cheese by The Deli Source	393	21.4	0.0	32.1	ONB		28|1 oz	2anj
+0639001461048	Noble Organic, Organic Juice, Chia Beet by Blue Lake Citrus Products Llc	54	0.3	12.4	0.3	ONB		355|355 ml	2axg
+0636276221131	Fiesta Pico, Watermelon Rings by Trade Segment Management	326	4.7	79.1	0.0	ONB		43|43 g	2b12
+0639277003287	Greenbrier, Candy Canes, Blueberry by Breckenridge Farms	417	0.0	100.0	0.0	ONB		12|12 g	2b2t
+0631723201254	Calabrian Peppers by Divina	133	3.3	10.0	10.0	ONB		30|3 pepper	2b8g
+0637480065108	Dark Chocolate Royale Shake by Atkins	49	4.6	2.1	2.8	ONB		325|1 shake	2bag
+0638102634559	Fruit and Greens Smoothie Powder, Fruit and Greens by Zone Perfect	362	32.9	52.6	3.3	ONB		30.4|30.4 g	2bl7
+0633622555735	Yancey's Fancy, Aged Cheddar Cheese, Roasted Garlic by Yancey's Fancy Inc.	357	21.4	3.6	28.6	ONB		28|28 g	2bq7
+0637480090360	Meatloaf With Portobello Mushroom Gravy Meatloaf Topped With Portobello Mushroom Gravy and a Side of Cauliflower, Green Beans and Zucchini by Atkins	129	9.0	4.3	8.2	ONB		255|255 g	2bup
+0639192652591	Imperial Mochi, Red Bean by Khong Guan Corporation	300	3.3	66.7	1.7	ONB		30|30 g	2c18
+0636511007292	Day's, Old Fashioned Root Beer by Day's Beverages Inc.	50	0.0	12.5	0.0	ONB		240|240 ml	2c1p
+0633622555667	Pasteurized Process Aged Cheddar Cheese by Yancey's Fancy Inc.	393	21.4	0.0	32.1	ONB		28|28 g	249i
+0639138527617	Rugen Fisch, Herring Fillets in Tomato Sauce by Rugen Fisch Ag	260	13.0	5.8	21.0	ONB		100|100 g	2cdg
+0636276808042	Peppermint Twists, Candy by Trade Segment Management	404	0.0	100.0	0.0	ONB		28|7 piece	2cgw
+0639372020042	Caramel Nut Chocolate by Supreme Protein	417	31.2	37.5	15.6	ONB		96|1 bar	2cj0
+0631782004360	Vanilla by Rubicon Enterprises	437	2.8	50.7	25.4	ONB		71|71 g	2cns
+0632674857323	Peanut Butter Chocolaty Squares by Nutrisystem	425	27.5	37.5	17.5	ONB		40|40 g	2cnu
+0635519115053	Bright & Flavorful Eastern Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.5|0.5 g	2ct4
+0630003792277	Crumbled Feta Cheese by Black Bear	286	17.9	3.6	21.4	ONB		28|28 g	2d71
+0631656714913	Plantopia Plant-powerd Shake by Purely Inspired	367	36.7	40.8	8.2	ONB		49|1 scoop	2d78
+0632674581600	Chocolate Peanut Butter Bar by Nutrisystem	400	22.0	50.0	16.0	ONB		50|50 g	2df0
+0634660403866	Premium Provolone Cheese Slices by The Deli Source	357	25.0	0.0	25.0	ONB		28|1 oz	2di3
+0639372233060	Morning Protein Bar by Supreme Protein	383	31.9	44.7	10.6	ONB		47|1 bar	2dl9
+0634039300123	O Cabernet by O Olive Oil	33	0.0	6.7	0.0	ONB		15|15 ml	2ds6
+0632674855756	Nutrisystem, Snack-a-rounds Crunchy Multigrain Chips, Salt & Vinegar by Nutrisystem	400	17.1	54.3	12.9	ONB		35|35 g	2e02
+0639713984484	Tomatillo Salsa by Casa Silguero	33	0.0	6.7	0.0	ONB		30|2 tbsp	2e2k
+0631782000706	Rubicon Bakers, Handcrafted Cupcakes, Carrot by Rubicon Enterprises	380	4.2	50.7	18.3	ONB		71|71 g	2e3j
+0634680194287	Marshmallow Eggs by Gartner Studios	330	3.3	80.0	0.0	ONB		30|30 g	2e9b
+0636711600156	Zero Cal Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		509|1 bottle	2edn
+0639246070043	Pasta Sauce by Wine Country Kitchens	42	1.1	6.2	1.8	ONB		131|131 g	2elu
+0638102664112	Strawberry Shortcake Bar by Zone Perfect	425	27.5	47.5	15.0	ONB		40|40 g	2eo4
+0639192652775	Knife-cut Noodles by Khong Guan Corporation	175	5.5	37.0	0.5	ONB		200|200 g	2ep2
+0639001461192	Acme Markets, Cold Pressed Juice, Florida, Tangerine & Blueberry, Florida, Tangerine & Blueberry by Blue Lake Citrus Products Llc	53	0.3	12.7	0.0	ONB		355|355 ml	2esv
+0634608003578	Chef's Catch by North Coast Seafoods	93	20.4	0.9	0.9	ONB		113|113 g	2ew8
+0637480000871	Strawberry Shortcake Bars by Atkins	396	31.2	37.5	20.8	ONB		48|1 bar	2ex4
+0638102204752	Chocolate Mint Nutrition Bars by Zone Perfect	440	28.0	60.0	12.0	ONB		50|50 g	2ex7
+0635519139707	Chili Starter Seasoning by Urban Accents	286	0.0	57.1	0.0	ONB		3.5|3.5 g	2exq
+0631656715965	Whey Protien by Purely Inspired	389	55.6	25.0	6.9	ONB		36|1 scoop	2eyu
+0638102565532	Chocolate Caramel Cluster Nutrition Bars, Chocolate Caramel Cluster by Zone Perfect	420	28.0	48.0	12.0	ONB		50|50 g	2fc2
+0630003999195	Black Bear, Swiss Cheese by Black Bear	381	33.3	0.0	28.6	ONB		21|21 g	2fgp
+0637480046596	Protein-rich Meal Bar Chocolate Chip Granola Keto Friendly by Atkins	417	35.4	37.5	18.8	ONB		48|1 bar	2fj4
+0638102533319	Chocolate Peanut Butter Nutrition Bars, Chocolate Peanut Butter by Zone Perfect	420	28.0	48.0	14.0	ONB		50|50 g	2fl5
+0634660380129	Burger Slices Co-jack Cheese by The Deli Source	357	21.4	0.0	32.1	ONB		28|1 oz	2flw
+0639737315882	Granlund's, Handmade Gummi Bears Candies by Keeler & Dunkel	293	4.9	73.2	0.0	ONB		41|41 g	2fn1
+0634319200099	Amish Valley, Shredded Cheese, Colby Jack by Sherwood Food Distributors Llc	393	21.4	3.6	32.1	ONB		28|28 g	2fq3
+0639277129239	Breckenridge Farms, 2% Reduced Fat Milk by Breckenridge Farms	54	3.3	5.0	2.1	ONB		240|240 ml	2fql
+0630003256090	Beef Franks Skinless by Black Bear	265	12.2	2.0	24.5	ONB		49|49 g	2fty
+0636841073028	Remlinger Farms, Handpicked Blueberries by Remlinger Farms	56	0.7	14.8	0.0	ONB		142|142 g	2fv3
+0639277576316	Montreal Style Steak Seasoning by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1|1 g	2fx0
+0637152500197	Crunchy Roll by Sushi House	192	6.2	20.8	6.2	ONB		130|5 piece	2g5b
+0635992042969	Gluten Free Bar by Nova	381	7.1	69.0	9.5	ONB		42|42 g	2gc2
+0634039300130	Oak Aged Balsamic Vinegar by O Olive Oil	133	0.0	26.7	0.0	ONB		15|1 tbsp	2gda
+0630855160064	Sour Belts by Gilha International	333	3.0	81.8	0.0	ONB		33|3 piece	21ll
+0630003251095	Beef Polska by Black Bear	250	14.3	1.8	21.4	ONB		56|2 oz	2gm9
+0637480055475	Day Break Chocolate Oatmeal Fiber Bar by Atkins	325	15.0	60.0	12.5	ONB		40|40 g	2gmf
+0637910000051	Guarana Ginger by Bawls Acquisition Llc	44	0.0	11.2	0.0	ONB		296|296 ml	2gnv
+0634163918201	Muffin Mix by The New England Cupboard	360	4.0	86.0	2.0	ONB		50|50 g	2gq1
+0634418523525	Mini Gummi by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	2h3i
+0637793001046	Natural Fruit Rhubarb & Ginger Preserve by Mackays	250	0.0	60.0	0.0	ONB		20|1 tbsp	2h5b
+0639192653055	Green Onion Pancakes by Khong Guan Corporation	300	6.7	41.7	11.7	ONB		120|120 g	2hfz
+0639138527648	Rugen Fisch, Herring Fillets in Horseradish Sauce by Rugen Fisch Ag	251	13.0	4.0	20.0	ONB		100|100 g	2hi3
+0639001461178	Acme Markets, Tangerine Juice by Blue Lake Citrus Products Llc	52	0.4	12.5	0.0	ONB		240|240 ml	2hib
+0631782003103	Pumpkin Muffins by Rubicon Enterprises	294	3.5	43.5	11.8	ONB		85|85 g	2ho4
+0631782000676	Handcrafted Cupcakes Filled With Vanilla Cream by Rubicon Enterprises	352	4.2	49.3	16.9	ONB		71|71 g	21dl
+0639277692795	Diced Tomatoes by Breckenridge Farms	21	0.8	5.0	0.0	ONB		121|121 g	2hy1
+0635519211304	Plant Based Street Taco Meatless Mix by Urban Accents	263	42.1	36.8	0.0	ONB		19|0.2 package	2i05
+0630003999218	Bruschetta Asiago by Black Bear	290	16.1	16.1	22.6	ONB		31|31 g	2i0g
+0639277347398	Sunflower Kernels by Breckenridge Farms	600	20.0	23.3	50.0	ONB		30|30 g	2i6q
+0638102646774	Dark & Tempting Balsamic Fig & Hazelnut Bar by Zone Perfect	422	13.3	51.1	20.0	ONB		45|45 g	2iat
+0638102668660	Salted Peanut Butter Bar by Zone Perfect	400	33.3	36.7	15.0	ONB		60|60 g	2ibp
+0639277643612	Home Style Select, Potato Chips, Cheddar & Sour Cream by Breckenridge Farms	536	7.1	53.6	32.1	ONB		28|28 g	2img
+0632674855329	Chocolate Peanut Butter Bar by Nutrisystem	400	22.0	50.0	16.0	ONB		50|50 g	2df0
+0639737316001	Granlund's, Handmade Candies, English Coffee Bark by Keeler & Dunkel	429	3.6	57.1	25.0	ONB		28|28 g	2isl
+0636910000238	Power Sandwich by Sunneen	177	12.6	22.7	4.0	ONB		198|198 g	2it2
+0638102675019	Macros by Zone Perfect	420	30.0	42.0	14.0	ONB		50|50 g	2ivt
+0632181346624	Cranberry Orange Scones by Any River Entertainment	351	6.8	52.7	12.2	ONB		74|74 g	2j39
+0631782000690	Rubicon Bakers, Handcrafted Cupcakes, Chocolate Delights by Rubicon Enterprises	324	4.2	46.5	15.5	ONB		71|71 g	2j93
+0638102678119	Zone Perfect Keto by Zone Perfect	475	20.0	32.5	35.0	ONB		40|1 bar	2jat
+0635078960385	Golden Fudge Snack Cake by Empire Commissary	450	3.3	61.7	21.7	ONB		60|60 g	2jcr
+0639192737076	Pike Eel in Soy Sauce by Khong Guan Corporation	118	10.9	5.5	6.4	ONB		110|110 g	2jm2
+0636910000931	Vegetarian Turkey Sub by Sunneen	220	11.5	21.5	9.5	ONB		200|200 g	2jo0
+0637152001922	Summer Roll by Sushi House	89	3.6	16.1	0.0	ONB		112|3 piece	2joh
+0638102673275	Carb Wise by Zone Perfect	45	9.1	1.5	0.3	ONB		330|330 ml	2jqi
+0635104267822	Bite-sized Creamy Chocolate With a Delicate Crunch by Enstrom Candies Inc.	500	11.1	44.4	38.9	ONB		9|9 g	2jqq
+0636289090168	Ground Veal by Strauss	177	16.8	0.0	11.5	ONB		113|113 g	2jub
+0637480002042	Chai Tea Latte by Atkins	52	4.6	2.5	2.8	ONB		325|1 shake	2jun
+0635381036067	Sourdough Bread by New French Bakery	246	10.5	49.1	0.9	ONB		57|2 oz	2jvb
+0636276221018	Mazapan by Trade Segment Management	464	10.7	67.9	17.9	ONB		28|28 g	2jzm
+0634680178706	Macaroon Cookie Mix by Gartner Studios	530	6.7	63.3	30.0	ONB		30|30 g	2k0u
+0637480090223	Farmhouse-style Sausage Scramble by Atkins	172	10.1	3.5	13.6	ONB		198|198 g	2k5r
+0638102672483	Chocolate Ice Cream Protein Powder by Zone Perfect	395	69.8	14.0	7.0	ONB		43|43 g	2kkp
+0637480015639	Atkins by Atkins	49	4.6	2.1	3.1	ONB		325|1 shake	2klo
+0638102202116	Zone Perfect, Nutrition Bars, Chocolate Mint by Zone Perfect	440	28.0	60.0	12.0	ONB		50|50 g	2kv2
+0636880001464	Sardines in Tomato Sauce by Seafood Wholesalers	100	15.0	3.3	3.3	ONB		60|60 g	2kxu
+0636276221094	Fiesta Pico, Gummi Worms by Trade Segment Management	318	6.8	70.4	0.0	ONB		44|44 g	2l0k
+0632963742538	Copper Creek, Cheesecake, Creme Brulee by Dakota Dairy Specialties	352	7.0	38.0	19.0	ONB		100|100 g	2l40
+0633456116119	Creme Parfait by Raymundo s	87	1.1	15.2	2.2	ONB		92|1 cup	2l5f
+0637480001922	Inched Chai Protein Shake by Atkins	52	4.6	2.5	2.8	ONB		325|325 mlt	2lac
+0631782000546	Rubicon Bakers, Carrot Layer Cake by Rubicon Enterprises	397	3.9	55.1	19.2	ONB		78|78 g	2lah
+0635104170184	Almond Toffee Petites by Enstrom Candies Inc.	518	4.7	47.1	37.6	ONB		42.5|42.5 g	2lcq
+0634418502001	Gummi Bears by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	2led
+0634608000645	Colossal Crab Meat by North Coast Seafoods	94	21.2	0.0	1.2	ONB		85|3 oz	2lfe
+0638102646545	Quinoa Chia Seeds, Vanilla Almonds Hazelnuts Dark Chocolate by Zone Perfect	444	13.3	48.9	24.4	ONB		45|45 g	2lfw
+0634654607966	Outer Aisle, Pizza Crust, Cauliflower by Asm/Advanced Sports Marketing	169	14.1	5.6	8.4	ONB		71|1 piece	2lmu
+0635078881208	1/4 Marble Cake White Iced Daisies by Empire Commissary	482	2.4	63.9	24.1	ONB		83|83 g	2lng
+0632674855572	Cinnamon Raisin Baked Bar by Nutrisystem	357	16.7	54.8	11.9	ONB		42|42 g	2lqe
+0637480000727	Protein Wafer Crisps by Atkins	500	27.8	27.8	36.1	ONB		36|1 bar	2lrc
+0639277751393	Surpreme Tradion by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1.1|0.25 tsp	2lu1
+0637793001060	Lime Curd by Mackays	350	1.5	60.0	5.0	ONB		20|1 tbsp	2lwr
+0631782003592	Handcrafted Cupcakes by Rubicon Enterprises	394	5.6	49.3	21.1	ONB		71|71 g	2m8v
+0632365625781	Rainbow Ice Popping Candy by A & A Global Industries	467	0.0	86.7	10.0	ONB		15|15 g	2mdu
+0636276802019	Jelly Beans by Trade Segment Management	357	0.0	90.5	0.0	ONB		42|13 piece	2mem
+0634680176023	Tylina Foods, Premium Beer Biscuit Mix by Gartner Studios	359	10.3	69.2	5.1	ONB		39|0.333 cup	2mqf
+0636625000189	100% Pure Olive Juice Dirty Martini Mix by Mama Antonina	0	0.0	0.0	0.0	ONB		84|84 g	2mwu
+0638102672582	Orange Cream Carb Wise Shakes, Orange Cream by Zone Perfect	45	9.1	1.5	0.3	ONB		330|330 ml	2n8a
+0634660105630	Colby Jack Cheese Cubes by The Deli Source	357	28.6	0.0	32.1	ONB		28|1 oz	2ndo
+0638102594914	All-natural Nutrition Bars by Zone Perfect	439	24.4	53.7	12.2	ONB		20.5|20.5 g	2nh8
+0632930413850	Olives Stuffed With Manchego Cheese by Silva	100	0.0	6.7	10.0	ONB		15|15 g	2nj9
+0635104181319	Peppermint Cookie Bark by Enstrom Candies Inc.	476	4.8	57.1	31.0	ONB		42|42 g	2nl9
+0634680950418	Duff Goldman, Red Velvet Premium Cake Mix by Gartner Studios	395	4.7	79.1	8.1	ONB		43|43 g	2nm0
+0636841012027	Berry Jubilee by Remlinger Farms	63	0.7	15.5	0.0	ONB		142|142 g	2nsx
+0635596666998	Gourmet Beef Franks by Kelly Corned Beef Co.	307	11.4	0.9	28.1	ONB		114|114 g	2o0a
+0636841073080	Pie Cherries by Remlinger Farms	92	1.4	22.5	0.0	ONB		142|142 g	2o2i
+0639277976963	Vinilia Cream Cakes by Breckenridge Farms	422	4.4	57.8	17.8	ONB		45|45 g	2o4l
+0633622405092	Xxx-sharp Cheddar New York State Cheese, Xxx-sharp Cheddar by Yancey's Fancy Inc.	389	24.7	0.0	35.3	ONB		28.3|1 oz	2o6s
+0637480025669	Protein-rich Blueberry Greek Yogurt Meal Bars by Atkins	417	29.2	43.8	18.8	ONB		48|48 g	2o9r
+0632674651655	Chili With Beans by Nutrisystem	114	7.0	12.4	4.0	ONB		201|1 container	2odm
+0635519140901	Urban Accents, Corn on the Cob Seasoning, Chili Lime by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.25 tsp	2ojb
+0630361501252	Qfc, Cocktail Sauce by Chef's Evemy	36	0.0	10.7	0.0	ONB		28|28 g	2okw
+0638102646453	Curate, Snack Bars, Berry Bliss, Berry Bliss by Zone Perfect	422	8.9	60.0	17.8	ONB		45|45 g	2olj
+0638590521096	Seafood Cocktail Sauce by Cornet Bay Co.	65	3.2	12.9	0.0	ONB		31|1.1 oz	2osw
+0638882000544	Stahlbush Island Farms, Green Peas by Stahlbush	82	4.7	14.1	0.0	ONB		85|85 g	2ou4
+0634418523549	Gummi Bears by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	2led
+0634994219522	Butternut Squash Fusilli by Sunrise Deli	106	2.9	15.4	1.0	ONB		104|3.67 oz	2ovo
+0639246040497	by Wine Country Kitchens	800	0.0	0.0	93.3	ONB		15|15 ml	2p0o
+0633422452517	Mycobrew Mocha by Host Defense	400	13.3	73.3	6.7	ONB		15|1 packet	1rgp
+0635519118429	Savory Herby Cheddar Pancakes & Waffles by Urban Accents	360	10.0	66.0	6.0	ONB		50|50 g	2pha
+0639277053855	Breckenridge Farms, Bread & Butter Relish by Breckenridge Farms	100	0.0	20.0	0.0	ONB		15|15 g	2phq
+0637480064187	Plus Protein & Fiber Shakes by Atkins	55	9.2	2.5	1.5	ONB		325|11 oz	2pob
+0636625003425	Saint Randeaux, Traditional Camembert by Mama Antonina	357	17.9	3.6	28.6	ONB		28|28 g	2pso
+0639372233022	Accelerate Morning Protein Bar by Supreme Protein	383	31.9	44.7	10.6	ONB		47|1 bar	2puo
+0637480056045	Atkins by Atkins	49	4.6	2.1	3.1	ONB		325|1 shake	2klo
+0639192803221	Steamed Onion Rolls by Khong Guan Corporation	307	6.7	69.3	1.3	ONB		75|75 g	2q0u
+0636841073097	Handpicked Raspberries by Remlinger Farms	106	0.7	26.1	0.0	ONB		142|142 g	2q0x
+0636711905008	Naturally Flavored Sparkling Water With Juice by Cascade Ice	0	0.0	0.0	0.0	ONB		207|207 ml	2q6f
+0634294591458	Garden Fresh, Sweet Greek Dressing by Mommal's	450	0.0	13.3	46.7	ONB		30|30 g	2qfx
+0635519115077	Sonoma Pepper by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.6 g	2qgo
+0630614000044	Kombu by Rising Tide Sea Vegetables	243	14.3	42.9	0.0	ONB		7|7 g	2qsh
+0639759000179	Palirria, My Greek Meze, Chickpeas With Cumin and Dill by Palirria	327	6.4	25.4	22.7	ONB		110|110 g	2qvf
+0637793024540	Mackays, Preserve, Seedless Blackberry by Mackays	250	0.0	70.0	0.0	ONB		20|20 g	2qwi
+0630003997122	Stone Ground Mustard by Black Bear	200	0.0	40.0	0.0	ONB		5|1 tsp	2rcv
+0638102668769	High 20g Protein 5 Grams of Sugar by Zone Perfect	400	33.3	36.7	15.0	ONB		60|60 g	2rsz
+0638102203298	Zone Perfect, Nutrition Bar, Chocolate Caramel Cluster by Zone Perfect	420	28.0	48.0	12.0	ONB		50|50 g	2rx2
+0635078860005	Chocolate Chip Cookie Pie by Empire Commissary	540	4.8	74.6	23.8	ONB		63|63 g	2s4l
+0634319200709	Butter by Sherwood Food Distributors Llc	714	0.0	0.0	78.6	ONB		14|1 tbsp	2s67
+0637793010895	Marmalade by Mackays	250	0.0	70.0	0.0	ONB		20|20 g	2s7j
+0638102672612	White Chocolate Coconut Keto Shakes, White Chocolate Coconut by Zone Perfect	62	3.1	0.9	5.2	ONB		325|325 ml	2sbq
+0636711902403	Sparkling Water, Pomegranate Mango by Cascade Ice	0	0.0	0.0	0.0	ONB		240|240 ml	2seg
+0639277011824	Marinade by Breckenridge Farms	67	0.0	13.3	0.0	ONB		15|15 ml	2sfx
+0632432333601	Organic Lima Limon Sparkling Yerba Mate by Guayaki	1	0.3	0.0	0.0	ONB		355|1 can	2sgn
+0631723202114	Bloody Mary Olives by Divina	133	0.0	6.7	13.3	ONB		15|2 olive	2sq3
+0631656715972	Grass-fed Whey Protein by Purely Inspired	400	57.1	25.7	7.1	ONB		35|1 scoop	2stm
+0634994219546	Rotini by Sunrise Deli	106	2.9	15.4	1.0	ONB		104|3.67 oz	2syk
+0634660105647	Pepper Jack Cheese Cubes by The Deli Source	393	21.4	0.0	32.1	ONB		28|28 g	2t4e
+0638102674937	Macros White Chocolate Peanut Butter Nutrition Bars by Zone Perfect	420	30.0	42.0	14.0	ONB		50|50 g	2t4m
+0630614000051	Sesame Sea Palm and Cucumber Salad by Rising Tide Sea Vegetables	257	14.3	57.1	0.0	ONB		7|7 g	2tg3
+0639246020635	Original Bar-b-q Sauce by Wine Country Kitchens	125	0.0	31.2	0.0	ONB		32|32 g	2tg8
+0634660205019	Wilmot Farms, Milk Cheddar Cheese by The Deli Source	393	25.0	3.6	32.1	ONB		28|28 g	2tz3
+0636276221216	Fiesta Pico, Cucharitas Candy Spoons by Trade Segment Management	350	0.0	90.0	0.0	ONB		10|10 g	2u0w
+0635104177169	Enstrom, Butter Toffee Petites by Enstrom Candies Inc.	516	3.2	51.6	35.5	ONB		31|31 g	2u2w
+0638102646521	Indulgent Dark Chocolate Hazelnuts Bar by Zone Perfect	444	13.3	48.9	24.4	ONB		45|45 g	2u3n
+0637480000833	Ice Coffee Protein Shake by Atkins	52	4.6	2.5	2.8	ONB		325|1 shake	2u72
+0639277796318	Mandarin Oranges in Light Syrup by Breckenridge Farms	57	0.0	13.6	0.0	ONB		140|140 g	2uly
+0639277261625	Green Sugar Crystals by Breckenridge Farms	375	0.0	100.0	0.0	ONB		4|4 g	2us9
+0632432961019	Trdtnl Yrbamte Loose G by Guayaki	167	0.0	33.3	0.0	ONB		3|1.5 tsp	2v81
+0635519141311	Grilling & Roasting Seasoning Blend by Urban Accents	286	0.0	85.7	0.0	ONB		3.5|3.5 g	2vb5
+0639194052252	100% Juice Blend From Concentrate by Good & Delish	58	0.0	14.6	0.0	ONB		240|8 oz	2vbi
+0630003914129	Traditional Horseradish Sauce by Black Bear	400	0.0	20.0	30.0	ONB		5|5 g	2vdk
+0631723207027	Roasted Tomatoes by Divina	150	3.3	10.0	11.7	ONB		30|30 g	2vsw
+0630535000222	Mexican Style Grated Cheese by Cuervito Morado	321	21.4	0.0	25.0	ONB		28|1 oz	2w10
+0637480065023	Delight Shake by Atkins	49	4.6	2.1	2.8	ONB		325|1 shake	2wch
+0630614000280	Ginger Chewnami Nibbles by Rising Tide Sea Vegetables	464	11.4	48.2	27.9	ONB		28|28 g	2wfr
+0639713216325	Cashews Raw by Casa Silguero	554	17.9	32.1	42.9	ONB		28|0.25 cup	2wgb
+0634680178003	Creamy Frosting by Gartner Studios	424	0.0	66.7	18.2	ONB		33|33 g	2wge
+0632365122181	Icee by A & A Global Industries	242	0.0	61.3	0.0	ONB		62|1 tube	2wlm
+0638031604036	Quarter Loaf by Field Roast	159	23.9	11.5	2.2	ONB		113|113 g	2wmj
+0630003999140	Black Bear of the Black Forest, Cheddar Cheese Ball by Black Bear	355	19.4	3.2	29.0	ONB		31|2 tbsp	2wxq
+0632593141152	Grated Parmesan Cheese by Sartori	357	28.6	7.1	25.0	ONB		28|28 g	2wxw
+0630003325093	Hickory Smoked Maple Ham by Black Bear	111	18.5	3.7	2.8	ONB		54|1.9 oz	2wz1
+0638564873008	El Almendro, Turron Almond Crocanti With Chocolate by Delaviuda	550	10.0	45.0	35.0	ONB		40|40 g	2xdh
+0639460403528	French Sables by La Mere Poulard	512	6.4	68.8	22.4	ONB		62.5|62.5 g	2xf4
+0638102668745	High Protein Bars by Zone Perfect	400	33.3	36.7	15.0	ONB		60|60 g	2xl8
+0634418501028	Assorted Wild Fruit Gummi Worms by Albanese	300	5.0	72.5	0.0	ONB		40|40 g	2xp0
+0634418523808	Gummi Bears by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	2led
+0634660396472	Cheddar Cheese by The Deli Source	393	21.4	3.6	32.1	ONB		28|1 oz	2xvw
+0637480055550	Endulge Peanut Butter Cups Candy Packs by Atkins	471	5.9	52.9	38.2	ONB		34|34 g	2xya
+0634660358371	Shredded Imitation Mozzarella Cheese by The Deli Source	286	10.7	10.7	21.4	ONB		28|28 g	2xzg
+0639001461055	100% Juice by Blue Lake Citrus Products Llc	50	0.4	12.1	0.0	ONB		240|240 ml	2y27
+0632674441294	Nutrisystem, Pretzel Bits, Honey Mustard by Nutrisystem	500	28.6	42.9	25.0	ONB		28|28 g	2y2j
+0631723152761	Garlic Stuffed Olives by Divina	133	0.0	6.7	13.3	ONB		15|2 olive	2y2q
+0636276221070	Fiesta Pico, Gummi Bears by Trade Segment Management	300	7.5	70.0	0.0	ONB		40|10 piece	2y3w
+0634660403675	Pepper Jack by The Deli Source	357	25.0	3.6	28.6	ONB		28|28 g	2y9y
+0639192850065	Cooked Salted Duck Eggs by Khong Guan Corporation	182	12.7	1.8	12.7	ONB		55|55 g	2yol
+0638031684151	Vegan Nuggets by Field Roast	271	12.7	17.8	16.1	ONB		118|118 g	2yte
+0637793001039	Ginger Preserve by Mackays	250	0.0	70.0	0.0	ONB		20|20 g	2yvh
+0631723522700	Organic Pitted Green Olives by Divina	133	0.0	6.7	13.3	ONB		15|15 g	2z7r
+0630535000277	Sausage by Cuervito Morado	271	17.1	1.4	25.7	ONB		70|70 g	2zit
+0639277001474	Greenbrier International, Herbal Chamomile Tea With String & Tag by Breckenridge Farms	0	0.0	0.0	0.0	ONB		0.6|0.6 g	2zko
+0636711600804	Naturally Flavored Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		240|240 ml	1y0r
+0634418523617	Worlds Best by Albanese	300	5.0	70.0	0.0	ONB		40|40 g	2zqj
+0631723202619	Organic Whole Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|3 olive	2zvl
+0634660205613	Whole Milk Mozzarella Cheese by The Deli Source	286	25.0	0.0	25.0	ONB		28|1 oz	2zwo
+0637480035439	Protein Wafer Crisps by Atkins	500	27.8	27.8	36.1	ONB		36|1 bar	2lrc
+0639689072772	Vanini, Dark Chocolate Bar by Icam Spa	606	9.1	30.3	45.4	ONB		33|33 g	30f9
+0631723801119	Pitted Kalamata Olives Pair With Feta by Divina	300	0.0	6.7	30.0	ONB		15|4 olive	30nb
+0631723182782	Red Pepper Stuffed Green Olives, 7 Oz by Divina	167	0.0	6.7	16.7	ONB		15|2 olive	30nv
+0637480069151	Strswberry Shake by Atkins	49	4.6	1.5	2.8	ONB		325|1 shake	30ty
+0634660358364	Shredded Imitation Cheddar Cheese by The Deli Source	357	7.1	10.7	28.6	ONB		28|28 g	30xt
+0630003972921	Classic Coleslaw by Black Bear	130	0.9	14.8	7.8	ONB		115|0.5 cup	3135
+0637793030381	Mint & Rosemary Jelly by Mackays	250	0.0	65.0	0.0	ONB		20|20 g	314l
+0633422217536	Mycobrew Matcha by Host Defense	333	0.0	66.7	0.0	ONB		3|1 packet	31gl
+0632434417996	Sweet Onion Salsa, Hot by Blue Smoke	65	0.0	16.1	0.0	ONB		31|31 g	31ik
+0637776430894	Ground Pork by River Road Productions	218	14.9	0.0	17.5	ONB		114|114 g	31yg
+0639277338914	Restaurant Style Bbq Sauce, Sweet N' Smokey by Breckenridge Farms	125	0.0	30.6	0.0	ONB		36|36 g	31yz
+0638102677945	Keto Vanilla Shake by Zone Perfect	62	3.1	0.9	5.5	ONB		325|1 carton	31z4
+0632471444153	Beef Jerky by Goldrush	250	46.4	7.1	5.4	ONB		28|28 g	31zz
+0631723145763	Olives Marinated With Garlic by Divina	233	0.0	6.7	23.3	ONB		15|3 olive	3288
+0636910129960	Tofu Pineapple Knish by Sunneen	175	5.4	30.0	3.3	ONB		140|140 g	3290
+0630003999119	Black Bear of the Black Forest, Garlic & Herb Cheese Ball by Black Bear	355	19.4	3.2	29.0	ONB		31|31 g	32he
+0630003792284	Crumbled Goat Cheese by Black Bear	250	14.3	3.6	21.4	ONB		28|28 g	32l3
+0635665960804	Rijuice, 100% Juice by Sheldon H Katz	44	0.7	10.5	0.0	ONB		296|296 ml	32lv
+0637480593069	Bacon Cheddar Cauliflower Bites by Atkins	235	15.3	10.6	17.6	ONB		85|6 bite	32t6
+0639277356277	Bean With Bacon Condensed Soup by Breckenridge Farms	112	5.6	17.6	2.0	ONB		125|125 g	32z4
+0635519115022	Roma Herb, Garlic & Bell Pepper Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.3|0.3 g	3322
+0635519139714	Chili Starter Seasoning by Urban Accents	286	0.0	57.1	0.0	ONB		3.5|3.5 g	2exq
+0630003616139	Gourmet Chiken Breast by Black Bear	125	23.2	1.8	1.8	ONB		56|2 slice	332y
+0634418502346	Mini Gummi Butterflies by Albanese	300	3.3	70.0	0.0	ONB		30|30 g	336x
+0636711600309	Naturally Flavored Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		240|240 ml	1y0r
+0639277671967	Beef Broth by Breckenridge Farms	4	0.8	0.0	0.0	ONB		240|240 ml	33mt
+0631723201025	All-natural Castelvetrano Olives by Divina	233	0.0	6.7	23.3	ONB		15|3 olive	33na
+0637480025256	Coconut Almond Delight Bar by Atkins	455	15.9	40.9	34.1	ONB		44|1 bar	33no
+0636711115025	Root Beer by Cascade Ice	0	0.0	0.0	0.0	ONB		240|240 ml	33nu
+0632930231508	Smokey Artisan Almond Cheeze by Silva	286	17.9	21.4	14.3	ONB		28|1 oz	33wn
+0636092105974	Wine Lover's Chocolate, Cocoa - Milk Chocolate Drops by Bridge International Co.	550	7.5	50.0	37.5	ONB		40|40 g	33zi
+0634319200044	Amish Valley, Sharp Cheddar Cheese by Sherwood Food Distributors Llc	393	25.0	0.0	32.1	ONB		28|28 g	3465
+0639266505808	California Vintage, Extra Virgin Olive Oil by Steve & Andy's	800	0.0	0.0	93.3	ONB		15|15 ml	34bo
+0636711420082	Extreme Caffine Energy Drink by Cascade Ice	45	0.0	11.0	0.0	ONB		355|1 can	34e8
+0632674856944	Keto Friendly Espresso Nut Entree Bar, Espresso Nut by Nutrisystem	475	17.5	32.5	37.5	ONB		40|1 bar	34hj
+0636289124306	Grass Fed Beef Hickory Sticks by Strauss	372	18.6	2.3	32.6	ONB		43|43 g	34lp
+0638882000948	Crazy Corn Blend by Stahlbush	82	2.4	18.8	0.6	ONB		85|85 g	34lt
+0639192501509	Coconut Juice Drink With Pulp by Khong Guan Corporation	33	0.0	7.9	0.2	ONB		240|240 ml	34na
+0639713990331	Evolution Salt by Casa Silguero	0	0.0	0.0	0.0	ONB		0.8|0.75 g	34rq
+0637480002059	Atkins Creamy Cinnamon Swirl Shake by Atkins	49	4.6	2.1	2.8	ONB		325|1 shake	34vz
+0634098425980	Sweet Bourbon Bbq Sauce by Nature's Rancher	133	0.0	30.0	0.0	ONB		30|30 g	34w5
+0630003998709	Organic Provolone Cheese by Black Bear	381	23.8	4.8	28.6	ONB		21|21 g	34wc
+0636711600408	Naturally Flavored Sparkling Water, Orange Mango by Cascade Ice	0	0.0	0.0	0.0	ONB		509|1 bottle	34xj
+0639277842695	Cinnamon Sugar by Breckenridge Farms	333	0.0	88.9	0.0	ONB		4.5|4.5 g	34z2
+0638102675095	Zone Perfect Macros Fruity Cereal Bar by Zone Perfect	420	30.0	42.0	14.0	ONB		50|50 g	351c
+0639713992823	Chad's Carolina Corn, Gourmet Popcorn by Casa Silguero	457	3.6	60.7	17.9	ONB		28|28 g	352k
+0634319200037	Mild Cheddar Cheese by Sherwood Food Distributors Llc	393	25.0	0.0	32.1	ONB		28|28 g	3542
+0634418516312	Mini Gummi Butterfiles by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	356x
+0636711606806	Strawberry Watermelon by Cascade Ice	0	0.0	0.0	0.0	ONB		509|1 bottle	359g
+0631723145756	Divina Marinated With Sicilian Herbs by Divina	233	0.0	6.7	23.3	ONB		15|3 olive	35a6
+0638102664235	Hot Chocolate Marshmallow Energy Caffeinated Bar by Zone Perfect	425	27.5	47.5	15.0	ONB		40|40 g	35aq
+0630003203599	Chicken Sausage by Black Bear	129	15.3	3.5	8.2	ONB		85|1 sausage	35cd
+0632432911205	Organic Yerba Mate by Guayaki	21	0.0	5.1	0.0	ONB		473|1 bottle	35d4
+0632674835079	Chocolate Peanut Butter Bars by Nutrisystem	400	26.7	40.0	17.8	ONB		45|45 g	35fv
+0636910501025	Asiago by Sunneen	500	21.4	50.0	25.0	ONB		28|28 g	35gq
+0634680171240	Premium Valentine Twist Sugar Cookie Mix by Gartner Studios	400	4.0	76.0	10.0	ONB		25|25 g	35iv
+0637480054508	Lemon Tart Dessert Bar by Atkins	382	20.6	44.1	20.6	ONB		34|1 bar	35jj
+0638102641465	Zoneperfect, Perfectly Simple, Bars, Bing Cherry & Almond by Zone Perfect	450	25.0	42.5	20.0	ONB		40|40 g	35m8
+0639277515353	Rainbow Sprinkles by Breckenridge Farms	500	0.0	75.0	25.0	ONB		4|4 g	35vc
+0637480054010	Vanilla Pecan Crisp Bar, Vanilla Pecan Crisp by Atkins	396	31.2	35.4	20.8	ONB		48|1 bar	35w1
+0632674857538	Protein & Probiotic Shake Mix by Nutrisystem	364	45.4	36.4	7.6	ONB		33|1 packet	35y5
+0634163212002	Biscuit Mix by The New England Cupboard	345	10.3	75.9	0.0	ONB		29|29 g	35yy
+0631723523219	Divina, Whole Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|15 g	35z8
+0630855122048	Mini Gummy Noodles by Gilha International	343	2.9	80.0	1.4	ONB		35|35 g	363k
+0636910501001	Classic Cheese Sticks by Sunneen	474	21.0	52.6	21.0	ONB		19|19 g	3675
+0631656714906	Plantopia by Purely Inspired	360	36.0	40.0	8.0	ONB		50|1 scoop	20wr
+0635519116005	Rosemary, Thyme & Lavender Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.2|0.25 tsp	36b0
+0638102635167	Zone Perfect, Nutrition Bars, Apple Gingersnap, Apple Gingersnap by Zone Perfect	444	24.4	48.9	15.6	ONB		45|45 g	36d1
+0634660800351	Mild Irish Cheddar Cheese by The Deli Source	393	21.4	3.6	32.1	ONB		28|1 oz	36ec
+0639385014014	G-nola, Beyond Granola, Coconut Creme by Soccer Mom Inc.	391	7.8	43.8	21.9	ONB		64|64 g	36gm
+0633456112111	Gel Snacks by Raymundo s	61	1.0	15.2	0.0	ONB		99|1 cup	36gq
+0632930414031	Silva, Herb & Spice Manchego Style Extra Virgin Olive Oil, Cheese by Silva	800	0.0	0.0	93.3	ONB		15|15 ml	36ib
+0635519115268	Kashmir Garam Masala Northern India Curry Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.7|0.7 g	36kr
+0634319200129	Shredded Mozzarella Cheese by Sherwood Food Distributors Llc	250	28.6	3.6	14.3	ONB		28|28 g	36mk
+0635078961122	Celebration Picnic Cake by Empire Commissary	500	2.9	61.8	26.5	ONB		68|68 g	36pg
+0632930413867	Olives Stuffed With Blue Cheese by Silva	100	0.0	6.7	10.0	ONB		15|15 g	36s4
+0634680950425	Cake Mix by Gartner Studios	392	3.9	78.4	7.8	ONB		51|51 g	36uq
+0633622555766	Smoked Gouda Cheese by Yancey's Fancy Inc.	357	21.4	0.0	28.6	ONB		28|1 oz	36ux
+0631656861358	Green Coffee by Purely Inspired	31	4.9	0.9	0.8	ONB		325|11 oz	36w0
+0631782003417	Peanut Butter Chocolate by Rubicon Enterprises	359	5.1	47.4	19.2	ONB		78|78 g	3737
+0634680545065	Charm City Cakes, Duff Goldman, Cake & Cupcake Filling, Raspberry by Gartner Studios	153	0.0	36.5	0.0	ONB		85|85 g	375u
+0635519115190	Kodiak Salmon Rub by Urban Accents	0	0.0	0.0	0.0	ONB		0.5|0.5 g	37ab
+0638031705757	Spice Original by Field Roast	300	0.0	20.0	22.5	ONB		20|20 g	37dh
+0637480065054	Advantage Shake, Vanilla by Atkins	46	4.6	0.6	2.8	ONB		325|1 oz	37fw
+0639123891594	Real Crab Roll by Shirakiku	146	3.0	22.2	4.0	ONB		198|198 g	37rx
+0631723203890	Sour Cherry Spread by Divina	300	0.0	75.0	0.0	ONB		20|1 tbsp	37tw
+0633622555612	Yancey's Fancy, New York's Artisan Cheddar Cheese, Jalapeno & Peppadew by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|28 g	37xu
+0639001461291	Aloe Lemonade by Blue Lake Citrus Products Llc	28	0.0	7.0	0.0	ONB		355|12 oz	380d
+0638102203342	Chocolate Caramel Cluster Nutrition Bars, Chocolate Caramel Cluster by Zone Perfect	420	28.0	48.0	12.0	ONB		50|50 g	2fc2
+0637480031936	Caramel Chocolate Nut Roll by Atkins	432	15.9	43.2	29.6	ONB		44|1 bar	385e
+0635519142202	Baja Style Shrimp by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.6 g	38fu
+0637480045872	Harvest Trail Bars by Atkins	421	21.0	42.1	29.0	ONB		38|1 bar	38ig
+0631782001017	Rubicon Bakers, Handcrafted Cupcakes, Vanilla by Rubicon Enterprises	391	3.1	51.6	18.8	ONB		64|64 g	38ik
+0639192653086	Pan Cakes With Red Bean Paste Filling by Khong Guan Corporation	292	8.3	46.7	8.3	ONB		120|120 g	38ma
+0639302650660	Andouille Sausage & Oats by Grainful	95	4.2	11.3	4.2	ONB		283|283 g	38yv
+0635104181180	Milk Chocolate by Enstrom Candies Inc.	467	6.7	53.3	28.9	ONB		45|45 g	38za
+0631723028127	Kalamata, Rosemary & Feta Flatbread by Divina	433	10.0	66.7	13.3	ONB		30|30 g	390f
+0637793033436	Blueberry Pomegranate Preserve by Mackays	250	0.0	65.0	0.0	ONB		20|20 g	395t
+0638102646446	Bar by Zone Perfect	422	8.9	60.0	17.8	ONB		45|45 g	396t
+0636625003418	Saint Randeaux, Soft Ripened Brie by Mama Antonina	357	17.9	3.6	28.6	ONB		28|28 g	39ej
+0634294590215	Salsa by Mommal's	18	0.0	7.1	0.0	ONB		28|2 tbsp	39es
+0632351004002	French Batard by Companion	228	7.0	45.6	1.8	ONB		57|2 oz	39g5
+0634039300055	Vinegar Sherry by O Olive Oil	33	0.0	6.7	0.0	ONB		15|15 ml	39gm
+0633622300502	Cheese Curds by Yancey's Fancy Inc.	393	25.0	0.0	35.7	ONB		28|28 g	39h3
+0636910500417	Fig & Honey Parfait by Sunneen	184	9.7	23.7	7.0	ONB		228|8 oz	39kf
+0635519115107	Urban Accents, Thai Heat Stirfry, Marinade & Roasting Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.5|0.5 g	39km
+0639192722904	Mushroom Flavored Sauce by Khong Guan Corporation	83	0.0	16.7	0.0	ONB		18|18 g	39lx
+0636276508157	Silverpeak, Fruit Flavored Hard Candy by Trade Segment Management	389	0.0	94.4	0.0	ONB		18|3 piece	39ot
+0635381004318	Take & Bake Multigrain Ciabatta Rolls by New French Bakery	263	7.0	50.9	1.8	ONB		57|57 g	39t5
+0636289871163	Stew or Kabobs by Strauss	143	19.6	0.0	7.1	ONB		112|112 g	39ve
+0637910000044	Guarana Zero by Bawls Acquisition Llc	0	0.0	0.0	0.0	ONB		237|237 ml	39vh
+0635519181621	by Urban Accents	330	0.0	89.6	0.0	ONB		21.2|21.2 g	3a04
+0632687051428	Salsa by Granny's Kitchen	83	0.0	20.0	0.0	ONB		30|30 g	3a0j
+0639759000117	Greek Dolmas by Palirria	145	1.8	18.2	6.4	ONB		110|4 piece	3a1k
+0638102641519	Roasted Cashew & Dark Chocolate Bar by Zone Perfect	475	27.5	37.5	22.5	ONB		40|40 g	3a5a
+0636092105905	Wine Lover's Chocolate, 55% Cocoa, Dark Chocolate Drops by Bridge International Co.	488	5.0	57.5	35.0	ONB		40|40 g	3a8v
+0635519139608	Herby Dill & Garlic by Urban Accents	0	0.0	0.0	0.0	ONB		0.5|0.5 g	3abr
+0635381000365	Hot Dog Buns by New French Bakery	263	8.8	47.4	4.4	ONB		57|57 g	3adp
+0630195102113	Cranberry Walnut Granola by Main Street Gourmet	455	9.1	65.4	20.0	ONB		55|55 g	3af1
+0631782001529	Rubicon Bakers, Fruit & Bran Muffins by Rubicon Enterprises	366	5.6	54.9	14.1	ONB		71|71 g	3alu
+0631656500646	High-performance Protein Energy Bar by Purely Inspired	369	33.8	36.9	10.8	ONB		65|65 g	3an1
+0638031612208	Classic Pizzeria Plant-based Pepperoni by Field Roast	259	13.0	9.3	20.4	ONB		54|18 slice	3aoa
+0639689072796	Vanini, Milk Chocolate by Icam Spa	606	9.1	39.4	42.4	ONB		33|33 g	23sw
+0637480004084	Chocolate Chip Granola Bar by Atkins	417	35.4	37.5	18.8	ONB		48|1 bar	3au1
+0637480084321	Protein - Rich Shake by Atkins	49	4.6	2.5	2.8	ONB		325|1 shake	1t3r
+0638102672629	White Chocolate Coconut Keto Shake, White Chocolate Coconut by Zone Perfect	62	3.1	0.9	5.2	ONB		325|325 ml	3bc4
+0634319200068	Natural Swiss Cheese by Sherwood Food Distributors Llc	357	28.6	3.6	28.6	ONB		28|28 g	3bfg
+0635104181333	Peppermint Cookie by Enstrom Candies Inc.	467	6.7	57.8	31.1	ONB		45|45 g	1stj
+0639123003065	Shirakiku, Ramune Drink by Shirakiku	45	0.0	10.5	0.0	ONB		200|1 bottle	3bv5
+0639277976994	Chocolate Cream Cakes by Breckenridge Farms	356	4.4	48.9	17.8	ONB		45|45 g	3cf9
+0635617034287	Dill Chips by Wickles	18	0.0	3.6	0.0	ONB		28|28 g	3cj9
+0636289118558	Grass Fed Ground Beef Patties by Strauss	253	17.3	0.0	20.0	ONB		150|150 g	3cn0
+0632674751119	Pepperoni Pizza Melt by Nutrisystem	204	11.1	30.6	4.6	ONB		108|108 g	3cpo
+0634356010194	Naturalee, Cashews by D & C Distributing Co.	571	14.3	32.1	46.4	ONB		28|28 g	3czt
+0631723140508	Marinated Feta and Greek Olives by Divina	229	2.9	2.9	22.9	ONB		35|0.25 cup	3d0b
+0631078108062	Organic Blueberry Pie by Happle's	232	2.4	32.8	10.4	ONB		125|125 g	3d6a
+0635519116616	Hot & Spicy Habanero Brine by Urban Accents	0	0.0	0.0	0.0	ONB		1.2|1.2 g	3d75
+0634660358388	Shredded Imitation Monterey Jack Cheese by The Deli Source	286	10.7	10.7	21.4	ONB		28|28 g	3dcx
+0633622556008	Pasteurized Process Aged Cheddar Cheese by Yancey's Fancy Inc.	393	21.4	0.0	32.1	ONB		28|28 g	249i
+0635519114308	Seasoning Popcorn White Cheddar by Urban Accents	0	0.0	0.0	0.0	ONB		0.8|0.8 g	3dpb
+0635910000590	Sliced Apples by City Of Hope	53	0.0	12.3	0.0	ONB		57|1 bag	3dpu
+0634163212019	Biscuit Mix by The New England Cupboard	345	10.3	75.9	0.0	ONB		29|29 g	35yy
+0636841073059	Granny Smith Apples by Remlinger Farms	49	0.0	12.0	0.0	ONB		142|142 g	3drr
+0639277307774	Calder's Gourmet, Horseradish Sauce, Bold & Zesty by Breckenridge Farms	400	0.0	20.0	30.0	ONB		5|5 g	3dxk
+0639277930736	Coastal Bay, Speckled Jelly Beans by Breckenridge Farms	357	0.0	90.5	0.0	ONB		42|42 g	3dyz
+0634039000221	California Fresh Basil Olive Oil by O Olive Oil	800	0.0	0.0	86.7	ONB		15|15 ml	3e4j
+0638882004023	Stahlbush Island Farms, Garbanzo Beans (chickpeas) by Stahlbush	165	9.4	27.1	2.4	ONB		85|85 g	3eer
+0632674580481	Trail Mix Bar by Nutrisystem	400	24.0	46.0	18.0	ONB		50|50 g	3ei1
+0636511004048	Cream Soda by Day's Beverages Inc.	51	0.0	12.7	0.0	ONB		355|355 ml	3es5
+0639192721648	Instant Rice Noodles by Khong Guan Corporation	314	7.1	71.4	2.9	ONB		70|70 g	3exh
+0632351000523	Multi Grain Rolls by Companion	246	8.7	46.4	3.6	ONB		69|2.4 oz	3ey9
+0637480590358	Mongolian Style Beef by Atkins	106	6.3	3.9	7.1	ONB		255|1 bowl	3f1j
+0636711420006	Green Dragon Energy Drink by Cascade Ice	42	0.0	11.0	0.0	ONB		355|1 can	3f3f
+0636910500837	Whole Wheat Za'atar Pita Chips by Sunneen	321	10.7	42.9	14.3	ONB		28|28 g	3fe9
+0634680724026	White Creamy Frosting by Gartner Studios	438	0.0	65.6	15.6	ONB		32|32 g	3feu
+0636276221056	Fiesta Pico, Pelon Pelo Rico by Trade Segment Management	333	0.0	80.0	0.0	ONB		15|15 g	3fjc
+0631723200905	Giardiniera by Divina	24	0.0	4.7	0.0	ONB		85|85 g	3fn1
+0637480090407	Chicken & Broccoli Alfredo by Atkins	114	9.8	3.5	7.1	ONB		255|255 g	3fqr
+0639277352125	Jalapeno Slices by Breckenridge Farms	18	0.0	3.6	0.0	ONB		28|28 g	3fqw
+0632674855442	Meatballs in Marinara Sauce by Nutrisystem	133	13.3	6.2	6.2	ONB		113|113 g	3ftf
+0637776430856	Uncured Applewood Smoked Bacon by River Road Productions	469	9.4	0.0	46.9	ONB		32|32 g	1ocu
+0630003999157	Black Bear of the Black Forest, Cold Pack Cheese Food With Almonds and Port Wine, Port Wine by Black Bear	355	19.4	3.2	29.0	ONB		31|2 tbsp	3g0f
+0632674835024	Nutrisysytem, Cinnamon Buns, Cinnamon by Nutrisystem	275	13.7	52.9	2.9	ONB		51|1 bun	3g1d
+0631656560534	Mission 1 Clean Protein Bar by Purely Inspired	333	35.0	36.7	11.7	ONB		60|60 g	1pg5
+0637813530594	Rainbow Cloud Kombucha, Premium Oak Barreled Kombucha Tea by Italian Pottery Imports Co.	17	0.0	4.6	0.0	ONB		240|240 ml	3g34
+0634039333053	Sparkling Vinegar by O Olive Oil	0	0.0	0.0	0.0	ONB		15|15 ml	3g8f
+0633148100129	Snack Sauce by Tajin	0	0.0	0.0	0.0	ONB		5|0.25 tsp	3gc4
+0633337000025	Soy Bean Cake Firm Tofu by Phoenix Bean	71	7.1	2.4	3.6	ONB		84|84 g	3gdl
+0637480001663	Creamy Cinnamon Swirl by Atkins	49	4.6	2.1	2.8	ONB		325|1 shake	3ghl
+0637480078207	Sweet & Salty Honey Almond Vanilla Crunch Bites by Atkins	400	23.3	43.3	26.7	ONB		30|13 bite	3gj9
+0631723028134	Flatbread by Divina	433	10.0	70.0	11.7	ONB		30|30 g	3grc
+0635381000358	Hamburger Buns by New French Bakery	263	8.8	47.4	4.4	ONB		57|57 g	3grf
+0639713984477	Tomatillo Salsa by Casa Silguero	33	0.0	6.7	0.0	ONB		30|2 tbsp	2e2k
+0637480069069	Shake by Atkins	49	4.6	2.1	2.8	ONB		325|1 shake	3gww
+0638031615216	Classic Meatloaf by Field Roast	301	26.6	8.0	18.6	ONB		113|4 oz	3gxu
+0630003262121	Black Bear, Sliced Yellow American Cheese by Black Bear	381	23.8	4.8	33.3	ONB		21|0.75 oz	3h7y
+0639792110019	Orange Juice by Juiceco	46	0.4	10.8	0.0	ONB		240|8 oz	3haz
+0632432333106	Organic Yerba Mate by Guayaki	21	0.0	5.1	0.0	ONB		473|1 bottle	35d4
+0631723202756	Divina, Olives Stuffed With Jalapeno Peppers by Divina	167	0.0	6.7	16.7	ONB		15|2 olive	3hfa
+0635078960262	Buttercreme Flowers 8" Marbel Cake With Whipping Topping by Empire Commissary	418	3.0	52.2	22.4	ONB		67|67 g	3hg8
+0634680165515	Duff Goldman, Premium Cookie Mix, Strawberry Shake by Gartner Studios	423	3.9	76.9	13.5	ONB		26|26 g	3hhk
+0635519115152	Mesa Rosa Chipotle by Urban Accents	0	0.0	0.0	0.0	ONB		0.7|0.7 g	3hl6
+0632687238706	Cuvee Coffee, Black & Blue Cold Coffee, Original by Granny's Kitchen	2	0.3	0.0	0.0	ONB		329|329 ml	3hmi
+0631723140607	Hot & Sweet Peppers Stuffed With Cheese, Hot & Sweet Peppers by Divina	200	3.3	16.7	15.0	ONB		30|30 g	3hpg
+0632674854476	Chocolate Lover's Cake Mug Mix Snack, Chocolate by Nutrisystem	405	13.5	54.0	16.2	ONB		37|1 packet	3hug
+0637480091640	Stone Fired Vegetable Pizza by Atkins	196	13.5	17.2	12.3	ONB		163|163 g	3hvl
+0630855113503	Gummy Sandwich by Gilha International	333	6.7	76.7	0.0	ONB		30|30 g	3hvm
+0638170389313	Vanilla Cashew by Slipstream	393	14.3	53.6	12.5	ONB		28|1 oz	3hvx
+0636511007285	by Day's Beverages Inc.	50	0.0	12.5	0.0	ONB		240|240 ml	3i0c
+0634994219416	Rotini by Sunrise Deli	106	2.9	15.4	1.0	ONB		104|3.67 oz	2syk
+0632674760401	Nutrisystem, Chef's Table, Chicken and Turkey Meatloaf by Nutrisystem	75	7.5	8.3	1.7	ONB		241|241 g	3i66
+0637480002158	Pretzel Meal Bar by Atkins	438	33.3	39.6	20.8	ONB		48|1 bar	3ida
+0633920689408	Oven Roasted Turkey Breast by West Liberty Foods	89	19.6	0.0	1.8	ONB		56|56 g	3idk
+0639277199089	Real Mayonnaise by Breckenridge Farms	714	0.0	0.0	78.6	ONB		14|14 ml	3igf
+0639277302960	Cilantro Leaves by Breckenridge Farms	0	0.0	0.0	0.0	ONB		0.6|0.6 g	3igx
+0634418516282	Albanese, Sour Mini Neon Gummi Worms, Orange, Cherry, Green Apple, Blue Raspberry, Lemon by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	3ih4
+0638882000933	Northwest Berry Blend by Stahlbush	48	0.7	11.6	0.3	ONB		146|146 g	3ip3
+0639277410238	Yellow Rounds Tortilla Chips by Breckenridge Farms	500	7.1	67.9	21.4	ONB		28|1 oz	3ipf
+0639277143174	Arctic Classics, Rich & Creamy, Ice Cream, Cookies and Cream by Breckenridge Farms	155	1.7	29.3	4.3	ONB		58|58 g	3iry
+0637480590341	Cheesy Chicken Risotto by Atkins	122	10.2	3.5	7.5	ONB		255|255 g	3iut
+0630003999126	Of the Black Forest, Port Wine Cold Pack Cheese Food by Black Bear	355	19.4	3.2	29.0	ONB		31|2 tbsp	3ivf
+0630557197306	Alaska Wild Sockeye Salmon Portions by Copper River Seafoods	153	21.8	0.0	7.1	ONB		170|170 g	3ix8
+0639460403542	French Biscuits by La Mere Poulard	496	6.4	68.8	22.4	ONB		62.5|1 bag	3j03
+0631782001543	Rubicon Bakers, Muffins, Blueberry by Rubicon Enterprises	380	5.6	57.8	14.1	ONB		71|71 g	3j1u
+0631656500516	Clean Protein Bar by Purely Inspired	367	35.0	36.7	15.0	ONB		60|60 g	3j3a
+0630003203179	Buffalo Style Skinless Chicken Sausage, Buffalo Style by Black Bear	129	15.3	0.0	8.2	ONB		85|1 sausage	3j3x
+0636628080058	Ramuné by Wasabi	40	0.0	10.0	0.0	ONB		200|1 bottle	3ja5
+0637480091411	Italian-style Pasta Bake Italian Sausage, Ground Beef and Pasta in Tomato Sauce With Mozzarella Cheese by Atkins	125	12.6	6.3	7.1	ONB		255|1 tray	3jfe
+0635519116609	Blend for Juicy Pork & Poultry by Urban Accents	0	0.0	0.0	0.0	ONB		1.2|1.2 g	3jh2
+0637480055611	Raspberry Chia Bar by Atkins	417	31.2	33.3	22.9	ONB		48|48 g	3jhy
+0639277309310	Calder's Gourmet, Tartar Sauce by Breckenridge Farms	467	0.0	6.7	46.7	ONB		30|30 g	3jj0
+0634319200167	Amish Valley, Shredded Mac & Cheese by Sherwood Food Distributors Llc	393	25.0	3.6	32.1	ONB		28|28 g	3jk4
+0632674855763	Vanilla Shake Mix by Nutrisystem	375	32.5	52.5	7.5	ONB		40|40 g	3jmf
+0630003882923	Macaroni Salad by Black Bear	262	3.4	20.1	18.1	ONB		149|0.667 cup	3jo8
+0630557910011	Wild Alaska Marinated Salmon Portions by Copper River Seafoods	176	17.6	0.0	11.8	ONB		170|6 oz	3job
+0638102201058	Chocolate Peanut Butter Bar by Zone Perfect	440	28.0	48.0	16.0	ONB		50|50 g	3jro
+0632434020967	Sweet Peach Salsa by Blue Smoke	65	0.0	16.1	0.0	ONB		31|2 tbsp	3jtn
+0639759000162	Giant Beans With Tomato and Onion Sauce by Palirria	164	4.5	15.4	9.1	ONB		110|110 g	3jv4
+0634660380112	Burger Slices by The Deli Source	357	25.0	7.1	28.6	ONB		28|1 oz	3jx2
+0636910500400	Apple Cinnamon Parfait by Sunneen	145	7.0	26.8	1.8	ONB		228|8 oz	3kbs
+0634039000733	Champagne Vinegar by O Olive Oil	33	0.0	6.7	0.0	ONB		15|15 ml	3kkw
+0639277708359	Powdered Chicken Bouillon by Breckenridge Farms	167	0.0	33.3	0.0	ONB		3|3 g	3knm
+0639372233008	Accelerate Morning Protein Bar by Supreme Protein	383	31.9	44.7	10.6	ONB		47|1 bar	2puo
+0636276221025	Chiclets Canels by Trade Segment Management	300	0.0	80.0	0.0	ONB		5|5 g	3kve
+0631723209151	Cocktail Onions by Divina	0	0.0	0.0	0.0	ONB		4|2 onion	3kxh
+0632674855299	4 Milk Chocolate Shakes by Nutrisystem	49	3.7	7.1	1.5	ONB		325|325 ml	3kxs
+0635519114339	Buttery Caramel Corn Pop Corn Seasoning by Urban Accents	0	0.0	0.0	0.0	ONB		0.8|0.8 g	3kz6
+0639277075383	Instant Oatmeal by Breckenridge Farms	375	8.3	79.2	4.2	ONB		48|48 g	3l7g
+0634660381263	Horseradish Cheddar Cheese by The Deli Source	393	25.0	0.0	32.1	ONB		28|28 g	3l89
+0635519114179	Premium Popcorn by Urban Accents	275	10.0	70.0	3.8	ONB		40|40 g	3l95
+0632434101062	Blue Smoke, Sweet Onion Salsa, Medium by Blue Smoke	65	0.0	16.1	0.0	ONB		31|2 tbsp	3lea
+0631723201261	Chopped Calabrian Peppers by Divina	133	3.3	10.0	10.0	ONB		30|0.125 cup	3lhj
+0634418523730	Gummi Peach Rings by Albanese	300	5.0	75.0	0.0	ONB		40|40 g	3lhw
+0639277924131	Sugar Wafers by Breckenridge Farms	464	3.6	75.0	21.4	ONB		28|28 g	2a7j
+0638102641601	Zoneperfect, Perfectly Simple, Oatmeal Chocolate Chunk Bars, Chocolate Chunk by Zone Perfect	450	25.0	45.0	20.0	ONB		40|40 g	3lka
+0634608000850	Wild Caught Swordfish by North Coast Seafoods	124	19.5	0.0	4.4	ONB	frozen portions	113|4 oz	3lmc
+0631723200806	Pepperoncini by Divina	17	0.0	3.3	0.0	ONB		30|3 pepper	3lnd
+0632930413980	Natural Sea Salt by Silva	0	0.0	0.0	0.0	ONB		1|1 g	3lpi
+0630535000659	Cheese Dip by Cuervito Morado	393	21.4	3.6	32.1	ONB		28|28 g	3lqb
+0632210015132	Mousse Cake by Csm Bakery Products Na	390	3.9	49.4	20.8	ONB		77|77 g	3m07
+0637480009430	Mac & Cheese by Atkins	167	15.4	14.5	8.8	ONB		227|227 g	3m60
+0636276221124	Fiesta Pico, Sour Poppers by Trade Segment Management	305	0.0	75.0	0.0	ONB		40|40 g	3ma0
+0637480005487	Dulce De Leche Cake by Atkins	382	20.6	44.1	20.6	ONB		34|1 bar	3md0
+0631723202411	Greek Olive Mix by Divina	233	0.0	0.0	23.3	ONB		15|3 olive	3mu7
+0632687584612	Blue Crabs by Granny's Kitchen	119	23.8	0.0	1.2	ONB		84|3 oz	3n3q
+0639277073457	Peeled Apricot Halves in Light Syrup by Breckenridge Farms	57	0.7	12.1	0.0	ONB		140|140 g	3naz
+0639689072789	Vanini, Dark Chocolate 62% Cocoa With Rosemary, Rosemary by Icam Spa	576	6.1	48.5	36.4	ONB		33|33 g	3ng9
+0632593151250	Parmesan Cheese by Sartori	393	32.1	3.6	25.0	ONB		28|28 g	3nki
+0635519132524	Manchego & Garlic Pizza Sauce by Urban Accents	89	1.8	7.1	6.2	ONB		56|0.25 cup	3nw5
+0633456113224	Sugar-free Tropical Gel by Raymundo s	5	1.1	0.0	0.0	ONB		92|1 cup	3nz7
+0634319200716	Sweet Cream Butter Unsalted by Sherwood Food Distributors Llc	714	0.0	0.0	78.6	ONB		14|1 tbsp	3nzs
+0634680651247	Charm City Cakes, Duff Goldman, Camouflage Premium Cake Mix by Gartner Studios	395	4.7	79.1	7.0	ONB		43|43 g	3o23
+0635519140826	Veggie Roaster Seasoning Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.7|0.7 g	3o6p
+0636817122651	Zaaschila, Guacamole & Habanero Salsa, Extra Hot by Zaaschila	150	3.3	16.7	6.7	ONB		30|2 tbap	3oaq
+0633456340033	Butterfinger Pieces + Chocolate Peanut Butter Pudding by Raymundo s	174	4.3	24.4	7.0	ONB		115|1 cup	3oe4
+0637480091633	Stone Fired Pepperoni Pizza by Atkins	239	14.5	17.6	15.7	ONB		159|159 g	3ohe
+0632471720417	Steak Bites by Goldrush	250	46.4	7.1	5.4	ONB		28|28 g	3oi9
+0630003251088	Kielbasa Lite by Black Bear	196	16.1	3.6	12.5	ONB		56|56 g	3oj6
+0639246040534	Wine Country Kitchens, Tres Citrus Balsamic Vinegar by Wine Country Kitchens	100	0.0	20.0	0.0	ONB		15|15 ml	3or9
+0639277409799	Monsters Gummy by Breckenridge Farms	325	7.5	75.0	0.0	ONB		40|40 g	3oxw
+0639277415066	Breckenridge Farms, Sweet Pickles by Breckenridge Farms	125	0.0	32.1	0.0	ONB		28|28 g	3p20
+0634660110085	Smoked Gouda Cheese by The Deli Source	357	21.4	3.6	28.6	ONB		28|1 oz	3p25
+0639522000320	Gourmet Ice Cream by Lopez Island Creamery	216	3.2	18.1	14.9	ONB		94|94 g	3p6g
+0632930413836	Silva, Regal Spanish Extra Virgin Olive Oil by Silva	800	0.0	0.0	93.3	ONB		15|1 tbsp	3pa9
+0631602100029	El Charro, Candy, Tamarind by El Charro	260	0.0	64.0	0.0	ONB		25|1 pc	3pnl
+0636625002442	Hearts of Palm Salad Cut by Mama Antonina	25	2.0	5.0	0.0	ONB		100|100 g	3po8
+0639246040480	Napa Valley Extra Virgin Olive Oil by Wine Country Kitchens	800	0.0	0.0	93.3	ONB		15|15 ml	3poh
+0634660381317	Cheddar Cheese by The Deli Source	393	21.4	3.6	32.1	ONB		28|1 oz	2xvw
+0637133851027	Handheld Pot Pie by Timber Ridge Farms	218	8.2	25.3	9.4	ONB		170|170 g	3pq7
+0630614000020	Wakame by Rising Tide Sea Vegetables	257	14.3	57.1	0.0	ONB		7|7 g	3pt7
+0630003720133	Black Bear, Traditional Italian Style Bacon Pancetta by Black Bear	429	17.9	0.0	39.3	ONB		28|1 oz	3q1c
+0639689072758	Vanini, Milk Chocolate by Icam Spa	606	9.1	39.4	42.4	ONB		33|33 g	23sw
+0639277787958	Riverton Valley, Dressing, Blue Cheese by Breckenridge Farms	83	0.0	10.0	6.7	ONB		30|2 tbsp	3q5v
+0635104181081	Enstrom, White & Dark Peppermint Bark Chocolate by Enstrom Candies Inc.	500	5.0	60.0	30.0	ONB		40|40 g	3q7e
+0632930413881	Olives Stuffed With Almonds by Silva	233	0.0	6.7	20.0	ONB		15|15 g	3q90
+0631723200813	Sliced Pepperoncini by Divina	17	0.0	3.3	0.0	ONB		30|0.25 cup	3qew
+0638031612383	Field Roast Miniature Corn Dogs by Field Roast	306	9.4	34.1	15.3	ONB		85|4 corn	3qf0
+0632674855718	Cinnamon Streusel Muffin by Nutrisystem	353	9.8	47.1	15.7	ONB		51|1 package	3qi1
+0638590700057	Peach Salsa by Cornet Bay Co.	118	0.0	29.4	0.0	ONB		34|2 tbsp	3qmm
+0639246020352	Napa Valley Kentucky Bourbon Grill Sauce by Wine Country Kitchens	188	3.1	43.8	0.0	ONB		32|32 g	3qmu
+0632930413942	Flower of Salt, Smoked by Silva	0	0.0	0.0	0.0	ONB		1|1 g	3qpc
+0637910117070	Guarana Cherry Soda by Bawls Acquisition Llc	41	0.0	10.8	0.0	ONB		296|1 bottle	3qs7
+0632674855961	Chocolate Shake Mix by Nutrisystem	366	31.7	51.2	8.5	ONB		41|41 g	3qu2
+0639138727857	Rugen Fisch, Mackerel Fillets in Tomato Sauce by Rugen Fisch Ag	247	14.0	6.0	19.0	ONB		100|100 g	3qub
+0637480590334	Beef Stew by Atkins	108	7.5	5.4	6.2	ONB		241|241 g	3qv9
+0638102661562	Sweet Potato Pecan Pie Bars, Pecans, Maple Syrup, Sweet Potato, Cinnamon Bark, Quinoa Crisps by Zone Perfect	511	8.9	51.1	28.9	ONB		45|45 g	3r17
+0637480091428	Bacon Scramble by Atkins	201	12.5	3.3	15.2	ONB		184|184 g	3r73
+0637480035422	Chocolate Mint Protein Wafer Crisps Snack by Atkins	528	27.8	27.8	38.9	ONB		36|36 g	3riy
+0639001461321	Seminole Pride, Noble, Juice Beverage, Chia Berry by Blue Lake Citrus Products Llc	28	0.3	6.5	0.3	ONB		355|355 ml	3rkm
+0638102641427	Bar by Zone Perfect	422	8.9	60.0	17.8	ONB		45|45 g	396t
+0639277229762	Greenbrier International, 5 Lollipop Rings by Breckenridge Farms	400	0.0	100.0	0.0	ONB		10|10 g	3s26
+0630614000013	Rising Tide Sea Vegetables, Sea Veggie Mix by Rising Tide Sea Vegetables	257	28.6	57.1	0.0	ONB		7|7 g	3s55
+0639277952431	Galactic Brownies by Breckenridge Farms	440	4.0	48.0	24.0	ONB		25|25 g	3s8a
+0639192720092	Chng Kee's, Sambal Oelek by Khong Guan Corporation	263	3.3	46.7	6.7	ONB		30|30 g	3s9y
+0635078881116	Yellow Cake White Iced Floral by Empire Commissary	446	2.4	60.2	21.7	ONB		83|83 g	3scd
+0635519118436	Flapjack Mix Ginger Carrot Cake by Urban Accents	386	8.8	73.7	6.1	ONB		57|57 g	3scn
+0632674855398	Craving Crusher Shake Mix Formulated for Men by Nutrisystem	391	34.8	47.8	7.6	ONB		46|46 g	3sep
+0636711905169	Cascade Ice, Sparkling Water With Juice, Coconut by Cascade Ice	0	0.0	0.0	0.0	ONB		207|7 oz	3sph
+0636711601689	Sparkling Cocktail Mixer, Club Soda by Cascade Ice	0	0.0	0.0	0.0	ONB		240|240 ml	3ssg
+0639277347404	Indulgent Trail Mix by Breckenridge Farms	500	14.3	50.0	28.6	ONB		28|28 g	3sxs
+0637480002066	Chocolate Almond Butter Bar by Atkins	417	26.7	38.3	25.0	ONB		60|1 bar	3t4u
+0639302650684	Unstuffed Pepper by Grainful	88	6.4	11.0	2.1	ONB		283|283 g	33sq
+0637480009485	Beef Fiesta Taco Bowl Ground Beef With Green & Red Bell Peppers, Onions and Monterey Jack Cheese by Atkins	129	8.7	5.8	8.3	ONB		241|241 g	3t8s
+0631656500448	Clean Protein Bar by Purely Inspired	367	35.0	36.7	15.0	ONB		60|60 g	3j3a
+0631602102276	Quesadilla by El Charro	357	21.4	0.0	28.6	ONB		28|28 g	3tg5
+0635992042945	Whole Grain Bar by Nova	381	7.1	69.0	7.1	ONB		42|42 g	3tmc
+0636511004147	Day's, Flavored Soda, Black Cherry by Day's Beverages Inc.	51	0.0	12.7	0.0	ONB		355|355 ml	3tns
+0638102647009	Curate, Kids Snack Bars, Apple, Cinnamon by Zone Perfect	457	11.4	57.1	20.0	ONB		35|35 g	3tt9
+0635519132036	Mexican Chile Pumpkin Mole by Urban Accents	62	0.0	10.7	1.8	ONB		56|56 g	3ttg
+0637480099684	Milk Chocolate Delight Protein-rich Shake by Atkins	49	4.6	1.5	2.8	ONB		325|11 oz	3u1r
+0634418629821	Milk Chocolate Pecans by Albanese	600	7.5	45.0	42.5	ONB		40|40 g	3u25
+0634660104794	Muenster Cheese, Muenster by The Deli Source	357	25.0	3.6	28.6	ONB		28|1 oz	3u8h
+0637480059251	Cinnamon Bun Bar by Atkins	417	35.4	35.4	16.7	ONB		48|48 g	3uah
+0637480060509	Vanilla Protein Powder by Atkins	357	53.6	25.0	10.7	ONB		28|1 scoop	3ug4
+0635210000078	Spassion, Non-alcoholic Sangria by Conservera Pentzke S.A.	49	0.4	12.1	0.0	ONB		240|240 ml	3ugw
+0634418523747	Gummi Watermelon Rings by Albanese	300	5.0	75.0	0.0	ONB		40|40 g	3uhy
+0635519139370	Smoky Peppercorn + Herb Turkey Rub by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.6 g	3uhz
+0631723028318	Multigrain Crispbread, Multigrain by Divina	480	16.0	52.0	20.0	ONB		25|1 piece	3uqj
+0634608004926	Sole-o’s Seafood Nuggets by North Coast Seafoods	177	11.5	20.4	5.3	ONB		113|4 oz	3ut3
+0634660380136	Burger Slices Pepper Jack Cheese by The Deli Source	393	21.4	0.0	32.1	ONB		28|1 oz	2anj
+0631723200400	Olives Stuffed With Feta Cheese in Oil by Divina	233	0.0	13.3	20.0	ONB		15|2 olive	3uxl
+0630003981138	Sweet Italian Style Salami Sopressata by Black Bear	393	28.6	0.0	28.6	ONB		28|1 oz	3v02
+0632674835109	Breakfast Muffins by Nutrisystem	263	12.3	40.4	5.3	ONB		57|57 g	3v3h
+0637910000013	Guarana Orange by Bawls Acquisition Llc	47	0.0	11.5	0.0	ONB		296|1 bottle	3v3u
+0632674835017	Muffins by Nutrisystem	298	12.3	49.1	5.3	ONB		57|57 g	3v51
+0636276221193	Fiesta Pico, Chileta Sandia by Trade Segment Management	400	0.0	100.0	0.0	ONB		16|16 g	3v6j
+0633622104032	Buffalo Wing Hot Sauce Cheddar by Yancey's Fancy Inc.	381	19.0	0.0	28.6	ONB		21|1 slice	3vaf
+0634680176047	Tylina Foods, Duff Goldman, Spicy Chipotle Premium Biscuit Mix by Gartner Studios	367	10.0	70.0	5.0	ONB		30|30 g	3vbf
+0632674320445	Honey Wheat Bagel by Nutrisystem	298	8.8	57.9	3.5	ONB		57|57 g	3vij
+0636570154845	Barle Cheddar by Family Fresh Foods	357	17.9	14.3	25.0	ONB		28|28 g	3vjn
+0634418523709	Assorted Fruit Gummi Bears by Albanese	300	5.0	72.5	0.0	ONB		40|40 g	3vjq
+0639246070029	Organic Pasta Sauce by Wine Country Kitchens	39	0.8	4.6	1.6	ONB		129|0.5 cup	3vjs
+0632674651006	Mac & Cheese by Nutrisystem	431	20.7	58.6	12.1	ONB		58|58 g	3vkm
+0631782000430	Rubicon Bakery, Bread, Cinnamon by Rubicon Enterprises	298	5.3	52.6	7.0	ONB		57|57 g	3vmg
+0639302650677	100% All Natural Porcini Mushroom Chicken by Grainful	99	4.6	11.0	3.2	ONB		283|283 g	3vsz
+0633625100406	Mama Lil’s by Mama	600	0.0	10.0	63.3	ONB		30|0.125 cup	3w2t
+0639277063687	Greenbrier International, Giant Mallow Poofy Pop by Breckenridge Farms	333	2.7	78.7	0.0	ONB		75|75 g	3w4c
+0631656861822	Organic Protein Shake by Purely Inspired	46	6.2	1.5	1.9	ONB		325|11 oz	3w7m
+0636711605762	Sparkling Cocktail Mixer, Pina Colada by Cascade Ice	0	0.0	0.0	0.0	ONB		240|240 ml	3wef
+0639194047562	Good & Delish, Blueberry Pomegranate Trail Mix Crunch by Good & Delish	536	17.9	35.7	39.3	ONB		28|28 g	3wek
+0631782000034	Rubicon Bakery, Handcrafted Double Chocolate Layer Cake by Rubicon Enterprises	324	4.0	47.3	16.2	ONB		74|74 g	3whf
+0638102647115	Curate, Kids Snack Bar, Apples, Cinnamon by Zone Perfect	457	11.4	57.1	20.0	ONB		35|35 g	3wii
+0636841073110	Remlinger Farms, Handpicked Local Strawberries by Remlinger Farms	35	0.7	9.2	0.0	ONB		142|142 g	3wln
+0632365626221	Icce by A & A Global Industries	267	0.0	66.7	0.0	ONB		15|15 g	3wlo
+0638882002043	Organic Pumpkin Pie Mix by Stahlbush	120	0.8	28.5	0.0	ONB		123|0.5 cup	3wqm
+0639246020673	Bar-b-q Sauce by Wine Country Kitchens	200	0.0	48.6	0.0	ONB		35|35 g	1qan
+0632181145074	Pickled Asparagus by Any River Entertainment	40	0.9	7.1	0.0	ONB		113|113 g	28ne
+0637480070560	Endulge Almond Pieces by Atkins	500	10.7	42.9	39.3	ONB		28|1 pack	3wxj
+0637480074100	Chocolate Chip Protein Cookie by Atkins	436	25.6	33.3	28.2	ONB		39|1 cookie	3wxl
+0632674855275	Nutrisystem, Double Chocolate Muffins by Nutrisystem	298	12.3	54.4	8.8	ONB		57|57 g	3wz4
+0638882005006	Organic Pumpkin by Stahlbush	33	0.8	8.1	0.0	ONB		123|0.5 cup	3wzu
+0633090226465	Danisa, Traditional Butter Cookies by Lantern Post Company	500	6.7	66.7	23.3	ONB		30|30 g	3x4w
+0638102668783	High Protein Bars by Zone Perfect	400	33.3	36.7	15.0	ONB		60|60 g	2xl8
+0636841012218	Pie Cherries by Remlinger Farms	92	1.4	22.5	0.0	ONB		142|142 g	2o2i
+0634680158593	Duff Goldman, Candy Cane Cake Mix by Gartner Studios	400	2.2	80.0	7.8	ONB		45|45 g	3xfe
+0638102672599	Orange Cream Carb Wise Shake by Zone Perfect	45	9.1	1.5	0.3	ONB		330|11 oz	3xgn
+0634418217011	Peanuts by Albanese	533	13.3	46.7	36.7	ONB		30|30 g	3xl9
+0639277843753	Nacho Cheese Tortilla Chips by Breckenridge Farms	500	3.6	57.1	28.6	ONB		28|1 oz	3xq4
+0638102672643	Pineapple Coconut Shakes, Pineapple Coconut by Zone Perfect	62	3.1	0.9	5.2	ONB		325|325 ml	3xqh
+0639277356154	Kendale Farm, Cream of Chicken Condensed Soup by Breckenridge Farms	56	1.6	7.2	1.6	ONB		125|125 g	3xr7
+0631782005541	Vegan Lemon Raspberry Cupcakes by Rubicon Enterprises	394	2.8	52.1	19.7	ONB		71|71 g	3xsl
+0636841012270	Raspberries by Remlinger Farms	106	0.7	26.1	0.0	ONB		142|142 g	3xy4
+0635732256335	Organic 1% Lowfat Milk by Acf Organics	42	3.3	5.4	1.0	ONB		240|1 cup	3xzl
+0632210018263	Caramel Pecanbon Cookie by Csm Bakery Products Na	512	4.7	60.5	27.9	ONB		43|1 cookie	3ybh
+0637480067157	Dark Chocolate Royale by Atkins	49	4.6	1.9	3.1	ONB		325|1 shake	3yg2
+0636841012300	Remlinger Farms, Rhubarb by Remlinger Farms	21	0.7	4.9	0.0	ONB		142|142 g	3yga
+0634924121215	Gold Blend Tea Bags by Barry's Tea	0	0.0	0.0	0.0	ONB		3.1|3.12 g	3yrk
+0638882000599	Marion Blackberries by Stahlbush	67	1.3	16.0	0.3	ONB		150|1 cup	3ysk
+0634660396465	Colby Cheese by The Deli Source	393	25.0	3.6	32.1	ONB		28|1 oz	1n3s
+0634418523815	Flavor Gummi Worms by Albanese	290	3.2	71.0	0.0	ONB		31|7 pc	3zcs
+0635519121016	Bbq Glazed Salmon by Urban Accents	0	0.0	0.0	0.0	ONB		0.7|0.7 g	3zdh
+0639372233046	Accelerate Morning Protein Bar by Supreme Protein	383	31.9	44.7	10.6	ONB		47|1 bar	2puo
+0634319200150	Fancy Shredded Parmesan Cheese by Sherwood Food Distributors Llc	400	40.0	20.0	30.0	ONB		5|5 g	3zem
+0639123020406	Spicy Roll - Tuna*, Chile Powder_cucumber_advocado by Shirakiku	150	7.9	20.7	3.6	ONB		140|5 oz	3zey
+0638031601042	Field Roast, Stuffed Celebration Roast by Field Roast	235	25.9	14.1	8.2	ONB		85|3 oz	3zgc
+0631723720007	Roasted Red Tomato Bruschetta, Roasted Red Tomato by Divina	150	0.0	10.0	11.7	ONB		30|2 tbsp	3zh6
+0637776431037	Breakfast Sausage by River Road Productions	250	16.1	1.8	19.6	ONB		56|56 g	3zhd
+0634319200457	Pepper Jack by Sherwood Food Distributors Llc	357	25.0	3.6	28.6	ONB		28|28 g	1z2g
+0636570214693	Sugar Brook, Swiss Almond Cheese Ball by Family Fresh Foods	357	17.9	14.3	25.0	ONB		28|28 g	3zsi
+0636910000078	Vegetarian Turkey Salad by Sunneen	212	16.2	17.2	9.1	ONB		99|99 g	3zv5
+0630003536222	Maple Cured Ham Steak With Natural Juices by Black Bear	107	19.0	2.4	2.4	ONB		84|84 g	3zvf
+0631723522212	Divina, Organic Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|15 g	402t
+0632593431154	Parmesan Shredded Cheese, Parmesan by Sartori	400	40.0	0.0	30.0	ONB		5|1 tbsp	404a
+0639277005199	Roasted and Salted Peanuts by Breckenridge Farms	586	25.0	21.4	53.6	ONB		28|28 g	408y
+0639277347954	Lollipop Bouquet by Breckenridge Farms	375	0.0	100.0	0.0	ONB		16|16 g	40fu
+0639277539311	Jalapeno Cheddar Dip by Breckenridge Farms	113	0.0	6.5	8.1	ONB		31|31 g	40i8
+0636711115087	Classic Red Hand Crafted Soda by Cascade Ice	38	0.0	9.2	0.0	ONB		240|240 ml	40s0
+0630003372097	Turkey Breast by Black Bear	89	19.6	1.8	0.9	ONB		56|3 slice	40u4
+0637480001427	Protein Chips Chipotle Bbq by Atkins	438	40.6	25.0	21.9	ONB		32|1 bag	40z6
+0630003999188	Black Bear, Bruschetta Cheese Ball by Black Bear	290	16.1	16.1	22.6	ONB		31|31 g	412d
+0634039333084	Golden Balsamic California Vinegar by O Olive Oil	100	0.0	20.0	0.0	ONB		15|15 ml	413l
+0634660105609	Monterey Jack Cheese Cubes by The Deli Source	393	25.0	0.0	32.1	ONB		28|28 g	41bz
+0636910000139	Falafel Sandwich by Sunneen	181	7.9	27.8	4.4	ONB		227|227 g	41jv
+0636289171355	Chiappetti Meat, Grass Fed Beef Ribeye Steak by Strauss	230	16.8	0.0	16.8	ONB		113|113 g	41nh
+0638102643308	Limited Edition Bar by Zone Perfect	450	25.0	45.0	20.0	ONB		40|40 g	41nl
+0637480065115	Dark Chocolate Royale by Atkins	49	4.6	1.9	3.1	ONB		325|1 shake	3yg2
+0639277067142	Greenbrier International, Sugar Free Wafers, Vanilla by Breckenridge Farms	514	2.9	60.0	31.4	ONB		35|35 g	41t0
+0639277001498	Assorted Fruit Tea by Breckenridge Farms	0	0.0	0.0	0.0	ONB		0.6|0.6 g	41y8
+0631782005039	Vegan Red Velvet Layer Cake by Rubicon Enterprises	436	2.6	50.0	25.6	ONB		78|0.25 cake	41y9
+0638031605026	Field Roast, Wild Mushroom by Field Roast	218	30.9	10.9	6.4	ONB		55|3 slice	421h
+0636711115209	Hand Crafted Soda Ginger Beer by Cascade Ice	38	0.0	9.2	0.0	ONB		240|240 ml	422q
+0639277843593	Greenbrier, Bbq Sauce, Original by Breckenridge Farms	100	0.0	23.3	0.0	ONB		30|30 g	42ll
+0637776000004	Uncured Applewood Smoked Ham Steak by River Road Productions	274	13.1	1.2	23.8	ONB		84|84 g	1zhd
+0631723202213	Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|3 olive	42pa
+0638102629869	Zoneperfect, Nutrition Bars, Greek Yogurt Vanilla Berry by Zone Perfect	400	26.7	48.9	11.1	ONB		45|45 g	42ru
+0639277422002	Chicken Wing Sauce by Breckenridge Farms	33	0.0	6.7	0.0	ONB		15|1 tbsp	42se
+0633622555995	Yancey's Fancy, Pasteurized Process Aged Cheddar Cheese, Chipotle & Habanero by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|28 g	42vc
+0636570154838	Wisconsin Cheddar and Blue Cheese Spread by Family Fresh Foods	357	14.3	17.9	25.0	ONB		28|28 g	42xm
+0634680187470	Duff Goldman, Charm City Cakes, Holiday Twist Premium Cupcake Mix by Gartner Studios	395	4.7	79.1	7.0	ONB		43|43 g	4326
+0634608005190	Wild Alaska Salmon by North Coast Seafoods	115	20.6	0.0	3.5	ONB		170|170 g	432c
+0634039000184	White Balsamic Vinegar by O Olive Oil	100	0.0	20.0	0.0	ONB		15|15 ml	4362
+0639246070012	Garlic & Herb Pasta Sauce by Wine Country Kitchens	46	0.8	7.0	1.9	ONB		129|0.5 cup	437k
+0639460403535	La Mere Poulard, French Palets by La Mere Poulard	544	6.4	64.0	24.0	ONB		62.5|62.5 g	437p
+0631723028301	Pumpkin Seed & Emmental Crispbread, Pumpkin Seed & Emmental by Divina	480	20.0	48.0	20.0	ONB		25|1 piece	43a6
+0638102582737	Nutrition Bar Cinn Roll by Zone Perfect	420	30.0	44.0	14.0	ONB		50|50 g	43d6
+0632674835055	Chocolate Chip Cookies by Nutrisystem	417	19.4	50.0	16.7	ONB		36|36 g	43e0
+0630855140141	Candy Foam by Gilha International	171	0.0	42.9	0.0	ONB		70|1 bottle	43m9
+0635519181638	Urban Accents, Lemonade Mix, Mango, Lemonade by Urban Accents	357	0.0	89.3	0.0	ONB		28|28 g	43mk
+0631723523400	Pitted Greek Olive Mix by Divina	233	0.0	0.0	23.3	ONB		15|15 g	43pv
+0633456340019	Nutter Butter Pieces + Chocolate Peanut Butter Pudding by Raymundo s	133	1.8	23.9	3.1	ONB		113|1 cup	43vw
+0637480090315	Chili Con Carne by Atkins	129	9.4	3.9	9.0	ONB		255|1 bowl	43w0
+0638882125773	Stahlbush Island Farms, Sweet Potatoes by Stahlbush	76	1.7	17.8	0.0	ONB		118|0.5 cup	43w1
+0637910229575	Guarana Root Beer by Bawls Acquisition Llc	47	0.0	12.2	0.0	ONB		296|296 ml	44bv
+0633337000100	Smoked Five Spice Tofu by Phoenix Bean	214	21.4	6.0	10.7	ONB		84|84 g	44qi
+0631656561159	Protein Cookie Birthday Cake by Purely Inspired	380	19.6	53.3	9.8	ONB		92|1 cookie	44ro
+0634660157738	Cheese Curds by The Deli Source	393	25.0	3.6	28.6	ONB		28|28 g	4541
+0630003241065	Knockwurst by Black Bear	253	13.3	0.0	22.7	ONB		75|1 sausage	455z
+0633622556060	Swiss With Sundried Tomato & Bacon by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|1 oz	45eq
+0635104267860	Bite-sized Creamy Chocolate With a Delicate Crunch by Enstrom Candies Inc.	500	11.1	44.4	38.9	ONB		9|9 g	2jqq
+0639277936899	Terrific Candy, Jungle Licorice Strings Candy, Mixed Fruit by Breckenridge Farms	350	2.5	80.0	2.5	ONB		40|40 g	45mz
+0631723202923	Organic Sliced Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|2 tbsp	45ul
+0635104102178	Almond Toffee & Confectionery Petites by Enstrom Candies Inc.	518	4.7	47.1	37.6	ONB		42.5|42.5 g	45ur
+0639713215373	Sweet Cranberries Covered in Creamy Dark Chocolate by Casa Silguero	500	5.0	65.0	25.0	ONB		40|0.25 cup	461s
+0639713992175	Pina Colada Whole Yogurt, Pina Colada by Casa Silguero	83	3.3	9.6	3.3	ONB		240|240 ml	464b
+0639713992335	Gourmet Popcorn by Casa Silguero	536	10.7	50.0	32.1	ONB		28|28 g	4675
+0635381030041	Artisan Tuscan Bread by New French Bakery	233	6.7	50.0	0.0	ONB		30|30 g	46bt
+0639001461222	Acme Markets, Tangerine Greens Juice by Blue Lake Citrus Products Llc	50	0.6	11.6	0.0	ONB		355|355 ml	46fj
+0639246040442	Wine Country Kitchens, Amber Beer Mustard by Wine Country Kitchens	100	0.0	20.0	0.0	ONB		5|5 g	46lm
+0634660105623	Sharp Cheddar Cheese Cubes by The Deli Source	393	25.0	0.0	32.1	ONB		28|28 g	46n3
+0639192602312	Double Egg Yolk Moon Cakes With Pure Lotus Seed Paste by Khong Guan Corporation	431	5.2	63.8	17.2	ONB		58|0.333 cake	46nt
+0639372060024	Whey & Casein Protein Shake Mix, Vanilla Bean by Supreme Protein	380	57.0	22.8	9.5	ONB		26.3|26.3 g	46oa
+0639713992120	Crema Centroamericana by Casa Silguero	200	3.3	6.7	16.7	ONB		30|2 tbsp	46r7
+0635209102066	Heirloom Popcorn by Tiny But Mighty Popcorn	484	9.7	58.1	22.6	ONB		31|2 tbsp	46tk
+0639689072765	Vanini, Dark Chocolate by Icam Spa	606	12.1	24.2	48.5	ONB		33|33 g	46us
+0630003119104	Black Bear Beef Sausage by Black Bear	289	14.4	4.4	23.3	ONB		90|90 g	471m
+0636841073066	Remlinger Farms, Handpicked Marion Blackberries by Remlinger Farms	63	1.4	15.5	0.3	ONB		142|142 g	472n
+0639277337177	Mixed Nuts by Breckenridge Farms	607	25.0	17.9	53.6	ONB		28|28 g	47ef
+0634098425485	Nature's Rancher, Garlic & Herb Cooking & Grilling Sauce by Nature's Rancher	300	0.0	13.3	30.0	ONB		15|15 ml	47gv
+0631602102269	Panela Part Skim Milk Cheese by El Charro	286	17.9	0.0	17.9	ONB		28|28 g	47hp
+0634660108044	Colby Jack Cheese by The Deli Source	357	21.4	0.0	32.1	ONB		28|1 oz	1qdp
+0631782002281	Rubicon Bakers, Handcrafted Cupcakes, Mint Chocolate Chip by Rubicon Enterprises	380	2.8	49.3	19.7	ONB		71|71 g	47u4
+0635519140550	Urban Accents, the Art of Spice, Steakhouse Burger Blend by Urban Accents	0	0.0	0.0	0.0	ONB		1|1 g	47uo
+0636511204011	Day's, Orange Soda by Day's Beverages Inc.	56	0.0	14.1	0.0	ONB		355|1 can	47vk
+0636289171454	Grass Fed Beef Strip Steak by Strauss	221	20.4	0.0	15.0	ONB		113|113 g	47yx
+0631782001949	Handcrafted Cupcakes, Filled With Dark Chocolate by Rubicon Enterprises	380	2.8	50.7	19.7	ONB		71|71 g	4800
+0639385014021	Chocolate Almond by Soccer Mom Inc.	464	7.1	46.4	28.6	ONB		28|1 oz	480p
+0633456010097	Uno Dos Tres Gel by Raymundo s	70	1.4	15.0	0.9	ONB		213|213 g	4838
+0639277895035	Landmark Confections, Milk Chocolate Raisins by Breckenridge Farms	400	5.0	70.0	15.0	ONB		40|40 g	4862
+0634098425973	Nature's Rancher, Sesame Teriyaki by Nature's Rancher	267	6.7	33.3	13.3	ONB		15|15 ml	488x
+0638867000071	Premium Teriyaki Sauce by Shogun's	304	0.0	73.0	0.0	ONB		16.4|16.4 g	48bd
+0637480035057	Caramel Double Chocolate Crunch Bars by Atkins	341	22.7	45.4	20.4	ONB		44|1 bar	48i8
+0636711903103	Organic Mixed Berry Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		240|240 ml	48j7
+0636511007278	Soda by Day's Beverages Inc.	54	0.0	13.3	0.0	ONB		240|240 ml	48ld
+0635519125014	Plant Based Street Taco Ground Veggie Meatless Mix by Urban Accents	263	42.1	36.8	0.0	ONB		19|19 g	48uq
+0634680168103	Spring Fling Premium Cake Mix by Gartner Studios	395	2.3	81.4	7.0	ONB		43|43 g	48w8
+0634039000061	California Extra Virgin Olive Oil by O Olive Oil	800	0.0	0.0	93.3	ONB		15|1 tbsp	48wd
+0633456070114	Aloe Smoothie Made With Yogurt by Raymundo s	53	2.4	8.7	1.4	ONB		207|207 ml	48yf
+0638031685103	Classic Style Sausage Egg and Cheese Sandwich by Field Roast	226	11.1	19.7	10.6	ONB		208|1 sandwich	48zy
+0637480035026	Caramel Chocolate Peanut Nougat Bars by Atkins	386	20.4	43.2	25.0	ONB		44|1 bar	490v
+0632930414048	Extra Virgin Olive Oil by Silva	800	0.0	0.0	93.3	ONB		15|15 ml	495s
+0638102628756	Peanut Butter Chocolate Chip Bar by Zone Perfect	429	14.3	54.3	17.1	ONB		35|35 g	498p
+0639277900890	Gummy Snakes by Breckenridge Farms	350	5.0	85.0	0.0	ONB		40|40 g	49b4
+0634680143759	Premium Cake Mix by Gartner Studios	436	5.1	87.2	7.7	ONB		39|39 g	1v3b
+0637480031738	Caramel Chocolate Nut Roll Bars by Atkins	432	15.9	43.2	29.6	ONB		44|1 bar	49ch
+0636511204165	Diet Cola by Day's Beverages Inc.	0	0.0	0.0	0.0	ONB		355|355 ml	49fw
+0633337000018	Soy Bean Cake Soft Tofu by Phoenix Bean	60	6.0	2.4	3.6	ONB		84|84 g	49g7
+0639277577337	Blazin Blends, Crushed Red Pepper Seasoning by Breckenridge Farms	0	0.0	0.0	0.0	ONB		0.5|0.5 g	49gw
+0633622435662	Steakhouse Onion Aged Cheddar Cheese by Yancey's Fancy Inc.	357	21.4	3.6	28.6	ONB		28|1 oz	49hr
+0630855122000	Mini Gummy Pizza by Gilha International	325	5.0	77.5	0.0	ONB		40|40 g	49lk
+0637480092456	Chicken Parmesan With Pasta by Atkins	174	13.7	12.0	9.1	ONB		241|241 g	49m5
+0635104181067	Enstrom, Dark Chocolate, Almond Bark With Sea Salt by Enstrom Candies Inc.	500	7.5	50.0	37.5	ONB		40|40 g	49tr
+0634356010170	Naturalee, Raw White Cashews by D & C Distributing Co.	571	14.3	32.1	46.4	ONB		28|28 g	49y6
+0636625002435	Hearts of Palm Whole by Mama Antonina	25	2.0	5.0	0.0	ONB		100|100 g	4a13
+0639277354648	Chunky New England Style Clam Chowder, New England Style by Breckenridge Farms	82	1.6	8.2	4.9	ONB		245|245 g	4a6a
+0638632199979	Nacho Nutcheese by Life Is Life Llc.	293	0.0	21.4	25.0	ONB		28|28 g	1y2f
+0636570154807	Aged Wisconsin Cheddar Spread by Family Fresh Foods	357	17.9	14.3	25.0	ONB		28|28 g	4aif
+0639277476227	Blazin Blends Zesty Seasoned Salt by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1|1 g	4aim
+0631723202787	Olives Stuffed With Sweet Peppers by Divina	167	0.0	6.7	20.0	ONB		15|2 olive	4apn
+0631723206204	Divina, Red Kardoula Peppers Stuffed With Feta Cheese by Divina	400	5.0	5.0	40.0	ONB		20|20 g	4as7
+0634039000160	O Roasted Garlic Mission Olives Extra Virgin Olive Oil by O Olive Oil	800	0.0	0.0	93.3	ONB		15|1 tbsp	4atw
+0638346959975	Alpendough, Snicker Doodle Cookie Dough by Alpendough	429	7.1	60.7	16.1	ONB		28|28 g	4axc
+0630195102106	Granola by Main Street Gourmet	436	9.1	56.4	21.8	ONB		55|55 g	4ayj
+0631782000720	Rubicon Bakery, All Natural Fresh Lemon Cake by Rubicon Enterprises	388	3.5	42.4	22.4	ONB		85|85 g	4ays
+0638564606255	Dark Chocolate Truffles by Delaviuda	575	5.0	55.0	37.5	ONB		40|40 g	4b1i
+0630003877929	Potato Salad by Black Bear	164	1.4	14.3	11.4	ONB		140|0.667 cup	4b9x
+0637480000253	Meal Replacement Bar by Atkins	417	26.7	38.3	23.3	ONB		60|60 g	4be3
+0634039300147	California Yuzu Rice Vinegar by O Olive Oil	0	0.0	0.0	0.0	ONB		15|15 ml	4bik
+0635732202981	2% Reduced Fat Milk by Acf Organics	54	3.3	5.4	2.1	ONB		240|1 cup	4bir
+0636711905121	Cascade Ice, Sparkling Water With Juice, Orange, Mango, Orange, Mango by Cascade Ice	0	0.0	0.0	0.0	ONB		207|207 ml	4bkh
+0632674854438	Chocolate Chip Soft-baked Breakfast Bar, Chocolate Chip by Nutrisystem	357	11.9	59.5	10.7	ONB		42|1 bar	4bm0
+0631723523905	Basil Pesto by Divina	544	8.8	5.3	57.9	ONB		57|57 g	4bmn
+0632930413959	Flower of Salt by Silva	0	0.0	0.0	0.0	ONB		1|1 g	4bx7
+0632674835031	Shakes by Nutrisystem	49	4.6	4.6	1.9	ONB		325|1 shake	4c5v
+0637480051064	Cranberry Almond Bar by Atkins	400	31.4	45.7	17.1	ONB		35|1 bar	4c61
+0637480075558	Endulge Candies Treat by Atkins	357	3.6	60.7	25.0	ONB		28|28 g	4cu4
+0631656500660	Protein Energy Bar by Purely Inspired	369	33.8	36.9	10.8	ONB		65|1 bar	1vyj
+0637480045827	Harvest Trail Vanilla Fruit & Nut Bar by Atkins	395	21.0	44.7	26.3	ONB		38|38 g	4d14
+0637480091473	Swedish Meatballs by Atkins	153	12.6	9.4	8.6	ONB		255|255 g	4d24
+0637480009508	Protein Meal Bar by Atkins	375	31.2	37.5	20.8	ONB		48|1 bar	4d47
+0635519132517	Chicago Classic Pizza Sauce by Urban Accents	33	1.7	6.7	0.0	ONB		60|60 g	4da1
+0637480004015	Classic Trail Mix by Atkins	500	18.4	34.2	39.5	ONB		38|38 g	4di3
+0632365300671	Puzzle & Bracelets Candy by A & A Global Industries	333	0.0	74.1	0.0	ONB		27|1 unit	4dmc
+0631782004339	Handcrafted Birthday Cake by Rubicon Enterprises	449	2.6	56.4	24.4	ONB		78|0.25 cake	4e0k
+0639277124562	Greenbrier Farms, Salted Dry Roasted Peanuts by Breckenridge Farms	571	25.0	21.4	50.0	ONB		28|28 g	4e4v
+0639372233121	Supreme Protein, Accelerate Morning Protein Bar by Supreme Protein	404	31.9	44.7	12.8	ONB		47|1 bar	4e4x
+0635519140529	The Art of Spice, Indian Tandoori Grilling Rub by Urban Accents	0	0.0	0.0	0.0	ONB		0.7|0.68 g	4ebz
+0630003998617	Black Bear of the Black Forest, Gorgonzola Cheese by Black Bear	357	21.4	3.6	28.6	ONB		28|28 g	4emb
+0632351000257	Miller's Five Grain Bread by Companion	200	5.9	38.2	2.9	ONB		34|1.2 oz	4evp
+0638882004016	Brown Rice & Black Beans by Stahlbush	129	5.0	25.0	0.7	ONB		140|0.75 cup	4ezd
+0632210016917	Spread by Csm Bakery Products Na	667	0.0	0.0	77.8	ONB		9|9 g	4f0t
+0638031684236	Sweet Chile Bbq Plant Based Bites by Field Roast	255	11.8	24.6	12.7	ONB		110|13 bite	4f3g
+0637480058117	Honey Almond Greek Yogurt Bar by Atkins	400	30.0	37.5	22.5	ONB		40|1 bar	4f7m
+0634994211212	Beef Ravioli by Sunrise Deli	212	13.3	24.8	7.1	ONB		113|113 g	4f8s
+0639277946669	Sherbet by Breckenridge Farms	129	1.2	29.4	1.8	ONB		85|0.5 cup	4flb
+0637910000099	High Caffeine Guarana Ginger Soda by Bawls Acquisition Llc	46	0.0	11.0	0.0	ONB		237|237 ml	4fow
+0639277152985	Coarse Kosher Salt by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1.1|1.1 g	4frg
+0634608003936	Naked Alaskan Salmon by North Coast Seafoods	113	20.4	0.0	2.8	ONB		142|5 oz	4fv0
+0637480009492	Chicken Margherita Grilled White Meat Chicken, Spinach, Tomatoes and Basil in a Balsamic Sauce With Mozzarella Cheese by Atkins	157	11.0	3.5	11.0	ONB		255|1 tray	4fvj
+0632674321657	Double Chocolate Muffin by Nutrisystem	316	12.3	54.4	10.5	ONB		57|57 g	4g42
+0635519141335	Grilling & Roasting Seasoning Blend by Urban Accents	286	0.0	85.7	0.0	ONB		3.5|3.5 g	2vb5
+0635104267884	Dark Chocolate by Enstrom Candies Inc.	500	4.8	45.2	38.1	ONB		42|42 g	2a0k
+0638590700071	Gourmet Steak Sauce by Cornet Bay Co.	133	0.0	26.7	0.0	ONB		15|1 tbsp	4get
+0632181145111	Z-relish by Any River Entertainment	100	0.0	20.0	0.0	ONB		15|0.5 oz	4gkv
+0638102646590	Dark Chocolate & Hazelnuts Bar by Zone Perfect	444	13.3	48.9	24.4	ONB		45|45 g	4gqa
+0639277723987	Kosher Dills by Breckenridge Farms	18	0.0	3.6	0.0	ONB		28|28 g	4gs3
+0639192652720	Hong Kong Style Radish Cake by Khong Guan Corporation	100	1.0	21.0	1.5	ONB		100|100 g	4h0q
+0634660403088	Burger Stacks Colby Cheese by The Deli Source	393	25.0	0.0	32.1	ONB		28|28 g	4h0v
+0634660180033	Colby Jack Burger Cheese Slices by The Deli Source	357	21.4	0.0	32.1	ONB		28|1 oz	4h3p
+0639277692801	Home Style Select, Crushed Tomatoes by Breckenridge Farms	21	0.8	5.0	0.0	ONB		121|121 g	4hbw
+0632351000271	Pain Beaucaire White Bread by Companion	212	8.8	44.1	0.0	ONB		34|1.2 oz	4hd0
+0633456113187	Assorted Creme Parfait by Raymundo s	87	1.1	15.2	2.2	ONB		92|1 cup	4hr3
+0633456070213	Aloe Smoothie Guanabana by Raymundo s	58	2.4	9.2	1.4	ONB		207|7 oz	4i31
+0632351000202	Sugared Pretzel Croissants by Companion	439	7.0	43.9	26.3	ONB		57|2 oz	4i67
+0631723801409	Stuffed Grape Leaves by Divina	129	2.9	17.1	6.4	ONB		70|2 piece	4icq
+0636711606080	Coconut Naturally Flavored Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		509|1 bottle	4igr
+0633920608812	West Liberty Foods, Rotisserie Seasoned Chicken by West Liberty Foods	107	21.4	1.8	1.8	ONB		56|56 g	4iif
+0638102672568	Zone Perfect Chocolate Marshmallow by Zone Perfect	45	9.1	1.8	0.3	ONB		330|330 ml	4ikp
+0631782000041	Rubicon Bakery, Carrot Layer Cake by Rubicon Enterprises	400	3.5	55.3	18.8	ONB		85|85 g	4iqa
+0635104177176	Enstrom, Butter Toffee Petites by Enstrom Candies Inc.	516	3.2	51.6	35.5	ONB		31|31 g	2u2w
+0637480025409	Dark Chocolate Almond Coconut Crunch Bar by Atkins	425	17.5	37.5	32.5	ONB		40|40 g	4is9
+0633622555728	Yancey's Fancy, New York Artisan Cheddar Cheese, Jalapeno & Cayenne by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|28 g	4j4k
+0634242220010	Mangoneada by Helados La Tapatia	72	0.0	15.2	0.0	ONB		250|250 ml	4j5q
+0637480075053	Cluster Bar by Atkins	412	17.6	38.2	26.5	ONB		34|1 bar	4jaf
+0637480090322	Crustless Chicken Pot Pie White Meat Chicken, Broccoli, Cauliflower, Spinach and Carrots in a Sherry & Herb Cream Sauce by Atkins	118	9.4	3.5	7.5	ONB		255|255 g	4jcj
+0636511204042	by Day's Beverages Inc.	50	0.0	12.5	0.0	ONB		240|240 ml	3i0c
+0631723212465	Organic Olive Bruschetta by Divina	367	0.0	3.3	40.0	ONB		30|3 tbsp	4jdm
+0630003356097	German Bologna by Black Bear	245	12.2	2.0	20.4	ONB		49|1.7 oz	4jfy
+0639737315806	Granlund's, Sour Gummi Worms Candies, Sour by Keeler & Dunkel	300	0.0	70.0	0.0	ONB		40|40 g	4jnm
+0632123458422	Oh Sugar!, Turkey Toes Candy Corn, Pumpkin Spice by Ice Harbor Brewing Company	366	0.0	90.2	0.0	ONB		41|41 g	4joz
+0630003268079	Hot Dogs by Black Bear	268	12.5	0.0	25.0	ONB		56|1 frank	4jrs
+0639192501523	Coconut Milk Drink by Khong Guan Corporation	42	0.3	6.8	1.6	ONB		310|310 ml	4jsl
+0631782001116	Red Velvet Cake by Rubicon Enterprises	400	3.5	48.2	22.4	ONB		85|85 g	4jvu
+0631723523417	Whole Greek Olive Mix by Divina	233	0.0	0.0	23.3	ONB		15|15 g	4jyk
+0639277133052	Sweet Pickles by Breckenridge Farms	125	0.0	32.1	0.0	ONB		28|28 g	4jz7
+0639277001368	Ceylon Tea by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1|1 g	4k02
+0630003999577	Black Bear, Sliced Provolone Cheese by Black Bear	381	23.8	4.8	28.6	ONB		21|21 g	4k59
+0639277938718	Greenbrier International, European Cookies With Belgian Chocolate, Chocolate Chip by Breckenridge Farms	471	5.9	58.8	23.5	ONB		34|34 g	4kb3
+0632674650054	Nutrisystem, Ravioli in Meat Sauce by Nutrisystem	106	6.2	12.3	4.0	ONB		227|227 g	4kg9
+0639001461314	Noble, Organic Flaxseed Kale Delight Juice Beverage by Blue Lake Citrus Products Llc	25	0.3	5.6	0.0	ONB		355|355 ml	4kgo
+0632351000189	Pretzel Croissant by Companion	421	7.0	42.1	26.3	ONB		57|2 oz	4kne
+0638102668653	Salted Peanut Butter Chocolate Chip Bars, Salted Peanut Butter Chocolate Chip by Zone Perfect	400	33.3	36.7	15.0	ONB		60|60 g	4kvi
+0639246040473	Napa Valley, Barrel-aged Balsamic Vinegar by Wine Country Kitchens	173	0.0	40.0	0.0	ONB		15|15 ml	4kx6
+0639277425126	Chopped Chives by Breckenridge Farms	0	0.0	0.0	0.0	ONB		0.4|0.5 tsp	4l5x
+0630855122024	Mini Gummy Sushi by Gilha International	350	2.5	80.0	0.0	ONB		40|1 mini	4lgz
+0634608002069	Bay Scallops by North Coast Seafoods	75	15.0	1.8	0.9	ONB		113|113 g	4ljs
+0636628057678	Summer Roll by Wasabi	186	5.3	24.8	3.5	ONB		113|113 g	4llo
+0630855115507	Gummy Noodle by Gilha International	333	3.3	80.0	1.7	ONB		30|30 g	4lm2
+0637480050937	Honey Almond Greek Yogurt Bar by Atkins	400	30.0	37.5	22.5	ONB		40|1 bar	4f7m
+0637480021647	Chocolate Peanut Butter Protein-rich Meal Bar, Chocolate Peanut Butter by Atkins	417	26.7	38.3	23.3	ONB		60|1 bar	4lpb
+0638882000902	Cool Cauliflower by Stahlbush	18	1.2	3.5	0.0	ONB		85|0.5 cup	4luj
+0637480031554	Lemon Snack Bar by Atkins	375	32.5	37.5	17.5	ONB		40|1 bar	4lwk
+0634039000887	California Extra Virgin Olive Oil by O Olive Oil	800	0.0	0.0	93.3	ONB		15|1 tbsp	48wd
+0631782004322	Handcrafted Birthday Cake by Rubicon Enterprises	449	2.6	56.4	24.4	ONB		78|0.25 cake	4e0k
+0634680177990	Cream Cheese Frosting by Gartner Studios	424	0.0	66.7	18.2	ONB		33|33 g	4maf
+0639277348319	Sunflower Seeds Snacks by Breckenridge Farms	633	20.0	23.3	50.0	ONB		30|30 g	4mhg
+0639277835123	Greenbrier International, Lollipop Skulls by Breckenridge Farms	375	0.0	100.0	0.0	ONB		16|16 g	4mo7
+0639737315868	Old-fashioned Handmade Candies, Gummi Green Apple Rings by Keeler & Dunkel	341	4.9	80.5	4.9	ONB		41|41 g	4mqq
+0632674854018	Bars, Chocolate Peanut Butter by Nutrisystem	400	22.0	50.0	16.0	ONB		50|50 g	4n11
+0634294591359	Marinade by Mommal's	140	0.0	13.3	6.7	ONB		15|15 g	4n2a
+0632930413997	Natural Sea Salt by Silva	0	0.0	0.0	0.0	ONB		1|1 g	3lpi
+0630003631200	Turkey Breast by Black Bear	89	19.6	1.8	0.9	ONB		56|3 slice	40u4
+0639246060167	Vinegar by Wine Country Kitchens	67	0.0	13.3	0.0	ONB		15|15 ml	1n1y
+0637480002615	Atkins Meal Bats by Atkins	400	26.7	38.3	25.0	ONB		60|1 bar	4nrt
+0637480027427	Chocolate Peanut Butter Bar by Atkins	417	26.7	38.3	23.3	ONB		60|1 bar	4nxk
+0639277356093	Jalapeno Slices by Breckenridge Farms	18	0.0	3.6	0.0	ONB		28|28 g	3fqw
+0635519115015	Spice Blend Fishermans Wharf by Urban Accents	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	4o3k
+0637480060493	Milk Chocolate Protein Powder by Atkins	345	51.7	24.1	10.3	ONB		29|1 scoop	4o64
+0634319200051	Natural Sharp Cheddar Cheese by Sherwood Food Distributors Llc	393	25.0	0.0	32.1	ONB		28|28 g	4o66
+0634680724019	Fudge Frosting by Gartner Studios	424	0.0	63.6	18.2	ONB		33|2 tbsp	4o8a
+0634680143001	Duff Goldman, Premium Cake Mix, Pink Camouflage by Gartner Studios	395	4.7	79.1	7.0	ONB		43|0.083 package	4o9t
+0637480004046	Sweet & Salty Trail Mix by Atkins	500	18.4	39.5	36.8	ONB		38|38 g	4oae
+0630003712015	Black Bear, Classico Genoa Salami by Black Bear	375	17.9	3.6	33.9	ONB		56|6 slice	4oc1
+0639277746108	Peach Cups by Breckenridge Farms	64	0.0	17.0	0.0	ONB		94|94 g	4odb
+0637480025720	Dark Chocolate Decadence Bar by Atkins	364	20.4	50.0	20.4	ONB		44|1 bar	4ogm
+0639277745774	Fruit Cocktail by Breckenridge Farms	50	0.7	11.4	0.0	ONB		140|0.5 cup	4ojo
+0635992043058	Whole Grain Bars by Nova	371	8.6	68.6	8.6	ONB		35|35 g	4ojx
+0634680159477	Charm City Cakes, Duff Goldman, Premium Ginger Cookie Mix, White Chocolate by Gartner Studios	400	5.0	80.0	10.0	ONB		20|20 g	4ol4
+0637152500210	Tempura Roll by Sushi House	160	2.8	20.8	7.5	ONB		106|5 piece	4opc
+0635992061007	Genisoy, Sweet Crisps, Chocolate by Nova	450	15.0	65.0	15.0	ONB		20|20 g	4ory
+0632963741265	Scrumptious Chewy Granola by Dakota Dairy Specialties	429	10.7	60.7	17.9	ONB		28|28 g	4ot0
+0637480000574	Chocolate Almond Butter Bar by Atkins	417	26.7	38.3	25.0	ONB		60|1 bar	3t4u
+0636910500578	Blueberry Pancakes by Sunneen	194	3.2	40.3	1.6	ONB		62|62 g	4oxx
+0638102641533	Perfectly Simple Bar by Zone Perfect	475	27.5	37.5	22.5	ONB		40|40 g	4p0v
+0637480045834	Harvest Trail Dark Chocolate Cherry & Nuts Bar by Atkins	395	21.0	42.1	23.7	ONB		38|38 g	4p2b
+0635910000422	Bites of Fresh Fruits Apple by City Of Hope	53	0.0	12.3	0.0	ONB		57|57 g	4p4h
+0632432717777	Yerba Mate by Guayaki	22	0.2	5.5	0.0	ONB		458|1 can	4p4x
+0638590700040	Hot Jalapeno Jelly by Cornet Bay Co.	263	0.0	68.4	0.0	ONB		19|1 tbsp	4p7k
+0635381007203	French Baguette by New French Bakery	228	7.0	49.1	0.0	ONB		57|57 g	4pe8
+0632674855732	Nutrisystem, Snack-a-rounds Crunchy Multigrain Chips, Creamy Ranch by Nutrisystem	400	20.0	54.3	14.3	ONB		35|35 g	4pm5
+0633622405139	Chipotle & Habanero Cheddar Cheese by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|28 g	4poy
+0637776431150	Natural Pork Italian Sausage by River Road Productions	257	15.9	0.9	20.4	ONB		113|4 oz	4pq5
+0635519132234	Thai Chili Taco Simmer Sauce by Urban Accents	103	0.0	23.5	0.0	ONB		34|34 g	4pqj
+0634098425522	Nature's Rancher, Hot Wing Cooking & Grilling Sauce by Nature's Rancher	300	0.0	6.7	30.0	ONB		15|15 ml	4psb
+0632181346617	Cinnamon Chip Scones by Any River Entertainment	365	6.8	51.4	14.9	ONB		74|74 g	4q6a
+0634319200228	Shredded Cheese by Sherwood Food Distributors Llc	321	25.0	3.6	21.4	ONB		28|28 g	4qef
+0639277716996	Sweet&spicy by Breckenridge Farms	464	10.7	50.0	28.6	ONB		28|28 g	4qn7
+0638102668684	High Protein Bars by Zone Perfect	400	33.3	36.7	15.0	ONB		60|60 g	2xl8
+0639759000568	Greek Style Eggplants by Palirria	136	0.9	8.2	11.8	ONB		110|0.5 cup	4qpq
+0637480001038	Chai Tea Latte by Atkins	52	4.6	2.5	2.8	ONB		325|1 shake	2jun
+0638590530036	Gourmet Sesame Ginger Sauce & Marinade by Cornet Bay Co.	167	3.3	33.3	3.3	ONB		30|2 tbsp	4qrh
+0635519112366	Drink Mix by Urban Accents	250	0.0	50.0	0.0	ONB		6|6 g	4qxw
+0637480061339	Shakes by Atkins	49	4.6	0.6	2.8	ONB		325|325 ml	4r6v
+0635519181416	Urban Accents, Basque Style Shrimp Seasoning Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	4r7f
+0632674442123	Peanut Butter Chocolaty Square by Nutrisystem	425	27.5	37.5	17.5	ONB		40|40 g	4rab
+0631723006101	Divina, Grape Leaves by Divina	100	0.0	20.0	0.0	ONB		5|1 leaf	4rfl
+0631723201568	Divina, All-natural Pitted Grilled Green Olives by Divina	133	0.0	6.7	10.0	ONB		15|2 olive	4rjo
+0631723202145	Smoked Kalamata Olives by Divina	200	0.0	0.0	20.0	ONB		15|4 olive	4rko
+0636841073073	Handpicked Peaches by Remlinger Farms	92	0.7	23.9	0.0	ONB		142|142 g	4rpl
+0638590529092	Honey Dijon Seafood Sauce & Marinade by Cornet Bay Co.	133	0.0	33.3	0.0	ONB		15|15 ml	4rq3
+0639277503275	Nacho Cheese Dip by Breckenridge Farms	161	0.0	9.7	12.9	ONB		31|31 g	4rq7
+0631723202480	Muffuletta Olive Salad by Divina	167	0.0	0.0	16.7	ONB		30|3 tbsp	4run
+0636711609326	Ice Cotton Candy Zero Calorie by Cascade Ice	0	0.0	0.0	0.0	ONB		509|1 bottle	4rwr
+0637480009829	Beef Teriyaki Stir-fry Tender Beef With Broccoli, Green Beans, Red Bell Peppers and Carrots in a Teriyaki Sauce by Atkins	115	7.9	4.4	7.9	ONB		227|227 g	4s0i
+0637480064101	Atkins Protein Plus by Atkins	58	9.2	2.8	1.5	ONB		325|1 shake	4s4p
+0631782001710	Handcrafted Cupcakes by Rubicon Enterprises	394	5.6	49.3	21.1	ONB		71|71 g	2m8v
+0634680196038	Duff Goldman, Premium Cookie Mix by Gartner Studios	429	3.6	75.0	10.7	ONB		28|28 g	4s7m
+0637480009904	Roasted Turkey With Garlic Mashed Cauliflower by Atkins	118	9.0	3.9	7.5	ONB		255|255 g	4se0
+0632674855459	Sloppy Joe by Nutrisystem	142	13.3	9.7	5.3	ONB		113|113 g	4sjb
+0638102678997	Macros by Zone Perfect	420	30.0	42.0	14.0	ONB		50|50 g	2ivt
+0638102661593	Sweet Potato Pecan Pie by Zone Perfect	511	8.9	51.1	28.9	ONB		45|45 g	4sqq
+0636841012164	Marion Blackberries by Remlinger Farms	63	1.4	15.5	0.3	ONB		142|142 g	4swy
+0639192652645	Matcha Mochi by Khong Guan Corporation	300	0.0	66.7	3.3	ONB		30|1 piece	4t3h
+0636711606721	Cascade Ice, Sparkling Water, Cherry Limeade, Cherry Limeade by Cascade Ice	0	0.0	0.0	0.0	ONB		509|1 bottle	4tp2
+0630557697806	Alaska Pacific Cod Portions by Copper River Seafoods	71	15.3	0.0	0.3	ONB		170|170 g	4tpm
+0636841073011	Remlinger Farms, Handpicked Berry Medley by Remlinger Farms	77	0.7	19.7	0.0	ONB		142|142 g	4tqx
+0637480070515	Milk Chocolate Squares by Atkins	371	2.9	60.0	28.6	ONB		35|3 piece	4tth
+0632432911502	Guayaki Yerba Mate Unsweetened Terere by Guayaki	2	0.0	0.4	0.0	ONB		473|1 bottle	4tyr
+0632351004064	Country Wheat by Companion	211	8.8	47.4	1.8	ONB		57|57 g	4tze
+0639372021292	Bar by Supreme Protein	442	34.9	30.2	20.9	ONB		43|1 bar	4tzk
+0634660104909	Acme Fresh Market, Colby Jack Cheese by The Deli Source	357	21.4	0.0	32.1	ONB		28|1 oz	4tzl
+0632210006901	Carrot Cake Truffles by Csm Bakery Products Na	412	5.9	52.9	20.6	ONB		34|34 g	4tzo
+0637159810428	Keith's Farm, Cajun Creole Seasoning by Keith's Farm	250	0.0	50.0	0.0	ONB		2|2 g	4u6b
+0634418523846	Sour Mini Neon Gummi Worms by Albanese	300	5.0	75.0	0.0	ONB		40|40 g	2a0r
+0633625000355	Mama Lil's, Sweet Hot Peppas Hungarian 'goathorn' Peppers in Sweet Brine by Mama	83	0.0	16.7	0.0	ONB		30|30 g	4u91
+0634680936702	Charm City Cakes, Duff Goldman, White Fondant, Buttercream by Gartner Studios	421	0.0	79.0	12.3	ONB		57|57 g	4u9l
+0639277142948	Home Style Select, Nacho Cheese Sauce by Breckenridge Farms	129	1.6	9.7	9.7	ONB		62|62 g	4uck
+0639246040527	Wine Country Kitchens, White Truffle Olive Oil by Wine Country Kitchens	800	0.0	0.0	93.3	ONB		15|15 ml	4uix
+0631782002793	Morning Glory Muffins by Rubicon Enterprises	353	3.5	50.6	15.3	ONB		85|85 g	4uj4
+0639277212436	Greenbrier International, Gummy Candy Body Parts by Breckenridge Farms	356	6.7	82.2	0.0	ONB		45|45 g	4uko
+0634039300635	California Orange Blossom Vinegar, Orange Blossom by O Olive Oil	67	0.0	13.3	0.0	ONB		15|15 ml	4uo4
+0632434110910	Organic Kettle Cooked Salsa by Blue Smoke	65	0.0	16.1	0.0	ONB		31|2 tbsp	4upe
+0639792103165	Pure & Natural Strawberry Lemonade by Juiceco	42	0.4	11.2	0.0	ONB		240|8 oz	4ur5
+0632181499610	Big Daddy's, Smoked Chicken Snack Sticks, Original by Any River Entertainment	157	28.6	0.0	7.1	ONB		14|14 g	4urs
+0631656500455	Mission Clean Protein Bar Cookies & Cream by Purely Inspired	333	35.0	36.7	11.7	ONB		60|60 g	4utd
+0632674855527	Chocolate Shake Mix by Nutrisystem	366	31.7	51.2	8.5	ONB		41|41 g	3qu2
+0638102660497	Pumpkin Spice Nutrition Bar, Pumpkin Spice by Zone Perfect	450	25.0	47.5	17.5	ONB		40|40 g	4uu7
+0633622555858	Champagne New York Cheddar Cheese by Yancey's Fancy Inc.	393	21.4	0.0	32.1	ONB		28|28 g	4uyr
+0636841012355	Remilinger Farms, Strawberries by Remlinger Farms	35	0.7	9.2	0.0	ONB		142|142 g	4v0w
+0636711115049	Cream Soda by Cascade Ice	38	0.0	9.2	0.0	ONB		240|240 ml	4v2e
+0631782004247	California Lemon Layer Cake by Rubicon Enterprises	378	4.0	55.4	16.2	ONB		74|0.125 cake	4v6b
+0634098425539	Nature's Rancher, Cooking & Grilling Sauce, Korean Sesame by Nature's Rancher	167	0.0	26.7	6.7	ONB		15|15 ml	4v7b
+0638632199962	Aged Nut Cheese, Sharp Cheddar Style by Life Is Life Llc.	286	7.1	21.4	25.0	ONB		28|1 oz	4vcb
+0638102627421	Chocolate Peanut Butter Nutrition Bars, Chocolate Peanut Butter by Zone Perfect	420	28.0	48.0	14.0	ONB		50|50 g	2fl5
+0636880001242	Fully Cooked Frozen Clams by Seafood Wholesalers	118	25.9	0.0	1.8	ONB		85|85 g	4vf6
+0633622405085	Cheddar New York State Cheese by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|28 g	4vfl
+0639372022992	High Protein Bar by Supreme Protein	406	31.2	36.5	15.6	ONB		96|1 bar	4vhn
+0634680724002	Frosting by Gartner Studios	424	0.0	63.6	18.2	ONB		33|33 g	4vnk
+0637480045063	Chocolate Chip Granola Protein-rich Meal Bar by Atkins	417	35.4	37.5	18.8	ONB		48|1 bar	4vsf
+0639277780478	Green Tea With Lemon by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1.5|1 tea	4vtw
+0639792120957	Fresh Squeezed Grapefruit Juice by Juiceco	42	0.4	9.6	0.0	ONB		240|240 ml	4w06
+0638102629647	Greek Yogurt Nutrition Bars by Zone Perfect	422	26.7	48.9	11.1	ONB		45|45 g	4w23
+0630361500019	Chef's Evemy, Kalbi Marinade by Chef's Evemy	179	0.0	39.3	0.0	ONB		28|28 g	4w28
+0639372026020	Carb Conscious Bar, Chocolate Chip Cookie Dough by Supreme Protein	391	46.9	28.1	9.4	ONB		64|1 bar	4w4u
+0636711700085	Organic Black Raspberry by Cascade Ice	0	0.0	0.0	0.0	ONB		473|16 oz	4wej
+0632930414024	Martini Olives by Silva	133	0.0	6.7	13.3	ONB		15|15 g	4wev
+0639001461215	Acme Markets, Cold-pressed Fruit Juice, Orange by Blue Lake Citrus Products Llc	46	0.8	12.1	0.0	ONB		355|1 container	4wfn
+0630003999799	Goat Cheese by Black Bear	250	17.9	0.0	21.4	ONB		28|1 oz	4wfs
+0634680178690	Instant Graham Style Crust by Gartner Studios	533	3.3	66.7	26.7	ONB		30|3 tbsp	4whf
+0632930915965	Vegan Molten Chocolate Cake by Silva	394	4.0	45.4	23.2	ONB		99|99 g	4wrr
+0631723027144	All Natural Crostini Italian Cheese by Divina	433	10.0	66.7	11.7	ONB		30|30 g	4wt0
+0635519181096	Urban Accents, the Art of Spice, Miso Salmon Grilling Rub by Urban Accents	0	0.0	0.0	0.0	ONB		0.5|0.5 g	4wtm
+0633337000117	Soy Bean Noodle by Phoenix Bean	226	22.6	3.6	13.1	ONB		84|84 g	4wzy
+0639246120205	Wine Country Kitchens, Chardonnay & Roasted Garlic Marinade by Wine Country Kitchens	333	0.0	6.7	26.7	ONB		15|15 ml	4x0y
+0635519181614	Urban Accents, Strawberry Lemonade Mix, Strawberry Lemonade by Urban Accents	330	0.0	89.6	0.0	ONB		21.2|21.2 g	4x3c
+0635381036098	Sourdough Bread Bowls by New French Bakery	260	10.0	50.0	0.0	ONB		50|0.25 loaf	4x6k
+0635519140963	Chipotle Parmesan Seasoning Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.6 g	4xem
+0635519115046	Cajun Street Savory, Spicy Creole Seasoning by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.6 g	4xep
+0639192737069	Canasia, Salted Mackerel Fillets in Oil With Ginger by Khong Guan Corporation	130	9.6	0.0	9.6	ONB		115|115 g	4xjl
+0631723522465	Organic Olive Bruschetta by Divina	367	0.0	3.3	40.0	ONB		30|3 tbsp	4jdm
+0638102646699	Curate, Irresistible Dark Chocolate, Strawberries & Pistachios, Strawberries & Pistachios by Zone Perfect	444	11.1	53.3	22.2	ONB		45|45 g	4xlf
+0637480001755	Caramel Apple Pie Bars by Atkins	375	25.0	42.5	20.0	ONB		40|1 bar	4xr7
+0638102672995	Butter Coffee Shakes, Butter Coffee by Zone Perfect	62	3.1	0.9	5.2	ONB		325|325 ml	4xtd
+0639277129260	Breckenridge Farms, Ultra-pasteurized Vitamin D Milk by Breckenridge Farms	67	3.3	5.4	3.8	ONB		240|240 ml	4xu8
+0634680545034	Duff Goldman, Cake & Cupcake Filling, Lemon by Gartner Studios	141	0.0	30.6	2.4	ONB		85|85 g	4xvw
+0634294590222	Salsa by Mommal's	18	0.0	7.1	0.0	ONB		28|2 tbsp	39es
+0634418217073	Triple Dipped Malt Balls by Albanese	500	6.7	60.0	30.0	ONB		30|30 g	4y2h
+0639192737106	Mackerel Fillets With Black Beans and Chili by Khong Guan Corporation	244	23.2	4.9	13.4	ONB		82|82 g	4y5s
+0636817602658	Zaaschila-habanero Homestlyle Extra Hot Salsa by Zaaschila	40	3.3	6.7	0.0	ONB		30|30 g	4y64
+0634418524553	Gummi Bears by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	2led
+0634418523297	Sherbet Gummi Bears by Albanese	300	3.3	70.0	0.0	ONB		30|30 g	4ybk
+0635519132227	Spicy Jamaican Jerk Taco Simmer Sauce by Urban Accents	114	0.0	25.7	0.0	ONB		35|2 tbsp	4yd5
+0638102674678	White Chocolate Cream Nutrition Powder by Zone Perfect	656	31.2	9.4	56.2	ONB		32|32 g	4yda
+0634039400014	Organic Apple Cider Vinegar, Apple Cider by O Olive Oil	0	0.0	0.0	0.0	ONB		15|1 tbsp	4yef
+0634608000690	Premium Hand Picked Crab Meat by North Coast Seafoods	94	21.2	0.0	1.2	ONB		85|3 oz	4yis
+0634356010712	Naturalee, Unsulphured Mango Slices by D & C Distributing Co.	350	1.0	86.0	0.0	ONB		100|100 g	4ywt
+0634660403859	Premium Pepper Jack Cheese Slices by The Deli Source	393	21.4	0.0	32.1	ONB		28|1 oz	4yx1
+0636289354215	Strauss, Veal Bratwurst by Strauss	271	15.3	1.2	22.4	ONB		85|85 g	4z0f
+0634039000764	California Premium Extra Virgin Oil by O Olive Oil	800	0.0	0.0	93.3	ONB		15|15 ml	4z3m
+0634608003370	Fresh Sustainable Salmon by North Coast Seafoods	212	16.8	9.7	12.4	ONB		113|4 oz	4z7l
+0637776431181	Uncured Hickory Smoked Bacon by River Road Productions	469	9.4	0.0	46.9	ONB		32|32 g	4z95
+0637480041805	Dark Chocolate Sea Salt Caramel Bar by Atkins	474	21.0	34.2	36.8	ONB		38|1 bar	4zg3
+0636276221063	Fiesta Pico, Pico Diana Candy by Trade Segment Management	351	0.0	100.0	0.0	ONB		3.7|3.7 g	4znj
+0631782004193	Handcrafted Carrot Layer Cake by Rubicon Enterprises	397	3.9	50.0	21.8	ONB		78|0.25 cake	4zuh
+0636910500455	Mixed Berry Parfait by Sunneen	115	7.9	17.1	2.2	ONB		228|8 oz	4zvd
+0639277780461	Juspiring Green Tea by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1.5|1.5 g	4zxq
+0639246020659	Bar-b-q Sauce by Wine Country Kitchens	200	0.0	48.6	0.0	ONB		35|35 g	1qan
+0639277218117	Ranch Dressing by Breckenridge Farms	117	0.0	6.7	8.3	ONB		30|30 ml	50ae
+0631723201308	Roasted Yellow Peppers by Divina	33	0.0	3.3	0.0	ONB		30|0.5 pepper	50b1
+0631723508407	Giant White Beans by Divina	278	5.6	15.6	22.2	ONB		90|0.333 cup	50ci
+0637776431167	Chorizo Sausage by River Road Productions	257	20.4	2.6	20.4	ONB		113|113 g	50cv
+0632963995088	All Natural Non-gmo Mix by Dakota Dairy Specialties	361	5.6	77.8	2.8	ONB		36|36 g	50ig
+0631656561074	Protein Cooie by Purely Inspired	380	19.6	53.3	9.8	ONB		92|92 g	50nm
+0634660104800	Provolone Cheese, Provolone by The Deli Source	357	25.0	3.6	25.0	ONB		28|1 oz	50nn
+0631656560503	Clean Protein Bar by Purely Inspired	367	35.0	36.7	15.0	ONB		60|60 g	3j3a
+0639759000186	Palirria, My Greek Meze, Giant Beans by Palirria	218	5.5	18.2	13.6	ONB		110|110 g	50tx
+0639001460980	Noble, Royal Mandarin Greens Juice by Blue Lake Citrus Products Llc	50	0.6	11.6	0.0	ONB		355|355 ml	5136
+0639737315783	Granlund's, Gummi Peaches by Keeler & Dunkel	366	4.9	87.8	4.9	ONB		41|41 g	515z
+0631723522762	Organic Garlic Stuffed Olives by Divina	133	0.0	6.7	13.3	ONB		15|15 g	516b
+0631723213103	Organic Kalamata Olive Spread by Divina	250	0.0	10.0	25.0	ONB		20|1 tbsp	517z
+0639372060048	Whey & Casein Protein Shake Mix, Cappuccino by Supreme Protein	368	55.2	22.1	9.2	ONB		27.2|27.2 g	518j
+0635104607536	Toffee & Confectionery Dark Chocolate by Enstrom Candies Inc.	535	4.7	53.5	37.2	ONB		43|43 g	51d4
+0630003753124	Horseradish Sauce by Black Bear	400	0.0	20.0	30.0	ONB		5|5 g	51lp
+0634418524522	Mini Gummi Butterflies by Albanese	300	3.3	70.0	0.0	ONB		30|30 g	336x
+0638882000575	Red Raspberries by Stahlbush	50	1.4	12.1	0.7	ONB		140|140 g	521t
+0639372021216	Protein Bar, Peanut Butter Crunch by Supreme Protein	453	34.9	30.2	20.9	ONB		86|1 bar	523m
+0638102641472	Perfectly Simple Bar by Zone Perfect	475	27.5	37.5	22.5	ONB		40|40 g	4p0v
+0635732122029	Unsalted Organic Butter by Acf Organics	714	0.0	0.0	78.6	ONB		14|14 g	5278
+0630271791118	Blue Cheese Dip by Real Foods	367	6.7	6.7	33.3	ONB		30|30 g	527t
+0631723203104	Kalamata Olive Spread by Divina	250	0.0	10.0	25.0	ONB		20|1 tbsp	52cz
+0635519114100	Premium White Gold Popcorn by Urban Accents	275	10.0	70.0	3.8	ONB		40|40 g	52mz
+0634242300026	Natural Bolis Ice Cream Bar by Helados La Tapatia	142	2.5	23.3	10.0	ONB		120|120 g	52oz
+0630003792253	Black Bear, Crumbled Blue Cheese by Black Bear	357	21.4	3.6	28.6	ONB		28|28 g	52q5
+0636628080065	Ramune by Wasabi	50	0.0	13.0	0.0	ONB		200|1 bottle	52qz
+0632210018386	Donuts Topped With Pink Icing and Sprinkles by Csm Bakery Products Na	419	6.5	51.6	21.0	ONB		62|62 g	52u1
+0636711710121	Cascade by Cascade Ice	0	0.0	0.0	0.0	ONB		473|1 can	52y5
+0631723801133	Sundried Tomatoes Marinated Olives, Pitted by Divina	233	0.0	6.7	23.3	ONB		15|0.125 cup	539r
+0631782000973	Rubicon Bakers, Handcrafted Cupcakes, Raspberry Coconut by Rubicon Enterprises	297	4.7	50.0	9.4	ONB		64|64 g	53cl
+0637480096324	Atkins Snack Protien Cookies by Atkins	436	25.6	33.3	28.2	ONB		39|1 cookie	53e2
+0634660315008	Chipotle Wisconsin Cheese by The Deli Source	393	25.0	0.0	32.1	ONB		28|28 g	53hw
+0632210015071	Hershey's, White Chips & Macadamia Nut Cookies by Csm Bakery Products Na	465	4.7	58.1	23.3	ONB		43|1 cookie	53lj
+0637960000094	Sweet Rolls by America's Bakery	341	9.4	65.9	4.1	ONB		85|1 roll	53qy
+0635617000015	Original by Wickles	107	0.0	28.6	0.0	ONB		28|1 oz	53tf
+0634608000683	Crab Meat by North Coast Seafoods	94	21.2	0.0	1.2	ONB		85|3 oz	540j
+0637480590242	Ham & Cheese Omelet by Atkins	172	13.1	3.3	12.3	ONB		122|122 g	541c
+0639246061003	Blood Orange Vinaigrette by Wine Country Kitchens	205	0.0	13.7	17.1	ONB		14.6|14.6 g	547a
+0633456113125	Assorted Gelatin Bits in Creamy Topping Parfait by Raymundo s	83	1.3	14.7	2.2	ONB		156|1 cup	548c
+0635519114117	Premium Ruby Red Popcorn by Urban Accents	275	10.0	70.0	3.8	ONB		40|40 g	549m
+0632210018256	Cinnamon Chip Cookie by Csm Bakery Products Na	512	4.7	65.1	25.6	ONB		43|43 g	54bt
+0634319200426	Amish Valley, Muenster Cheese Deli Slices by Sherwood Food Distributors Llc	391	21.7	0.0	30.4	ONB		23|23 g	54c0
+0638102641588	Simple Nutrition Bars by Zone Perfect	475	27.5	37.5	22.5	ONB		40|40 g	54cr
+0637480067126	Protein Shake by Atkins	49	4.6	2.1	2.8	ONB		325|1 shake	54hg
+0631723203821	Fig & Cocoa Spread, Fig & Cocoa by Divina	300	0.0	70.0	0.0	ONB		20|1 tbsp	54ip
+0633422394275	Mycobrew Cocoa by Host Defense	400	13.3	73.3	6.7	ONB		15|1 rounded	54v7
+0631723214001	Organic Capers Nonpareil by Divina	33	0.0	6.7	0.0	ONB		15|1 tbsp	551h
+0639372060000	Whey & Casein Protein Shake Mix, Double Chocolate by Supreme Protein	370	55.6	22.2	11.1	ONB		27|27 g	5582
+0637776747114	Lemonint, Lemonade, Mint, Raspberry by River Road Productions	30	0.0	8.0	0.0	ONB		237|237 ml	55cg
+0630003713180	Old Fashioned Sauerkraut by Black Bear	17	0.0	3.3	0.0	ONB		30|30 g	55dw
+0635519115145	Chicago Steak & Chop Premium Spices by Urban Accents	0	0.0	0.0	0.0	ONB		1|1 g	55em
+0639123000149	Nigiri Sushi by Shirakiku	165	7.1	27.4	2.8	ONB		255|255 g	55if
+0637159810503	Miss Mary's Italian Dressing by Keith's Farm	536	0.0	3.6	60.7	ONB		28|28 g	55l3
+0638102635068	Salted Caramel Brownie Nutrition Bar by Zone Perfect	444	22.2	44.4	20.0	ONB		45|45 g	55md
+0632930413935	Flower of Salt by Silva	0	0.0	0.0	0.0	ONB		1|1 g	4bx7
+0633016032743	Apple Juice by B'Gan	46	0.0	11.7	0.0	ONB		240|8 fl oz	563x
+0639277229786	Bunny With Gumballs by Breckenridge Farms	375	0.0	100.0	0.0	ONB		4|4 g	5656
+0635104185133	Milk & Dark Chocolate by Enstrom Candies Inc.	524	4.8	47.6	38.1	ONB		21|21 g	5680
+0636511002211	Soda by Day's Beverages Inc.	54	0.0	13.3	0.0	ONB		240|240 ml	48ld
+0635381000235	Garlic Ciabatta by New French Bakery	263	7.0	47.4	3.5	ONB		57|57 g	56j4
+0630003999416	Locatelli, Black Bear, Pecorino Romano Cheese, Shredded by Black Bear	400	20.0	0.0	30.0	ONB		5|5 g	56oy
+0639246020642	Napa Jack's Merlot Bar-b-q Sauce by Wine Country Kitchens	125	0.0	28.1	0.0	ONB		32|32 g	56qc
+0634039000047	Vinegar by O Olive Oil	33	0.0	6.7	0.0	ONB		15|15 ml	56ub
+0639522000191	Mint Chip by Lopez Island Creamery	261	3.2	23.4	17.0	ONB		94|0.5 cup	56z1
+0634680144329	Premium Cookie Mix by Gartner Studios	433	3.3	76.7	11.7	ONB		30|30 g	570e
+0637480031523	Snack White Chocolate Macadamia Nut Bar by Atkins	425	30.0	37.5	20.0	ONB		40|1 bar	575v
+0633622555865	Yancey's Fancy, Peppadew, Cheddar Cheese by Yancey's Fancy Inc.	357	21.4	3.6	28.6	ONB		28|28 g	57cw
+0637152001991	Dragon Roll by Sushi House	214	8.9	20.5	7.1	ONB		112|5 piece	57mx
+0638564607061	La Confiteria Delaviuda, Dark - Noir Chocolate by Delaviuda	550	10.0	35.0	37.5	ONB		40|40 g	57sw
+0638590525094	Fish Taco Sauce, Fish Taco by Cornet Bay Co.	100	0.0	20.0	0.0	ONB		15|15 ml	57z5
+0636289170853	Seasoned Grass Fed Beef Taco Meat by Strauss	205	18.8	4.5	12.5	ONB		112|112 g	588o
+0638102641410	Zoneperfect, Perfectly Simple, Nutrition Bars, Almond Toffee Crunch by Zone Perfect	500	25.0	35.0	27.5	ONB		40|40 g	58al
+0634660403637	Mild Cheddar Cheese by The Deli Source	393	25.0	0.0	32.1	ONB		28|1 oz	58dp
+0636276807229	Gummi Peach Rings by Trade Segment Management	292	5.0	67.5	0.0	ONB		40|40 g	58ep
+0637480090384	Beef Merlot by Atkins	114	6.7	3.9	7.8	ONB		255|1 bowl	58hg
+0639277895011	Landmark Confections, Milk Chocolate Peanuts by Breckenridge Farms	524	11.9	50.0	35.7	ONB		42|42 g	58k4
+0632674854421	Morning Mindset Cinnamon Raisin Breakfast Soft-baked Bar, Cinnamon Raisin by Nutrisystem	381	14.3	57.1	11.9	ONB		42|1 bar	58pd
+0639192652614	Imperial Mochi Taro by Khong Guan Corporation	300	0.0	66.7	1.7	ONB		30|30 g	58rf
+0633148599305	Clasico Seasoning With Lime by Tajin	0	0.0	0.0	0.0	ONB		1|0.25 tsp	58t4
+0636711603300	Sparkling Water, Coconut by Cascade Ice	0	0.0	0.0	0.0	ONB		355|355 ml	58v9
+0631656560374	Lean Protein Meal Bar by Purely Inspired	396	37.5	39.6	14.6	ONB		48|1 bar	58wr
+0637480720151	Endulge by Atkins	471	5.9	52.9	35.3	ONB		17|1 piece	590j
+0639194052269	Juice Cocktail From Concentrate by Good & Delish	50	0.0	12.9	0.0	ONB		240|240 ml	593p
+0639277232656	Poultry Seasoning by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1.2|1.2 g	5949
+0633016702028	Unsalted Margarine Spread by B'Gan	714	0.0	0.0	78.6	ONB		14|14 g	59ba
+0639192737045	Macerel Fillets in Green Curry Sauce by Khong Guan Corporation	191	19.1	2.6	11.3	ONB		115|115 g	59dz
+0636910501018	Italian-style Cheese Sticks, Italian-style by Sunneen	421	21.0	63.2	15.8	ONB		19|19 g	59gc
+0638882000834	Marion Blackberries, Blueberries and Black Raspberries Health Berry Blend by Stahlbush	53	0.7	13.3	0.7	ONB		150|1 cup	59hp
+0634319200082	Mexican Blend Fancy Shredded Cheese by Sherwood Food Distributors Llc	393	21.4	3.6	32.1	ONB		28|28 g	59mw
+0639123000156	Sushi Combo by Shirakiku	166	6.5	22.7	4.8	ONB		397|397 g	59u6
+0631723203852	Kalamata Fig Spread With Almonds, Kalamata Fig by Divina	367	0.0	70.0	6.7	ONB		30|2 tbsp	59v3
+0633622555773	Yancey's Fancy, Aged Cheddar Cheese, Habanero & Jalapeno by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|1 oz	59w5
+0632930413973	Natural Sea Salt by Silva	0	0.0	0.0	0.0	ONB		1|1 g	3lpi
+0634660157721	Mixed Cheese Curds by The Deli Source	393	25.0	3.6	28.6	ONB		28|28 g	5a1y
+0639713216226	Macadamia Nuts Raw by Casa Silguero	718	7.1	14.3	75.0	ONB		28|0.25 cup	5ab0
+0630003999775	Coleslaw by Black Bear	130	0.9	14.8	7.8	ONB		115|0.5 cup	5adb
+0637793002500	Dundee Orange Marmelade by Mackays	250	0.0	70.0	0.0	ONB		20|20 g	5agx
+0639792230168	Always Sweet, Pure & Natural Lemonade by Juiceco	50	0.0	11.7	0.0	ONB		240|240 ml	5ahf
+0634129476240	Slim and Trim Snacks, Kale Chips, a Chocolate Granola Flavor by Lam's Foods Inc.	357	21.4	35.7	17.9	ONB		28|28 g	5ajq
+0638882000926	Colourful Sweet Potatoes by Stahlbush	76	1.7	17.8	0.0	ONB		118|0.5 cup	5ajr
+0634356010187	Roasted Salted Cashews by D & C Distributing Co.	571	14.3	32.1	46.4	ONB		28|28 g	5arw
+0638102646361	Bar by Zone Perfect	422	8.9	60.0	17.8	ONB		45|45 g	396t
+0634660205606	Wilmot Farms, Mozzarella Cheese by The Deli Source	286	28.6	0.0	17.9	ONB		28|28 g	5axt
+0639277356116	Cream of Mushroom Condensed Soup by Breckenridge Farms	56	0.8	7.2	2.4	ONB		125|125 g	5ay0
+0638102672537	Fruity Cereal Carb Wise Protein Powder by Zone Perfect	410	76.9	7.7	6.4	ONB		39|39 g	5azk
+0639192721532	Instant Non-fried Noodles by Khong Guan Corporation	353	10.6	69.4	2.4	ONB		85|85 g	5b2c
+0638102646385	Curate, Snack Bars, Dark Chocolate & Almonds, Dark Chocolate & Almonds by Zone Perfect	444	15.6	42.2	26.7	ONB		45|45 g	5bbb
+0635519115367	Marrakesh Za'atar Aromatic Mediterranean Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|0.6 g	5beo
+0638031725229	Chili Mac N Chao by Field Roast	154	4.5	18.0	6.4	ONB		156|1 cup	5bes
+0630614000068	Sea Crunchies by Rising Tide Sea Vegetables	257	14.3	57.1	0.0	ONB		7|7 g	5bkn
+0639277843241	Mandarin Oranges in Light Syrup by Breckenridge Farms	57	0.0	13.6	0.0	ONB		140|140 g	2uly
+0636711603584	Zero Calories Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|355 ml	5bof
+0639277576378	Garlic Salt Seasoning by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1.3|1.3 g	5bpl
+0636910500035	Vegan Harvest Chicken Salad by Sunneen	219	9.7	12.4	13.3	ONB		113|113 g	5bps
+0639372025009	Supreme Protein, High Protein Bar, Peanut Butter Crunch by Supreme Protein	453	34.9	30.2	20.9	ONB		86|86 g	5btc
+0639001461079	Juice by Blue Lake Citrus Products Llc	52	0.4	12.5	0.0	ONB		240|240 ml	5bvi
+0634418523778	Gummies Bears by Albanese	300	5.0	65.0	0.0	ONB		40|10 pc	5by9
+0634660205057	Wilmot Farms, Sharp Cheddar Cheese by The Deli Source	393	25.0	3.6	32.1	ONB		28|28 g	5cbe
+0639792109129	Fresh Squeezed Lemonade by Juiceco	50	0.4	11.7	0.0	ONB		240|8 oz	5ce5
+0634418516374	Albanese, Mini Gummi Worms by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	5chs
+0634356110429	Naturalee, Pumpkin Seed, Raw Pepitas by D & C Distributing Co.	536	25.0	17.9	46.4	ONB		28|28 g	5cw8
+0634660104893	Acme Fresh Market, Pepper Jack Cheese by The Deli Source	393	21.4	0.0	32.1	ONB		28|1 oz	5d23
+0634418523518	Gummi Fruit Slices by Albanese	300	3.3	70.0	0.0	ONB		30|30 g	5d84
+0632434061588	Sweet Onion Salsa by Blue Smoke	65	0.0	16.1	0.0	ONB		31|2 tbsp	5d8w
+0637480025850	Cashew Trail Mix Bar by Atkins	425	17.5	47.5	27.5	ONB		40|40 g	5ddk
+0635519141304	Santa Fe Bbq Dryglazxe by Urban Accents	375	0.0	100.0	0.0	ONB		4|4 g	5dh0
+0638102675699	Mug Cake Zesty Lemon by Zone Perfect	444	26.7	35.6	28.9	ONB		45|45 g	5dkn
+0632963756719	Boone Barr, Whole Food Energy Bar, Walnut Dark Chocolate Cranberry by Dakota Dairy Specialties	492	10.5	52.7	27.0	ONB		64|64 g	5dn0
+0639713216356	Hulled Raw Sunflower Kernels by Casa Silguero	533	20.0	20.0	50.0	ONB		30|0.25 cup	5dnj
+0638031705733	Vegan Chao Slices by Field Roast	300	0.0	20.0	22.5	ONB		20|20 g	5dpg
+0637480004817	Iced Coffee Protein Shake Vanilla Latte by Atkins	52	4.6	2.8	2.8	ONB		325|1 shake	5dse
+0631656861839	Organic Protein by Purely Inspired	37	6.2	0.3	1.1	ONB		325|11 oz	5dt8
+0635519141328	Cayman Citrus Heat Dryglaze Grilling & Roasting Seasoning Blend by Urban Accents	286	0.0	85.7	0.0	ONB		3.5|3.5 g	5dtq
+0639192652638	Formosa Yay, Imperial Mochi, Sesame by Khong Guan Corporation	300	3.3	66.7	3.3	ONB		30|30 g	5du4
+0636910000207	All-pro Sandwich by Sunneen	188	14.1	22.5	4.7	ONB		213|213 g	5dx6
+0637480060424	Lift Protein Drink by Atkins	18	3.9	0.2	0.0	ONB		507|1 bottle	25yo
+0637480066686	Chocolate Banana Protein-rich Shake by Atkins	52	4.6	2.8	2.8	ONB		325|1 shake	5dz1
+0637793033573	Strawberry Preserve With Champagne by Mackays	250	0.0	70.0	0.0	ONB		20|20 g	5e5l
+0639277218131	Riverton Valley, Thousand Island Dressing by Breckenridge Farms	117	0.0	23.3	3.3	ONB		30|30 ml	5e6a
+0633090371295	Cheese Pizza by Lantern Post Company	200	6.2	27.7	6.9	ONB		65|65 g	5e6r
+0634660105616	Mild Cheddar Cheese Cubes by The Deli Source	393	25.0	0.0	32.1	ONB		28|28 g	5ea0
+0631078108024	Organic Apple Pie by Happle's	208	1.6	30.4	9.6	ONB		125|125 g	5ea7
+0639277715609	Assorted Jelly Beans by Breckenridge Farms	366	0.0	90.2	0.0	ONB		41|41 g	5eb2
+0639194059084	100% Apple Juice by Good & Delish	46	0.0	11.7	0.0	ONB		240|8 oz	5ed3
+0637480078047	Dark Chocolate Sea Salt Caramel Crunch Bites by Atkins	367	23.3	46.7	23.3	ONB		30|11 bite	5eeh
+0636841073035	Boysenberries by Remlinger Farms	49	1.4	12.0	0.0	ONB		142|142 g	5efp
+0632351004163	Ciabatta by Companion	228	8.8	47.4	1.8	ONB		57|57 g	5enx
+0637480041812	Dark Chocolate Peanut Butter Harvest Trail Bar by Atkins	447	21.0	34.2	34.2	ONB		38|1 bar	5ep3
+0634418523877	Albanese, Gummi Fruit Slices by Albanese	300	5.0	70.0	0.0	ONB		40|40 g	5eqe
+0631782694851	Whole Foods Market, Marshmallows, Vanilla Bean by Rubicon Enterprises	240	4.0	68.0	0.0	ONB		25|25 g	5exs
+0634418524409	Gummi Bears by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	2led
+0634319200464	Amish Valley, Natural Swiss Cheese by Sherwood Food Distributors Llc	391	26.1	4.3	26.1	ONB		23|23 g	5f4n
+0633920608805	West Liberty Foods, Slow Roasted Turkey Breast by West Liberty Foods	107	19.6	3.6	1.8	ONB		56|56 g	5f5n
+0633456113149	Gel Snacks by Raymundo s	61	1.0	15.2	0.0	ONB		99|1 cup	36gq
+0635519114315	Popcorn Spice Dill Pickle by Urban Accents	0	0.0	0.0	0.0	ONB		1|1 g	5fbh
+0635104607529	Toffee & Confectionery by Enstrom Candies Inc.	558	4.7	55.8	34.9	ONB		43|43 g	5fdu
+0639266944959	Thin & Crispy Ginger Snap Cookies by Steve & Andy's	533	6.7	66.7	23.3	ONB		15|1 cookie	5fgo
+0631602100050	El Charro, Coconut Candy by El Charro	400	3.0	64.0	15.2	ONB		25|25 g	5fis
+0638102674647	Vanilla Frosting Nutrition Powder Packets by Zone Perfect	656	31.2	9.4	56.2	ONB		32|32 g	5fr0
+0639246060150	Chardonnay Peach Vinegar by Wine Country Kitchens	67	0.0	13.3	0.0	ONB		15|15 ml	5frd
+0630003712428	Black Bear, Hard Salami Beef by Black Bear	429	17.9	3.6	35.7	ONB		28|3 slice	5ftm
+0639372233107	Supreme Protein, Accelerate Morning Protein Bar, Strawberry Banana by Supreme Protein	404	31.9	44.7	12.8	ONB		47|1 bar	5fw1
+0634039300215	Fig Balsamic Vinegar by O Olive Oil	100	0.0	20.0	0.0	ONB		15|1 tbsp	5fy1
+0639277155788	Teriyaki Marinade by Breckenridge Farms	133	0.0	33.3	0.0	ONB		15|15 ml	5g0n
+0634039000023	California Blood Orange Olive Oil, Blood Orange by O Olive Oil	800	0.0	0.0	86.7	ONB		15|15 ml	5gak
+0636511007223	Soda by Day's Beverages Inc.	54	0.0	13.3	0.0	ONB		240|240 ml	48ld
+0634660104824	Swiss Cheese, Swiss by The Deli Source	393	28.6	3.6	32.1	ONB		28|1 oz	5gjs
+0630003261124	Black Bear, Sliced American Cheese by Black Bear	381	19.0	4.8	33.3	ONB		21|0.75 oz	5gt9
+0636711905046	Cascade Ice, Sparkling Water With Juice by Cascade Ice	0	0.0	0.0	0.0	ONB		207|207 ml	5gun
+0632930413904	Silva, White Wine Vinegar Fine Herb Infusion by Silva	20	0.0	0.0	0.0	ONB		15|1 tbsp	5gux
+0634319200075	Sharp Cheddar, Fancy Shredded by Sherwood Food Distributors Llc	393	25.0	3.6	32.1	ONB		28|28 g	5gx4
+0636289171553	Grass Fed Beef Sirloin Steak by Strauss	292	16.8	0.0	23.9	ONB		113|113 g	5gxa
+0634660403842	Busch's, Premium Muenster Cheese by The Deli Source	357	21.4	0.0	28.6	ONB		28|1 oz	5h28
+0631723140614	Macedonian Peppers Stuffed With Cheese by Divina	167	3.3	3.3	15.0	ONB		30|2 piece	5h4q
+0632674835086	D Fudge Graham Bars by Nutrisystem	356	26.7	42.2	13.3	ONB		45|45 g	5h63
+0637480069120	Protein Shake by Atkins	49	4.6	2.1	2.8	ONB		325|1 shake	54hg
+0635519114421	Sizzling Sriracha Popcorn Seasoning by Urban Accents	0	0.0	0.0	0.0	ONB		0.8|0.8 g	5haw
+0639277485908	Candy Bracelets and Watches by Breckenridge Farms	409	0.0	100.0	0.0	ONB		11|11 g	5hbe
+0636880001693	Cooked Peeled & Deveined Tail-off Shrimp by Seafood Wholesalers	71	16.5	0.0	1.2	ONB		85|85 g	5hen
+0639989001113	Hearts of Palm by Intiyan	30	2.0	6.0	0.0	ONB		100|0.5 cup	5hfu
+0630003729112	Black Bear, Traditional Italian Style Dry Cured Capocollo, Hot by Black Bear	321	28.6	0.0	21.4	ONB		28|1 oz	5hfv
+0639277985026	Cranberries by Breckenridge Farms	350	0.0	85.0	0.0	ONB		40|40 g	5hh4
+0638031442157	Plant Based Sausage by Field Roast	250	28.3	12.0	10.9	ONB		92|1 sausage	5hmf
+0639001460966	Noble, Juice by Blue Lake Citrus Products Llc	57	0.3	14.4	0.0	ONB		355|355 ml	5hnh
+0638102635136	Zone Perfect, Nutrition Bars, Apple Gingersnap, Apple Gingersnap by Zone Perfect	444	24.4	48.9	15.6	ONB		45|45 g	36d1
+0636046700262	Organic Green Tea by Harney & Sons Tea Corp.	8	0.0	2.3	0.0	ONB		480|1 bottle	5hx8
+0638405000419	Canola Oil by Jordon Food Company	929	0.0	0.0	100.0	ONB		14|14 g	5i4y
+0632930413911	Vinegar Balsamic Style by Silva	87	0.0	20.0	0.0	ONB		15|15 ml	5i67
+0630003359029	Hot Dogs by Black Bear	268	12.5	0.0	25.0	ONB		56|1 frank	4jrs
+0637776430863	Natural Pork Uncured Hickory Smoked Bacon by River Road Productions	469	9.4	0.0	46.9	ONB		32|32 g	5iii
+0634163928101	Blueberry Muffin Mix by The New England Cupboard	355	6.5	83.9	0.0	ONB		31|31 g	5ize
+0632471717585	Sweet Barbecue Beef Jerky by Goldrush	286	42.9	7.1	7.1	ONB		28|28 g	5j0u
+0636910000245	Vegetarian Chicken Delux by Sunneen	188	14.1	22.5	4.7	ONB		213|213 g	5j65
+0632687051589	All Natural Chow Chow by Granny's Kitchen	71	0.0	21.4	0.0	ONB		28|28 g	5j6s
+0639192721808	Koka, Instant Rice Noodles, Spicy Seafood Marinara by Khong Guan Corporation	286	11.4	57.1	2.9	ONB		70|1 bowl	5j9e
+0638102646613	Harmonious Blend Marcona Almond & Apricot Bar by Zone Perfect	422	13.3	48.9	20.0	ONB		45|45 g	5jer
+0639277951267	Jalepeno Slices by Breckenridge Farms	18	0.0	3.6	0.0	ONB		28|1 oz	5jgb
+0635078960170	Yellow Fall Cake by Empire Commissary	494	2.4	64.7	25.9	ONB		85|85 g	5jhe
+0636289172000	Grass Fed Beef Hot Dogs by Strauss	250	14.3	0.0	21.4	ONB		56|56 g	5jhf
+0639246040701	Chinese Chicken Salad Dressing by Wine Country Kitchens	367	0.0	36.7	23.3	ONB		30|30 ml	5jqn
+0637480045568	Peanut Butter Granola Protein-rich Meal Bar by Atkins	458	33.3	37.5	22.9	ONB		48|48 g	5jwz
+0634319200419	Mozzarella Cheese Deli Slices by Sherwood Food Distributors Llc	304	26.1	4.3	19.6	ONB		23|23 g	5jym
+0631656500639	High-performance Protein Energy Bar by Purely Inspired	369	33.8	36.9	10.8	ONB		65|65 g	3an1
+0630003998600	Blue Cheese by Black Bear	357	21.4	3.6	28.6	ONB		28|28 g	5kgi
+0630855122062	Mini Gummy Taco by Gilha International	360	6.0	80.0	0.0	ONB		50|50 g	5kj8
+0636841073103	Handpicked Rhubarb by Remlinger Farms	21	0.7	4.9	0.0	ONB		142|142 g	5kju
+0633625100321	Mama Lil's, Peppers Kick Butt by Mama	600	0.0	10.0	63.3	ONB		30|30 g	5kpd
+0636276221087	Fiesta Pico, Apple Rings by Trade Segment Management	357	4.8	78.6	0.0	ONB		42|42 g	5kse
+0638102646965	Curate, Kids Snack Bars, Chocolate & Banana by Zone Perfect	457	11.4	54.3	20.0	ONB		35|35 g	5kun
+0633456050079	Tapioca Pudding by Raymundo s	97	1.8	21.2	1.3	ONB		113|1 cup	5kur
+0630003999171	Of the Black Forest, Cheddar Cold Pack Cheese Food With Almonds by Black Bear	355	19.4	3.2	29.0	ONB		31|2 tbsp	5kv1
+0636880001495	Peeled and Deveined Raw Frozen Shrimp by Seafood Wholesalers	106	20.4	0.9	1.8	ONB		113|113 g	5l37
+0639277503213	Greenbrier International, French Onion Dip by Breckenridge Farms	200	3.3	10.0	16.7	ONB		30|30 g	5l3g
+0637480031011	Caramel Chocolate Peanut Nougat Bar by Atkins	386	20.4	43.2	25.0	ONB		44|1 bar	5l43
+0637298704015	Chia Seeds by La Poblana Foods Inc.	489	14.3	42.9	32.1	ONB		28|28 g	5l6n
+0637793002517	Blueberry & Blackcurrant Preserve by Mackays	250	0.0	70.0	0.0	ONB		20|20 g	5l6u
+0634608004056	Naked Shrimp by North Coast Seafoods	71	17.6	0.0	0.0	ONB		85|3 oz	5l71
+0637480055024	Peanut Butter Fudge Crisp Bar Snack by Atkins	400	31.4	37.1	22.9	ONB		35|1 bar	5l8s
+0638102647030	Curate, Kids Snack Bars, Oatmeal & Chocolate Chunk by Zone Perfect	429	11.4	60.0	17.1	ONB		35|35 g	5lht
+0639277923660	Cheese Pizza by Breckenridge Farms	235	8.3	30.4	8.8	ONB		204|1 pizza	5li8
+0634418217103	Dark Chocolate Almonds, Dark Chocolate by Albanese	533	10.0	46.7	40.0	ONB		30|30 g	5lm0
+0635519181423	Urban Accents, Ropa Vieja Seasoning Blend by Urban Accents	0	0.0	0.0	0.0	ONB		2|2 g	5lnu
+0632674441355	Nutrisystem, Chocolate Chip Cookies Snack by Nutrisystem	417	19.4	50.0	16.7	ONB		36|36 g	5lwn
+0639372020202	Supreme Protein, Protein Bars by Supreme Protein	406	31.2	37.5	15.6	ONB		96|96 g	5m5n
+0638102532930	Double Dark Chocolate Nutrition Bars by Zone Perfect	422	26.7	44.4	15.6	ONB		45|45 g	5m75
+0632432333403	Organic Blackberry Mint Sparkling Yerba Mate by Guayaki	4	0.3	0.8	0.0	ONB		355|1 can	5mad
+0638102664280	Energy Caffeinated Bar by Zone Perfect	450	27.5	45.0	17.5	ONB		40|40 g	5mek
+0635210000047	Heavy Syrup by Conservera Pentzke S.A.	79	0.7	18.6	0.0	ONB		140|140 g	5mh7
+0631723242219	Biodynamic, Organic Divina, Whole Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|15 g	5miu
+0634680143742	Charm City Cakes, Pink Cadillac Premium Cake Mix by Gartner Studios	410	2.6	79.5	7.7	ONB		39|39 g	5mmj
+0639759000124	Beans Baked in Tmt Sauce by Palirria	155	5.5	16.4	7.3	ONB		110|0.5 cup	5mpw
+0636289171065	Ground Beef by Strauss	257	16.8	0.0	20.4	ONB		113|113 g	5mv6
+0630003999553	Pepper Jack Cheese Cubes by Black Bear	357	25.0	7.1	28.6	ONB		28|4 cube	5my0
+0634660381065	Wilmot Farms, Sharp Cheddar Cheese by The Deli Source	393	25.0	3.6	32.1	ONB		28|28 g	5cbe
+0634022101065	Premium Crab Meat by Byrd International	119	23.8	0.0	1.2	ONB		84|84 g	5n4t
+0638170702341	Cookie Mix by Slipstream	417	4.2	75.0	14.6	ONB		24|1 cookie	5n53
+0634660180026	Yellow American Burger Cheese Slices by The Deli Source	393	21.4	3.6	32.1	ONB		28|1 oz	5n5s
+0635519141366	Athenian Herb Dryglaze by Urban Accents	333	0.0	66.7	0.0	ONB		4.5|4.5 g	5n69
+0635519115350	Argentina Steak Rub by Urban Accents	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	5n6i
+0636511204035	Old Fashioned Root Beer by Day's Beverages Inc.	45	0.0	12.1	0.0	ONB		355|1 can	5n74
+0636289354956	Strauss Free Raised, Veal Chorizo by Strauss	292	15.9	1.8	24.8	ONB		113|113 g	5n86
+0637480091619	Stone Fired Cheese Pizza by Atkins	224	14.7	18.0	14.7	ONB		156|156 g	5n8n
+0632365625576	Cotton Candy by A & A Global Industries	393	0.0	100.0	0.0	ONB		28|28 g	5n8x
+0634039400021	Organic Apple Cider Vinegar, Apple Cider by O Olive Oil	0	0.0	0.0	0.0	ONB		15|1 tbsp	4yef
+0635732277514	Organic Whole Milk by Acf Organics	62	3.3	5.4	3.3	ONB		240|1 cup	5ni6
+0634608004278	Keta Salmon by North Coast Seafoods	113	20.4	0.0	3.5	ONB		142|5 oz	5nqp
+0635519115282	Urban Accents, Mozambique Peri Peri, Fiery African Pepper Rub, Natural by Urban Accents	0	0.0	0.0	0.0	ONB		0.7|0.7 g	5nwf
+0634294590239	Hot Salsa by Mommal's	18	0.0	7.1	0.0	ONB		28|2 tbsp	5o03
+0633600502324	Lightly Smoked Portuguese Sardines in Tomato Sauce by Bela	218	20.0	0.0	16.4	ONB		55|55 g	5o5w
+0633016004672	French Toast Sticks by B'Gan	286	7.1	39.3	10.7	ONB		28|1 oz	5oa4
+0634098425492	Nature's Rancher, Cooking & Grilling Sauce, Ginger Teriyaki by Nature's Rancher	133	6.7	20.0	3.3	ONB		15|1 tbsp	5odx
+0633920601516	Breakfast Poppers by West Liberty Foods	259	15.6	6.7	19.3	ONB		135|135 g	5oe9
+0639277837172	Greenbrier International, Bubble Gum Tape by Breckenridge Farms	300	0.0	70.0	0.0	ONB		10|10 g	5okg
+0634098425591	Nature's Rancher, Theo's Steakhouse Cooking & Grilling Sauce by Nature's Rancher	200	0.0	20.0	13.3	ONB		15|15 ml	5ono
+0632674850447	Nutrisystem Body Select by Nutrisystem	417	20.8	50.0	14.6	ONB		24|24 g	5ood
+0632674842046	Breakfast Cinnamon Roll by Nutrisystem	310	12.1	50.0	8.6	ONB		58|58 g	5orl
+0639737316148	Granlund's, Peanut Brittle - Old-fashioned Handmade Candies by Keeler & Dunkel	393	7.1	67.9	12.5	ONB		28|28 g	5ovy
+0634039300673	Honey White Balsamic Vinegar by O Olive Oil	67	0.0	13.3	0.0	ONB		15|15 ml	5oze
+0639277214430	Orange Cream Bars by Breckenridge Farms	102	1.7	23.7	1.7	ONB		59|2 oz	5p07
+0638102668714	Banana Nut Crunch Bars by Zone Perfect	383	33.3	36.7	13.3	ONB		60|60 g	5p42
+0631656500677	High-performance Protein Energy Bar by Purely Inspired	369	33.8	36.9	10.8	ONB		65|65 g	3an1
+0632687051510	Bread & Butter Squash by Granny's Kitchen	71	0.0	25.0	0.0	ONB		28|28 g	5plw
+0635519139721	Mesquite Steakhouse Chili Starter Seasoning by Urban Accents	250	0.0	50.0	0.0	ONB		6|2 tsp	5pmc
+0632930413843	Silva, Regal Spanish Extra Virgin Olive Oil by Silva	800	0.0	0.0	93.3	ONB		15|1 tbsp	3pa9
+0634680173701	Charm City Cakes, Buff Goldman, Premium Dessert Bars, Confetti Bites by Gartner Studios	417	2.8	77.8	11.1	ONB		36|36 g	5pt9
+0639192710062	Pandan Paratha by Khong Guan Corporation	288	5.6	52.0	6.4	ONB		125|125 g	5q02
+0639277062154	Chunky Chicken Corn Chowder by Breckenridge Farms	61	1.6	7.8	2.5	ONB		245|245 g	5q34
+0638031601158	Vegetarian En Croute by Field Roast	310	19.5	20.4	16.8	ONB		113|113 g	5q5t
+0632593251257	Romano Cheese by Sartori	357	28.6	0.0	25.0	ONB		28|28 g	5q6v
+0634418525000	Gummi Bears by Albanese	325	5.0	75.0	0.0	ONB		40|40 g	2led
+0634002004287	Black Raspberry Seedless Jam by Burley Bbq	227	0.0	60.0	0.0	ONB		15|15 g	5qan
+0638102664259	Salted Caramel Latte by Zone Perfect	450	27.5	45.0	17.5	ONB		40|40 g	5qkm
+0632434121770	Sweet Onion Salsa by Blue Smoke	65	0.0	16.1	0.0	ONB		31|2 tbsp	5d8w
+0631656500431	Mission Clean Protein Bar by Purely Inspired	317	33.3	40.0	10.0	ONB		60|1 bar	5r43
+0639246020192	Wine Country Kitchens, Cabernet & Roasted Garlic Marinade by Wine Country Kitchens	300	0.0	6.7	26.7	ONB		15|15 ml	5r7l
+0638102674999	Zone Perfect Macros by Zone Perfect	420	30.0	42.0	14.0	ONB		50|50 g	5r88
+0638882000896	Tr-colored Sliced Carrots by Stahlbush	37	1.0	8.0	0.5	ONB		100|100 g	5r89
+0637480041713	Protein Bar by Atkins	333	35.0	40.0	6.7	ONB		60|60 g	5r97
+0637480075756	Endulge Chocolate Peanut Candies by Atkins	382	8.8	47.1	29.4	ONB		34|1 pack	5r9a
+0635519132012	Indian Coconut Pumpkin Curry by Urban Accents	89	1.8	12.5	4.5	ONB		56|56 g	5rbf
+0633622435822	Horseradish & Smoked Bacon Cheddar Cheese by Yancey's Fancy Inc.	357	21.4	0.0	32.1	ONB		28|1 oz	5rfa
+0630614000204	Rising Tide Sea Vegetables, Organic Toasted Sushi Nori by Rising Tide Sea Vegetables	400	40.0	40.0	0.0	ONB		2.5|1 sheet	5ro4
+0633016004306	Straight Cut French Fries by B'Gan	129	2.4	21.2	3.5	ONB		85|3 oz	5rpx
+0633622555896	Pasteurized Process Aged Cheddar Cheese, Hot Wasabi Horseradish by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|28 g	5ry4
+0635665960828	Rijuice, Cold-pressed Juice by Sheldon H Katz	20	1.0	3.4	0.2	ONB		296|296 ml	5rzq
+0638405000402	George Washington's Favorite, Pure Vegetable Oil by Jordon Food Company	929	0.0	0.0	100.0	ONB		14|1 tbsp	5s2n
+0632674855923	Multigrain Nuggets by Nutrisystem	471	20.6	52.9	20.6	ONB		34|34 g	5s4x
+0639277576156	Blazin Blends, Memphis Style Bbq Seasoning by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1|1 g	5scx
+0630003703112	Traditional Italian Style Sopressata Salami by Black Bear	393	28.6	0.0	28.6	ONB		28|1 oz	5sfx
+0631602102528	El Charro, Pork Cracklins by El Charro	571	50.0	0.0	42.9	ONB		14|14 g	5sgs
+0632471720448	Steak Bits by Goldrush	250	46.4	7.1	5.4	ONB		28|28 g	5sjd
+0630614000259	Maple Chewnami Nibbles by Rising Tide Sea Vegetables	464	11.4	48.2	27.9	ONB		28|28 g	5sn7
+0636711115162	Ginger Ale by Cascade Ice	38	0.0	9.2	0.0	ONB		240|240 ml	5sp0
+0637159100307	Wild Game Marinade and Seasoning by Keith's Farm	250	0.0	50.0	0.0	ONB		2|2 g	5sp4
+0636711710046	Lemonade by Cascade Ice	0	0.0	0.0	0.0	ONB		473|1 can	5stp
+0631723028325	Chia & Sunflower Seed Crispbread, Chia & Sunflower Seed by Divina	440	16.0	56.0	14.0	ONB		25|1 piece	5stu
+0630271829699	Tzatziki Sauce by Real Foods	133	3.3	6.7	10.0	ONB		30|30 g	5syk
+0637480081467	Atkins Iced Coffee Protein Shake by Atkins	52	4.6	2.5	2.8	ONB		325|1 shake	5syp
+0638102678904	Macros Chocolate Chip Muffin by Zone Perfect	420	30.0	46.0	16.0	ONB		50|50 g	5t0f
+0634039000757	California Red Jalapeno and Garlic Olive Oil, California Red Jalapeno and Garlic by O Olive Oil	800	0.0	0.0	86.7	ONB		15|15 ml	5t33
+0639138518035	Rugen Fisch, Salmon Fillets Skinless and Boneless by Rugen Fisch Ag	160	18.0	0.0	10.0	ONB		100|100 g	5t5x
+0638102668691	High Protein Blueberry Crumble Bar by Zone Perfect	400	33.3	36.7	15.0	ONB		60|60 g	5t8u
+0634680168073	Easter Eggs Premium Sugar Cookie Mix by Gartner Studios	400	4.0	76.0	10.0	ONB		25|25 g	5te8
+0639385489973	Oasis Naturals, Roasted Garlic & Chives Hummus by Soccer Mom Inc.	167	6.7	16.7	10.0	ONB		30|30 g	5tkb
+0638031705726	Chao Slices by Field Roast	300	0.0	20.0	22.5	ONB		20|20 g	5tnb
+0637793031227	Fig Preserve by Mackays	250	0.0	65.0	0.0	ONB		20|1 tbsp	5tpo
+0632471444276	Teriyaki Beef Jerky by Goldrush	286	42.9	7.1	7.1	ONB		28|28 g	5tty
+0632432708775	Yerba Mate Ready to Drink by Guayaki	26	0.2	6.1	0.0	ONB		458|1 can	5tz6
+0636511007216	Day's, Blue Pop Soda by Day's Beverages Inc.	54	0.0	13.3	0.0	ONB		240|240 ml	5u0b
+0635519115381	Heartland Pepper & Garlic Spices by Urban Accents	0	0.0	0.0	0.0	ONB		0.8|0.8 g	5u7n
+0638102567017	Zone Perfect, Nutrition Bar, Sweet & Salty Cashew Pretzel by Zone Perfect	444	22.2	51.1	15.6	ONB		45|45 g	5u83
+0637440000064	Instant Spicy Beef Broth by Essence of lotus	312	12.5	37.5	12.5	ONB		8|8 g	5u97
+0639277011060	Harvest Hill, Ultra Creamy Frosting, Vanilla by Breckenridge Farms	412	0.0	70.6	14.7	ONB		34|34 g	5ucw
+0631723028110	Flatbread by Divina	433	10.0	70.0	11.7	ONB		30|30 g	3grc
+0637480025904	Strawberry Almond Bar by Atkins	417	31.2	41.7	18.8	ONB		48|1 bar	5ulw
+0634039000054	Sherry, Vinegar by O Olive Oil	33	0.0	6.7	0.0	ONB		15|15 ml	5unc
+0638031707706	Plant Based Queso by Field Roast	250	0.0	7.1	25.0	ONB		28|2 tbsp	5uo0
+0634418523822	Mini Gummi Butterliens by Albanese	300	5.0	72.5	0.0	ONB		40|13 piece	5uol
+0637480007535	Dark Chocolate Fudge Squares by Atkins	371	5.7	60.0	28.6	ONB		35|35 g	5uqj
+0632674580160	Fettuccine Alfredo by Nutrisystem	392	17.6	66.7	6.9	ONB		51|51 g	5uw8
+0638031613236	Buffalo Wings by Field Roast	318	12.9	27.1	17.6	ONB		85|85 g	5uwa
+0630003999355	Potato Salad by Black Bear	164	1.4	14.3	11.4	ONB		140|0.667 cup	4b9x
+0637776430870	American Homestead, Uncured Naturally Smoked Bacon Ends & Pieces by River Road Productions	464	7.1	0.0	46.4	ONB		28|1 oz	5v56
+0633090371301	Venice Bakery, Gluten-free Margherita Pizza by Lantern Post Company	165	5.1	24.0	5.1	ONB		79|79 g	5v7x
+0632432911403	Guayaki Raspberry Revolution Organic Energy Drink by Guayaki	19	0.0	4.4	0.0	ONB		473|1 bottle	5v98
+0637793000933	Three Fruit Marmalade by Mackays	250	0.0	70.0	0.0	ONB		20|1 tbsp	5vap
+0639713990607	Himalayan Salt by Casa Silguero	0	0.0	0.0	0.0	ONB		0.8|0.125 tsp	5vfh
+0637480091442	Orange Chicken Grilled White Meat Chicken With Edamame, Bok Choy, Celery, Green Onions and Carrots in an Orange Sauce by Atkins	161	10.6	3.9	11.8	ONB		255|255 g	5vhn
+0639001460959	Apple Mandarin Chai Juice by Blue Lake Citrus Products Llc	51	0.3	12.7	0.0	ONB		355|355 ml	5vpp
+0638882000612	Stahlbush Island Farms, Cut Spinach by Stahlbush	35	3.5	4.7	0.6	ONB		85|85 g	5vuw
+0639277227164	Supreme Tradition, Salt Free Seasoning by Breckenridge Farms	0	0.0	0.0	0.0	ONB		0.7|0.7 g	5wgh
+0638102664143	Strawberry Shortcake Bars, Strawberry by Zone Perfect	425	27.5	47.5	15.0	ONB		40|40 g	5wow
+0638102664174	Hot Chocolate Marshmallow Energy Caffeinated Bar by Zone Perfect	425	27.5	47.5	15.0	ONB		40|40 g	35aq
+0634418622822	Albanese, Triple Dipped Malt Balls by Albanese	550	7.5	60.0	30.0	ONB		40|40 g	5wzr
+0634660607301	Wilmot Farms, Sharp Cheddar Cheese by The Deli Source	393	25.0	3.6	32.1	ONB		28|28 g	5cbe
+0637480046060	Chocolate Chip Granola Bar by Atkins	417	35.4	37.5	18.8	ONB		48|1 bar	3au1
+0639138877088	Fried Herring in Spicy Marinade by Rugen Fisch Ag	190	13.0	6.0	13.0	ONB		100|100 g	5x8r
+0632963756665	Boone Barr, Energy Bar, Dark Chocolate Banana by Dakota Dairy Specialties	493	10.0	57.7	25.0	ONB		64|64 g	5xah
+0637910000020	High Caffeine Orange Guarana Soda by Bawls Acquisition Llc	40	0.0	9.7	0.0	ONB		237|237 ml	5xej
+0631723522410	Organic Whole Green Olive Mix by Divina	233	0.0	0.0	23.3	ONB		15|15 g	5xg3
+0632432963044	Yerba Mate Loose Leaf Tea by Guayaki	167	0.0	33.3	0.0	ONB		3|1.5 tsp	5xi4
+0634418523723	Gummi Awesome Blossoms by Albanese	300	5.0	72.5	0.0	ONB		40|40 g	5xiv
+0634660104787	Colby Jack Cheese, Colby Jack by The Deli Source	393	25.0	3.6	32.1	ONB		28|1 oz	5xp8
+0632930413928	Silva Regal Spanish, Sherry Vinegar, Sherry by Silva	0	0.0	0.0	0.0	ONB		15|15 ml	5xv1
+0635519181447	Urban Accents, Brazilian Style Churrasco Seasoning Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.9|0.9 g	5xyi
+0634654607959	Outer Aisle, Cauliflower Sandwich Thins, Cauliflower by Asm/Advanced Sports Marketing	156	12.5	6.2	7.8	ONB		32|1 piece	5y0h
+0639277172402	Kajun Fire, Hot Sauce, Habanero by Breckenridge Farms	0	0.0	0.0	0.0	ONB		5|5 ml	5y1w
+0633456114115	Fruit N' Gel by Raymundo s	20	1.0	3.0	0.0	ONB		99|1 cup	5y4x
+0630003540069	Polka Kielbasa by Black Bear	286	10.7	1.8	25.0	ONB		112|1 frank	5y5q
+0635209101038	Sea Salt Popcorn by Tiny But Mighty Popcorn	571	7.1	42.9	42.9	ONB		14|14 g	5y9w
+0633622300571	Tapenade Cheese Curds by Yancey's Fancy Inc.	357	21.4	0.0	28.6	ONB		28|28 g	5yds
+0632963756689	Boone Barr, Boone Bar Protein, Apple Cinnamon by Dakota Dairy Specialties	409	17.7	56.2	12.7	ONB		64|64 g	5ye5
+0632471717189	Smokie Beef Sticks by Goldrush	357	28.6	7.1	25.0	ONB		28|28 g	5ygo
+0635992042983	Apple Crisp by Nova	381	7.1	69.0	8.3	ONB		42|42 g	5yhi
+0639277467850	Pitted Olives by Breckenridge Farms	233	0.0	6.7	20.0	ONB		15|15 g	5yjh
+0639277066725	Greenbrier International, Marshmallow Rose by Breckenridge Farms	350	2.5	87.5	0.0	ONB		40|40 g	5ymj
+0631723203883	Caramelized Onion Jam by Divina	267	0.0	33.3	11.7	ONB		30|2 tbsp	5yn6
+0638102201010	Chocolate Peanut Butter Nutrition Bar by Zone Perfect	420	28.0	48.0	14.0	ONB		50|1 bar	5ypp
+0637480084314	Protein - Rich Shake by Atkins	49	4.6	2.5	2.8	ONB		325|1 shake	1t3r
+0637480041041	Chocolate Chip Granola Meal Bar by Atkins	417	35.4	37.5	18.8	ONB		48|1 bar	5yyz
+0637480004503	Caramel Bar by Atkins	396	31.2	35.4	18.8	ONB		48|1 bar	5z45
+0632432333304	Cranberry Pomegranate Sparkling Organic Yerba Mate by Guayaki	28	0.3	7.0	0.0	ONB		355|355 ml	5z4g
+0633600502300	Lightly Smoked Portuguese Sardines in Extra Virgin Olive Oil by Bela	218	23.6	0.0	12.7	ONB		55|0.25 cup	5zce
+0635617000190	Wicked Pickle Chips by Wickles	89	0.0	25.0	0.0	ONB		28|4.5 slice	5zju
+0638102673282	Chocolate Marshmallow Zone Perfect Bar by Zone Perfect	45	9.1	1.8	0.3	ONB		330|11 oz	5zqo
+0639266944898	Organic Thin & Crispy White Chocolate Chip Cookies Steve & Andy's by Steve & Andy's	467	6.7	73.3	16.7	ONB		17|1 cookie	5zva
+0638102203106	Fudge Graham Protein Bars by Zone Perfect	440	28.0	50.0	14.0	ONB		50|1 bar	5zvh
+0639277724007	Dill Chips Breckenridge Farms by Breckenridge Farms	0	0.0	3.6	0.0	ONB		28|1 oz	5zws
+0638882002104	Organic Butternut Squash Puree Farmers Market by Stahlbush	38	0.8	10.8	0.0	ONB		100|0.5 cup	5zx8
+0637480061063	Dark Chocolate Royale Protein-Rich Shake by Atkins	49	4.6	1.9	3.1	ONB		325|11 oz	5zyg
+0636711605205	Cranberry Pomegranate Flavored Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		240|1 bottle	603e
+0638102532817	Double Dark Chocolate Nutrition Bar by Zone Perfect	422	26.7	48.9	13.3	ONB		45|1 bar	608g
+0631723211109	Organic Fire Roasted Sweet Peppers by Divina	17	0.0	3.3	0.0	ONB		30|0.5 pepper	60eq
+0637480061025	Creamy Vanilla Shake by Atkins	49	4.6	2.1	2.8	ONB		325|11 oz	60f0
+0634418217035	Triple Dipped Malt Balls by Albanese	500	6.7	60.0	30.0	ONB		30|30 g	4y2h
+0635617017167	Dirty Dill Spears by Wickles	18	0.0	3.6	0.0	ONB		28|1 slice	60jd
+0638102641069	Chocolate Chip Cookie Dough Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|1 bar	60s3
+0634418501004	Wild Fruit Gummy Bears by Albanese	300	5.0	75.0	0.0	ONB		40|12 piece	60tp
+0638031705719	Garden Herb with Black Pepper Chao Slices by Field Roast	300	0.0	20.0	22.5	ONB		20|1 slice	60ub
+0639277549730	Original Pancake Syrup Breckenridge Farms by Breckenridge Farms	167	0.0	40.0	0.0	ONB		30|2 tbsp	60ul
+0636289170808	Grass Fed Beef Chorizo by Strauss	223	17.9	2.7	15.2	ONB		112|112 g	60ur
+0631803000111	Chopped Dates by Sun Date	300	2.5	82.5	0.0	ONB		40|1.4 oz	60v3
+0631723203807	Fig Spread by Divina	300	0.0	80.0	0.0	ONB		20|1 tbsp	6174
+0637480025027	Chocolate Peanut Butter Protein Meal Bars by Atkins	400	26.7	38.3	25.0	ONB		60|1 bar	619t
+0637480021012	Chocolate Peanut Butter Meal Bar by Atkins	400	26.7	38.3	25.0	ONB		60|1 bar	61cd
+0637480025805	Cookies & Creme Protein-Rich Meal Bar by Atkins	400	28.0	44.0	22.0	ONB		50|1 bar	61nx
+0638031612161	Spicy Mexican Chipotle Plant-Based Sausage by Field Roast	250	30.4	12.0	8.7	ONB		92|1 sausage	61o1
+0639277232649	Cinnamon Sugar Breckenridge Farms by Breckenridge Farms	375	0.0	100.0	0.0	ONB		4|1 tsp	61pb
+0638102635105	Salted Caramel Brownie Bars by Zone Perfect	444	22.2	44.4	20.0	ONB		45|1 bar	61ye
+0637480034036	Lemon Vanilla Protein Wafer Crisps Bar by Atkins	528	27.8	25.0	38.9	ONB		36|1 bar	627a
+0634418217028	Dried Blueberries, Milk Chocolate by Albanese	450	5.0	67.5	20.0	ONB		40|22 piece	62dx
+0630003275091	Cooked Ham by Black Bear	93	18.5	1.9	1.9	ONB		54|3 slice	62e7
+0638102201416	Strawberry Yogurt Bars by Zone Perfect	420	28.0	50.0	12.0	ONB		50|1 bar	62e8
+0637480035408	Triple Chocolate Snack Bar by Atkins	400	30.0	42.5	22.5	ONB		40|1 bar	62fp
+0635519125021	Plant Based Korean BBQ Sweet Black Garlic Ground Veggie Meatless Mix by Urban Accents	300	40.0	40.0	2.5	ONB		20|0.2 package	62mb
+0638031612192	Caramelized Onions & Beer Plant-Based Bratwurst by Field Roast	261	27.2	10.9	12.0	ONB		92|1 sausage	62oe
+0633148100013	Clasico Seasoning by Tajín	0	0.0	0.0	0.0	ONB	cl sico	1|0.25 tsp	jl5
+0632432737775	Revel Berry Yerba Mate by Guayaki	26	0.2	6.1	0.0	ONB		458|1 can	kc0
+0636711600705	Pink Grapefruit Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB	flavored	509|1 bottle	keq
+0637480061032	Strawberry Protein Shake by Atkins	49	4.6	0.6	2.8	ONB	rich	325|11 fl oz	kgg
+0637480045049	Peanut Butter Granola Bar by Atkins	458	33.3	37.5	22.9	ONB	protein rich meal	48|1 bar	kk1
+0637480000208	Nacho Cheese Protein Chips by Atkins	438	40.6	25.0	25.0	ONB	flavor	32|1 bag	kkw
+0637480061018	Milk Chocolate Delight Shake by Atkins	49	4.6	2.1	2.8	ONB	protein rich	325|1 shake	ko8
+0638031612154	Italian Garlic & Fennel Meatless Sausage by Field Roast	239	27.2	14.1	8.7	ONB	and plant based	92|1 sausage	kvc
+0632432757773	Organic Enlighten Mint Yerba Mate by Guayaki	26	0.2	6.3	0.0	ONB		458|1 can	kvt
+0637480054607	Strawberry Cheesecake Bar by Atkins	382	20.6	44.1	23.5	ONB	dessert	34|1 bar	ky9
+0633148100556	Classic Seasoning by Tajin	0	0.0	0.0	0.0	ONB		1|0.25 tsp	l6l
+0631723202916	Organic Pitted Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|4 olives	ldc
+0638102202093	Chocolate Mint Nutrition Bar by Zone Perfect	440	28.0	60.0	12.0	ONB		50|1 bar	lht
+0638031612178	Smoked Apple & Sage Sausage by Field Roast	239	25.0	17.4	8.7	ONB	plant based	92|1 sausage	lmp
+0639277415073	Bread & Butter Chips Breckenridge Farms by Breckenridge Farms	107	0.0	25.0	0.0	ONB		28|1 oz	lsa
+0637480000666	Caramel Almond Cluster by Atkins	385	7.7	50.0	30.8	ONB		26|1 cluster	lwi
+0638882002005	Organic Pumpkin Puree Stahlbush by Stahlbush	38	0.8	9.2	0.0	ONB		130|0.5 cup	m01
+0636711605328	Strawberry Lemonade Flavored Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		240|1 bottle	mbw
+0638031706709	Creamy Original Vegan Shreds by Field Roast	286	0.0	21.4	21.4	ONB		28|1 oz	me8
+0638031612185	Classic Smoked Plant-Based Frankfurter by Field Roast	250	26.3	9.2	13.2	ONB		76|1 item	mfw
+0637480035453	Peanut Butter Protein Wafer Crisps Snack by Atkins	528	27.8	25.0	38.9	ONB		36|1 bar	mge
+0637480061070	Iced Coffee Protein Shake by Atkins	49	4.6	1.5	3.1	ONB		325|11 oz	mlq
+0631656603804	Plant-Based Nutritional Shake by Purely Inspired	368	52.6	26.3	5.3	ONB		38|2 scoop	mm1
+0637480020848	Chocolate Peanut Butter Protein Meal Bar by Atkins	417	26.7	38.3	23.3	ONB		60|1 bar	mn4
+0639277723994	Kosher Spears Breckenridge Farms by Breckenridge Farms	18	0.0	3.6	0.0	ONB		28|1 oz	mn9
+0637480065139	Iced Coffee Protein Shake by Atkins	49	4.6	1.5	3.1	ONB		325|11 oz	mlq
+0634418523600	12 Flavor Gummi Bears by Albanese	312	3.1	68.8	0.0	ONB		32|9 piece	mya
+0637480075022	Endulge Caramel Nut Chew Treat Bars by Atkins	382	14.7	47.1	23.5	ONB		34|	myp
+0639266944928	Cookies by Steve & Andy's	467	6.7	60.0	23.3	ONB		15|1 cookie	n3w
+0636910500981	Yellow Corn Tortilla Chips by Sunneen	250	3.6	53.6	7.1	ONB		28|1 oz	n40
+0635209102042	Tiny but Mighty Popcorn by Tiny But Mighty Popcorn	500	6.7	53.3	30.0	ONB		30|2 tbsp	n79
+0639138513238	Smoked Herring Fillets Filets De Hareng Fumes by Rugen Fisch Ag	380	15.0	0.0	36.0	ONB		100|	n8a
+0633622555711	Yancey's Fancy, Cheddar Cheese, Horseradish by Yancey's Fancy Inc.	393	21.4	0.0	32.1	ONB		28|1 oz	naj
+0636817902659	Salsa Guacamole by Zaaschila	167	3.3	20.0	6.7	ONB		30|	ncu
+0634608004728	Naked Mussels in Garlic Butter Sauce by North Coast Seafoods	64	6.4	7.1	1.1	ONB		140|5 oz	ncx
+0633422849799	Mycobrew Mocha Superfood Mushroom Mycelium by Host Defense	400	13.3	73.3	6.7	ONB		15|1 packet	nde
+0634039000016	Organic Crushed Meyer Lemon Olive Oil by O Olive Oil	800	0.0	0.0	86.7	ONB		15|	nf9
+0633456050185	Caramel Flan by Raymundo s	97	1.8	16.8	2.6	ONB		113|1 cup	nga
+0635381036050	Ciabatta Rolls by New French Bakery	224	7.1	41.2	2.4	ONB		85|1 roll	ngv
+0635617022192	Dirty Okra Dill Pickles by Wickles	18	0.0	3.6	0.0	ONB		28|	niw
+0631723006002	Dolmas, Stuffed Grape Leaves by Divina	133	1.7	16.7	6.7	ONB		60|2 piece	nuc
+0631723203876	Peruvian Pepper Jam by Divina	200	0.0	50.0	0.0	ONB		30|1 tbsp	nvw
+0638031705702	Creamy Original Vegan Slices by Field Roast	300	0.0	20.0	22.5	ONB		20|1 slice	nwj
+0633600502331	Lightly Smoked Portuguese Sardines in Cayenne Pepper Flavored Extract Virgin Olive Oil by Bela	200	23.6	0.0	12.7	ONB		55|0.25 cup	o15
+0631723212410	Organic Olive Mix by Divina	233	0.0	6.7	23.3	ONB		15|3 olive	o5h
+0638102204738	Chocolate Peanut Butter Bars by Zone Perfect	440	28.0	48.0	16.0	ONB		50|1 bar	of7
+0637480075428	Nutty Fudge Brownie Endulge Treat Bar by Atkins	425	17.5	45.0	30.0	ONB		40|	ohb
+0637480077057	Peanut Butter Flavored Treat Cups by Atkins	471	5.9	52.9	35.3	ONB		34|	oi0
+0638882000506	Broccoli Florets Stahlbush by Stahlbush	29	3.5	5.9	0.0	ONB		89|0.5 cup	ol5
+0636289121862	Boneless Strip Steak by Strauss	223	20.5	0.0	15.2	ONB		112|	ov7
+0634418523280	Sour Gummi Bears by Albanese	333	3.3	73.3	0.0	ONB		30|8 piece	p37
+0634418523839	Peach Rings by Albanese	300	3.3	73.3	0.0	ONB		30|4 piece	p6b
+0637480022774	Chocolate Peanut Butter Protein Meal Pretzel Bars by Atkins	417	33.3	37.5	20.8	ONB		48|1 bar	p6w
+0637480034449	Lemon Bar by Atkins	400	32.5	37.5	17.5	ONB		40|1 bar	pa4
+0632432333205	Grapefruit Ginger Sparkling Organic Yerba Mate by Guayaki	13	0.0	3.1	0.0	ONB		240|	pb5
+0639277176547	Worcestershire Sauce Breckenridge Farms by Breckenridge Farms	100	0.0	20.0	0.0	ONB		5|1 tsp	pkd
+0631723201100	Roasted Sweet Peppers by Divina	33	0.0	3.3	0.0	ONB		30|0.5 pepper	pkh
+0631656716719	Whey Protein by Purely Inspired	362	63.8	17.0	5.3	ONB		47|1 scoop	pma
+0634418523914	Sour Flavor Gummi Bears by Albanese	333	3.3	73.3	0.0	ONB		30|8 piece	pp5
+0636711606769	Kiwi Strawberry Natural Kiwi Strawberry Flavored Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		240|1 bottle	prt
+0638031706747	Mexican Style Blend Vegan Shreds by Field Roast	286	0.0	21.4	21.4	ONB		28|1 oz	q23
+0638031605033	Smoked Tomato Deli Slices by Field Roast	218	27.3	10.9	6.4	ONB		55|	q3t
+0637480000697	Peanut Butter Cups by Atkins	533	10.0	40.0	46.7	ONB		30|1 cup	qbv
+0638031002511	Signature Stadium Dogs by Field Roast	234	10.6	14.9	14.9	ONB		47|	qdp
+0632432000046	Tropical Uprising Organic Yerba Mate by Guayaki	13	0.0	2.8	0.0	ONB		458|16 oz	qkh
+0638102203090	Fudge Graham Nutrition Bar by Zone Perfect	420	28.0	46.0	14.0	ONB		50|1 bar	ql5
+0631723212700	Pitted Green Olives by Divina	133	0.0	6.7	13.3	ONB		15|3 olive	qm5
+0637480074308	Double Chocolate Chip Protein Cookies by Atkins	410	25.6	35.9	25.6	ONB		39|	qug
+0636711600101	Black Raspberry Flavored Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		240|1 bottle	qun
+0635617038353	Dirty Dill Cocktail Cornichons by Wickles	18	0.0	3.6	0.0	ONB		28|8 pickle	r4v
+0638031611805	Apple & Maple Plant Based Breakfast Sausages by Field Roast	250	25.0	13.6	10.2	ONB		44|	r7y
+0632432728773	Orange Exuberance Organic Yerba Mate by Guayaki	26	0.2	6.3	0.0	ONB		240|	r86
+0637480065078	Strawberry Shake by Atkins	49	4.6	2.1	2.8	ONB		325|1 shake	ref
+0637480711500	Peanut Butter Flavored Treat Cups by Atkins	471	5.9	52.9	35.3	ONB		34|	oi0
+0637480003339	Caramel Chocolate Nut Roll Bar by Atkins	409	15.9	45.4	27.3	ONB		44|1 bar	rit
+0631723202206	Pitted Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|4 olive	roh
+0635617001029	Wicked Okra by Wickles	125	5.4	28.6	0.0	ONB		28|1 slice	rq9
+0638031605019	Vegetarian Deli Slices - Lentil Sage by Field Roast	255	30.9	10.9	9.1	ONB		55|	rrq
+0635519140802	Veggie Roaster Seasoning Blend, Balsamic & Roasted Onion by Urban Accents	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	s3s
+0639266944874	Organic Thin & Crispy Chocolate Chip Cookies Steve & Andy's by Steve & Andy's	533	6.7	66.7	23.3	ONB		17|1 cookie	s8f
+0635617001012	Spicy Red Sandwich Spread by Wickles	33	0.0	6.7	0.0	ONB		15|1 tbsp	sb8
+0635617023229	Dirty Dill Baby Dills by Wickles	18	0.0	3.6	0.0	ONB		28|1 slice	se3
+0631723211048	Organic Pitted Castelvetrano Olives by Divina	233	0.0	6.7	23.3	ONB		15|4 olive	skb
+0638102204721	Fudge Graham Bars by Zone Perfect	440	28.0	50.0	14.0	ONB		50|1 bar	sm5
+0637480075060	Chocolate Coconut Flavored Treat Bars by Atkins	425	10.0	47.5	30.0	ONB		40|	spn
+0634418523488	Flavor Gummi Bears by Albanese	325	5.0	75.0	0.0	ONB		40|11 piece	sr2
+0639277229465	Minced Garlic Breckenridge Farms by Breckenridge Farms	100	0.0	20.0	0.0	ONB		5|1 tsp	ssw
+0631656712766	Collagen Peptides by Purely Inspired	350	90.0	0.0	0.0	ONB		20|	sud
+0631803000074	Pitted Dates by Sun Date	300	2.5	77.5	0.0	ONB		40|5 date	suv
+0636711609241	Cherry Flavored Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		509|	t3p
+0638882000889	Sliced Beets Stahlbush by Stahlbush	41	1.2	9.4	0.0	ONB		85|0.5 cup	t9g
+0638102532848	Dark Chocolate Almond Nutrition Bar by Zone Perfect	422	26.7	48.9	13.3	ONB		45|1 bar	tcp
+0638102677181	Oatmeal Chocolate Chunk Zone Perfect Bar by Zone Perfect	450	25.0	45.0	20.0	ONB		40|1 bar	tcw
+0631723200455	Olives Stuffed With Blue Cheese by Divina	200	0.0	6.7	16.7	ONB		15|2 olive	ti8
+0637480061087	Cafe Caramel Protein-Rich Shake by Atkins	49	4.6	0.9	3.1	ONB		325|11 oz	tmf
+0637480000635	Vanilla Caramel Pretzel Bar by Atkins	383	25.0	43.3	20.0	ONB		60|1 bar	tp7
+0634418524515	Mini Gummi Worms by Albanese	300	3.3	70.0	0.0	ONB		30|6.5 piece	tvw
+0637480000246	Ranch Protein Chips by Atkins	438	40.6	25.0	21.9	ONB		32|1 bag	tzq
+0632432000176	Peach Revival Organic Yerba Mate by Guayaki	4	0.0	0.9	0.0	ONB		458|16 oz	u2j
+0635617000022	Original Relish by Wickles	100	0.0	26.7	0.0	ONB		15|1 tbsp	uar
+0637480014090	Sesame Chicken Stir-fry Grilled White Meat Chicken With Pasta, Broccoli, Green Beans and Red Bell Peppers in a Sesame Sauce by Atkins	129	11.4	7.5	7.5	ONB		255|1 tray	ujo
+0638031725700	Creamy Mac 'n Chao by Field Roast	135	2.6	19.2	5.5	ONB		312|1 package	uku
+0630557197344	Wild Sockeye Salmon Portions by Copper River Seafoods	153	21.8	0.0	7.1	ONB		170|	uoy
+0637793001053	Lemon Curd by Mackays	350	0.0	70.0	5.0	ONB		20|	utp
+0638882002036	Organic Sweet Potato by Stahlbush	80	1.6	17.6	0.0	ONB		125|0.5 cup	uwy
+0639192803207	Steamed Bread by Khong Guan Corporation	307	6.7	69.3	1.3	ONB		75|	uy1
+0634660315022	Marbled Creamy White Cheddar Blended With Yellow Cheddar Cheese by The Deli Source	393	25.0	0.0	32.1	ONB		28|	v28
+0639302650691	Vegetarian Chili by Grainful	88	3.9	12.7	2.5	ONB		283|	v4q
+0636289054214	Veal Bratwurst by Strauss	271	15.3	1.2	22.4	ONB		85|	vd2
+0633622436034	New York's Artisan Cheese by Yancey's Fancy Inc.	357	21.4	0.0	28.6	ONB		28|1 oz	vgw
+0636289124009	Uncured Beef Summer Sausage by Strauss	357	16.1	1.8	32.1	ONB		56|	vhl
+0639277078537	Peanut Butter Spread Honey by Breckenridge Farms	531	18.8	37.5	37.5	ONB		32|2 tbsp	vj2
+0639246070401	Bloody Mary Mix by Wine Country Kitchens	12	0.8	3.3	0.0	ONB		121.7|	vnp
+0630557410047	Alaskan Sockeye Salmon Portions by Copper River Seafoods	153	21.8	0.0	7.1	ONB		170|	vpp
+0638102673008	Butter Coffee Shake, Butter Coffee by Zone Perfect	62	3.1	0.9	5.2	ONB		325|	vqj
+0637298704008	El Monte Spices, Spicy Peanuts by La Poblana Foods Inc.	571	25.0	25.0	42.9	ONB		28|	vx5
+0632210015088	Csm Bakery Products, Heath Toffee Delightful Gourmet Cookies by Csm Bakery Products Na	465	4.7	62.8	20.9	ONB		43|	war
+0636431706602	Sharp Cheddar Style Aged Nutcheese Sliced by Life Is Life Llc	293	0.0	21.4	25.0	ONB		28|	wdt
+0632181499641	Smoked Snack Sticks by Any River Entertainment	214	28.6	0.0	7.1	ONB		14|	wua
+0632351000578	Bread Pudding by Companion	307	4.4	43.4	12.4	ONB		113|	wxh
+0637480006835	French Vanilla Shake by Atkins	49	4.6	0.6	2.8	ONB		325|	x3p
+0636289121435	Grass Fed Beef by Strauss	232	17.9	0.0	17.9	ONB		112|4 oz	x65
+0637480002080	Strawberry Shortcake Protein Meal Bar by Atkins	396	31.2	37.5	20.8	ONB		48|1 bar	xaw
+0636289118442	Grass Fed Beef by Strauss	232	17.9	0.0	17.9	ONB		112|4 oz	x65
+0632684409277	Peanut Punch by Spike Industries Limited	125	5.8	8.3	7.9	ONB		240|	xio
+0636910000948	Vegetarian Tuna Sub by Sunneen	220	11.5	21.5	9.5	ONB		200|1 sandwich	xjm
+0638031684168	Plant-based Breakfast Sausage Patties by Field Roast	267	20.0	6.7	20.0	ONB		60|1 patty	xmn
+0630557910042	Wild Alaskan Marinated Sockeye Salmon by Copper River Seafoods	171	21.2	0.7	11.0	ONB		146|	y6p
+0634680176030	Premium Biscuit Mix by Gartner Studios	393	10.7	60.7	10.7	ONB		28|	ygh
+0638102582720	Cinnamon Roll Nutrition Bars by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	yrx
+0639277218100	Light Italian Dressing by Breckenridge Farms	50	0.0	10.0	0.0	ONB		30|2 tbsp	yss
+0633456115334	Rice Pudding by Raymundo s	115	2.6	22.0	2.0	ONB		227|1 cup	yv2
+0632963756696	All Natural Whole Food Energy Bar by Dakota Dairy Specialties	459	10.3	51.7	23.3	ONB		64|	ywk
+0636910000085	Stedda Tuna Salad by Sunneen	212	16.2	17.2	9.1	ONB		99|0.666 cup	z9d
+0638102627445	Fudge Graham Nutrition Bars, Fudge Graham by Zone Perfect	420	28.0	46.0	14.0	ONB		50|	zcw
+0637480060448	Cookies & Creme Shake by Atkins	49	4.6	0.9	2.8	ONB		325|11 oz	ziv
+0633422756592	Mycobrew by Host Defense	400	13.3	73.3	6.7	ONB		15|1 packet	zmq
+0636841073042	Ramlinger Farms, Handpicked Berry Jubilee by Remlinger Farms	63	0.7	15.5	0.0	ONB		142|	zqy
+0636046701009	Harney & Sons Organic Lemonade by Harney & Sons Tea Corp.	42	0.0	12.3	0.0	ONB		473|16 fluid	zvs
+0637480064149	Protein-rich Energy Shake by Atkins	52	4.6	2.8	2.8	ONB		325|1 shake	103b
+0639277724014	Sweet Relish by Breckenridge Farms	133	0.0	33.3	0.0	ONB		15|	106g
+0639792119593	Fresh Squeezed Orange Juice by Juiceco	42	0.8	11.2	0.0	ONB		240|	10jd
+0636711603508	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0632674855671	Nutrisystem, Cookies, Chocolate Chip by Nutrisystem	417	19.4	50.0	16.7	ONB		36|	10lh
+0634660104435	Grated Parmesan Cheese, Parmesan by The Deli Source	400	40.0	0.0	20.0	ONB		5|1 tbsp	10r5
+0637480075206	Treat by Atkins	429	3.6	53.6	35.7	ONB		28|2 pack	10ry
+0638102646422	Snacks Bars by Zone Perfect	444	15.6	42.2	26.7	ONB		45|	10s4
+0639713216158	Honey Roasted Peanuts by Casa Silguero	533	23.3	26.7	40.0	ONB		30|0.25 cup	10sc
+0638102585011	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0637480060943	Protein-rich Shake Mocha Latte by Atkins	52	4.6	2.1	2.8	ONB		325|1 shake	10y0
+0632687051381	Mango Salsa by Granny's Kitchen	83	0.0	20.0	0.0	ONB		30|	10z7
+0639277222435	Christmas House, Lollipop Rings by Breckenridge Farms	400	0.0	100.0	0.0	ONB		10|	111p
+0634002004270	Paradise Jellies, Spicy Fruit Jelly, Florida Orange by Burley Bbq	250	0.0	78.6	0.0	ONB		14|	119p
+0639001433069	Noble, Organic Juice, Orange by Blue Lake Citrus Products Llc	46	0.8	12.1	0.0	ONB		240|	119v
+0637480038836	Snack Bars by Atkins	409	15.9	45.4	27.3	ONB		44|1 bar	11oj
+0637480025300	Bar by Atkins	367	21.7	53.3	16.7	ONB		60|1 bar	11s8
+0638102201454	Zone Perfect, Nutrition Bars, Strawberry Yogurt, Strawberry Yogurt by Zone Perfect	420	28.0	50.0	12.0	ONB		50|	11uu
+0639372024026	Protein Bar by Supreme Protein	400	30.0	38.0	16.0	ONB		50|1 bar	12f9
+0639277011077	Harvest Hill, Ultra Creamy Frosting, Chocolate by Breckenridge Farms	382	0.0	64.7	14.7	ONB		34|	12lf
+0636511007308	Soda Beverages by Day's Beverages Inc.	37	0.0	13.5	0.0	ONB		355|	12mg
+0635910000552	Red Sliced Apples by City Of Hope	53	0.0	12.3	0.0	ONB		57|1 bag	12pb
+0634680196069	Duff Goldman, Tylina, Red Velvet Brownies by Gartner Studios	300	2.5	62.5	5.0	ONB		40|	12pv
+0639277003300	Greenbrier International, Candy, Natural Peppermint Flavor by Breckenridge Farms	417	0.0	100.0	0.0	ONB		12|	12yt
+0632674856937	Dark Chocolate Nut Entree Keto Friendly Bar, Dark Chocolate by Nutrisystem	475	20.0	32.5	37.5	ONB		40|1 bar	135j
+0635078960361	Carrot Snack Cake by Empire Commissary	380	4.2	50.7	18.3	ONB		71|	139v
+0639759000384	Sweet & Spicy Dolmas by Palirria	173	1.8	22.7	8.2	ONB		110|	13c9
+0637793003781	Mrs Bridges, Curd, Lemon by Mackays	350	0.0	70.0	5.0	ONB		20|1 tbsp	13it
+0639277222237	Island Choice by Breckenridge Farms	600	16.7	30.0	46.7	ONB		30|0.25 cup	13qb
+0631782001536	Rubicon Bakers, Handcrafted Chocolate Streusel Muffins by Rubicon Enterprises	366	5.6	53.5	15.5	ONB		71|	13rb
+0636711903622	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0638102664129	Revitalize for Mental Focus Bars by Zone Perfect	425	27.5	47.5	15.0	ONB		40|	13w7
+0636910500844	Roasted Garlic Pita Chips by Sunneen	321	10.7	39.3	14.3	ONB		28|1 oz	13ye
+0636431706619	Sliced Pepper Cheese Style Nut Cheese by Life Is Life Llc	293	0.0	21.4	25.0	ONB		28|	13yz
+0639277145048	Breckenridge Farms Kosher Sandwich Slices by Breckenridge Farms	18	0.0	3.6	0.0	ONB		28|	14kt
+0638102674982	Macros Birthday Cake Nutrition Bars by Zone Perfect	420	30.0	42.0	14.0	ONB		50|	14tu
+0637480055321	Snack Bar by Atkins	450	15.0	45.0	35.0	ONB		40|	14w9
+0634319200136	Low-moisture Part-skim Shredded Mozzarella Cheese by Sherwood Food Distributors Llc	321	25.0	3.6	21.4	ONB		28|	14x4
+0637480074209	Protein Cookies by Atkins	385	25.6	38.5	23.1	ONB		39|1 cookie	14x7
+0637152001946	Spring Roll by Sushi House	159	6.3	28.6	0.0	ONB		63|3 piece	158x
+0637480001298	Chocolate Chip Cheesecake by Atkins	353	23.5	44.1	17.6	ONB		34|1 bar	159f
+0633456120123	Aguas Frescas Gel by Raymundo s	61	1.0	15.2	0.0	ONB		99|	15aa
+0635519140956	Spicy Chili Lime Seasoning Blend by Urban Accents	0	0.0	0.0	0.0	ONB		0.6|	15cn
+0639277498106	Original Chocolate Chip Cookies, Chocolate Chip by Breckenridge Farms	438	6.2	62.5	18.8	ONB		32|	15cv
+0637480064132	Cream Shake by Atkins	46	4.6	0.8	2.8	ONB		500|16.9 oz	15do
+0639277001290	Green Tea by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1|	15ry
+0638102662040	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0638882000940	Crazy Corn by Stahlbush	94	2.4	22.4	0.6	ONB		85|0.5 cup	15vq
+0639713992779	Chad's Carolina Corn, Gourmet Popcorn, Caramel Corn by Casa Silguero	425	3.6	71.4	14.3	ONB		28|	15wr
+0638632199931	Aged Nutcheese by Life Is Life Llc.	293	0.0	21.4	25.0	ONB		28|	15xu
+0632351003708	Pretzel Dipping Sauce by Companion	533	0.0	26.7	46.7	ONB		15|1 tbsp	1635
+0639277404978	Raspberry Preserves by Breckenridge Farms	250	0.0	65.0	0.0	ONB		20|1 tbsp	1699
+0635078960392	Red Velvet Snack Cake by Empire Commissary	406	3.1	56.2	18.8	ONB		64|	16d3
+0638882000582	Stahlbush Island Farms, Cranberries by Stahlbush	52	0.0	12.5	0.0	ONB		48|	16ep
+0637910027836	Guarana Soda by Bawls Acquisition Llc	40	0.0	9.7	0.0	ONB		237|	16np
+0637480045728	Lift Protein Bar by Atkins	333	35.0	41.7	7.5	ONB		60|1 bar	1743
+0633016043015	Crispy Coated French Fried Potatoes by B'Gan	188	2.4	24.7	8.2	ONB		85|	175u
+0630003999874	Potato & Egg Salad by Black Bear	166	3.2	14.6	10.2	ONB		157|0.667 cup	1772
+0634924136288	Irish Breakfast Tea by Barry's Tea	0	0.0	0.0	0.0	ONB		3.1|	1779
+0632351000103	Traditional Croissants by Companion	439	7.0	42.1	26.3	ONB		57|2 oz	17cs
+0636711710008	Cascade Ice by Cascade Ice	0	0.0	0.0	0.0	ONB		473|1 can	17gg
+0630003555377	Classic Uncured Ham Steak by Black Bear	95	17.9	1.2	2.4	ONB		84|	17kq
+0638102533333	Zone Perfect, Nutrition Bars, Chocolate Mint, Chocolate Mint by Zone Perfect	440	28.0	60.0	12.0	ONB		50|	17oe
+0634418501240	Assorted Sour Inch Mini Neon Gummi Worms by Albanese	312	6.2	71.9	0.0	ONB		32|	17s7
+0636276807014	Silverpeak, Gummi Bars by Trade Segment Management	300	7.5	70.0	0.0	ONB		40|10 piece	17xh
+0636910500998	Yellow Corn Tequila Tortilla Chips by Sunneen	267	6.7	56.7	3.3	ONB		30|	17xk
+0639737315943	Runts Candy by Keeler & Dunkel	400	0.0	93.3	6.7	ONB		15|	182s
+0632432911007	Organic Yerba Mate Traditional Terere by Guayaki	21	0.0	5.3	0.0	ONB		473|1 bottle	187w
+0638102646620	Curate, Snack Bars, Marcona Almond & Apricot, Marcona Almond & Apricot by Zone Perfect	422	13.3	48.9	20.0	ONB		45|	18co
+0639989001076	Whole Heart of Palm by Intiyan	35	3.0	6.0	0.0	ONB		100|0.5 cup	18gg
+0636711115063	Hand Crafted Soda by Cascade Ice	38	0.0	9.2	0.0	ONB		240|	18hm
+0636092105875	Wine Lover's Chocolate, Chocolate, Pair With Champagne by Bridge International Co.	575	7.5	52.5	37.5	ONB		40|	18ke
+0639775070064	Meringue Cookies by Miss Meringue	333	3.3	80.0	0.0	ONB		30|	18pv
+0636711115186	Caffeine Free Soda by Cascade Ice	38	0.0	9.2	0.0	ONB		240|	18qd
+0632434027843	Blue Smoke, Sweet Onion Salsa, Hot by Blue Smoke	65	0.0	16.1	0.0	ONB		31|2 tbsp	196j
+0636711603546	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0638102646668	Harmonious Blend Marcona Almond & Apricot by Zone Perfect	422	13.3	48.9	20.0	ONB		45|	19e9
+0639759000209	Pasta Mia Penne Napolitana by Palirria	134	3.0	18.6	5.3	ONB		140|	19ib
+0637298704336	Curcuma Turmeric by La Poblana Foods Inc.	353	7.3	64.7	10.3	ONB		6.8|	19no
+0635519139035	Sea Salt & Herb Spiced Turkey Brine by Urban Accents	0	0.0	0.0	0.0	ONB		1.2|	19p8
+0639775070019	Miss Meringue, Meringue Cookies, Tahitian Vanilla Petites by Miss Meringue	333	3.3	83.3	0.0	ONB		30|7 cookie	19q3
+0635655691299	Granola Bar by Bakehouse	465	9.3	55.8	23.3	ONB		43|	19v2
+0636276221049	Fiesta Pico, Crayon Strawberry by Trade Segment Management	350	0.0	78.1	0.0	ONB		32|	19yv
+0635519115213	Kansas City Classic Rub Spices by Urban Accents	0	0.0	0.0	0.0	ONB		0.7|	1a73
+0638102672742	Vanilla Ice Cream High Protein Shake, Vanilla Ice Cream by Zone Perfect	45	9.1	1.5	0.3	ONB		330|	1aal
+0635596666905	Uncured Angus Beef Franks by Kelly Corned Beef Co.	288	12.5	1.2	26.2	ONB		80|	1ab2
+0639246070036	Napa Valley Heirloom Tomato co Organic Marinara Pasta Sauce by Wine Country Kitchens	39	0.8	4.6	1.5	ONB		129.5|	1aei
+0638031601479	Smokey Forager's Roast by Field Roast	220	21.0	15.0	8.0	ONB		100|	1ahx
+0639277094278	Coastal Bay Confections, Hard Candy, Assorted Fruit by Breckenridge Farms	400	0.0	100.0	0.0	ONB		15|	1alf
+0638102664266	Caramel Latte, Salted by Zone Perfect	450	27.5	45.0	17.5	ONB		40|	1aov
+0638102641625	Oatmeal Chocolate Chunk Bar by Zone Perfect	450	25.0	45.0	20.0	ONB		40|	1ap4
+0638102634573	Strawberry Banana Fruit Smoothie Powder, Strawberry Banana by Zone Perfect	364	33.1	53.0	3.3	ONB		30.2|	1aqm
+0634924117225	Barry's Tea, Irish Breakfast Tea by Barry's Tea	0	0.0	0.0	0.0	ONB		3.1|	1ask
+0631723200547	Buffalo Blue Olives by Divina	233	6.7	6.7	23.3	ONB		15|2 olive	1azh
+0638102677204	Protein Bar by Zone Perfect	420	28.0	50.0	12.0	ONB		50|	1b3l
+0630003635086	Black Bear of the Black Forest, Buffalo Style Chicken Breast by Black Bear	125	19.6	1.8	3.6	ONB		56|2 slice	1b3s
+0632432911809	Yerba Mate Passion by Guayaki	23	0.0	5.5	0.0	ONB		473|1 bottle	1b6l
+0633622210009	Horseradish Cheese Spread With Scallion, Scallion by Yancey's Fancy Inc.	477	14.1	3.5	45.9	ONB		28.3|	1bc6
+0639277261618	Red Sugar Crystals by Breckenridge Farms	375	0.0	100.0	0.0	ONB		4|	1bc9
+0633920689507	Uncured Tavern Ham by West Liberty Foods	107	19.6	0.0	2.7	ONB		56|	1be8
+0631723140409	Feta Stuffed Greece Olives, Feta by Divina	167	6.7	0.0	13.3	ONB		15|2 olive	1beo
+0634660396090	Pepper Jack Cheese by The Deli Source	393	21.4	0.0	32.1	ONB		28|	1blq
+0638102204905	Chocolate Almond Raisin by Zone Perfect	420	30.0	46.0	14.0	ONB		50|	1bns
+0638102646750	Irresistible Bars by Zone Perfect	444	11.1	53.3	22.2	ONB		45|	1bpj
+0639277983633	Gummy Blocks by Breckenridge Farms	333	6.7	73.3	0.0	ONB		30|	1bpm
+0638564607009	Delaviuda, Milk Chocolate by Delaviuda	575	7.5	55.0	35.0	ONB		40|	1bpn
+0632210015101	Reese's Pieces, Reese's Pieces Cookies by Csm Bakery Products Na	442	4.7	62.8	18.6	ONB		43|	1bta
+0633622555827	Horseradish & Smoked Bacon by Yancey's Fancy Inc.	357	21.4	0.0	32.1	ONB		28|	1bto
+0630003999584	Black Bear of the Black Forest, Sliced Muenster Cheese by Black Bear	381	23.8	0.0	28.6	ONB		21|	1bz0
+0631723202466	Olive Bruschetta by Divina	367	0.0	3.3	40.0	ONB		30|3 tbsp	1c7j
+0638102538420	Zone Perfect, Nutrition Bars, Dark Chocolate Caramel Pecan by Zone Perfect	422	26.7	44.4	15.6	ONB		45|	1c96
+0630003999225	Black Bear, Buffalo Blue by Black Bear	290	16.1	9.7	22.6	ONB		31|	1cje
+0631656500738	Protein Cookie by Purely Inspired	380	19.6	53.3	9.8	ONB		92|	1cn9
+0634660358395	Shredded Imitation Colby Jack Cheese by The Deli Source	321	10.7	10.7	25.0	ONB		28|	1cp9
+0632674855879	Breakfast Muffin by Nutrisystem	298	12.3	47.4	8.8	ONB		57|	1cuv
+0639277990112	Garlic Pepper Seasoning by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1.5|	1d4z
+0639277226716	Rich & Crisp Crackers by Breckenridge Farms	500	7.1	64.3	21.4	ONB		14|	1d51
+0635519132616	Fig & Balsamic Roasting Glaze, Rich Basting Glaze for Ham, Turkey, Chicken or Pork by Urban Accents	139	0.0	38.9	0.0	ONB		18|	1d6f
+0631723211024	Castelvetrano Olives by Divina	233	0.0	6.7	23.3	ONB		15|3 olive	1d6p
+0635593125160	Macaroon Coconut by Canary	467	6.7	53.3	26.7	ONB		15|	1d7e
+0632181499627	Big Daddy's, Original Chicken & Cheddar Cheese Smoked Snack Sticks by Any River Entertainment	214	28.6	0.0	7.1	ONB		14|	1d9q
+0639246032041	Napa Valley Vinegar Co., Truffle Infused Oil Blend by Wine Country Kitchens	867	0.0	0.0	100.0	ONB		15|	1dcb
+0632687051282	Chunky Salsa by Granny's Kitchen	36	0.0	7.1	0.0	ONB		28|	1ddt
+0630003792260	Black Bear of the Black Forest, Crumbled Gorgonzola Cheese by Black Bear	357	21.4	3.6	28.6	ONB		28|	1ddz
+0636841012041	Berry Medley by Remlinger Farms	77	0.7	19.7	0.0	ONB		142|	1dnq
+0639522000023	Handmade Ice Cream by Lopez Island Creamery	254	4.3	23.4	16.0	ONB		94|0.5 cup	1dp8
+0639277120311	Scrambled Eggs, Hash Browns & Pork Sausage Links by Breckenridge Farms	195	8.2	11.3	13.8	ONB		159|	1dvy
+0638405000426	Pure Corn Oil by Jordon Food Company	929	0.0	0.0	100.0	ONB		14|	1dxd
+0635104174205	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0632432963013	Yerba Mate Loose Leaf by Guayaki	167	0.0	33.3	0.0	ONB		3|1.5 tsp	1e44
+0635519132029	Moroccan Apricot Pumpkin Tagine by Urban Accents	42	0.0	6.7	1.7	ONB		60|	1e69
+0634418524805	Ultimate 8 Flavor Gummi Bears by Albanese	312	3.1	68.8	0.0	ONB		32|9 piece	1e83
+0638102662088	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0632674856159	Nutricrush Shake Mix by Nutrisystem	366	31.7	48.8	8.5	ONB		41|	1ekk
+0638102628374	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0632365625248	Slush Puppie, Lollipop, Strawberry by A & A Global Industries	400	0.0	100.0	0.0	ONB		10|	1euj
+0637480045810	Harvest Trail Bar by Atkins	447	21.0	34.2	34.2	ONB		38|1 bar	1f9o
+0638102672650	Pineapple Coconut Shake, Pineapple Coconut by Zone Perfect	62	3.1	0.9	5.2	ONB		325|	1fb4
+0635381000150	New French Bakery, Wheat Pizza Dough by New French Bakery	240	8.0	44.0	4.0	ONB		50|	1fbz
+0637480591485	Pork Verde by Atkins	118	9.0	3.9	7.8	ONB		255|1 tray	1fcv
+0632351004118	Half Loaf by Companion	228	8.8	45.6	3.5	ONB		57|2 oz	1fe5
+0636711902304	Ginget Lime by Cascade Ice	0	0.0	0.0	0.0	ONB		355|12 oz	1feu
+0639277218094	Dressing by Breckenridge Farms	167	0.0	6.7	16.7	ONB		30|2 tbsp	1fjo
+0637480091459	Shrimp Scampi by Atkins	114	8.2	7.5	7.5	ONB		255|	1ftb
+0639138717902	Rugen Fisch, Smoked Mackerel Fillets in Vegetable Oil by Rugen Fisch Ag	356	16.0	0.0	33.0	ONB		100|	1fx6
+0637480041737	Lift Protein Bar, Peanut Butter Chocolate Chip by Atkins	333	33.3	41.7	8.3	ONB		60|	1fzh
+0631656500820	The Best Soft Baked Protein Cookie Birthday Cake by Purely Inspired	380	19.6	53.3	9.8	ONB		92|	1g19
+0633585746492	The Wild Pea, Hummous by The Wild Pea	143	7.1	21.4	3.6	ONB		28|	1g91
+0631723202763	Olives Stuffed With Garlic by Divina	133	0.0	6.7	13.3	ONB		15|2 olive	1gam
+0638170992827	Tender Brisket Beef Jerky by Slipstream	250	32.1	21.4	7.1	ONB		28|	1gfx
+0639277142900	Greenbrier International, Gummy Rings by Breckenridge Farms	344	6.2	81.2	0.0	ONB		32|	1gid
+0639775070033	Miss Meringue, Meringue Cookies, Toasted Coconut Petites by Miss Meringue	400	3.3	76.7	8.3	ONB		30|6 cookie	1gks
+0630614000037	Dulse by Rising Tide Sea Vegetables	271	28.6	42.9	0.0	ONB		14|	1h0h
+0639277744715	25 Mini Candy Canes Natural Peppermint Flavored by Breckenridge Farms	375	0.0	93.8	0.0	ONB		16|4 piece	1h0p
+0637776430924	Uncured Gourmet Hot Dogs by River Road Productions	211	15.8	1.8	15.8	ONB		57|	1h2x
+0639713992014	Guava Guayaba Yogurt With Probiotics by Casa Silguero	83	3.3	9.6	3.3	ONB		240|	1h34
+0630003717225	Black Bear, Sandwich Pepperoni by Black Bear	429	21.4	3.6	39.3	ONB		28|6 slice	1h38
+0634994216613	Roasted Red Pepper Linguini With Cayenne Pepper by Sunrise Deli	281	10.5	57.9	1.8	ONB		57|	1heb
+0638102532862	Zone Perfect, Nutrition Bars, Dark Chocolate, Strawberry by Zone Perfect	400	26.7	48.9	11.1	ONB		45|	1hh2
+0631782002274	Rubicon Bakers, Handcrafted Cookies and Cream Layer Cake by Rubicon Enterprises	419	2.7	51.4	23.0	ONB		74|	1hhg
+0639192737014	Mackerel Fillets in Oil With Chili by Khong Guan Corporation	104	10.4	1.7	6.1	ONB		115|4 oz	1hiv
+0637480065443	Atkins, Day Break Shake, Strawberry, Banana by Atkins	43	3.1	3.1	2.8	ONB		325|	1hjc
+0637480064118	Creamy Milk Chocolate Protein-packed Shake by Atkins	58	9.2	2.8	1.5	ONB		325|1 shake	1hmt
+0636711609203	Cascade Ice by Cascade Ice	0	0.0	0.0	0.0	ONB		473|1 can	17gg
+0633456115358	Strawberry Fruit & Gel by Raymundo s	21	0.9	4.2	0.0	ONB		213|1 cup	1hxn
+0639759000483	Greek Island Chickpeas by Palirria	154	4.6	16.9	7.7	ONB		130|	1i05
+0638031709700	Creamy Orginal Cheese by Field Roast	286	0.0	21.4	21.4	ONB		28|1 oz	1i56
+0631723550000	Mushrooms Marinated With Garlic & Herbs by Divina	45	1.8	4.5	3.2	ONB		110|0.667 cup	1i9f
+0637813958237	All Natural Granola by Italian Pottery Imports Co.	494	10.6	42.3	35.3	ONB		28.4|	1ibq
+0632687051497	Bread & Butter Pickles by Granny's Kitchen	71	0.0	17.9	0.0	ONB		28|	1ie8
+0634680162088	Duff Goldman, Creamy Frosting by Gartner Studios	424	0.0	66.7	18.2	ONB		33|	1iew
+0632930413874	Olives Stuffed With Natural Red Pepper by Silva	100	0.0	6.7	10.0	ONB		15|2 olive	1igj
+0634418524416	Gummi Bear Cubs by Albanese	321	7.1	71.4	0.0	ONB		14|1 bag	1iiy
+0637480021340	Meal Bar by Atkins	417	28.3	38.3	23.3	ONB		60|1 bar	1im1
+0636431706589	Parmela Creamery, Aged Nutcheese, Shredded Mozzarella Style by Life Is Life Llc	293	0.0	21.4	25.0	ONB		28|	1imn
+0634994219515	Fusilli by Sunrise Deli	106	2.9	15.4	1.0	ONB		103.9|3.67 oz	1iyg
+0630003361022	Beef Franks by Black Bear	286	10.7	1.8	25.0	ONB		112|1 frank	1iz2
+0633622420088	Summer Sausage by Yancey's Fancy Inc.	286	17.9	1.8	23.2	ONB		56|	1izp
+0637480075282	Chocolate Caramel Mousse Bar by Atkins	294	8.8	64.7	13.2	ONB		34|1 bar	1j54
+0639372024002	Protein Bar, Peanut Butter & Jelly Bar by Supreme Protein	400	30.0	36.0	16.0	ONB		50|1 bar	1j94
+0639277768308	Sweet Red Peppers by Breckenridge Farms	31	0.8	6.9	0.0	ONB		130|	1jn3
+0637133051458	Scrambled Egg Patties by Timber Ridge Farms	140	9.3	2.3	9.3	ONB		43|	1jyh
+0636046703829	Ht Blood Orange Tea by Harney & Sons Tea Corp.	0	0.0	0.0	0.0	ONB		473|16 fluid	1k0m
+0632210019277	Chocolate Cake by Csm Bakery Products Na	372	5.1	51.3	17.3	ONB		156|1 cake	1k22
+0632687051107	Frog Jam by Granny's Kitchen	250	0.0	65.0	0.0	ONB		20|	1k3s
+0630003999591	Black Bear of the Black Forest, American Cheese by Black Bear	381	19.0	4.8	33.3	ONB		21|	1k68
+0639277003294	12 Candy Canes by Breckenridge Farms	417	0.0	100.0	0.0	ONB		12|	1k7u
+0636711601603	Cascade Ice, Diet Tonic Water Shinny Cocktails by Cascade Ice	0	0.0	0.0	0.0	ONB		240|	1kbi
+0636711603522	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0631723202817	Cracked Green Olives by Divina	133	0.0	6.7	13.3	ONB		15|3 olive	1kms
+0638102674944	White Chocolate Peanut Butter Macros by Zone Perfect	420	30.0	42.0	14.0	ONB		50|	1l7m
+0635519118405	Flapjack Mix Decadent Chocolaty Pancakes & Waffles by Urban Accents	352	13.0	70.4	5.6	ONB		54|	1lar
+0639277014320	Greenbrier International, Christmas Lollipop, Natural Peppermint Flavor by Breckenridge Farms	400	0.0	100.0	0.0	ONB		20|	1lbe
+0638102627483	Double Dark Chocolate Nutrition Bars, Double Dark Chocolate by Zone Perfect	422	26.7	48.9	13.3	ONB		45|	1leq
+0631656862010	Six Star Clean Protein Shake by Purely Inspired	46	9.8	0.9	0.3	ONB		325|11 oz	1lnt
+0634039000702	California Organic Extra Virgin Olive Oil by O Olive Oil	800	0.0	0.0	93.3	ONB		15|	1lr8
+0633622555810	Original Hot Sauce New York Cheddar Cheese by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|	1lu1
+0639277517425	Sweet Relish by Breckenridge Farms	133	0.0	33.3	0.0	ONB		15|	106g
+0638102538284	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0636711606684	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0635104170214	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0635104267891	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0635104180114	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0638102643254	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0634418524652	12 Flavor Gummi Bears by Albanese	312	3.1	68.8	0.0	ONB		32|9 piece	mya
+0637480055062	Snack Bar by Atkins	450	15.0	45.0	35.0	ONB		40|	14w9
+0639522000016	Handmade Ice Cream by Lopez Island Creamery	254	4.3	23.4	16.0	ONB		94|0.5 cup	1dp8
+0638102665560	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0631656561081	Protein Cookie by Purely Inspired	380	19.6	53.3	9.8	ONB		92|	1cn9
+0637480060639	Cookies & Creme Shake by Atkins	49	4.6	0.9	2.8	ONB		325|11 oz	ziv
+0634418516367	12 Flavor Gummi Bears by Albanese	312	3.1	68.8	0.0	ONB		32|9 piece	mya
+0635104180169	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0637480070416	Protein Cookies by Atkins	385	25.6	38.5	23.1	ONB		39|1 cookie	14x7
+0637480041706	Lift Protein Bar by Atkins	333	35.0	41.7	7.5	ONB		60|1 bar	1743
+0637480049108	Meal Bar by Atkins	417	28.3	38.3	23.3	ONB		60|1 bar	1im1
+0632687051299	Chunky Salsa by Granny's Kitchen	36	0.0	7.1	0.0	ONB		28|	1ddt
+0634418523501	Mini Gummi Worms by Albanese	300	3.3	70.0	0.0	ONB		30|6.5 piece	tvw
+0631723142205	Pitted Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|4 olive	roh
+0638102664204	Revitalize for Mental Focus Bars by Zone Perfect	425	27.5	47.5	15.0	ONB		40|	13w7
+0636711903981	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0637480041287	Harvest Trail Bar by Atkins	447	21.0	34.2	34.2	ONB		38|1 bar	1f9o
+0637480069038	Milk Chocolate Delight Shake by Atkins	49	4.6	2.1	2.8	ONB	protein rich	325|1 shake	ko8
+0635104184136	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0633622435815	Original Hot Sauce New York Cheddar Cheese by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|	1lu1
+0638102662125	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0635104180176	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0637480045841	Harvest Trail Bar by Atkins	447	21.0	34.2	34.2	ONB		38|1 bar	1f9o
+0635104181166	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0638102662163	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0638102532831	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0633456112227	Aguas Frescas Gel by Raymundo s	61	1.0	15.2	0.0	ONB		99|	15aa
+0637480041188	Harvest Trail Bar by Atkins	447	21.0	34.2	34.2	ONB		38|1 bar	1f9o
+0638102665607	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0635104180107	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0638102561954	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0631656862027	Six Star Clean Protein Shake by Purely Inspired	46	9.8	0.9	0.3	ONB		325|11 oz	1lnt
+0637480042710	Lift Protein Bar by Atkins	333	35.0	41.7	7.5	ONB		60|1 bar	1743
+0630003879923	Potato & Egg Salad by Black Bear	166	3.2	14.6	10.2	ONB		157|0.667 cup	1772
+0635910000538	Red Sliced Apples by City Of Hope	53	0.0	12.3	0.0	ONB		57|1 bag	12pb
+0638102538277	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0633456050062	Rice Pudding by Raymundo s	115	2.6	22.0	2.0	ONB		227|1 cup	yv2
+0637480055635	Bar by Atkins	367	21.7	53.3	16.7	ONB		60|1 bar	11s8
+0639372022251	Protein Bar by Supreme Protein	400	30.0	38.0	16.0	ONB		50|1 bar	12f9
+0638102532916	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0635104184167	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0634660396458	Pepper Jack Cheese by The Deli Source	393	21.4	0.0	32.1	ONB		28|	1blq
+0632687051275	Chunky Salsa by Granny's Kitchen	36	0.0	7.1	0.0	ONB		28|	1ddt
+0633622556039	New York's Artisan Cheese by Yancey's Fancy Inc.	357	21.4	0.0	28.6	ONB		28|1 oz	vgw
+0636711903059	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0638170992711	Tender Brisket Beef Jerky by Slipstream	250	32.1	21.4	7.1	ONB		28|	1gfx
+0637480041720	Lift Protein Bar by Atkins	333	35.0	41.7	7.5	ONB		60|1 bar	1743
+0635104174212	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0638102660503	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0639775070040	Meringue Cookies by Miss Meringue	333	3.3	80.0	0.0	ONB		30|	18pv
+0638102635129	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0637480045704	Lift Protein Bar by Atkins	333	35.0	41.7	7.5	ONB		60|1 bar	1743
+0637480055031	Snack Bar by Atkins	450	15.0	45.0	35.0	ONB		40|	14w9
+0638102629883	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0636711903967	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0635104170207	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0638102628695	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0637480065047	French Vanilla Shake by Atkins	49	4.6	0.6	2.8	ONB		325|	x3p
+0631723006507	Dolmas, Stuffed Grape Leaves by Divina	133	1.7	16.7	6.7	ONB		60|2 piece	nuc
+0634418523716	Mini Gummi Worms by Albanese	300	3.3	70.0	0.0	ONB		30|6.5 piece	tvw
+0636711603706	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0636711903929	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0635104180138	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0637480004619	Peanut Butter Granola Bar by Atkins	458	33.3	37.5	22.9	ONB	protein rich meal	48|1 bar	kk1
+0631723522205	Organic Pitted Kalamata Olives by Divina	300	0.0	6.7	30.0	ONB		15|4 olives	ldc
+0637480020305	Caramel Chocolate Nut Roll Bar by Atkins	409	15.9	45.4	27.3	ONB		44|1 bar	rit
+0637480055628	Meal Bar by Atkins	417	28.3	38.3	23.3	ONB		60|1 bar	1im1
+0638102565372	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0637480045711	Lift Protein Bar by Atkins	333	35.0	41.7	7.5	ONB		60|1 bar	1743
+0639372021605	Protein Bar by Supreme Protein	400	30.0	38.0	16.0	ONB		50|1 bar	12f9
+0635104181258	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0639372022213	Protein Bar by Supreme Protein	400	30.0	38.0	16.0	ONB		50|1 bar	12f9
+0638102532879	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0639522000146	Handmade Ice Cream by Lopez Island Creamery	254	4.3	23.4	16.0	ONB		94|0.5 cup	1dp8
+0638102629586	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0638102628770	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0638102662187	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0639372022985	Protein Bar by Supreme Protein	400	30.0	38.0	16.0	ONB		50|1 bar	12f9
+0637910729006	Guarana Soda by Bawls Acquisition Llc	40	0.0	9.7	0.0	ONB		237|	16np
+0635104170191	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0638632199924	Aged Nutcheese by Life Is Life Llc.	293	0.0	21.4	25.0	ONB		28|	15xu
+0631723141123	Castelvetrano Olives by Divina	233	0.0	6.7	23.3	ONB		15|3 olive	1d6p
+0636711115001	Hand Crafted Soda by Cascade Ice	38	0.0	9.2	0.0	ONB		240|	18hm
+0636711603607	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0632210018720	Chocolate Cake by Csm Bakery Products Na	372	5.1	51.3	17.3	ONB		156|1 cake	1k22
+0635104181173	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0635104184112	Almond Toffee by Enstrom Candies Inc.	512	4.7	44.2	37.2	ONB		43|	1e11
+0634418524829	Ultimate 8 Flavor Gummi Bears by Albanese	312	3.1	68.8	0.0	ONB		32|9 piece	1e83
+0638102204745	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0638102660343	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0637480042734	Lift Protein Bar by Atkins	333	35.0	41.7	7.5	ONB		60|1 bar	1743
+0637480045735	Lift Protein Bar by Atkins	333	35.0	41.7	7.5	ONB		60|1 bar	1743
+0638102660411	Nutrition Bar by Zone Perfect	440	30.0	46.0	14.0	ONB		50|	10tq
+0636711603683	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0637910325611	Guarana Soda by Bawls Acquisition Llc	40	0.0	9.7	0.0	ONB		237|	16np
+0633622556015	New York's Artisan Cheese by Yancey's Fancy Inc.	357	21.4	0.0	28.6	ONB		28|1 oz	vgw
+0638102565518	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0637480042703	Lift Protein Bar by Atkins	333	35.0	41.7	7.5	ONB		60|1 bar	1743
+0636711903943	Sparkling Water by Cascade Ice	0	0.0	0.0	0.0	ONB		355|	10kq
+0637480045803	Harvest Trail Bar by Atkins	447	21.0	34.2	34.2	ONB		38|1 bar	1f9o
+0638102662101	Nutrition Bars by Zone Perfect	400	22.2	53.3	11.1	ONB		45|	1esv
+0639277576255	Garlic Pepper Seasoning by Breckenridge Farms	0	0.0	0.0	0.0	ONB		1.5|	1d4z
+0631656716733	Whey Protein by Purely Inspired	362	63.8	17.0	5.3	ONB		47|1 scoop	pma
+0639522000092	Handmade Ice Cream by Lopez Island Creamery	254	4.3	23.4	16.0	ONB		94|0.5 cup	1dp8
+0637480065016	Milk Chocolate Delight Shake by Atkins	49	4.6	2.1	2.8	ONB	protein rich	325|1 shake	ko8
+0637480025539	Caramel Chocolate Nut Roll Bar by Atkins	409	15.9	45.4	27.3	ONB		44|1 bar	rit
+0637480071505	Chocolate Coconut Flavored Treat Bars by Atkins	425	10.0	47.5	30.0	ONB		40|	spn

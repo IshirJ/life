@@ -1,0 +1,39 @@
+0248156000004	Ahold, Pork Loin Fillet, Mesquite Seasoned by Ahold	125	17.0	3.6	5.4	ONB		112|4 oz	1nf7
+0240665510616	Markets of Meijer, Thin Sliced With Rib Meat by Markets Of Meijer	98	20.5	0.0	2.2	ONB		112|4 oz	1ukc
+0247199904386	Winco Foods, Turkey Breast Smoked Sliced by Winco Foods	111	11.1	2.2	6.7	ONB		45|45 g	1w2h
+0248096903298	Uniekaas, Meadowkaas, Spring Milk Dutch Cheese by Uniekaas	393	21.4	0.0	32.1	ONB		28|1 oz	1wgk
+0246816000005	Point Cut Corned Beef Brisket by Ahold	195	12.4	0.0	15.0	ONB		113|4 oz	1xja
+0248157000003	Ahold, Pork Tenderloin, Teriyaki Seasoned by Ahold	107	16.1	5.4	1.8	ONB		112|4 oz	1ytx
+0240615511328	Simple Truth Organic, Natural Chicken Breast by Markets Of Meijer	98	22.3	0.0	0.9	ONB		112|4 oz	1zjo
+0247197704865	Winco Foods, Oven Roasted Turkey Breast Sliced by Winco Foods	89	13.3	4.4	2.2	ONB		45|2 slice	20vf
+0248155000005	Ahold, Portobello Mushroom Seasoned Pork Tenderloin by Ahold	98	17.0	3.6	1.8	ONB		112|4 oz	2gza
+0246515507911	Oven Roasted Turkey Breast Portion by Kirkwood	107	21.4	1.8	1.8	ONB		56|2 oz	2k6o
+0246321001924	Vv Supremo, Queso Chihuahua, Mexican Quesadilla Melting Cheese by Vv Supremo	357	21.4	0.0	28.6	ONB		28|1 oz	1ybj
+0247209504346	Winco Foods, Sliced Turkey Pastrami by Winco Foods	111	15.6	6.7	4.4	ONB		45|1 slice	2oxh
+0240667313499	Markets of Meijer, Boneless, Skinless Chicken Thighs by Markets Of Meijer	116	16.1	0.0	6.2	ONB		112|4 oz	2umy
+0240645205457	Markets of Meijer, Chicken Thighs by Markets Of Meijer	223	15.2	0.0	17.9	ONB		112|4 oz	36fn
+0243931204431	Haggen, Honey Ham Steak, Boneless by Haggen	93	19.3	1.8	2.6	ONB		57|2 oz	39fl
+0243607000008	Foodhold, Turkey Pastrami by Foodhold	143	12.5	3.6	8.9	ONB		56|2 oz	3bj3
+0244418000003	Echelon Foods, Turducken Turkey by Echelon Foods	161	17.9	4.5	8.0	ONB		112|4 oz	3h6v
+0240415205663	Markets of Meijer, Chicken Tenderloins by Markets Of Meijer	89	19.6	0.0	0.5	ONB		112|4 oz	3jqk
+0240988808650	Family Roaster Fresh Chicken by Markets Of Meijer	188	17.0	0.0	13.4	ONB		112|4 oz	3pay
+0240829007297	Markets of Meijer, Boneless, Skinless Chicken Breasts With Rib Meat by Markets Of Meijer	98	20.5	0.0	2.2	ONB		112|4 oz	494i
+0248152000008	Ahold, Pork Tenderloin, Garlic Herb Seasoned by Ahold	98	16.1	3.6	1.8	ONB		112|4 oz	49oe
+0241760000002	Giant, Hard Salami by Giant	393	21.4	0.0	35.7	ONB		28|1 oz	4asj
+0247164003038	Wilson, Sliced Cooked Ham by Wilson	95	14.3	3.2	3.2	ONB		63|3 slice	4d09
+0247116807264	Winco Foods, Deli Sliced Corned Beef by Winco Foods	107	19.6	1.8	2.7	ONB		56|2 oz	4h7d
+0247197805135	Winco Foods, Oven Roasted Turkey Breast by Winco Foods	89	13.3	4.4	2.2	ONB		45|2 slice	4kdd
+0247189903856	Winco Foods, Smoked Sliced Honey Ham by Winco Foods	111	19.0	4.8	2.4	ONB		63|3 slice	4mjf
+0240810905809	Markets of Meijer, Chicken Wings by Markets Of Meijer	196	15.2	0.0	15.2	ONB		112|4 oz	4rii
+0249853502143	Vv Supremo, Requeson Authentic Mexican Style Ricotta by Vv Supremo	194	11.3	6.5	12.9	ONB		62|0.25 cup	52q1
+0248154000006	Ahold, Original Pork Tenderloin by Ahold	89	17.0	1.8	1.8	ONB		112|4 oz	54w5
+0240615013402	Markets of Meijer, Boneless, Skinless Chicken Breasts With Rib Meat by Markets Of Meijer	98	20.5	0.0	2.2	ONB		112|4 oz	494i
+0247165603152	Busseto Foods, Classico, Premium Genoa by Busseto Foods	393	28.6	0.0	28.6	ONB		28|1 oz	5b1i
+0247118306000	Winco Foods, Sliced Pastrami by Winco Foods	89	19.6	1.8	1.8	ONB		56|2 oz	5blo
+0248158000002	Ahold, Peppercorn Seasoned Pork Loin Fillet by Ahold	116	17.0	1.8	4.5	ONB		112|4 oz	5r2u
+0240806506034	Markets of Meijer, Split Chicken Breast With Ribs by Markets Of Meijer	152	18.8	0.0	8.9	ONB		112|4 oz	5rfv
+0241133511203	Boneless Beef Chuck Shoulder Cross-rib Steak by Food4less	268	17.0	0.0	21.4	ONB		112|4 oz	5t26
+0241577505271	Food4less, Beef Cubed Steak by Food4less	196	20.5	0.0	11.6	ONB		112|4 oz	11lp
+0247168810960	Yangtze, Chinese Style Cured Barbbque Pork by January Company	153	24.7	7.1	2.9	ONB		85|3 oz	13jz
+0241622908996	Haggen, Steaks,bacon Wrapped Chuck, Petite Tender Medallions by Haggen	219	17.5	0.0	15.8	ONB		114|4 oz	1jkq
+0246960906123	Dpi Specialty Foods, Myzithra Cheese by Dpi Specialty Foods	286	14.3	7.1	21.4	ONB		28|1 oz	19hs

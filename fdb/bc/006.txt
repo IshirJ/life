@@ -1,0 +1,1750 @@
+0062356505493	Mung Beans by Cedar Phoenicia	356	24.4	62.2	0.0	ONB		45|45 g	1mi1
+0060788001213	Broccoli Cuts by Southern Home	34	2.3	4.6	0.0	ONB		87|87 g	1n1b
+0069276070926	Patak's, Potato & Spinach Curry With Rice, Mild by Patak's	113	2.1	16.2	4.2	ONB		283|283 g	1n1j
+0064777817667	Texas Heat Trail Mix by Johnvince Foods	567	16.7	40.0	36.7	ONB		30|0.25 cup	1n9g
+0068437101332	Pomegranate Dark Chocolate by Brookside	429	1.8	71.4	19.6	ONB		56|1 package	1nbc
+0064684530918	Golden Boy, Tropical Fruit Mix by Golden Boy	367	0.0	86.7	0.0	ONB		30|30 g	1nd1
+0066086090205	Tomato Garlic Pasta Sauce by Pastene	64	0.8	6.4	4.0	ONB		125|125 g	1nf6
+0069899780940	Muffins, Blueberry by Udi's	318	3.5	42.4	11.8	ONB		85|85 g	1nh5
+0068826200011	Que Pasa, Mexicana Salsa by Que Pasa	32	0.0	6.5	0.0	ONB		31|31 g	1nvq
+0061232200059	Oat Grahams, Stem Ginger by Nairn's	450	10.0	60.0	20.0	ONB		20|20 g	1o1d
+0068437389082	Dark Chocolate Pomegranate Flavor by Brookside	400	3.3	73.3	16.7	ONB		30|30 g	1o3i
+0061712300185	Pacific Smoked Oysters by Raincoast Trading	214	25.7	12.9	6.4	ONB		70|70 g	1oio
+0060788003718	Cooked Ham by Southern Home	107	17.9	3.6	3.6	ONB		28|28 g	1ovf
+0060788001672	Extra Fine Granulated Sugar by Southern Home	375	0.0	100.0	0.0	ONB		4|4 g	1p1u
+0062058168385	Robertson's, Classic Mincemeat by Sharwood's	307	1.3	64.0	3.3	ONB		75|0.25 cup	1p4e
+0064777812990	Toasted Praline Peanuts by Johnvince Foods	560	20.0	42.0	34.0	ONB		50|50 g	1p80
+0064777812259	Johnvince Foods, Veggie Crisps by Johnvince Foods	460	4.0	78.0	14.0	ONB		50|50 g	1p8r
+0060788012463	Sandwich Cookies, Assorted Creme by Southern Home	471	2.9	73.5	20.6	ONB		34|34 g	1pfd
+0060788001784	Light Mayonnaise by Southern Home	357	0.0	7.1	35.7	ONB		14|1 tbsp	1ppv
+0064777849279	Raw Sunflower Kernels by Johnvince Foods	600	20.0	20.0	50.0	ONB		30|0.25 cup	1ppz
+0061243100100	Lesley Stowe, Raincoast Crisps, Apricot, Fig and Lemon by Lesley Stowe	400	10.0	73.3	6.7	ONB		30|30 g	1pwh
+0061954000539	Sweetened Sucre by Vitasoy	50	2.9	5.8	1.9	ONB		240|240 ml	1q05
+0061500014980	K Favorites, Sparkling Water Beverage, Watermelon by Stars & Stripes	0	0.0	0.4	0.0	ONB		240|8 oz	1q1g
+0067312006649	Cinnamon Bun Wafers by Voortman	500	3.3	73.3	20.0	ONB		30|30 g	1q4y
+0066086080107	Organic Tomatoes by Pastene	33	1.6	6.6	0.0	ONB		61|0.25 cup	1q89
+0064777841808	Stock & Barrel, California Halves & Pieces Walnuts by Johnvince Foods	733	13.3	13.3	66.7	ONB		30|30 g	1qd0
+0064042558066	Nut Bar by Leclerc	525	15.0	40.0	37.5	ONB		40|40 g	1qis
+0064777816387	Poker Mix by Johnvince Foods	600	20.0	30.0	43.3	ONB		30|30 g	1qxe
+0064777812693	Roasted Salted Jumbo Cashews by Johnvince Foods	633	16.7	23.3	53.3	ONB		30|30 g	1r2g
+0060788003630	Steamable Broccoli Florets by Southern Home	35	1.2	4.7	0.0	ONB		85|85 g	1r3h
+0061308700115	Pitted Kalamata Gourmet Greek Olives by Pilaros	179	0.0	0.0	21.4	ONB		14|14 g	1ru1
+0064684780498	Walnut Pieces by Golden Boy	667	16.7	13.3	66.7	ONB		30|30 g	1rwq
+0068437912778	Whole Almonds in Milk Chocolate by Brookside	537	9.8	48.8	39.0	ONB		41|10 piece	1rzj
+0064777813713	Johnvince Foods, Spice Drops by Johnvince Foods	325	0.0	85.0	0.0	ONB		40|40 g	1s5d
+0061202005750	East Indian Style Curry Soup by Tasty Classics	43	1.0	10.0	1.4	ONB		209|209 g	1sdg
+0064777815335	Organic Cashews by Johnvince Foods	633	16.7	23.3	53.3	ONB		30|30 g	1sdm
+0061232201078	Nairn's, Organic Oat Crackers by Nairn's	429	9.5	66.7	16.7	ONB		21|2 oat	1t2v
+0064777813676	Johnvince Foods, Yogurt Cranberries by Johnvince Foods	475	2.5	70.0	20.0	ONB		40|40 g	1t8m
+0064684953656	Golden Boy, Organic Almonds by Golden Boy	567	20.0	23.3	50.0	ONB		30|30 g	1taz
+0064777815755	Raw Sunflower Seeds by Johnvince Foods	580	20.0	20.0	52.0	ONB		50|50 g	1tc6
+0067312023110	Orange Creme Wafers by Voortman	500	3.3	70.0	23.3	ONB		30|30 g	1txw
+0068826704937	Organic Tofu by Que Pasa	89	8.9	2.5	3.8	ONB		79|79 g	1u0t
+0064684530420	Berries & Cherries by Golden Boy	333	3.3	80.0	0.0	ONB		30|30 g	1ub1
+0060788003646	Baked Beans, Original Brown Sugar & Bacon by Southern Home	115	4.6	23.1	0.8	ONB		130|130 g	1ug7
+0064144002153	Pasta in Butter Sauce by Pam	47	0.9	6.1	2.1	ONB		425|1 can	1ujz
+0066086110408	Pastene, Boneless, Skinless Sardines by Pastene	211	24.4	0.0	12.2	ONB		90|90 g	1uk6
+0061901144040	Chews Candies by Kerr's	375	0.0	82.5	6.2	ONB		40|40 g	1uow
+0068907662870	Majestic Sprouted Hummus, Cilantro Jalapeno by Majestic Garlic	267	6.7	6.7	26.7	ONB		30|2 tbsp	1upz
+0068246700047	Pandeyucas by Pan Pa' Ya! Ltda.	369	10.7	44.4	16.4	ONB		45|45 g	1v46
+0064777812389	Johnvince Foods, Mix Nuts by Johnvince Foods	660	16.0	22.0	56.0	ONB		50|50 g	1v79
+0060788002691	Instant Oatmeal, Raisins, Dates & Walnuts by Southern Home	378	8.1	73.0	6.8	ONB		37|37 g	1vd1
+0064144430512	Cream Farina by Pam	364	12.1	75.8	0.0	ONB		33|33 g	1vd2
+0060788003524	Bread Crumbs, Italian Style Panko by Southern Home	357	10.7	71.4	0.0	ONB		28|28 g	1vf1
+0067312005772	Bakery Coconut Creme Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	1vuj
+0067312002856	Real Shredded Coconut Cookies, Coconut by Voortman	556	5.6	50.0	27.8	ONB		18|18 g	1w4e
+0063783072800	Jelina Chocolatier, Assorted Chocolate Caramels by Jelina Chocolatier	520	6.0	58.0	30.0	ONB		50|50 g	1w4j
+0067312007981	Chocolate Wafers Baked With Real Cocoa, Chocolate by Voortman	500	3.3	73.3	20.0	ONB		30|30 g	1wc0
+0067312007912	Mocha Wafers by Voortman	481	3.7	74.1	18.5	ONB		27|27 g	1wsd
+0068437911931	Dark Chocolate Crunchy Clusters by Brookside	475	2.5	70.0	22.5	ONB		40|1.4 oz	1wv7
+0060788002164	Ultra Thin Crust Pizza, White Spinach by Southern Home	215	8.3	24.0	9.1	ONB		121|121 g	1x4a
+0066086130901	Sliced Ripe Olives by Pastene	200	0.0	6.7	16.7	ONB		15|2 tbsp	1x9r
+0063211311105	Habitant, French-canadian Pea Soup by The Habitant Soup Company	67	2.5	10.0	1.9	ONB		240|240 ml	1xem
+0064777845233	Organically Yours, Raizin' Awareness Trek Mix by Johnvince Foods	500	17.9	35.7	32.1	ONB		28|28 g	1xg0
+0064777816660	Roasted Unsalted Sunflower Seeds by Johnvince Foods	648	21.1	19.7	54.9	ONB		71|71 g	1xjo
+0061998679067	Sunflower Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	1xsc
+0060719745449	Atlantic Salmon Burgers by True North Salmon Co.	239	16.2	4.9	16.9	ONB		142|1 burger	1xtj
+0069276070377	Mild Butter Chicken Curry Simmer Sauce by Patak's	94	1.6	10.9	6.2	ONB		64|64 g	1y0j
+0064777815106	Almonds, Cashews & Macadamia Mix by Johnvince Foods	640	18.0	24.0	54.0	ONB		50|50 g	1y4c
+0061954000096	Vitasoy, Coconut Soy Drink by Vitasoy	60	2.0	8.8	1.8	ONB		250|250 ml	1y9q
+0064042103662	Crunchy Bars Oats & Honey by Leclerc	452	9.5	71.4	14.3	ONB		42|42 g	1ybd
+0068274359811	Fruity Water by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	1yco
+0061998622667	Sunflower Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	1xsc
+0066086990154	The Chateau Restaurant Tomato Sauce by Pastene	53	0.9	7.1	3.1	ONB		113|113 g	1ycq
+0068110560050	Uncrouton Garlic & Herb by Natursource	571	21.4	28.6	50.0	ONB		28|0.333 cup	1ycs
+0060788002564	Pudding, Vanilla by Southern Home	109	1.1	19.6	3.3	ONB		92|92 g	1yet
+0060788001291	Applesauce, Cinnamon by Southern Home	88	0.0	22.1	0.0	ONB		113|113 g	1yo1
+0060788003934	Crushed Tomatoes by Southern Home	33	1.6	6.6	0.0	ONB		61|61 g	1ywl
+0061500016786	Cott, Firecracker Fizz Soda, Orange by Stars & Stripes	29	0.0	7.5	0.0	ONB		240|240 ml	1z41
+0061500128045	K Favorites, Cola by Stars & Stripes	22	0.0	6.3	0.0	ONB		591|591 ml	1z4a
+0064144868063	Mini Abc's & 123's With Meatballs by Pam	61	1.9	8.0	2.4	ONB		425|1 can	1z77
+0061500124504	Left Hook, Energy Drink, Citrus by Stars & Stripes	54	0.0	13.8	0.0	ONB		240|240 ml	1zd3
+0064144020850	Chef Boyardee Chicken Jalapeno Alfredo Pasta, 7.25 Oz by Pam	83	3.4	13.2	1.9	ONB		205|7.25 oz	1zg7
+0066909100548	Yves Thurie's, Exquisite French Chocolate by Yves Thurie's	529	5.9	55.9	32.4	ONB		34|34 g	1zgp
+0061243711351	Crackers by Lesley Stowe	467	13.3	60.0	20.0	ONB		15|15 g	1zhm
+0064777815045	Milk Chocolate Cranberries by Johnvince Foods	475	5.0	67.5	22.5	ONB		40|0.25 cup	1zo4
+0061500018131	Energy Drink With Caffeine & B Vitamins by Stars & Stripes	53	0.0	13.5	0.0	ONB		473|473 ml	1zqt
+0064563226086	Dinosaur-shaped Chicken Breast Patty Fritters With Rib Meat by Yummy	224	10.5	18.4	11.8	ONB		76|76 g	2034
+0064777813232	Sweet & Savory Trail Mix by Johnvince Foods	520	14.0	50.0	30.0	ONB		50|50 g	20fe
+0064777816547	Holiday Drizzled Pretzels by Johnvince Foods	525	5.0	67.5	25.0	ONB		40|40 g	20m1
+0067312005932	Vanilla Waffers Mega Size by Voortman	517	3.5	69.0	27.6	ONB		29|29 g	20mv
+0068274345838	Black Cherry Flavored Sparkling Water Beverage by Nestlé	0	0.0	0.0	0.0	ONB		591|591 ml	20th
+0064777813270	Johnvince Foods, Yogurt Raisins by Johnvince Foods	450	2.5	70.0	20.0	ONB		40|40 g	20tr
+0063205203096	Squeezable Apple Fruit Snack by Pacific Pride	80	0.0	18.7	0.0	ONB		75|75 g	20xb
+0060788003709	Smoked Turkey Breast and White Turkey Slices by Southern Home	89	14.3	7.1	1.8	ONB		28|28 g	210l
+0060788003543	Organic Pizza, Three Cheese by Southern Home	240	13.2	22.8	10.8	ONB		167|167 g	2118
+0064777813034	Ground Flax Seeds by Johnvince Foods	500	20.0	33.3	33.3	ONB		30|30 g	21cw
+0067312005970	Chocolate Wafers by Voortman	517	3.5	72.4	24.1	ONB		29|29 g	21g6
+0068274345685	Sweet & Tart Black Cherry Flavored Sparkling Water Beverage by Nestlé	0	0.0	0.0	0.0	ONB		500|500 ml	21h9
+0061500016335	Left Hook, Energy Drink, Fruit Punch by Stars & Stripes	50	0.0	12.9	0.0	ONB		240|8 oz	21m5
+0067312002436	Peanut Butter Wafers by Voortman	500	6.7	63.3	26.7	ONB		30|30 g	21rm
+0060788000883	Premium 100% Juice, Ruby Red Grapefruit by Southern Home	38	0.4	9.2	0.0	ONB		240|240 ml	2278
+0068274347139	Fruity Water by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	1yco
+0066857106203	Millet Sourdough Bread by Sami's Bakery	289	10.7	53.6	3.6	ONB		28|1 oz	22b2
+0063054403005	Strawberry Pizzelle by Reko	467	6.7	66.7	20.0	ONB		30|30 g	22fa
+0068274351976	Splash Fizz Black Cherry by Nestlé	2	0.0	0.0	0.0	ONB		591|1 bottle	22rn
+0066613111038	Gourmet Style Sardine Fillets in Olive Oil, Gourmet Style by Brunswick	238	19.0	0.0	17.9	ONB		84|1 can	22s7
+0061659002739	Aurora, Traditional Polenta Soup by Aurora	83	1.7	18.3	0.0	ONB		120|120 g	22u6
+0064777813379	Johnvince Foods, Gummi Worms by Johnvince Foods	325	5.0	72.5	0.0	ONB		40|40 g	22y9
+0069593120397	Maison Orphee, White Balsamic Vinegar by Maison Orphee	50	1.0	10.0	0.0	ONB		10|10 ml	232r
+0060788003629	Steamable California Blend With Cheese Sauce by Southern Home	41	2.4	4.7	1.8	ONB		85|85 g	235l
+0066613610562	Gourmet Bristling Sardines by Brunswick	310	16.7	0.0	27.4	ONB		84|84 g	236x
+0068437912006	Dark Chocolate Fruit & Nut Bars by Brookside	462	10.3	56.4	23.1	ONB		39|1 bar	23dp
+0060788003742	Turkey Gravy Mix by Southern Home	333	0.0	66.7	8.3	ONB		6|6 g	23ld
+0061500015802	Murphy, Classic Soda, Strawberry by Stars & Stripes	54	0.0	14.6	0.0	ONB		240|240 ml	23uc
+0064684530901	Golden Boy, Deluxe Fruit Mix by Golden Boy	267	3.3	70.0	0.0	ONB		30|30 g	23yd
+0060501593821	100% Pure Maple Syrup by Macdonald's	350	0.0	88.3	0.0	ONB		60|0.25 cup	2403
+0060788003931	Stewed Tomatoes, Mexican Style by Southern Home	28	0.8	6.5	0.0	ONB		123|123 g	241y
+0069702900629	Sable & Rosenfeld, Tipsy, Tapas - Cheese Stuffed Sweet Peppers by Sable & Rosenfeld	435	4.3	13.0	43.5	ONB		23|1 piece	24a8
+0068826705435	Gnocchi Sorrentina by Que Pasa	151	4.7	25.5	2.8	ONB		212|212 g	24cw
+0068116103909	Keto Dark Chocolate Covered Almonds by Chocxo	575	15.0	27.5	50.0	ONB		40|14 piece	24dy
+0067312003013	Fudge Coated Chocolate Wafers, Chocolate by Voortman	500	3.3	66.7	26.7	ONB		30|30 g	24i3
+0066858200009	The Perfect Spice, Low Sodium Spice by The Perfect Spice	0	0.0	0.0	0.0	ONB		1|1 g	24j1
+0067312003617	Snickerdoodle Cookies, Snickerdoodle by Voortman	462	3.9	65.4	23.1	ONB		26|26 g	24kn
+0061500210504	Left Hook, Low Carb Energy Drink, Blueberry Pomegranate by Stars & Stripes	8	0.0	1.2	0.0	ONB		240|8 oz	24rg
+0068826166157	Organic Tortilla Chips by Que Pasa	464	7.1	67.9	17.9	ONB		28|12 chip	2531
+0064777815625	Roasted Unsalted Baby Cashews by Johnvince Foods	633	16.7	23.3	53.3	ONB		30|30 g	2578
+0064777813584	Chia Seeds by Johnvince Foods	500	16.7	43.3	30.0	ONB		30|30 g	2597
+0060788003537	Thin Crust Pizza, Pepperoni by Southern Home	242	9.8	24.2	11.8	ONB		153|153 g	25cq
+0068826156066	Qua Pasa, Tortilla Chips, Purple Corn by Que Pasa	500	7.1	71.4	17.9	ONB		28|28 g	25fc
+0061500209966	Flavored Seltzer, Lemon by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|1 can	25gw
+0061500119630	M, Orange Soda by Stars & Stripes	54	0.0	14.6	0.0	ONB		240|240 ml	25h2
+0061243717407	Kale and English Walnut Flatbreads by Lesley Stowe	455	9.1	63.6	22.7	ONB		11|11 g	25px
+0060822008677	Falafel Balls by Yves Veggie Cuisine	250	8.3	28.3	11.7	ONB		60|60 g	25rq
+0068826712740	Jelly Eggs by Que Pasa	400	0.0	100.0	0.0	ONB		40|40 g	25yx
+0067312002689	Bakery Orange Creme Wafers by Voortman	519	3.7	66.7	29.6	ONB		27|27 g	264z
+0064144002177	Premium Beefaroni Pasta in Tomato and Meat Sauce by Pam	112	3.9	13.5	4.6	ONB		260|1 cup	26ab
+0064777813836	Spring & Summer, Fiesta Snack Mix by Johnvince Foods	543	14.3	45.7	34.3	ONB		35|35 g	26ls
+0060788003731	Rotisserie Seasoned Chicken Breast by Southern Home	107	17.9	1.8	1.8	ONB		56|56 g	26oz
+0064331380248	Freeze Pop by Welch's	48	0.0	14.3	0.0	ONB		21|21 g	26p1
+0064144000548	No-stick Cooking Spray by Pam	0	0.0	0.0	0.0	ONB		0.2|0.333 second	26ps
+0068437911320	Dark Chocolate Crunchy Clusters by Brookside	475	2.5	70.0	22.5	ONB		40|1.4 oz	1wv7
+0062385113669	Mezcla Sandwich Spread With Jamonilla by Tulip	179	8.9	3.6	16.1	ONB		56|56 g	26px
+0063055803309	Artisan Italian Crackers by Reko	444	11.1	77.8	8.3	ONB		18|18 g	26so
+0064777812945	Johnvince Foods, Bbq Peanuts by Johnvince Foods	620	26.0	24.0	46.0	ONB		50|50 g	26su
+0064777814284	California Raw Almonds by Johnvince Foods	667	20.0	23.3	53.3	ONB		30|30 g	26zs
+0064563226574	Dino Buddies Chicken Breast Nuggets by Yummy	224	10.5	19.7	11.8	ONB		76|76 g	2771
+0066086110101	Fancy Solid Light Tuna Ounce by Pastene	222	25.2	0.0	13.1	ONB		99|1 can	277q
+0063100481070	Uncured Smoked Cheddar Bratwurst Sausage by Royale	306	15.3	3.5	25.9	ONB		85|85 g	277s
+0061500120087	Fizz, Fuzzy Peach Soda, Peach by Stars & Stripes	50	0.0	12.9	0.0	ONB		240|240 ml	27cv
+0064684780481	Golden Boy, Natural Whole Almonds by Golden Boy	567	20.0	23.3	50.0	ONB		30|30 g	27hi
+0064563226079	Buddies Chicken Breast Nuggets by Yummy	224	10.5	18.4	11.8	ONB		76|76 g	27hp
+0060788002165	Ultra Thin Crust Pizza, Bbq Chicken by Southern Home	203	12.0	23.3	7.5	ONB		133|133 g	27op
+0061500123521	Ice Sparkling Water Beverage, Black Raspberry by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|8 oz	27pl
+0068110560036	Salad Topper by Natursource	536	17.9	35.7	39.3	ONB		28|0.25 cup	27tc
+0068826715832	Wild Caught Alaskan Sockeye Smoked Salmon, Smoked Salmon by Que Pasa	161	19.6	0.0	8.9	ONB		56|2 oz	27u5
+0060788003747	Sloppy Joe Seasoning Mix by Southern Home	333	0.0	66.7	0.0	ONB		4.5|4.5 g	27ys
+0061500016830	Clear Choice, Flavored Sparkling Water Beverage, Strawberry Lemonade, Strawberry Lemonade by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|8 oz	2800
+0068208008198	Strawberry Spicy Candy by El Club Mexicano	333	0.0	100.0	0.0	ONB		6|1 piece	285y
+0067312001446	Windmill Cookies by Voortman	500	5.6	72.2	22.2	ONB		18|18 g	286q
+0067312003020	Fudge Coated Peanut Butter Wafers, Peanut Butter by Voortman	533	3.3	63.3	30.0	ONB		30|30 g	2878
+0064777812921	Johnvince Foods, Corn, Toasted Salted by Johnvince Foods	467	10.0	73.3	15.0	ONB		30|30 g	28ss
+0066613217044	Brunswick, Fancy Smoked Oysters by Brunswick	231	18.5	10.8	12.3	ONB		65|65 g	290s
+0060788001782	Mayonnaise, Light by Southern Home	357	0.0	7.1	35.7	ONB		14|14 g	292h
+0060788003730	Roast Beef by Southern Home	107	19.6	1.8	2.7	ONB		56|56 g	299e
+0060788070243	Italian Style Bread Crumbs by Southern Home	393	14.3	67.9	5.4	ONB		28|28 g	29ap
+0067312002207	Voortman, Simply Social Sugar Cookies by Voortman	500	3.6	67.9	21.4	ONB		28|28 g	29hh
+0064042198156	Granola Bars by Leclerc	457	8.6	60.0	22.9	ONB		35|35 g	29hx
+0063054543237	Whole Foods Market, Italian Waffle Cookie by Reko	500	10.0	63.3	23.3	ONB		30|30 g	29ic
+0064144044184	Pasta Shapes in Tomato Sauce by Pam	71	1.9	14.6	0.5	ONB		212|1 bowl	29jb
+0062482010342	Soft Unripened Goat Cheese by Woolwich Dairy Inc.	250	14.3	7.1	21.4	ONB		28|1 oz	29xs
+0064100852617	Original by Pringles	537	4.5	56.7	32.8	ONB		67|67 g	2a55
+0061500210290	Sparkling Water Beverage by Stars & Stripes	2	0.0	0.4	0.0	ONB		503|1 bottle	2a5o
+0064684620305	Creamy Almond Butter by Golden Boy	576	18.2	21.2	51.5	ONB		33|33 g	2abt
+0061500116806	Cott, Murphy Classic Soda, Cosmic Cola by Stars & Stripes	46	0.0	12.1	0.0	ONB		240|240 ml	2afr
+0066086080206	Ground Peeled Tomatoes by Pastene	33	1.6	6.6	0.0	ONB		61|0.25 cup	2awg
+0068274345654	Mango Peach Velvety Sweet Sparkling Water Beverage, Mango Peach by Nestlé	0	0.0	0.0	0.0	ONB		500|500 ml	2b8e
+0068826708434	Russet Potatoes by Que Pasa	81	2.0	18.2	0.0	ONB		148|1 potato	2b8v
+0064777815779	Oriental Rice Crackers by Johnvince Foods	367	6.7	86.7	0.0	ONB		30|30 g	2bf7
+0064563229186	Boneless Wyngz by Yummy	191	11.7	16.0	8.5	ONB		94|3 piece	2bmq
+0064777817315	Berry Patch Granola by Johnvince Foods	433	10.0	60.0	16.7	ONB		30|30 g	2br8
+0068826708831	Glazed Donuts by Que Pasa	386	5.3	43.9	21.0	ONB		57|57 g	2c2h
+0069535667034	Quick Oats by Northern Gold Foods Ltd.	375	12.5	67.5	6.2	ONB		40|0.5 cup	2cap
+0065278308173	Chocolates by Splendid Chocolates	550	5.0	62.5	30.0	ONB		40|40 g	2ce6
+0064563226734	Dino Buddies Chicken Breast Nuggets by Yummy	224	10.5	19.7	11.8	ONB		76|76 g	2771
+0069624004016	Sorrell Ridge, Premium 100% Spreadable Fruit, Strawberry by Sorrell Ridge Farm	200	0.0	50.0	0.0	ONB		18|1 tbsp	2clm
+0064827000209	Cookies by Otterbein's Cookies	441	2.9	79.4	11.8	ONB		34|1.2 oz	2cs0
+0064777813843	Johnvince Foods, Jumbo Red Licorice by Johnvince Foods	342	2.6	81.6	1.3	ONB		38|4 piece	2cvq
+0061104149828	Briette Creamy and Buttery Red by Champignon	357	17.9	0.0	32.1	ONB		28|28 g	2cyu
+0064777812860	Sultana Raisins by Johnvince Foods	325	2.5	77.5	0.0	ONB		40|40 g	2dek
+0068110137870	Natursource, Praline Almonds, Maple by Natursource	536	14.3	50.0	32.1	ONB		28|1 oz	2dl5
+0061500128083	Favorites, Soda, Strawberry by Stars & Stripes	24	0.0	6.4	0.0	ONB		591|591 ml	2dm1
+0066857107095	Wheat & Gluten Free Brownie by Sami's Bakery	450	3.6	60.7	21.4	ONB		28|1 oz	2dmb
+0060788003594	Macaroni & Cheese Dinner by Southern Home	357	11.4	74.3	1.4	ONB		70|70 g	2do6
+0060788003715	Chicken Franks Hot Dogs by Southern Home	209	14.0	7.0	14.0	ONB		43|43 g	2dxr
+0064777812242	Johnvince Foods, Sesame Sticks by Johnvince Foods	560	10.0	46.0	38.0	ONB		50|50 g	2dyn
+0067312007028	Voortman, Coconut Cookies by Voortman	514	2.9	57.1	28.6	ONB		35|35 g	2e45
+0062482010809	Woolwich Dairy Inc., Chevrai Soft Unripened Goat Cheese, Sriracha by Woolwich Dairy Inc.	250	14.3	7.1	17.9	ONB		28|1 oz	2e4m
+0064777815069	Dried Cherries by Johnvince Foods	325	2.5	80.0	0.0	ONB		40|40 g	2ebu
+0064042198163	Chewy Dipped Granola Bars by Leclerc	452	3.2	74.2	16.1	ONB		31|1 bar	2edl
+0061500018896	Cranberry Ginger Ale by Stars & Stripes	19	0.0	5.0	0.0	ONB		360|12 oz	2eo5
+0064144282814	Ro-tel by Pam	20	0.8	4.0	0.0	ONB		125|0.5 cup	2err
+0066857106036	Millet & Flax Hamburger Buns by Sami's Bakery	283	10.5	52.3	3.5	ONB		86|3 oz	2f0j
+0066086100317	Pastene, Marinated Mushrooms by Pastene	333	3.3	3.3	33.3	ONB		30|30 g	2f47
+0064777842867	Natural Trail Mix Raw by Johnvince Foods	640	18.0	26.0	52.0	ONB		50|50 g	2f6j
+0064777813881	Johnvince Foods, Super Sour Gummi by Johnvince Foods	350	2.5	82.5	0.0	ONB		40|40 g	2f6q
+0061104149422	Simply Gourmet Soft-ripened Blue Cheese by Champignon	357	17.9	0.0	32.1	ONB		28|28 g	2fln
+0067312010721	Bakery Chocolate Banana Sugar Free Breakfast Biscuits Cookies by Voortman	420	6.0	72.0	18.0	ONB		50|2 cookie	2frg
+0064777813478	Praline Almonds by Johnvince Foods	567	16.7	43.3	36.7	ONB		30|30 g	2fro
+0066909100845	Yves Thuries, 70% Dark Chocolate With Pistachios & Cherries by Yves Thurie's	562	6.2	40.6	40.6	ONB		32|32 g	2fvj
+0067312002917	Voortman, Wafers, Vanilla by Voortman	467	3.3	66.7	20.0	ONB		30|30 g	2fxr
+0060788001289	Regular Applesauce by Southern Home	80	0.0	21.2	0.0	ONB		113|113 g	2fyv
+0064777812686	Dried Cranberries by Johnvince Foods	300	0.0	82.5	0.0	ONB		40|40 g	2g0a
+0063054170662	The Original Italian Waffle Cookie by Reko	467	6.7	63.3	20.0	ONB		30|30 g	2g0v
+0061500004295	Sparkling Water Beverage by Stars & Stripes	2	0.0	0.4	0.0	ONB		503|1 bottle	2a5o
+0064777812020	Johnvince Foods, Milk Chocolate Peanuts by Johnvince Foods	575	12.5	47.5	37.5	ONB		40|40 g	2g27
+0064777847671	Conversation Hearts Candy by Johnvince Foods	400	0.0	100.0	0.0	ONB		15|15 g	2g5u
+0061500004080	Stars & Stripes, Ginger Ale Soda, Ginger Ale by Stars & Stripes	21	0.0	5.4	0.0	ONB		240|240 ml	2ge1
+0069702900247	Sable & Rosenfeld, Tipsy Lemon Olives by Sable & Rosenfeld	133	0.0	13.3	6.7	ONB		15|2 olive	2ghq
+0064144042135	Chef Boyardee Spaghetti and Jumbo Meatballs, 14.5 Oz by Pam	110	4.3	11.4	5.1	ONB		255|1 cup	2gid
+0067275008964	Crofters, Biodynamic, Apricot Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|18 g	2goq
+0067312002306	Fudge Striped Almonette by Voortman	500	4.5	59.1	27.3	ONB		22|22 g	2gt1
+0060788001670	Light Brown Sugar by Southern Home	375	0.0	100.0	0.0	ONB		4|4 g	2gwv
+0064777812679	Johnvince Foods, Raw Pecan Halves by Johnvince Foods	767	10.0	13.3	73.3	ONB		30|30 g	2gyz
+0061651610109	Spinach & Cheese Wrapped in Fillo Dough by Spanakopita	203	8.5	27.1	8.5	ONB		59|59 g	2h10
+0060788003618	Quarters Artichoke by Southern Home	19	0.8	4.6	0.0	ONB		130|130 g	2h2w
+0064563450030	Meatless Plantbased Protein Patties by Yummy	241	11.4	20.2	12.7	ONB		79|1 piece	2ha0
+0064777848623	Unsalted Roasted Sunflower Kernels by Johnvince Foods	667	20.0	16.7	60.0	ONB		30|0.25 cup	2har
+0064144641468	Tomato & Green Chili Sauce by Pam	32	1.6	6.5	0.0	ONB		62|62 g	2htl
+0064777813904	Johnvince Foods, Mini Licorice Allsorts by Johnvince Foods	75	0.0	15.0	0.0	ONB		40|40 g	2hw7
+0068826700981	Chopped Turnip Greens by Que Pasa	32	2.6	3.9	0.0	ONB		78|78 g	2hxt
+0068274345609	Tangy Sweet Lemon Flavored Sparkling Water Beverage, Lemon by Nestlé	0	0.0	0.0	0.0	ONB		500|500 ml	2i1l
+0068437389204	Dark Choc Pomegranate by Brookside	425	2.5	70.0	20.0	ONB		40|40 g	2i4x
+0060822008691	Gluten Free Veggie Burger by Yves Veggie Cuisine	147	16.0	6.7	8.0	ONB		75|1 patty	2ibb
+0060719600229	True North Salmon, Pastrami Atlantic Salmon, Smoked by True North Salmon Co.	196	23.2	0.0	10.7	ONB		56|56 g	2icf
+0061500015635	Pineapple Soda by Stars & Stripes	25	0.0	6.7	0.0	ONB		360|360 ml	2id2
+0064777815359	Organic Banana Chips by Johnvince Foods	540	2.0	60.0	32.0	ONB		50|50 g	2ip0
+0061500120094	My Fizz, Strawberry Soda, Strawberry by Stars & Stripes	46	0.0	12.9	0.0	ONB		240|240 ml	2iqv
+0068958360126	Pgx, Satisfast, Protein Bar, Dark Chocolate Coconut by Pgx	426	24.6	45.9	19.7	ONB		61|61 g	2ir5
+0064777815717	Flax Seeds by Johnvince Foods	500	20.0	35.0	35.0	ONB		40|40 g	2ish
+0060788001286	Regular Applesauce by Southern Home	80	0.0	21.2	0.0	ONB		113|113 g	2fyv
+0068437912785	Dark Chocolate Whole Almonds in Dark Chocolate by Brookside	512	9.8	51.2	36.6	ONB		41|10 piece	2iud
+0060788003734	Black Forest Ham by Southern Home	107	17.9	3.6	2.7	ONB		56|56 g	2ivr
+0061500119166	Vibe, Caffeine Free Soda, Live Blue Raspberry by Stars & Stripes	24	0.0	6.4	0.0	ONB		591|591 ml	2ixp
+0064563228783	Chicken Breast Patties by Yummy	203	13.9	13.9	10.1	ONB		79|79 g	2j30
+0061500016243	Wild Cherry Flavored Sparkling Water Beverage, Wild Cherry by Stars & Stripes	0	0.0	0.2	0.0	ONB		591|1 bottle	2j9a
+0064144080328	Instant Maple Oatmeal Cereal Vermont Style by Pam	391	10.9	73.9	5.4	ONB		46|46 g	2jgl
+0067312005895	Bakery White Chocolate Cranberry Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	2jm9
+0060788003711	Jumbo Beef Franks Hot Dogs by Southern Home	302	11.3	5.7	26.4	ONB		53|53 g	2jmq
+0067275000968	Premium Spread Apricot by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	2jnt
+0064777815403	Organic Trail Mix by Johnvince Foods	480	18.0	38.0	30.0	ONB		50|50 g	2jq6
+0068826704618	Steakhouse Green Beans by Que Pasa	27	1.8	3.5	0.0	ONB		113|113 g	2jr1
+0064170110297	Thin Gourmet White Pizza Crust With Whole Grain by Mia	220	6.8	39.0	3.4	ONB		59|59 g	2jv0
+0068907688858	Finishing Sauce, Blueberry Balsamic by Majestic Garlic	167	0.0	40.0	0.0	ONB		30|30 ml	2jx4
+0068274345852	Wild & Sweet Natural Raspberry Flavored Water Beverage, Wild & Sweet Raspberry by Nestlé	0	0.0	0.0	0.0	ONB		591|591 ml	2kh4
+0064777817728	No Sugar Added Dark Chocolate Almonds by Johnvince Foods	500	10.0	43.3	43.3	ONB		30|11 piece	2khu
+0069276070919	Patak's, Medium Chickpea Curry With Rice, Chana Masala by Patak's	110	3.5	19.8	1.8	ONB		283|283 g	2klq
+0064721151144	Zursun Idaho Heirloom Beans, Cranberry by Zursun Idaho Heirloom Beans	343	22.9	60.0	0.0	ONB		35|35 g	2kor
+0067312002337	Windmill Cookies by Voortman	500	5.6	72.2	22.2	ONB		18|18 g	286q
+0067312005857	Chocolate Hazelnut Wafers, Hazelnut by Voortman	500	3.3	70.0	23.3	ONB		30|30 g	2kq9
+0064331748659	Giant Tropical Pops by Welch's	45	0.0	11.5	0.0	ONB		157|157 g	2kvs
+0064777845202	Feelin' Energized Trek Mix by Johnvince Foods	500	16.7	43.3	30.0	ONB		30|30 g	2l12
+0064777848630	Sunflower Kernels by Johnvince Foods	667	20.0	16.7	60.0	ONB		30|0.25 cup	2l2p
+0060788002148	Baking Spray With Flour by Southern Home	0	0.0	0.0	0.0	ONB		0.3|0.27 g	2l38
+0069624004641	Mint Jelly With Mint Leaves by Sorrell Ridge Farm	263	0.0	63.2	0.0	ONB		19|19 g	2l3x
+0060788002559	Solid White Albacore Tuna in Water by Southern Home	107	23.2	0.0	1.8	ONB		56|56 g	2la1
+0061819200456	All Purpose Seasoning by Tunnel Bar-B-Q	0	0.0	0.0	0.0	ONB		1|0.25 tsp	2li8
+0068544081371	Lowfat Greek Strained Yogurt, Honey by Fage	127	8.0	19.3	1.7	ONB		150|150 g	2ll6
+0064777816677	Cranberry Fitness Trail Mix by Johnvince Foods	485	13.2	48.5	26.5	ONB		68|68 g	2llp
+0064777813331	Johnvince Foods, Sour Watermelon Slices by Johnvince Foods	342	0.0	84.2	0.0	ONB		38|38 g	2lsa
+0068062001908	Enriched Macaroni Product, Spaghetti by Italpasta Limited	382	12.7	76.4	1.8	ONB		55|0.5 cup	2lu5
+0064777815823	Dry Roasted Edamame (soy) by Johnvince Foods	433	46.7	26.7	20.0	ONB		30|30 g	2lva
+0064042103471	Select Choice, Granola Bars, Chewy Oat & Raisin by Leclerc	400	8.0	76.0	6.0	ONB		25|25 g	2lz6
+0065756119505	Candy Craft, Jelly Bean Dispenser, Jelly Beans, Lemon and Apple by Candy Craft	389	0.0	94.4	0.0	ONB		18|18 g	2m0p
+0064777817681	Australian Black Licorice Naturally Flavored Candy by Johnvince Foods	267	3.3	63.3	3.3	ONB		30|30 g	2m8c
+0068826700974	Chopped Mustard Greens by Que Pasa	33	1.3	2.6	0.0	ONB		76|76 g	2mjq
+0068274345791	Natural Velvety Sweet Mango Peach Flavored Sparkling Water Beverage, Velvety Sweet Mango Peach by Nestlé	0	0.0	0.0	0.0	ONB		591|1 bottle	2mmk
+0060788003530	Cookies, Chocolate Chip by Southern Home	462	3.9	57.7	23.1	ONB		26|26 g	2mpm
+0062356507671	Pearl Wheat by Cedar Phoenicia	333	11.1	75.6	2.2	ONB		45|45 g	2mrk
+0064777812792	Apple Rings by Johnvince Foods	275	0.0	65.0	0.0	ONB		40|40 g	2mti
+0067312002399	Chocolate Mint Wafers, Chocolate Mint by Voortman	500	3.3	73.3	20.0	ONB		30|30 g	2mz4
+0060788002448	Dark Brown Sugar by Southern Home	375	0.0	100.0	0.0	ONB		4|4 g	2n0s
+0060788000996	Pasta Sauce, Garden Combo by Southern Home	70	1.6	10.2	1.9	ONB		128|128 g	2n9b
+0061500128113	Tropical Orange by Stars & Stripes	28	0.0	7.2	0.0	ONB		360|360 ml	2nbf
+0061500119531	Mt. M, Citrus Soda, Citrus by Stars & Stripes	50	0.0	13.3	0.0	ONB		240|240 ml	2nbp
+0060788001202	Oriental Blend by Southern Home	29	2.4	5.9	0.0	ONB		85|85 g	2ncr
+0063100452056	Top Valu, Uncured Hardwood Smoked Bacon by Royale	400	35.0	10.0	25.0	ONB		20|20 g	2ndp
+0064144020799	Abcs and Meatballs by Pam	102	3.4	12.7	4.4	ONB		205|1 bowl	2ne2
+0064777816400	Cranberry Fitness Trail Mix by Johnvince Foods	485	13.2	48.5	26.5	ONB		68|68 g	2llp
+0060788012288	Honey Mustard by Southern Home	200	0.0	40.0	0.0	ONB		5|5 g	2nkg
+0068437911276	Dark Chocolate by Brookside	425	2.5	70.0	17.5	ONB		40|1.4 oz	2nrl
+0060788001829	Cookies, Iced Oatmeal by Southern Home	464	7.1	71.4	16.1	ONB		28|28 g	2nyn
+0065830002125	Organic Zucchini Squash by Green Thumb	53	1.3	2.6	4.0	ONB		76|76 g	2nyv
+0061500016366	Stars & Stripes, Fruit Mist, Pineapple & Coconut by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	2o04
+0068274345647	Maple Waffle by Nestlé	0	0.0	0.0	0.0	ONB		500|500 ml	2o0d
+0064144811502	Mini Ravioli - #10 Can, 108 Oz by Pam	90	2.8	12.9	3.1	ONB		255|1 cup	2o4u
+0068826718357	Sashimi Style Norwegian Smoked Salmon by Que Pasa	179	21.4	0.0	10.7	ONB		56|2 oz	2o9l
+0064777816127	Trail Mix by Johnvince Foods	467	6.7	66.7	20.0	ONB		30|30 g	2o9p
+0060788014912	Sliced Black Olives by Southern Home	156	0.0	6.2	15.6	ONB		16|16 g	2od5
+0063055805501	Artisan Basil Pesto Italian Crackers, Basil Pesto by Reko	444	5.6	77.8	11.1	ONB		18|5 cracker	2oej
+0064721158082	Zursun Idaho Heirloom, Red Chief Lentils by Zursun Idaho Heirloom Beans	343	25.7	60.0	2.9	ONB		35|35 g	2ofn
+0061500128052	K Favorites, Grape Soda by Stars & Stripes	24	0.0	6.6	0.0	ONB		591|591 ml	2ofq
+0063054408802	The Original Italian Waffle Cookie by Reko	467	6.7	63.3	20.0	ONB		30|30 g	2g0v
+0065852008416	Cashews, Honey Roasted by Aurora Natural	500	10.0	60.0	27.5	ONB		40|40 g	2oj2
+0064777812501	Sunflower Seed Butter by Johnvince Foods	625	18.8	21.9	56.2	ONB		32|32 g	2ozj
+0068437911269	Dark Chocolate Pomegranate Flavor by Brookside	400	3.3	73.3	16.7	ONB		30|30 g	1o3i
+0067275000999	Organic Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|18 g	2pji
+0068400563013	Red Label Tea by Brooke Bond	0	0.0	0.0	0.0	ONB		2|2 g	2pkq
+0064144021970	Chili Con Carne With Beans by Pam	80	4.5	8.0	3.3	ONB		425|425 g	2pl2
+0065278300023	Splendid Chocolates, Chocolate Santa by Splendid Chocolates	545	2.3	63.6	31.8	ONB		44|44 g	2ple
+0064777812266	Johnvince Foods, Roasted Salted Almonds by Johnvince Foods	667	20.0	20.0	53.3	ONB		30|30 g	2plh
+0064777812440	Free From 101, Almond Butter by Johnvince Foods	625	21.9	18.8	56.2	ONB		32|32 g	2pte
+0061500003700	Strawberry Soda by Stars & Stripes	25	0.0	6.5	0.0	ONB		355|1 can	2q5u
+0063209113001	Hot Chocolate by Tim Hortons	34	0.8	4.2	1.5	ONB		237|237 ml	2q7a
+0064144041336	Chef Boyardee Whole Grain Beefaroni, 15 Oz by Pam	100	3.6	12.0	4.0	ONB		249|1 cup	2qrk
+0060788000731	Beef Sausage, Smoked by Southern Home	321	10.7	7.1	26.8	ONB		56|56 g	2qsy
+0064777812730	Johnvince Foods, Praline Pecans by Johnvince Foods	620	6.0	48.0	44.0	ONB		50|50 g	2qtv
+0060788003624	Premium Juice, Orange by Southern Home	46	0.8	10.8	0.0	ONB		240|240 ml	2qzf
+0062236567894	Iced Tea by Zimmerman's Dairy	36	0.0	8.9	0.0	ONB		236|1 cup	2r2b
+0061500016793	Sparkler Fizz Soda by Stars & Stripes	25	0.0	6.7	0.0	ONB		240|240 ml	2r8f
+0061500018322	Flavored Beverage by Stars & Stripes	11	0.0	2.5	0.0	ONB		360|360 ml	2rbd
+0060788011708	Instant Oatmeal, Maple & Brown Sugar by Southern Home	372	9.3	74.4	4.7	ONB		43|43 g	2rds
+0060788003511	Thick & Creamy Macaroni & Cheese Dinner by Southern Home	371	12.9	71.4	2.9	ONB		70|70 g	2rdt
+0062482016009	Woolwich Dairy Inc., Triple Creme Goat Brie by Woolwich Dairy Inc.	321	17.9	3.6	25.0	ONB		28|1 oz	2rix
+0061500016298	Citrus Flavored Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|355 ml	2rlg
+0064144049653	Mini Pasta Shells & Meatballs by Pam	104	3.3	12.7	4.2	ONB		212|1 bowl	2rnx
+0067275007905	Seedless Raspberry by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	2rpb
+0062058816408	Plain Traditional Indian Crackers by Sharwood's	286	21.4	57.1	0.0	ONB		28|28 g	2rrs
+0060788002447	Olive Oil Cooking Spray, Extra Virgin by Southern Home	0	0.0	0.0	0.0	ONB		0.2|0.25 g	2rsx
+0066086070207	Pastene, Penne Rigate by Pastene	339	7.1	82.1	0.9	ONB		56|0.666 cup	2s3y
+0068274351556	Splash Nrg Meyer Lemon by Nestlé	10	0.0	2.4	0.0	ONB		340|1 can	2s7b
+0060788001288	Applesauce, Cinnamon by Southern Home	88	0.0	22.1	0.0	ONB		113|113 g	1yo1
+0065278304618	Splendid Chocolate, Hollow Skulls Premium Milk Chocolate by Splendid Chocolates	540	6.0	60.0	32.0	ONB		50|50 g	2sou
+0064042198040	Breakfast Biscuits by Leclerc	460	8.0	72.0	16.0	ONB		50|50 g	2sr9
+0068400611806	Black Tea by Brooke Bond	0	0.0	0.0	0.0	ONB		2|1 tea	2std
+0064777842409	Stock & Barrel, Yogurt Raisins by Johnvince Foods	450	2.5	70.0	20.0	ONB		40|40 g	2t03
+0064777813737	Johnvince Foods, Green Bean Chips by Johnvince Foods	450	7.5	70.0	15.0	ONB		40|40 g	2t1t
+0068065660010	Del's Pastry Ltd., Dessert Shells by Del's Pastry	308	3.1	52.3	9.2	ONB		32.5|32.5 g	2t2f
+0064144102365	Caramel Popcorn With Peanuts by Pam	516	6.5	71.0	22.6	ONB		31|0.667 cup	2tfz
+0064777815038	60% Dark Chocolate Almonds by Johnvince Foods	525	10.0	52.5	35.0	ONB		40|40 g	2txm
+0066086100546	Double Roasted Pepper Strips by Pastene	19	0.8	5.4	0.0	ONB		130|0.5 cup	2ty1
+0062768101160	Allison's Candy, Kabob by Allison's	300	2.9	60.0	0.0	ONB		35|35 g	2u14
+0068826045209	Que Pasa, Tortilla Chips, Black Bean by Que Pasa	464	7.1	71.4	17.9	ONB		28|28 g	2u5k
+0060788003649	Baked Beans, Maple Bacon by Southern Home	115	4.6	22.3	1.1	ONB		130|130 g	2ud8
+0069624004153	Sorrell Ridge, Premium Spreadable Fruit, Apricot by Sorrell Ridge Farm	200	0.0	50.0	0.0	ONB		18|18 g	2udl
+0068274346644	Water Beverage, Strawberry Melon by Nestlé	0	0.0	0.0	0.0	ONB		237|8 oz	2ugr
+0064144047079	Spaghetti Rings and Meatballs Cup by Pam	104	3.3	13.2	4.2	ONB		212|1 bowl	2ui7
+0061148199957	Cauliflower Hemp Hearts Turmeric Soup by Sprague	61	1.2	4.5	4.1	ONB		245|1 cup	2uj6
+0064721151328	Orca by Zursun Idaho Heirloom Beans	343	22.9	60.0	2.9	ONB		35|0.25 cup	2ups
+0068116501279	Chocxo, Organic Dark Chocolate by Chocxo	575	10.0	37.5	42.5	ONB		40|40 g	2v11
+0064777813683	Johnvince Foods, Toasted Low Sugar Coconut Chips by Johnvince Foods	650	5.0	40.0	52.5	ONB		40|40 g	2v1j
+0064777815847	Cajun Jazz Trail Mix by Johnvince Foods	567	16.7	40.0	36.7	ONB		30|30 g	2v2p
+0067275000982	Crofter's, Four Fruit Organic Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	2v3g
+0060788003528	Chocolate Sandwich Creme Cookies, Original by Southern Home	459	5.4	70.3	18.9	ONB		37|37 g	2v88
+0061998679401	Flora, Almond Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	2v97
+0068400562917	Tea by Brooke Bond	0	0.0	0.0	0.0	ONB		2|2 g	2vau
+0060788003060	Macaroni & Cheese Microwave Cup by Southern Home	379	10.3	70.7	6.0	ONB		58|58 g	2vgb
+0069276032511	Pataks Tikka Masala Paste by Patak's	267	0.0	13.3	23.3	ONB		15|1 tbsp	2vmg
+0060788002355	Skillet Dinner, Three Cheese by Southern Home	324	8.8	64.7	1.5	ONB		34|34 g	2vmq
+0061243100049	Leslie Stowe, Raincoast Crisps, Cranberry and Hazelnut Crackers by Lesley Stowe	433	13.3	70.0	11.7	ONB		30|6 cracker	2vp1
+0064563450047	Meatless Plant-based Nuggets by Yummy	244	10.3	24.4	11.5	ONB		78|4 piece	2vt1
+0064777813720	Johnvince Foods, Bits & Bites by Johnvince Foods	440	8.0	68.0	16.0	ONB		50|50 g	2vt2
+0064777815793	Everything Sesame Sticks by Johnvince Foods	560	10.0	46.0	38.0	ONB		50|50 g	2vta
+0064170100878	Mia, Thin Pizza Crust by Mia	211	7.0	35.1	4.4	ONB		57|57 g	2vxg
+0060788001165	Broccoli Spears by Southern Home	34	2.2	4.5	0.0	ONB		89|89 g	2vyp
+0064777812327	Johnvince Foods, Pine Nuts by Johnvince Foods	667	13.3	23.3	56.7	ONB		30|30 g	2vzb
+0064144043347	Chef Boyardee Big Beefaroni, 14.75 Oz by Pam	83	3.6	11.5	2.4	ONB		253|1 cup	2vzd
+0064777812822	Dried Papaya Chunks by Johnvince Foods	350	0.0	85.0	0.0	ONB		40|40 g	2w37
+0064777847695	Cinnamon Flavored Jelly Hearts Candy by Johnvince Foods	333	0.0	83.3	0.0	ONB		30|3 piece	2w8q
+0064777812952	Blanched Roasted Salted Virginia Peanuts by Johnvince Foods	650	25.0	17.5	55.0	ONB		40|40 g	2wae
+0060788001296	Spirals & Cheese Dinner by Southern Home	371	11.4	74.3	1.4	ONB		70|70 g	2wco
+0064777812914	Johnvince Foods, Toasted Chili Picante Corn by Johnvince Foods	460	8.0	70.0	16.0	ONB		50|50 g	2weh
+0060788012464	Sandwich Cookies, Duplex Creme by Southern Home	471	2.9	73.5	20.6	ONB		34|34 g	2wj9
+0066086070900	Macaroni Product by Pastene	375	12.5	78.6	1.8	ONB		56|56 g	2wo4
+0064331382136	Freeze Pops by Welch's	44	0.0	12.3	0.0	ONB		57|57 g	2x4s
+0060788002471	Chewy Granola Bars, Sweet & Salty Peanut by Southern Home	514	14.3	54.3	25.7	ONB		35|35 g	2x5c
+0068958029511	Fruit & Nut Bar by Pgx	486	2.9	60.0	25.7	ONB		35|35 g	2xar
+0060788002198	Whole Kernel Corn by Southern Home	82	2.4	18.8	0.6	ONB		85|85 g	2xhy
+0064144322756	Pam Extra Virgin Olive Oil Cooking Spray - 6/17 Oz., 17 Oz by Pam	0	0.0	0.0	0.0	ONB		0.2|0.25 g	2xos
+0064563221852	Tender-shaped Chicken Breast Patty Fritters With Rib Meat, Chicken by Yummy	231	12.8	19.2	11.5	ONB		78|78 g	2y1f
+0062768600113	Allison's Candy Kabob, Candies by Allison's	300	2.9	60.0	0.0	ONB		35|35 g	2y58
+0060788040859	Rising Crust Pizza, Pepperoni by Southern Home	231	9.0	29.8	8.2	ONB		134|134 g	2y90
+0064777816189	Organic Stayin' Balanced Trek Mix by Johnvince Foods	433	6.7	63.3	20.0	ONB		30|30 g	2ycm
+0061998679203	Pumpkin Oil by Flora	800	0.0	0.0	93.3	ONB		15|1 tbsp	2yhp
+0068437912556	Fruit & Nut Bar by Brookside	462	10.3	56.4	23.1	ONB		39|1.4 oz	2yk1
+0061500004271	Flavored Sparkling Water Beverage, Strawberry by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 oz	2ykq
+0067312002351	S'mores Baked With Real Chocolate Cookies, S'mores, Chocolate by Voortman	524	4.8	66.7	23.8	ONB		21|21 g	2yq4
+0061500120285	My Fizz, Soda, Orange, Pineapple by Stars & Stripes	50	0.0	12.9	0.0	ONB		240|240 ml	2ys3
+0064777813294	Assorted Fruit Slices by Johnvince Foods	350	0.0	85.0	0.0	ONB		40|40 g	2yw0
+0061104149224	Simply Gourmet Soft-ripened Double Cream Cheese by Champignon	357	17.9	0.0	32.1	ONB		28|28 g	2yx2
+0064777813041	In-shell Roasted Salted Pumpkin Seeds by Johnvince Foods	620	28.0	14.0	50.0	ONB		50|50 g	2z9m
+0060788070180	Vegetable Oil Cooking Spray by Southern Home	0	0.0	0.0	0.0	ONB		0.2|0.25 g	2z9y
+0064777842591	Stock & Barrel Bulk Foods, Milk Chocolate Raisins by Johnvince Foods	425	5.0	67.5	17.5	ONB		40|40 g	2zck
+0068826706038	Mcintosh Apples by Que Pasa	52	0.0	14.3	0.0	ONB		154|154 g	2zqk
+0069276070933	Patak's, Lentil Curry With Rice, Dal Makhani by Patak's	120	3.5	20.8	2.5	ONB		283|283 g	2zqq
+0064042198064	Dark Chocolate & Sea Salt Nut Bars by Leclerc	525	15.0	40.0	37.5	ONB		40|40 g	2zqw
+0067312002849	Oatmeal Raisin Cookies by Voortman	444	5.6	66.7	19.4	ONB		18|18 g	3003
+0064777849590	Blueberry Trail Mix by Johnvince Foods	467	13.3	50.0	26.7	ONB		30|30 g	303a
+0064777814062	Johnvince Foods, Cinnamon Almonds by Johnvince Foods	533	10.0	53.3	30.0	ONB		30|30 g	307c
+0064331748604	Giant Freezies by Welch's	45	0.0	11.5	0.0	ONB		157|157 g	30gr
+0061104135548	Triple Cream Soft Ripened Cheese With Mushrooms by Champignon	429	14.3	0.0	42.9	ONB		28|28 g	30jc
+0062058816347	Mango Chutney by Sharwood's	250	0.0	60.0	0.0	ONB		20|1 tbsp	30w3
+0069276201535	Medium Rogan Josh Curry Spice Paste by Patak's	267	6.7	20.0	23.3	ONB		15|1 tbsp	3191
+0061500111184	Cott, Grapenstein Soda, Grape by Stars & Stripes	25	0.0	6.7	0.0	ONB		240|240 ml	31d9
+0069593120199	Old Fashioned Mustard for Marinades by Maison Orphee	200	0.0	20.0	10.0	ONB		5|5 ml	31j9
+0060719243761	Lemon Herb Butter Atlantic Salmon, Lemon Herb Butter by True North Salmon Co.	225	19.7	0.0	16.2	ONB		142|5 oz	31nc
+0061500003724	Pineapple Soda by Stars & Stripes	25	0.0	6.7	0.0	ONB		360|360 ml	2id2
+0067312003525	Voortman, Festive Cookies by Voortman	467	3.3	70.0	16.7	ONB		30|30 g	31rw
+0064042001456	Raspberry Truffles by Leclerc	467	3.3	66.7	20.0	ONB		30|2 cookie	329p
+0061998622742	Organic Olive Oil, Extra - Virgin by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	32g4
+0060788003743	Chicken Gravy Mix by Southern Home	333	0.0	66.7	8.3	ONB		6|6 g	32gb
+0061104151821	Fine Cheese by Champignon	357	17.9	0.0	32.1	ONB		28|28 g	32qn
+0060788003532	Cookies, Pecan Shortbread by Southern Home	484	3.2	54.8	29.0	ONB		31|31 g	32w2
+0060788003651	Baked Beans, Original Brown Sugar & Bacon by Southern Home	115	4.6	23.1	0.8	ONB		130|130 g	1ug7
+0067312006892	Voortman, Cookies'n Creme Wafers by Voortman	471	2.9	76.5	17.6	ONB		34|34 g	32zn
+0067312006786	Holiday Gingerbread by Voortman	464	3.6	71.4	17.9	ONB		28|28 g	3309
+0061998675106	Wholesome Fast Food by Flora	375	37.5	37.5	12.5	ONB		8|8 g	331l
+0068274347177	Fruity Water by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	1yco
+0068826060110	Tortilla Chips by Que Pasa	500	7.1	64.3	25.0	ONB		28|28 g	332i
+0064777813287	Johnvince Foods, Jumbo Gums by Johnvince Foods	350	0.0	85.0	0.0	ONB		40|40 g	336t
+0064777815311	Organic Raw Almonds by Johnvince Foods	667	20.0	23.3	53.3	ONB		30|30 g	33bf
+0060788003946	Stewed Tomatoes by Southern Home	28	0.8	6.5	0.0	ONB		123|0.5 cup	33jm
+0066676280320	100% Pure Organic Maple Syrup by Shady Maple Farms	350	0.0	88.3	0.0	ONB		60|60 ml	33l3
+0064662845010	Brown Grain by The Teff Company	356	11.1	71.1	2.2	ONB		45|45 g	33sh
+0067312006632	Blueberry Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	33v6
+0067312005291	Peanut Butter Wafers by Voortman	500	6.7	63.3	26.7	ONB		30|30 g	21rm
+0067312003495	Iced Almonette Cookies, Iced Almonette by Voortman	471	5.9	58.8	23.5	ONB		17|17 g	34cw
+0066086120704	Artichoke Hearts by Pastene	36	0.0	7.1	0.0	ONB		28|1 oz	34h5
+0066086040552	Parmesan Grated Cheese by Pastene	400	40.0	0.0	30.0	ONB		5|5 g	34hw
+0064721151137	Zursun Idaho Heirloom Beans, Christmas Lima by Zursun Idaho Heirloom Beans	343	20.0	62.9	0.0	ONB		35|35 g	34lm
+0066858100002	Original Spice by The Perfect Spice	0	0.0	0.0	0.0	ONB		1|1 g	34s6
+0061500126591	Coconut Ice, Coconut by Stars & Stripes	2	0.0	0.4	0.0	ONB		503|1 bottle	34yd
+0064563451037	Yummy Dino Buddies by Yummy	200	3.8	23.8	10.0	ONB		80|4 piece	34yp
+0067312002146	Shortbread Cookies by Voortman	526	5.3	68.4	26.3	ONB		19|19 g	351u
+0064777813638	Nut & Berry Tango Trail Mix by Johnvince Foods	460	8.0	54.0	26.0	ONB		50|50 g	353i
+0063517770729	Flavored Sandwich Cream Cookies by Lady Sarah	500	3.6	71.4	21.4	ONB		28|28 g	35ak
+0064721151458	Zursun Idaho Heirloom Beans, White Emergo Beans by Zursun Idaho Heirloom Beans	343	22.9	62.9	0.0	ONB		35|35 g	35of
+0066622900022	Jam, Blackcurrant by Chivers	267	0.0	60.0	0.0	ONB		15|1 tbsp	361f
+0061500127857	Cott, Murphy Classic Soda, Mtn Citrus by Stars & Stripes	50	0.0	13.8	0.0	ONB		240|8 fl oz	36h0
+0061243711658	Rosemary Raisin Pecan Crackers by Lesley Stowe	467	13.3	60.0	16.7	ONB		15|15 g	36hb
+0068274345616	Tangy Sweet Lemon Sparkling Water Beverage, Tangy Sweet Lemon by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	36ov
+0064777812747	Johnvince Foods, Cranberry Mingle Trail Mix by Johnvince Foods	567	13.3	40.0	40.0	ONB		30|30 g	36wz
+0069065015602	Sweetened Condensed Milk by Bedessee	333	7.7	56.4	7.7	ONB		39|2 tbsp	370v
+0062482008318	Woodwich Dairy, Feta Cheese by Woolwich Dairy Inc.	286	17.9	3.6	21.4	ONB		28|1 oz	379c
+0067312005161	Strawberry & Banana Wafers, Strawberry & Banana by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	37ci
+0061500008613	Diet Cola by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	37ia
+0064563223283	Flamin' Hot Chicken Breast Patty Fritters With Rib Meat, Flamin' Hot by Yummy	225	12.5	18.8	11.2	ONB		80|80 g	37jf
+0064563221944	Chicken and Veggie Chicken Breast Tenders by Yummy	208	9.7	16.7	11.1	ONB		72|72 g	37tx
+0060788003930	Petite Diced Tomatoes With Lime, Cilantro and Green Chilies by Southern Home	25	0.8	5.0	0.0	ONB		121|121 g	37tz
+0069702900636	Sable & Rosenfeld, Tipsy Tapas Cheese Stuffed Hot Peppers by Sable & Rosenfeld	452	3.2	6.5	45.2	ONB		31|1 piece	37uk
+0062236678903	Iced Tea, Lemon by Zimmerman's Dairy	2	0.0	0.4	0.0	ONB		236|1 cup	37w8
+0069276070940	Vegetable Korma Curry With Rice by Patak's	134	3.2	20.5	3.9	ONB		283|283 g	383p
+0061500010517	Purified Drinking Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		500|1 bottle	386r
+0060788016724	Taco Seasoning Mix by Southern Home	333	16.7	66.7	0.0	ONB		6|6 g	389z
+0066086070221	Spaghetti by Pastene	339	7.1	82.1	0.9	ONB		56|2 oz	38li
+0060788001785	Real Mayonnaise by Southern Home	714	0.0	0.0	85.7	ONB		14|14 g	38zd
+0064563228714	Breaded Chicken Breast Patties With Rib Meat, Chicken by Yummy	215	15.2	16.5	10.1	ONB		79|79 g	394v
+0060788001371	Cream Cheese, Original by Southern Home	321	7.1	7.1	32.1	ONB		28|28 g	39n2
+0068116000001	Organic Dark Chocolate Raspberry Quinoa Crunch Keto Snaps by Chocxo	607	10.7	32.1	46.4	ONB		28|28 g	39zw
+0060788002190	Broccoli Florets by Southern Home	35	1.2	4.7	0.0	ONB		85|85 g	3a5s
+0060788001292	Applesauce, Strawberry by Southern Home	80	0.0	20.4	0.0	ONB		113|113 g	3a87
+0061819216549	All Purpose Seasoning by Tunnel Bar-B-Q	0	0.0	0.0	0.0	ONB		1|0.25 tsp	2li8
+0061148199346	Organic Canadian Style Split Pea Soup by Sprague	42	1.6	5.4	1.4	ONB		425|1 can	3aiy
+0068826700979	Chopped Collard Greens by Que Pasa	34	2.2	3.4	0.0	ONB		89|89 g	3al8
+0065756116658	Porky Pooper! Jelly Bean Dispenser by Candy Craft	389	0.0	94.4	0.0	ONB		18|1 package	3b65
+0064684530604	Golden Boy, Almonds, Cashews & Pistachios by Golden Boy	600	20.0	26.7	50.0	ONB		30|30 g	3b6a
+0069702000091	Sable & Rosenfeld, Tipsy Cherries by Sable & Rosenfeld	200	0.0	40.0	0.0	ONB		5|1 cherry	3bcz
+0067312005239	Voortman, Wafers, Cookies'n Creme by Voortman	500	3.3	63.3	30.0	ONB		30|30 g	3bf4
+0069276700670	Patak's, Simmer Sauce, Hot & Spicy Tikka Masala by Patak's	94	1.6	6.2	7.0	ONB		64|64 g	3bir
+0068437912693	Dark Chocolate Mango Coconut Crisp by Brookside	489	4.4	62.2	31.1	ONB		45|45 g	3bjw
+0063783383791	Dark Chocolate Honeycomb by Jelina Chocolatier	500	5.0	57.5	30.0	ONB		40|40 g	3bjz
+0061500120278	Fizz, Grapelicious Soda, Grape by Stars & Stripes	50	0.0	12.9	0.0	ONB		240|240 ml	3bkx
+0064777816097	Wrapped Salt Water Taffy by Johnvince Foods	381	0.0	90.5	4.8	ONB		42|42 g	3bn1
+0064777813485	Johnvince Foods, Almonds, Cashew and Macadamia Nuts by Johnvince Foods	640	18.0	24.0	54.0	ONB		50|50 g	3bqg
+0067275000920	Premium Seedless Raspberry Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|18 g	3bx7
+0064684530727	Strawberry Infused Rhubarb by Golden Boy	333	0.0	86.7	0.0	ONB		30|30 g	3byd
+0064331140026	Freezles Tube by Welch's	63	0.0	16.9	0.0	ONB		71|71 g	3byp
+0063100481063	Uncured Smoked Bratwurst Sausage by Royale	306	14.1	2.4	27.1	ONB		85|85 g	3bzg
+0063054404408	Pizzelle Waffle Cookies by Reko	467	6.7	66.7	20.0	ONB		30|5 cookie	3c0d
+0064721151205	Zirsun Idaho Heirloom Beans by Zursun Idaho Heirloom Beans	343	22.9	60.0	0.0	ONB		35|0.25 cup	3c3k
+0064563223375	Chicken Fries by Yummy	231	12.8	19.2	11.5	ONB		78|4 piece	3cib
+0060719244195	Atlantic Salmon by True North Salmon Co.	168	18.6	0.0	10.6	ONB		113|1 piece	3cjx
+0060788000997	Pasta Sauce, Parmesan & Romano by Southern Home	62	1.6	9.3	1.9	ONB		129|129 g	3cm3
+0060788040855	Rising Crust Pizza, Supreme by Southern Home	219	8.4	27.1	8.4	ONB		155|155 g	3cmv
+0060788003589	Granulated Sugar by Southern Home	375	0.0	100.0	0.0	ONB		4|4 g	3cr5
+0061104149927	Lactose Free Brie Cheese by Champignon	357	17.9	0.0	32.1	ONB		28|28 g	3cty
+0064777845240	Organically Yours, Raizin' Awareness Trek Mix by Johnvince Foods	500	17.9	35.7	32.1	ONB		28|28 g	1xg0
+0066000073550	Kim & Scott's Gourmet Pretzels, Mini Vegan Dogs, in Soft Pretzel Dough by Kim & Scott's Gourmet Pretzels	267	17.8	28.9	7.8	ONB		45|1.6 oz	3cz1
+0064777816035	Assorted Nordic Fish by Johnvince Foods	333	0.0	83.3	0.0	ONB		42|42 g	3d6l
+0061500127161	!ajua!, Caffeine Free Soda, Pineapple by Stars & Stripes	50	0.0	12.5	0.0	ONB		240|240 ml	3d7x
+0064042558080	Go Puree Apple & Date by Leclerc	475	10.0	50.0	30.0	ONB		40|40 g	3da1
+0064144020782	Chef Boyardee Rings and Meatballs by Pam	98	3.4	11.2	4.4	ONB		205|1 bowl	3dbg
+0064777812129	Dried Cranberries by Johnvince Foods	300	0.0	82.5	0.0	ONB		40|40 g	2g0a
+0060788011706	Instant Oatmeal, Original by Southern Home	357	10.7	67.9	7.1	ONB		28|28 g	3dgl
+0060788000994	Pasta Sauce, Meat by Southern Home	56	1.6	7.2	2.4	ONB		125|125 g	3dh5
+0064777816011	Gummi Worms by Johnvince Foods	325	2.5	72.5	0.0	ONB		40|40 g	3djx
+0060788010593	Bread Crumbs, Plain by Southern Home	393	14.3	67.9	5.4	ONB		28|28 g	3dm3
+0069702900148	Pimento Olives by Sable & Rosenfeld	133	0.0	6.7	10.0	ONB		15|15 g	3dom
+0064684530413	Golden Boy, Banana Chips by Golden Boy	533	3.3	60.0	33.3	ONB		30|30 g	3drn
+0067312003518	Voortman, Festive Cookies by Voortman	467	3.3	70.0	16.7	ONB		30|30 g	31rw
+0064777814208	Johnvince Foods, Organic Trail Mix by Johnvince Foods	480	18.0	38.0	30.0	ONB		50|50 g	3dwi
+0063805080363	Flour Snack by Buy Low	533	6.7	46.7	33.3	ONB		30|30 g	3dwl
+0067312003600	Bakery Vanilla Shortbread Cookies by Voortman	429	4.8	57.1	21.4	ONB		21|21 g	3e2f
+0068274347368	Nestle Pure Life Revive by Nestlé	0	0.0	0.0	0.0	ONB		591|1 bottle	3e3q
+0068274230394	Carbonated Spring Water, Sparkling Raspberry Lime by Nestlé	0	0.0	0.0	0.0	ONB		355|355 ml	3e7j
+0064684780474	Golden Boy, Pecan Halves by Golden Boy	700	10.0	13.3	73.3	ONB		30|30 g	3e87
+0069276012254	Patak's, Original Relish Mixed by Patak's	167	0.0	6.7	13.3	ONB		15|15 g	3edp
+0064777813669	Assorted Nordic Fish by Johnvince Foods	333	0.0	83.3	0.0	ONB		42|42 g	3d6l
+0064777812907	Johnvince Foods, Raw Cashews by Johnvince Foods	567	16.7	26.7	46.7	ONB		30|30 g	3ehf
+0069276169958	Mild Butter Chicken Curry Spice Paste by Patak's	156	0.0	37.5	0.0	ONB		16|16 g	3ekz
+0060788003716	Bun Size Franks by Southern Home	232	10.7	5.4	17.9	ONB		56|56 g	3el8
+0060788001526	Butter, Salted by Southern Home	714	0.0	0.0	78.6	ONB		14|14 g	3en8
+0064563223160	Chicken Breast Fries by Yummy	225	12.5	20.0	11.2	ONB		80|80 g	3etk
+0064777813386	Johnvince Foods, Neon Worms Candy by Johnvince Foods	342	2.6	76.3	0.0	ONB		38|38 g	3f4f
+0063054201489	Reko by Reko	467	6.7	66.7	20.0	ONB		30|5 cookie	3f9j
+0069276700717	Hot Vindaloo Spicy Curry Simmer Sauce by Patak's	94	1.6	9.4	6.2	ONB		64|0.25 cup	3fas
+0060788001172	Crinkle Cut Carrots by Southern Home	41	1.2	8.2	0.0	ONB		85|85 g	3fey
+0063054403302	Chocolate Pizzelle by Reko	467	10.0	66.7	20.0	ONB		30|30 g	3fi7
+0069394131134	Hardy Farms, Georgia Fried Peanuts by Hardy Farms	607	25.0	17.9	53.6	ONB		28|28 g	3fss
+0068826714078	Citrus Peanuts Sweet Peanut-shaped Soft Candy, Citrus Peanuts by Que Pasa	375	0.0	90.6	0.0	ONB		32|32 g	3g02
+0061500011811	Beverage, Pomegranate Berry by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	3g3c
+0064777817322	Coconut Mango Granola by Johnvince Foods	433	0.0	56.7	20.0	ONB		30|30 g	3g6r
+0061500122777	Vintage, Seltzer, Raspberry Lime by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	3g9v
+0066858500000	The Perfect Spice, Perfect Pepper by The Perfect Spice	500	0.0	100.0	0.0	ONB		1|1 g	3gcu
+0060788003544	Organic Pizza, Pepperoni by Southern Home	237	11.9	21.2	11.0	ONB		118|118 g	3gio
+0064359812332	Parmesano Salami by Freybe	357	25.0	0.0	28.6	ONB		28|28 g	3gjc
+0064777812808	Mango Slices by Johnvince Foods	360	0.0	86.0	0.0	ONB		50|50 g	3gn7
+0067312005826	Chocolate & Raspberry Wafers, Chocolate & Raspberry by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	3gnj
+0067312000609	Voortman, Chocolate Chip Cookies by Voortman	476	4.8	66.7	21.4	ONB		21|1 cookie	3gpn
+0064144080304	Hot Wheat Cereal by Pam	375	10.4	77.1	2.1	ONB		48|0.333 cup	3gx5
+0064331193275	Welchs Lemonaade by Welch's	51	0.0	12.2	0.0	ONB		156|1 pop	3gxn
+0060788002203	Fat Free Cream Cheese by Southern Home	107	14.3	14.3	0.0	ONB		28|28 g	3h05
+0067312015573	Coconut by Voortman	500	5.6	61.1	33.3	ONB		18|1 cookie	3h1q
+0061104149729	Briette by Champignon	357	17.9	0.0	32.1	ONB		28|28 g	3h27
+0068826714800	Starlight Mints Peppermint, Peppermint by Que Pasa	400	0.0	100.0	0.0	ONB		15|3 piece	3h4j
+0068437389020	Dark Chocolate by Brookside	425	2.5	70.0	17.5	ONB		40|1.4 oz	2nrl
+0064777813096	Johnvince Foods, Salted Plantain Chips by Johnvince Foods	550	2.5	62.5	30.0	ONB		40|40 g	3hni
+0061500015598	Mountain Soda, Citrus by Stars & Stripes	25	0.0	7.1	0.0	ONB		240|240 ml	3hs2
+0061500011583	Vintage, Mocktail, Non-alcoholic Carbonated Beverage, Lime Margarita by Stars & Stripes	40	0.0	10.8	0.0	ONB		250|250 ml	3hy5
+0060788003744	Country Gravy Mix by Southern Home	444	11.1	55.6	22.2	ONB		9|9 g	3i1f
+0062110803957	English Bay Batter, Cookies, Chocolate Chunk by English Bay Batter Inc.	441	2.9	58.8	23.5	ONB		34|34 g	3i26
+0063100004903	No Sugar Thick Cut Smoked Uncured Bacon by Royale	455	45.4	0.0	31.8	ONB		11|11 g	3i4u
+0066560930140	Soo Good! Garlic Bread With White Wine by Allegany Foods	316	7.9	47.4	10.5	ONB		38|38 g	3id2
+0060788003708	Roasted Turkey Breast by Southern Home	89	14.3	7.1	1.8	ONB		28|28 g	3iih
+0061500128281	Joker, Mad Energy Drink, Cherry Lime by Stars & Stripes	8	0.0	1.2	0.0	ONB		240|8 oz	3in8
+0064144002498	Spaghetti in Tomato Sauce by Pam	66	1.9	13.2	0.5	ONB		212|1 bowl	3ivq
+0060927618003	Energy Bar, Prunes by Nutty & Fruity	375	6.4	67.9	7.1	ONB		28|28 g	3iwu
+0064777812884	Free From 101, Roasted Salted Baby Cashews by Johnvince Foods	633	16.7	23.3	53.3	ONB		30|30 g	3jan
+0067312007080	Strawberry Wafers Baked With Real Strawberries, Strawberry by Voortman	500	2.9	70.6	23.5	ONB		34|34 g	3jc3
+0068062001946	Enriched Macaroni Product, Rotini by Italpasta Limited	382	12.7	76.4	1.8	ONB		55|0.5 cup	3jcs
+0067312005178	Maple Wafers by Voortman	500	3.3	70.0	23.3	ONB		30|3 wafer	3jnu
+0064777813522	Johnvince Foods, Raw Hazelnuts by Johnvince Foods	567	13.3	40.0	40.0	ONB		30|30 g	3jpd
+0064777815700	Roasted Salted Soy Nuts by Johnvince Foods	480	36.0	28.0	26.0	ONB		50|0.5 cup	3juy
+0064144002467	Premium Mini Ravioli Throwback Recipe by Pam	94	3.5	12.2	3.5	ONB		255|1 cup	3jv5
+0060788003947	Italian Style Crushed Tomatoes in Heavy Puree by Southern Home	33	1.6	6.6	0.0	ONB		61|61 g	3jvy
+0061500128038	K Favorites, Blue Raspberry Soda, Blue Raspberry by Stars & Stripes	24	0.0	6.4	0.0	ONB		591|591 ml	3jxh
+0060788003638	Original Almondmilk, Unsweetened by Southern Home	12	0.4	0.4	1.0	ONB		240|1 cup	3k0f
+0064777812426	Johnvince Foods, Dry Roasted Unsalted Hazelnuts by Johnvince Foods	640	16.0	18.0	62.0	ONB		50|50 g	3k0r
+0061500008644	Tutifruti, Soda, Fruit Punch by Stars & Stripes	50	0.0	13.3	0.0	ONB		240|240 ml	3k61
+0063100004828	Sliced Uncured Smoked Ham by Royale	107	17.9	1.8	3.6	ONB		56|2 oz	3kfd
+0060788017582	Enriched Precooked Instant Rice, Long Grain White Rice by Southern Home	370	7.4	81.5	0.0	ONB		54|54 g	3kl1
+0064777813805	Johnvince Foods, March Madness Sesame Sticks by Johnvince Foods	560	10.0	46.0	38.0	ONB		50|50 g	3ko6
+0060788003588	Grill Spray by Southern Home	0	0.0	0.0	0.0	ONB		0.2|0.25 g	3kss
+0064563229148	Boneless Wyngz by Yummy	191	11.7	16.0	8.5	ONB		94|3 piece	2bmq
+0067312005918	Peaches and Creme Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	3kwx
+0064563223351	Chicken Breast Mini Fries by Yummy	227	12.5	21.6	10.2	ONB		88|7 piece	3kyt
+0064331741759	Freezies Pops by Welch's	48	0.0	9.5	0.0	ONB		21|21 g	3kz9
+0068208007726	Paletas De Cajeta by El Club Mexicano	386	4.8	92.9	0.0	ONB		42|42 g	3l1x
+0066086070504	Lasagne Festonate by Pastene	357	12.5	71.4	0.9	ONB		56|2 oz	3l63
+0060788001293	Regular Applesauce by Southern Home	80	0.0	21.2	0.0	ONB		113|113 g	2fyv
+0067261101112	Sunflower Seeds by David Roberts Food Corp	633	20.0	23.3	50.0	ONB		30|30 g	3log
+0064777813348	Johnvince Foods, Cherry Slice by Johnvince Foods	342	0.0	84.2	0.0	ONB		38|38 g	3lr9
+0064563450054	Meatless Keto Nuggets by Yummy	216	18.2	11.4	12.5	ONB		88|4 piece	3lsp
+0064042103655	Sweet & Salty Almond Bars by Leclerc	429	5.7	71.4	14.3	ONB		35|35 g	3lvs
+0069276130125	Original Simmer Sauce by Patak's	107	1.4	12.1	5.7	ONB		140|140 g	3lwz
+0068062001939	Elbow Enriched Macaroni Product by Italpasta Limited	382	12.7	76.4	1.8	ONB		55|0.5 cup	3m1e
+0060788001667	Granulated Sugar by Southern Home	375	0.0	100.0	0.0	ONB		4|4 g	3cr5
+0060788003617	Artichoke Hearts by Southern Home	19	0.8	4.6	0.0	ONB		130|130 g	3m9l
+0067312006861	Voortman, Cookies, Chocolate Chip by Voortman	457	5.7	68.6	20.0	ONB		35|35 g	3man
+0061500119234	Vibe, Live Cola by Stars & Stripes	46	0.0	12.1	0.0	ONB		240|240 ml	3mhd
+0066721005861	Fudgee O Original Cookies by Christie	480	4.0	72.0	20.0	ONB		25|25 g	3mob
+0064777815212	Raw Natural Trail Mix by Johnvince Foods	640	18.0	26.0	52.0	ONB		50|50 g	3n0q
+0062110960902	Milk Chocolates by English Bay Batter Inc.	520	6.0	60.0	32.0	ONB		50|50 g	3nh3
+0064777817650	Smooth Peanut Butter by Johnvince Foods	594	25.0	21.9	50.0	ONB		32|2 tbsp	3nh9
+0060788002568	Pudding, Chocolate Fudge by Southern Home	120	1.1	22.8	2.7	ONB		92|92 g	3nkn
+0064144285587	Original Diced Tomatoes and Green Chilies by Pam	20	0.8	4.0	0.0	ONB		125|0.5 cup	3nkx
+0064721151281	Zursun Idaho Heirloom Beans, Large Lima Beans by Zursun Idaho Heirloom Beans	343	20.0	62.9	0.0	ONB		35|35 g	3nm6
+0064777813706	Johnvince Foods, Apple Rings Gummi by Johnvince Foods	340	4.3	80.8	0.0	ONB		47|47 g	3nqs
+0069535012209	Whole Grain Granola Cereal by Northern Gold Foods Ltd.	455	12.7	65.4	16.4	ONB		55|55 g	3ntx
+0060788017580	Enriched Precooked Instant Rice by Southern Home	370	7.4	81.5	0.0	ONB		54|54 g	3nzc
+0063054409908	Reko, Pizzelle Italian Waffle Cookie, Chocolate Mint by Reko	500	10.0	63.3	20.0	ONB		30|30 g	3o11
+0063362240505	Xxx-sharp Cheddar New York State Cheese by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|28 g	3o1e
+0064100103306	Keebler, Ready Crust Graham Pie Crusts by Pringles	500	5.0	65.0	22.5	ONB		20|20 g	3o4z
+0069391100188	Garlic Puree by Derlea Foods	200	0.0	20.0	20.0	ONB		5|5 g	3obn
+0067312005871	Marshmallow S'mores Wafers, Marshmallow by Voortman	500	3.3	70.0	23.3	ONB		30|30 g	3ooh
+0064144044191	Chef Boyardee Pasta Shapes in Tomato Sauce With Meatballs, 15 Oz by Pam	105	3.6	13.0	4.5	ONB		247|1 cup	3oqc
+0068826045117	Qua Pasa, Yellow Corn Tortilla Chips by Que Pasa	500	7.1	64.3	25.0	ONB		28|28 g	3oqh
+0068274311635	Active Water by Nestlé	3	0.0	0.8	0.0	ONB		591|1 bottle	3oqp
+0068116101011	Chocxo, Dark Chocolate Bar by Chocxo	575	10.0	37.5	42.5	ONB		40|1.4 oz	3ovz
+0068437101318	Dark Chocolate by Brookside	425	2.5	70.0	17.5	ONB		40|1.4 oz	2nrl
+0064359508129	Freybe, Herb Liver Sausage by Freybe	304	14.3	3.6	26.8	ONB		56|56 g	3p4r
+0066086090120	Marinara Sauce by Pastene	35	0.9	6.2	0.9	ONB		113|113 g	3pa0
+0060788001295	Pizza Sauce by Southern Home	48	1.6	7.9	1.6	ONB		63|63 g	3pc3
+0068826703684	Organic Cut Leaf Spinach by Que Pasa	24	0.0	3.5	0.0	ONB		85|85 g	3pj1
+0062482010403	Woolwich Dairy Inc, Chevrai Goat Cheese, Sweet Pepper Heat by Woolwich Dairy Inc.	250	14.3	7.1	21.4	ONB		28|1 oz	3pki
+0069276070056	Mild Dopiaza Curry Simmer Sauce by Patak's	94	1.6	9.4	5.5	ONB		64|64 g	3ply
+0064144020713	Chef Boyardee Extra Spicy Beef Ravioli, 15 Oz by Pam	84	2.9	13.0	2.1	ONB		239|1 cup	3pnd
+0069391100201	Derlea Foods, Minced Garlic by Derlea Foods	200	0.0	20.0	20.0	ONB		5|5 g	3png
+0064777813645	Johnvince Foods, Vitality Trail Mix by Johnvince Foods	440	8.0	56.0	22.0	ONB		50|50 g	3pra
+0061500120056	Fizz, Bola Cola by Stars & Stripes	46	0.0	12.1	0.0	ONB		240|8 oz	3pxa
+0064777813744	Johnvince Foods, Almonds, Chili Lime by Johnvince Foods	633	20.0	23.3	50.0	ONB		30|30 g	3pxf
+0064777815830	Roasted Salted Green Peas by Johnvince Foods	440	20.0	56.0	14.0	ONB		50|50 g	3q0p
+0066736666392	Chinese Style Sausage by Golden Mountain	524	21.4	9.5	45.2	ONB		42|42 g	3q4x
+0060788002151	Salted Whipped Butter, Sweet Cream by Southern Home	778	0.0	0.0	77.8	ONB		9|9 g	3q8p
+0064777813065	Johnvince Foods, Raw Sunflower Seeds by Johnvince Foods	580	20.0	20.0	52.0	ONB		50|50 g	3q99
+0064144002443	Chef Boy Ar Dee Premium Spaghetti and Meatballs in Tomato Sauce by Pam	113	4.4	12.5	4.8	ONB		248|1 cup	3qed
+0061998622803	Organic Hydro-therm Walnut Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	3qgb
+0068437912662	Cranberry Almond Smooth Dark Chocolate by Brookside	489	6.7	57.8	31.1	ONB		45|45 g	3qgl
+0067275006670	Apricot Organic by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	3qjn
+0061500011255	Rooster Booster by Stars & Stripes	51	0.0	12.3	0.0	ONB		473|473 ml	3rc0
+0067312015597	Peanut Butter Cookies by Voortman	474	10.5	52.6	31.6	ONB		19|1 cookie	3rjo
+0064777813003	Johnvince Foods, Roasted Salted Soy Nuts by Johnvince Foods	480	36.0	28.0	26.0	ONB		50|50 g	3rkf
+0068274351273	Pineapple Mango by Nestlé	0	0.0	0.0	0.0	ONB		591|1 bottle	3rom
+0064777813652	Johnvince Foods, Yogurt Almonds by Johnvince Foods	550	7.5	55.0	35.0	ONB		40|40 g	3rq3
+0060788015150	Deluxe Macaroni & Cheese Dinner by Southern Home	333	11.1	47.5	10.1	ONB		99|99 g	3rql
+0068274351419	Splash Blast Açaí Grape by Nestlé	0	0.0	0.0	0.0	ONB		237|1 bottle	3ryl
+0062482014111	Chocolate Spread by Woolwich Dairy Inc.	286	7.1	32.1	14.3	ONB		28|1 oz	3ryp
+0069065000929	Pacific Maquereau in Tomato Sauce by Bedessee	145	23.6	0.0	5.5	ONB		55|55 g	3s48
+0063517539098	Lady Sarah, Shortbread Fingers Cookies by Lady Sarah	552	3.5	62.1	31.0	ONB		29|29 g	3s85
+0061243717506	Beet and Balsamic Vinegar Flatbreads by Lesley Stowe	455	9.1	72.7	13.6	ONB		11|11 g	3shi
+0060788001752	Coating Mix for Chicken by Southern Home	375	12.5	62.5	12.5	ONB		8|8 g	3syh
+0060788001199	Winter Blend Broccoli & Cauliflower by Southern Home	33	1.1	4.4	0.0	ONB		90|1 cup	3sz5
+0067312005437	Peanut Butter Wafers by Voortman	500	6.7	63.3	26.7	ONB		30|30 g	21rm
+0061998679166	Extra Virgin Olive Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	3f69
+0064396545279	Wibisco, Shirley Biscuits by Wibisco	467	6.7	73.3	16.7	ONB		30|30 g	3tfy
+0068826715833	Farm Raised Peppercorn Smoked Salmon by Que Pasa	179	21.4	0.0	10.7	ONB		56|2 oz	3tg9
+0061500128069	K Favorites, Soda, Orange by Stars & Stripes	27	0.0	7.3	0.0	ONB		591|591 ml	3tk0
+0065278308913	Splendid Chocolates, Milk Chocolate Pumpkin Spice Caramel Truffles by Splendid Chocolates	480	4.0	64.0	24.0	ONB		50|50 g	3tks
+0064777815281	Cinnamon Almonds by Johnvince Foods	533	10.0	53.3	30.0	ONB		30|30 g	3tn2
+0064144877041	Mini Ravioli by Pam	93	3.2	12.2	3.2	ONB		246|246 g	3tsk
+0064777813317	Johnvince Foods, Gummi Peach Rings by Johnvince Foods	310	4.8	76.2	0.0	ONB		42|42 g	3tta
+0060788017586	Long Grain White Rice by Southern Home	370	7.4	81.5	0.0	ONB		54|54 g	3ty5
+0066086100164	Pitted Kalamata Olives by Pastene	233	0.0	0.0	26.7	ONB		15|5 olive	3tzn
+0069276012155	Medium Lime Pickle by Patak's	167	0.0	6.7	16.7	ONB		15|15 g	3u4a
+0064331380477	Organic Juice Ice Bars by Welch's	70	0.0	16.3	0.0	ONB		43|1.5 oz	3u4q
+0069065019686	Fruit of Life, Coconut Water by Bedessee	54	0.0	13.1	0.0	ONB		260|260 ml	3uam
+0061763014543	Squid Tubes and Tentacles by Sea Cuisine	80	15.0	3.0	1.5	ONB		100|100 g	3uds
+0063100481049	Smoked St. Louis Style Pork Spare Ribs in Bbq Sauce by Royale	293	17.9	9.3	20.0	ONB		140|140 g	3uge
+0064777812938	Johnvince Foods, Roasted Unsalted Deluxe Mixed Nuts With Peantuts by Johnvince Foods	667	23.3	20.0	53.3	ONB		30|30 g	3ul7
+0067312005840	Chocolate & Caramel Wafers, Chocolate & Caramel by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	3up9
+0064563226635	Dinosaur-shaped Chicken Breast Patty Fritters With Rib Meat by Yummy	224	10.5	18.4	11.8	ONB		76|76 g	2034
+0060788003597	Chunk Light Tuna in Water by Southern Home	89	19.6	0.0	0.9	ONB		56|56 g	3ve0
+0064777814147	Johnvince Foods, Organic Thompson Raisins by Johnvince Foods	325	2.5	77.5	0.0	ONB		40|40 g	3vjk
+0069276012209	Hot Chile Pickle by Patak's	300	6.7	0.0	33.3	ONB		15|15 g	3vm6
+0066721007438	Triscuit Seasoned With Cracked Pepper and Olive Oil by Christie	421	10.5	68.4	13.2	ONB		19|19 g	3vso
+0066086090182	Tomato Basil Pasta Sauce by Pastene	40	0.8	4.0	2.8	ONB		125|125 g	3vwi
+0064777812891	Johnvince Foods, Baby Cashews by Johnvince Foods	633	16.7	23.3	53.3	ONB		30|30 g	3vwl
+0061202021842	Chicken & Dumpling Soup by Tasty Classics	71	2.4	7.9	3.6	ONB		252|252 g	3vwv
+0068826200035	Qua Pasa, Mexicana Salsa, Mild by Que Pasa	32	0.0	6.5	0.0	ONB		31|31 g	3vyi
+0060788001786	Whipped Salad Dressing by Southern Home	467	0.0	13.3	46.7	ONB		15|1 tbsp	3vyk
+0063100275112	Cube Cooked Uncure Ham by Royale	107	17.9	0.0	2.7	ONB		56|56 g	3w70
+0061500122739	Lime Flavored Seltzer by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 fl oz	3w8t
+0065278307022	Chocolate First by Splendid Chocolates	500	8.3	54.2	33.3	ONB		24|3 piece	3wbz
+0060788001294	Natural Applesauce by Southern Home	41	0.0	11.4	0.0	ONB		123|123 g	3wgb
+0060112966540	Hope and Greenwood, Candy Floss Fizz Sweets by Hope And Greenwood	395	0.3	97.8	0.1	ONB		100|100 g	3wkh
+0068826709859	Extra Large Pitted Kalamata Olives Seasoned in Brine by Que Pasa	333	0.0	16.7	27.8	ONB		18|18 g	3wrt
+0069276100272	Pataks Butter Chicken Curry Sauce Kit by Patak's	159	1.6	12.7	11.1	ONB		63|63 g	3wse
+0064563223276	Chicken Breast Fries by Yummy	225	12.5	20.0	11.2	ONB		80|80 g	3etk
+0064777815496	Raw Pecan Halves by Johnvince Foods	767	10.0	13.3	73.3	ONB		30|30 g	3x52
+0068826715882	Cut Turnips by Que Pasa	35	1.2	8.2	0.0	ONB		85|85 g	3x6f
+0060788001747	Old Fashioned Oats by Southern Home	375	12.5	67.5	6.2	ONB		40|40 g	3xa6
+0061500127154	!ajua!, Caffeine Free Soda, Tutti Fruitti Fruit Punch by Stars & Stripes	50	0.0	12.1	0.0	ONB		240|240 ml	3xhv
+0060107109259	Garlic Lemon Seasoning by Season It	0	0.0	0.0	0.0	ONB		0.8|0.75 g	3xo1
+0068826705437	Spinach Ravioli by Que Pasa	124	4.5	14.9	5.0	ONB		201|201 g	3y1d
+0060788003558	Fat Free Pudding, Chocolate by Southern Home	98	1.1	21.7	0.0	ONB		92|92 g	3y6n
+0064144109753	Crunch N Munch Butter Toffee Popcorn, 1 Oz by Pam	464	7.1	75.0	16.1	ONB		28|1 oz	3yak
+0068958029597	Coconut Crunch by Pgx	533	10.0	30.0	40.0	ONB		30|30 g	3yc6
+0064777813256	Johnvince Foods, Trail Mix by Johnvince Foods	567	20.0	30.0	40.0	ONB		30|30 g	3yii
+0064563223177	Chicken Breast Patty Fritters With Rib Meat, Chicken by Yummy	225	12.5	20.0	11.2	ONB		80|80 g	3yqo
+0064144042128	Chef Boyardee Overstuffed Italian Sausage Ravioli, 15 Oz, 15 Oz by Pam	92	3.5	14.6	2.3	ONB		260|1 cup	3yvk
+0064777815861	Cranberry Craze Trail Mix by Johnvince Foods	540	12.0	42.0	36.0	ONB		50|50 g	3yyx
+0061500005698	Sparkling Water Beverage by Stars & Stripes	2	0.0	0.4	0.0	ONB		503|1 bottle	2a5o
+0061500015536	Stars & Stripes Caffeine Free Soda by Stars & Stripes	19	0.0	5.3	0.0	ONB		360|360 ml	3ze6
+0066086070924	Pappardelle by Pastene	375	12.5	73.2	1.8	ONB		56|56 g	3ze7
+0061500128274	Joker, Mad Energy Drink, Fruit Punch by Stars & Stripes	50	0.0	12.9	0.0	ONB		240|8 oz	3zeo
+0064144631124	Canola Oil No-stick Cooking Spray by Pam	0	0.0	0.0	0.0	ONB		0.3|0.27 g	3zfw
+0060788003650	Baked Beans, Original Brown Sugar & Bacon by Southern Home	115	4.6	23.1	0.8	ONB		130|130 g	1ug7
+0068437912679	Smooth Dark Chocolate Made With  Almonds, Blueberries & Cranberries by Brookside	489	6.7	57.8	31.1	ONB		45|45 g	3zmv
+0064563228752	Dinosaur-shaped Chicken Breast Patty Fritters With Rib Meat by Yummy	224	10.5	18.4	11.8	ONB		76|76 g	2034
+0064777812709	Roasted Salted Deluxe Mixed Nuts by Johnvince Foods	667	16.7	20.0	56.7	ONB		30|30 g	3zw0
+0063100004729	Greenfield Natural Meat Co, Uncured Smoked Pork Hot Dogs by Royale	302	11.6	4.7	25.6	ONB		43|43 g	3zwu
+0064777813416	Johnvince Foods, Turkish Apricots by Johnvince Foods	300	2.5	70.0	0.0	ONB		40|40 g	401g
+0064144001118	Birthday Cake Batter Flavored Popcorn Clusters by Pam	467	3.3	83.3	13.3	ONB		30|0.5 cup	40bl
+0061202003497	Soup by Tasty Classics	35	0.8	6.5	0.8	ONB		260|260 g	40jc
+0069065004996	Demerara Gold, Demerara Cane Sugar by Bedessee	375	0.0	100.0	0.0	ONB		4|4 g	40wj
+0064144753512	Chef Boyardee Tomato Chicken Pasta, 14 Oz by Pam	61	2.9	10.6	0.6	ONB		246|1 cup	415x
+0067312005888	Gingerbread Wafers, Gingerbread by Voortman	500	3.3	70.0	23.3	ONB		30|30 g	419z
+0064563221838	Yummy, Tender-shaped Chicken Breast Patty Fritters With Rib Meat by Yummy	231	12.8	19.2	11.5	ONB		78|78 g	41ms
+0060788002566	Pudding, Banana by Southern Home	109	1.1	19.6	2.7	ONB		92|92 g	41ue
+0060788000880	Premium Juice, Orange by Southern Home	46	0.8	10.8	0.0	ONB		240|240 ml	2qzf
+0063350202517	Creamy Caesar Dressing, Creamy Caesar by Knorr	300	3.3	6.7	30.0	ONB		30|30 ml	41zm
+0064777815144	Roasted Salted Macadamia Nuts by Johnvince Foods	700	7.5	12.5	75.0	ONB		40|0.25 cup	420w
+0064144043040	Lasagna by Pam	92	3.2	11.6	3.6	ONB		249|1 cup	4273
+0063100005467	Uncured Bacon by Royale	389	33.3	11.1	25.0	ONB		18|18 g	42ba
+0064777813430	Dried Cherries by Johnvince Foods	325	2.5	80.0	0.0	ONB		40|40 g	2ebu
+0061243713256	Oat and Cranberry Crackers by Lesley Stowe	400	13.3	53.3	20.0	ONB		15|3 cracker	42ln
+0061500004356	Kiwi Strawberry Flavored Soda, Kiwi Strawberry by Stars & Stripes	25	0.0	6.8	0.0	ONB		355|355 ml	42p2
+0062058210244	Mild Curry Powder by Sharwood's	333	13.3	53.3	13.3	ONB		15|1 tbsp	42tq
+0066559609922	Fudge Brownie Cookie Dough by Immaculate	455	3.0	57.6	24.2	ONB		33|33 g	42u7
+0063100004866	Uncured Bacon by Royale	389	33.3	11.1	25.0	ONB		18|18 g	42ba
+0061500128298	Joker, Mad Energy Drink, Tropical Mango by Stars & Stripes	50	0.0	12.5	0.0	ONB		240|8 oz	434i
+0060788001191	Cauliflower Florets by Southern Home	30	1.2	4.8	0.0	ONB		84|84 g	43jg
+0065265070618	Ashby's Sterling, Ice Cream, Amaretto Cherry by Ashby's Sterling	250	2.8	27.8	13.9	ONB		72|72 g	43lu
+0069276100258	Patak’s Original Tikka Masala by Patak's	143	3.2	12.7	9.5	ONB		63|63 g	43my
+0065265070649	Chocolate Peanut Butter Cup Ice Cream by Ashby's Sterling	319	6.9	26.4	20.8	ONB		72|72 g	43pq
+0060719002009	Pollock, Atlantic Salmon & Bay Scallops Seafood Medley by True North Salmon Co.	200	29.4	2.4	7.1	ONB		85|3 oz	43sq
+0060788003527	Sandwich Creme Cookies, Vanilla by Southern Home	459	5.4	73.0	16.2	ONB		37|37 g	43xj
+0061763010156	Sea Cuisine, Breaded Cod Tender Flaky Fillets by Sea Cuisine	235	11.2	22.4	11.2	ONB		98|98 g	43xk
+0069276700694	Hot Jalfrezi Spicy Curry Simmer Sauce by Patak's	94	1.6	9.4	7.0	ONB		64|64 g	442h
+0068116104821	Dark Chocolate Peanut Butter Cups by Chocxo	571	14.3	28.6	42.9	ONB		14|1 cup	446p
+0061500128304	Joker, Zero Calorie Energy Drink by Stars & Stripes	0	0.0	0.4	0.0	ONB		240|8 oz	44ah
+0061104149323	Simply Gourmet Soft-ripened Cheese With a Red Rind by Champignon	357	17.9	0.0	32.1	ONB		28|28 g	44du
+0064100111370	Pringles Bbq by Pringles	536	3.6	57.1	32.1	ONB		28|15 chip	44om
+0067312005666	Cookies by Voortman	450	5.0	65.0	25.0	ONB		20|20 g	44q1
+0064777815267	Coffee Beans by Johnvince Foods	520	8.0	62.0	26.0	ONB		50|0.5 cup	44ue
+0064144048281	Mini Pasta Shells & Meatballs by Pam	104	3.3	12.7	4.2	ONB		212|1 bowl	2rnx
+0064563229179	Boneless Wyngz by Yummy	191	11.7	16.0	8.5	ONB		94|3 piece	2bmq
+0062058139842	Instant Gravy Mix for Beef by Sharwood's	400	2.2	60.0	15.6	ONB		4.5|1.5 tsp	45e4
+0066086100713	Crushed Peppers by Pastene	0	0.0	6.7	0.0	ONB		15|15 g	45j6
+0067312007967	Lemon Wafers by Voortman	467	3.3	66.7	20.0	ONB		30|30 g	45kp
+0063054543251	Whole Foods Market, Pizzelle Italian Waffle Cookie, Lemon by Reko	467	10.0	63.3	20.0	ONB		30|30 g	45kw
+0064777813492	Tamari Flavored Almonds by Johnvince Foods	633	23.3	16.7	50.0	ONB		30|30 g	45vm
+0060788001179	Broccoli Cuts by Southern Home	34	2.3	4.6	0.0	ONB		87|87 g	1n1b
+0064563227908	Alpha Buddies Chicken Breast Nuggets by Yummy	215	11.8	17.2	10.8	ONB		93|93 g	463n
+0068274345906	Natural Fruit Flavored Sparkling Water Beverage Variety Pack, Lemon, Mango Peach, Raspberry by Nestlé	0	0.0	0.0	0.0	ONB		591|1 bottle	466m
+0060788003712	Bun Size Beef Franks by Southern Home	302	11.3	5.7	26.4	ONB		53|53 g	468a
+0060788002690	Instant Oatmeal, Apples & Cinnamon by Southern Home	355	9.7	74.2	4.8	ONB		31|31 g	46h1
+0064777813126	Johnvince Foods, Wasabi Peas by Johnvince Foods	400	14.0	66.0	8.0	ONB		50|50 g	46hg
+0063783643703	Assorted Chocolates by Jelina Chocolatier	520	6.0	62.0	26.0	ONB		50|50 g	46k1
+0066676283758	Shady Maple Syrup, 100% Pure Organic Maple Syrup by Shady Maple Farms	350	0.0	88.3	0.0	ONB		60|60 ml	46oc
+0061500126553	Flavored Sparkling Water Beverage, Golden Peach by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 oz	46v3
+0061500116844	Cott, Murphy Classic Soda, Orange by Stars & Stripes	54	0.0	14.6	0.0	ONB		240|240 ml	46v6
+0067312010738	Voortman Bakery by Voortman	417	5.6	69.4	13.9	ONB		36|2 cookie	46vu
+0064777841839	Stock & Barrel, Veggie Crisps by Johnvince Foods	460	4.0	78.0	14.0	ONB		50|50 g	46w8
+0063055806607	Artisan Italian Cracked Black Pepper Crackers, Cracked Black Pepper by Reko	444	5.6	77.8	11.1	ONB		18|18 g	46wo
+0064144641451	Sauce by Pam	32	1.6	6.5	0.0	ONB		62|62 g	46y3
+0060788003714	Bun Size Franks by Southern Home	232	10.7	5.4	17.9	ONB		56|56 g	3el8
+0069276012056	Medium Mango Pickle by Patak's	167	0.0	6.7	13.3	ONB		15|15 g	47ad
+0067312050468	Eggnog Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	47d8
+0064777816394	Organic Banana Chips by Johnvince Foods	540	2.0	60.0	32.0	ONB		50|50 g	2ip0
+0064144283040	Rotel Diced No Salt Added Tomatoes, 10 Oz by Pam	20	0.8	4.0	0.0	ONB		125|0.5 cup	47lt
+0061500011828	Beverage, Strawberry Lemonade by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	47rv
+0064684780528	Golden Boy, Medium Shredded Coconut Unsweetened by Golden Boy	667	6.7	23.3	63.3	ONB		30|30 g	47u2
+0064777848869	Organic Dry Roadted Salted Pistachios by Johnvince Foods	567	23.3	30.0	46.7	ONB		30|0.25 cup	47uc
+0064144868018	Beef Ravioli by Pam	42	1.2	7.1	1.1	ONB		425|1 can	47v0
+0068826714081	Root Beer Barrels Hard Candy, Root Beer Barrels by Que Pasa	462	0.0	100.0	0.0	ONB		13|13 g	4847
+0064144080045	Wheatena by Pam	375	10.0	77.5	2.5	ONB		40|0.333 cup	4855
+0060788003542	Organic Pizza, Margherita by Southern Home	203	10.6	20.3	8.1	ONB		123|123 g	485i
+0067759100000	Frozen Dairy Dessert, Vanilla-caramel by Brio	170	6.0	21.0	7.0	ONB		100|4 oz	48h0
+0064396543275	Eclipse Original by Wibisco	419	9.7	77.4	6.5	ONB		31|1.1 oz	48uo
+0069276070360	Mild Curry Simmer Sauce by Patak's	70	1.6	10.9	2.3	ONB		64|64 g	48v5
+0066086070993	Orzo by Pastene	375	12.5	78.6	1.8	ONB		56|56 g	48vj
+0060788003536	Thin Crust Pizza, Cheese by Southern Home	214	9.7	25.5	8.3	ONB		145|145 g	48vk
+0062240024796	Artizo, 12 Grain Rye by Stonemill Bakehouse Bce Inc.	241	14.8	40.7	3.7	ONB		54|54 g	490s
+0063054401117	Pumpkin Spice Waffle Cookie by Reko	467	6.7	66.7	20.0	ONB		30|30 g	49q3
+0068437912013	Dark Chocolate Fruit & Nut Bars by Brookside	462	10.3	56.4	23.1	ONB		39|1 bar	23dp
+0061954000232	Firm Tofu by Vitasoy	94	8.2	2.4	4.7	ONB		85|85 g	4a2e
+0064777816288	Sesame Sticks by Johnvince Foods	533	6.7	53.3	33.3	ONB		30|30 g	4ag5
+0061500116851	Cott, Murphy Classic Soda, Grape by Stars & Stripes	50	0.0	12.9	0.0	ONB		240|240 ml	4aj7
+0063805080271	Tostadas Caseras by Buy Low	467	6.7	73.3	16.7	ONB		30|30 g	4an8
+0061243709808	Cacao Nib and Orange Crackers, Cacao Nib Orange by Lesley Stowe	467	13.3	66.7	16.7	ONB		15|15 g	4arp
+0060788003983	Ripple Potato Chips by Southern Home	536	7.1	53.6	35.7	ONB		28|28 g	4b29
+0067312040582	Raspberry Lemonade Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	4b3m
+0068949801027	Appleby, Cookies, Iced Almonette by Appleby	500	5.6	55.6	27.8	ONB		18|18 g	4b7i
+0067275000937	Organic Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|18 g	2pji
+0064684530536	Golden Boy, Milk Chocolate, Whole Almonds by Golden Boy	533	6.7	53.3	36.7	ONB		30|30 g	4bbu
+0062240024840	Artizo, Energize Bread, Ancient Grains & Chia by Stonemill Bakehouse Bce Inc.	278	13.0	42.6	7.4	ONB		54|54 g	4beg
+0066086140801	Non-pareille Capers by Pastene	31	6.2	6.2	0.0	ONB		16|16 g	4bez
+0061659002357	Aurora, Traditional Polenta by Aurora	83	1.7	18.3	0.0	ONB		120|120 g	4bkv
+0064331748154	Giant Freezies by Welch's	45	0.0	11.5	0.0	ONB		157|157 g	30gr
+0061954000225	Soft Tofu by Vitasoy	71	8.2	1.2	4.1	ONB		85|85 g	4bsu
+0064777817353	Dark Chocolate Macadamias by Johnvince Foods	575	7.5	50.0	45.0	ONB		40|40 g	4bsv
+0064777813461	Sundried Tomatoes by Johnvince Foods	275	15.0	52.5	1.2	ONB		40|40 g	4bus
+0060788003647	Homestyle Baked Beans by Southern Home	108	6.2	19.2	1.1	ONB		130|130 g	4c69
+0067275000340	Crofters Organic Black Currant Just Fruit Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|18 g	4c7a
+0063205200859	Smoked Mussels in Sunflower Oil by Pacific Pride	231	20.0	4.6	13.8	ONB		65|65 g	4c8e
+0064684780511	Golden Boy, Blanched Slivered Almonds by Golden Boy	567	20.0	23.3	50.0	ONB		30|30 g	4cbt
+0060038392300	Ultimate English, Amazingly Magnificent Lemon Coconut Ice, Lemon Coconut Ice by Ultimate English	425	0.0	75.0	12.5	ONB		40|4 piece	4ccc
+0061500004288	Flavored Sparkling Water Beverage, Peach by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 oz	4cjs
+0064777812969	Johnvince Foods, Blanched Roasted Unsalted Virginia Peanuts by Johnvince Foods	650	25.0	17.5	55.0	ONB		40|40 g	4cql
+0064777813058	Johnvince Foods, In-shell Roasted Unsalted Pumpkin Seeds by Johnvince Foods	600	30.0	16.0	46.0	ONB		50|50 g	4css
+0064144009664	Mini Ravioli - Beef Ravioli in Pasta Sauce by Pam	63	2.4	11.7	0.7	ONB		411|1 bowl	4ct0
+0064144860203	Chef Boyardee Easy Open Beef Ravioli, 7 Oz by Pam	101	3.5	13.1	3.5	ONB		198|1 can	4d8f
+0061954000041	Vitasoy, Soy Drink, Chocolate by Vitasoy	64	1.2	11.6	1.4	ONB		250|1 carton	4dgs
+0064777812655	Johnvince Foods, California Walnut Pieces by Johnvince Foods	733	13.3	13.3	66.7	ONB		30|30 g	4dll
+0061500009030	Club Soda by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 fl oz	4dnr
+0064777813393	Johnvince Foods, 60% Dark Chocolate Almonds by Johnvince Foods	525	10.0	50.0	35.0	ONB		40|40 g	4dpm
+0064563226512	Breaded Dinosaur-shaped Chicken Breast Patties With Rib Meat by Yummy	217	12.0	15.7	12.0	ONB		83|83 g	4dvu
+0068270320372	Pure Maple Syrup by Maple Syrup Producers' Cooperative	350	0.0	88.3	0.0	ONB		60|0.25 cup	4dy7
+0062058103157	Thai Cooking Sauce by Sharwood's	78	1.6	7.8	5.5	ONB		64|0.25 cup	4eaj
+0064777813157	Cajun Jazz Trail Mix by Johnvince Foods	567	16.7	40.0	36.7	ONB		30|30 g	2v2p
+0069276102481	Tandoori Curry Simmer Sauce by Patak's	94	1.6	10.9	6.2	ONB		64|0.25 cup	4ef9
+0067312005765	Bakery Peanut Butter Wafers by Voortman	533	6.7	66.7	20.0	ONB		30|3 wafer	4efr
+0064777812815	Mixed Fruits With Prunes by Johnvince Foods	260	4.0	66.0	0.0	ONB		50|50 g	4eh8
+0068400564454	Coffee Bottle by Brooke Bond	250	0.0	50.0	0.0	ONB		2|2 g	4eip
+0063055801107	Artisan Italian Crackers by Reko	444	11.1	77.8	8.3	ONB		18|18 g	26so
+0061500120070	My Fizz, Soda, Fruit Punch by Stars & Stripes	46	0.0	12.9	0.0	ONB		240|240 ml	4esu
+0062482001203	Sofr Unripened Goat Cheese Crumbles, Original by Woolwich Dairy Inc.	321	17.9	3.6	25.0	ONB		28|1 oz	4etf
+0068826714325	Chicken Cooking Stock by Que Pasa	6	0.8	0.4	0.0	ONB		240|240 ml	4etm
+0064144043408	Chef Boyardee Pepperoni Pizza Kit by Pam	243	8.7	36.5	7.0	ONB		115|0.25 package	4euh
+0060788002258	Cookies, Ginger Snaps by Southern Home	467	3.3	73.3	16.7	ONB		30|30 g	4evu
+0062768101061	Allison's Candy, Kabob by Allison's	300	2.9	60.0	0.0	ONB		35|35 g	2u14
+0060788001671	Powdered Sugar by Southern Home	400	0.0	100.0	0.0	ONB		30|30 g	4f8y
+0064777812716	Johnvince Foods, Milk Chocolate Almonds by Johnvince Foods	550	10.0	55.0	32.5	ONB		40|40 g	4fgc
+0064777815748	Roasted Unsalted In-shell Pumpkin Seeds by Johnvince Foods	600	30.0	16.0	46.0	ONB		50|50 g	4fjn
+0060788003725	Turkey Breast, Honey Maple by Southern Home	125	16.1	7.1	2.7	ONB		56|56 g	4fm7
+0066857103028	Millet & Flax by Sami's Bakery	243	7.1	53.6	0.0	ONB		28|0.5 piece	4fm9
+0064777812280	Johnvince Foods, Roasted Cashews, Salted by Johnvince Foods	633	16.7	23.3	53.3	ONB		30|30 g	4fqs
+0066086101338	Sliced Jalapeno Peppers by Pastene	36	0.0	7.1	0.0	ONB		28|28 g	4fyp
+0064684530499	Golden Boy, Dried Pitted California Prunes by Golden Boy	233	3.3	63.3	0.0	ONB		30|30 g	4fzs
+0068826045148	Qua Pasa, Red Corn Tortilla Chips by Que Pasa	500	7.1	64.3	25.0	ONB		28|28 g	4g2q
+0069065005030	Pure Creamed Coconut by Bedessee	679	7.1	7.1	71.4	ONB		28|1 oz	4g7b
+0066086063124	Pesto Basil Sauces by Pastene	593	5.1	3.4	61.0	ONB		59|59 ml	4g8p
+0068826166034	Que Pasa, Organic Tortilla Chips by Que Pasa	464	7.1	71.4	17.9	ONB		28|28 g	4g93
+0061500126423	Vintage, Seltzer, Lemon by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 fl oz	4gcy
+0061500122210	Sport Electrolyte Beverage by Stars & Stripes	25	0.0	6.1	0.0	ONB		360|360 ml	4gdt
+0061500122692	Strawberry Lemonade Flavored Beverage by Stars & Stripes	11	0.0	2.5	0.0	ONB		360|360 ml	4ge5
+0064777813454	Crystallized Ginger Slices by Johnvince Foods	350	0.0	87.5	0.0	ONB		40|40 g	4gel
+0064777812181	Johnvince Foods, Raw Almonds by Johnvince Foods	667	20.0	23.3	53.3	ONB		30|30 g	4gl4
+0068062001960	Ziti Enriched Macaroni Product by Italpasta Limited	364	14.6	74.6	1.8	ONB		55|0.5 cup	4gxl
+0069391000228	Garlic Spread Made With Fresh Garlic & Herbs by Derlea Foods	467	0.0	0.0	53.3	ONB		15|15 g	4h09
+0061500016236	Clear Choice, Sparkling Water Beverage by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	4h1j
+0064777815458	Dried Cranberries by Johnvince Foods	300	0.0	82.5	0.0	ONB		40|40 g	2g0a
+0064042558059	Fruit & Oat Bar by Leclerc	500	17.5	40.0	32.5	ONB		40|40 g	4h41
+0066086110057	Fancy Solid Light Tuna by Pastene	154	28.8	1.9	3.3	ONB		52|1 can	4h6m
+0066718300047	Cuoco, Aubergine and Vegetable Puree by F.Lli Contorno	71	1.0	9.0	4.0	ONB		100|100 g	4hi6
+0064144044818	Chef Boyardee, Beef Ravioli in Tomato & Meat Sauce by Pam	70	2.9	12.7	0.8	ONB		244|1 cup	4hqt
+0064042103518	Select Choice, Chewy S'mores Granola Bars by Leclerc	400	4.0	76.0	8.0	ONB		25|25 g	4hsz
+0061232201047	Stem Ginger Oat Biscuits by Nairn's	450	5.0	75.0	15.0	ONB		20|20 g	4huf
+0061500119623	M, Cola by Stars & Stripes	46	0.0	12.1	0.0	ONB		240|240 ml	4hw0
+0060788003523	Unseasoned Panko Bread Crumbs by Southern Home	321	10.7	75.0	0.0	ONB		28|28 g	4hzm
+0068110560005	Plant Based Salad Topper by Natursource	500	17.9	35.7	35.7	ONB		28|0.25 cup	4igx
+0067275000388	Organic Seville Orange Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|18 g	4il7
+0063350202678	Chunky Blue Cheese Dressing, Chunky Blue Cheese by Knorr	400	1.7	10.0	36.7	ONB		30|30 ml	4inh
+0060788003748	Fajita Seasoning Mix by Southern Home	375	0.0	75.0	0.0	ONB		4|4 g	4iog
+0060788002570	Pudding, Tapioca by Southern Home	120	1.1	21.7	2.7	ONB		92|92 g	4ipj
+0068437912686	by Brookside	467	4.4	64.4	26.7	ONB		45|45 g	4ir3
+0066086070528	Jumbo Shells by Pastene	375	12.5	78.6	1.8	ONB		56|2 oz	4iw1
+0064777813898	Johnvince Foods, Shoestrings, Fruity by Johnvince Foods	389	5.6	77.8	2.8	ONB		18|18 g	4iw2
+0064777813799	Party Snack Mix by Johnvince Foods	500	7.1	67.9	21.4	ONB		28|28 g	4ixp
+0063055804405	Reko, Artisan Italian Crackers, Garlic by Reko	444	11.1	77.8	8.3	ONB		18|18 g	4j1m
+0062768101092	Candy Kabob by Allison's	300	2.9	60.0	0.0	ONB		35|35 g	4ja1
+0064144043439	Chef Boyardee Cheese Pizza Kit by Pam	226	7.0	40.9	3.9	ONB		115|0.25 package	4jd2
+0060788003513	Shells & Cheese by Southern Home	324	10.3	47.1	11.8	ONB		68|68 g	4jdl
+0060822003078	Veggie Ham by Yves Veggie Cuisine	157	23.5	11.8	2.0	ONB		51|5 slice	4jg0
+0069276012001	Mango Pickle Extra Hot by Patak's	233	0.0	13.3	23.3	ONB		15|15 g	4jj3
+0066086080220	Ground Peeled Tomatoes by Pastene	33	1.6	6.6	0.0	ONB		61|0.25 cup	2awg
+0061500016595	Vintage, Flavored Seltzer, Blueberry by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	4k06
+0069104090874	Duvillage 1860, Moon Dust Ash-covered Soft Ripened Cheese by Duvillage 1860	429	14.3	0.0	42.9	ONB		28|28 g	4k99
+0062768620630	Allisons Candies, Candy Kabob by Allison's	300	2.9	60.0	0.0	ONB		35|35 g	4kb6
+0060788001527	Butter, Unsalted by Southern Home	714	0.0	0.0	78.6	ONB		14|14 g	4kba
+0061998675052	Wholesome Fast Food by Flora	375	37.5	37.5	12.5	ONB		8|8 g	331l
+0063444159932	Cheese Pizza by Archer Farms	229	9.5	28.6	6.7	ONB		105|105 g	4kgb
+0068400562818	Red Label Tea by Brooke Bond	0	0.0	0.0	0.0	ONB		2|2 g	2pkq
+0065776631506	Flax4life, Flax Muffins, Cranberry Orange by Flax4life	320	8.0	46.0	14.0	ONB		50|50 g	4klk
+0064777849552	Sour Watermelon Slices by Johnvince Foods	300	0.0	70.0	0.0	ONB		30|6 piece	4knq
+0068274342257	Natural Water Beverage by Nestlé	0	0.0	0.0	0.0	ONB		237|237 ml	4l0f
+0060788001847	Graham Crackers, Honey by Southern Home	419	6.5	77.4	9.7	ONB		31|31 g	4l39
+0061500128311	Circle K, Joker Mad Energy Drink by Stars & Stripes	54	0.0	13.8	0.0	ONB		240|240 ml	4l4s
+0064777814055	Johnvince Foods, Dark Chocolate Raisins by Johnvince Foods	425	5.0	67.5	17.5	ONB		40|40 g	4ldf
+0061500016274	Vess, Diet Cola by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|12 oz	4ldu
+0061500120049	Fizz, Fruit Punch Soda by Stars & Stripes	46	0.0	12.9	0.0	ONB		240|240 ml	4lhh
+0061243712952	Oat and Seed Crackers by Lesley Stowe	467	20.0	46.7	23.3	ONB		15|15 g	4lts
+0067312006779	Bakery Holiday Treats by Voortman	423	3.9	69.2	15.4	ONB		26|26 g	4lz9
+0067312002702	Bakery Lemon Wafers by Voortman	520	4.0	64.0	32.0	ONB		25|3 wafer	4m06
+0064919211823	Roasted Red Pepper Spanish Style by Ferrer	14	0.4	2.8	0.1	ONB		50|50 g	4m1k
+0060822001166	Veggie Pepperoni by Yves Veggie Cuisine	150	23.3	10.0	1.7	ONB		30|10 slice	4m30
+0063517877145	Frankie’s Organic Puffs by Lady Sarah	533	10.0	53.3	30.0	ONB		30|30 g	4m5p
+0069065002893	Sardines in Tomato Sauce by Bedessee	105	16.1	1.6	3.6	ONB		124|124 g	4mu3
+0064777815373	Organic Raw Sunflower Seeds by Johnvince Foods	580	20.0	20.0	52.0	ONB		50|50 g	4mvv
+0062646070069	Bouillon, Beef by Knorr	200	0.0	0.0	20.0	ONB		5|5 g	4mzk
+0064777815595	Dried Papaya Chunks by Johnvince Foods	350	0.0	85.0	0.0	ONB		40|40 g	2w37
+0068826715830	Gravlax Smoked Salmon, Gravlax Smoked by Que Pasa	232	21.4	10.7	12.5	ONB		56|2 oz	4n83
+0068826714083	Spice Drops Colorful Spiced Candy by Que Pasa	333	0.0	83.3	0.0	ONB		30|30 g	4n9w
+0068400611875	Red Label by Brooke Bond	0	0.0	0.0	0.0	ONB		2|1 tsp	4na5
+0067275008001	Crofter's, Biodynamic, Premium Spread, Blueberry by Crofter's	167	0.0	44.4	0.0	ONB		18|18 g	4nep
+0064144043606	Chef Boyardee Chili Macaroni, 15 Oz by Pam	64	2.1	5.9	3.5	ONB		425|1 can	4nie
+0063209111021	Rich & Creamy Hot Cocoa Beverage Mix by Tim Hortons	400	2.9	82.9	7.1	ONB		35|35 g	4nj7
+0064563229131	Yummy by Yummy	170	11.7	12.8	8.5	ONB		94|94 g	4njn
+0069702900155	Sable & Rosenfeld, Vermouth Tipsy Onions by Sable & Rosenfeld	67	0.0	20.0	0.0	ONB		15|15 g	4nrv
+0060788000877	100% Juice, Orange, Pineapple by Southern Home	50	0.4	12.5	0.0	ONB		240|240 ml	4nrz
+0068826714082	Spearmint Leaves Minty Fresh Chewy Candy, Spearmint Leaves by Que Pasa	333	0.0	85.2	0.0	ONB		27|27 g	4ns1
+0064777813423	Johnvince Foods, Dried Blueberries by Johnvince Foods	350	0.0	85.0	2.5	ONB		40|40 g	4nye
+0065278305165	Hollow Milk Chocolate by Splendid Chocolates	520	6.0	62.0	32.0	ONB		50|1.76 oz	4o3l
+0064100111417	Pringles by Pringles	536	3.6	57.1	32.1	ONB		28|28 g	4oan
+0066909100296	Salpa, Chocolate Shaped Sardines by Yves Thurie's	550	5.0	57.5	32.5	ONB		40|40 g	4od2
+0064777812785	Johnvince Foods, Pretzels, Chocolaty by Johnvince Foods	475	5.0	70.0	20.0	ONB		40|40 g	4ogb
+0061500127673	Original Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|355 ml	4ohm
+0065776632398	Breadsticks by Flax4life	321	7.1	50.0	8.9	ONB		28|8 breadstick	4ojk
+0064144810802	Beef Ravioli, Cn - #10 Can, 108 Oz by Pam	101	6.2	11.7	3.1	ONB		257|1 cup	4ojr
+0064144001071	Popcorn Cookies and Cream by Pam	483	3.5	82.8	13.8	ONB		29|29 g	4oxa
+0064144000142	Pam Original by Pam	0	0.0	0.0	0.0	ONB		0.2|0.25 second	4p1y
+0064777842393	Stock & Barrel, Yogurt Pretzels by Johnvince Foods	475	5.0	70.0	20.0	ONB		40|40 g	4p40
+0068826715931	Uncured Turkey Bacon by Que Pasa	161	21.4	0.0	7.1	ONB		28|28 g	4p89
+0064777813614	Happy Hiking, Trail Mix by Johnvince Foods	540	14.0	42.0	38.0	ONB		50|50 g	4pa6
+0060788016500	Bouillon Cubes, Beef by Southern Home	125	0.0	25.0	0.0	ONB		4|4 g	4pfw
+0064777813539	Johnvince Foods, Roasted Salted Macadamia Nuts by Johnvince Foods	700	7.5	12.5	75.0	ONB		40|40 g	4piw
+0064042198057	Nut Bars by Leclerc	500	17.5	40.0	32.5	ONB		40|1 bar	4pjv
+0068274345821	Sweet & Tart Natural Black Cherry Flavored Sparkling Water Beverage, Sweet & Tart Black Cherry by Nestlé	0	0.0	0.0	0.0	ONB		591|591 ml	4pnr
+0064144047109	Chef Boyardee Beef Ravioli Mini Bites, 7.5 Oz by Pam	90	2.8	12.7	2.4	ONB		212|1 bowl	4pqc
+0061243100094	Pumpkin Spice Crackers by Lesley Stowe	433	13.3	70.0	13.3	ONB		30|30 g	4prb
+0060822002002	Garden Ground by Yves Veggie Cuisine	127	18.2	7.3	1.8	ONB		55|0.33 cup	4pv7
+0067312005246	Coconut Creme Wafers, Coconut Creme by Voortman	519	3.7	59.3	29.6	ONB		27|3 wafer	4pwu
+0061500015550	Soda, Grape by Stars & Stripes	25	0.0	6.7	0.0	ONB		240|8 fl oz	4pz5
+0064563228769	Chicken Breast Patties by Yummy	203	13.9	13.9	10.1	ONB		79|79 g	2j30
+0068958360133	Pgx, Satisfast, Organic Vegan Protein Bar, Dark Chocolate Peanut Butter by Pgx	426	24.6	44.3	19.7	ONB		61|1 bar	4qdp
+0061243100018	Seed Crackers by Lesley Stowe	467	13.3	53.3	20.0	ONB		15|15 g	4qh0
+0064777815816	Wasabi Peas by Johnvince Foods	400	14.0	66.0	8.0	ONB		50|50 g	4qmm
+0064144753505	Chef Boyardee Italian Sausage Marinara, 14 Oz by Pam	82	3.3	11.4	2.5	ONB		245|1 cup	4qn9
+0060788003949	Tomato Sauce by Southern Home	33	1.6	6.6	0.0	ONB		61|61 g	4qoj
+0066676627538	Shady Maple Farms Maple Stroopwafels by Shady Maple Farms	467	6.7	66.7	23.3	ONB		30|1 waffle	4qpx
+0068826718696	Steamready Riced Cauliflower by Que Pasa	24	1.2	4.7	0.0	ONB		85|85 g	4qq1
+0064777816356	Cajun Sizzler Mix by Johnvince Foods	500	13.3	50.0	30.0	ONB		30|30 g	4qqh
+0060038392362	Ultimate English, Simply Marvellous Fudge, Butter by Ultimate English	450	2.5	77.5	20.0	ONB		40|40 g	4qzq
+0064777812457	Peanut Butter by Johnvince Foods	594	25.0	21.9	50.0	ONB		32|32 g	4r14
+0068400450245	Knorr, Chinese Style Soup Mix, Corn & Chicken, Corn & Chicken by Brooke Bond	333	6.7	66.7	6.7	ONB		15|15 g	4r3w
+0068826212618	Grain Free Nacho Tortilla Chips by Que Pasa	500	3.6	71.4	21.4	ONB		28|15 chip	4r4r
+0061500015499	Diet Cola by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	37ia
+0061243713553	Oat and Rosemary Raisin Cracker by Lesley Stowe	467	13.3	53.3	16.7	ONB		15|15 g	4rhz
+0064777814130	Johnvince Foods, Organic Roasted Salted Cashews by Johnvince Foods	633	16.7	23.3	53.3	ONB		30|30 g	4rj3
+0064777815588	Dried Mango Slices by Johnvince Foods	360	0.0	86.0	0.0	ONB		50|50 g	4rny
+0068826166140	Organic Que Pasa Tortilla Chips by Que Pasa	464	7.1	67.9	17.9	ONB		28|12 chip	4rty
+0064777813690	Johnvince Foods, Dark Chocolate Covered Caramel Corn by Johnvince Foods	500	5.0	72.5	25.0	ONB		40|40 g	4s01
+0064144072675	Pam Buttercoat Cooking Spray - 6/17 Oz., 17 Oz by Pam	0	0.0	0.0	0.0	ONB		0.3|0.333 sec	4sa6
+0064042198033	Breakfast Biscuits by Leclerc	460	8.0	72.0	16.0	ONB		50|50 g	2sr9
+0064144322763	Pam Grilling Spray - 6/17 Oz., 17 Oz by Pam	0	0.0	0.0	0.0	ONB		0.2|0.25 sec	4sod
+0064144001095	Brownie Brittle Crunch Popcorn Clusters With by Pam	464	3.6	82.1	12.5	ONB		28|0.5 cup	4suv
+0068826045124	Organic Tortilla Chips, White Corn by Que Pasa	500	7.1	64.3	25.0	ONB		28|28 g	4sw8
+0066857106340	Sourdough Bread by Sami's Bakery	321	10.7	53.6	3.6	ONB		28|1 oz	4sxk
+0061500120063	My Fizz, Orange Soda, Orange by Stars & Stripes	54	0.0	14.6	0.0	ONB		240|240 ml	4t41
+0061998679050	Sunflower Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	1xsc
+0067312005192	Voortman, Wafers, Orange Cremes by Voortman	500	3.9	61.5	30.8	ONB		26|3 wafer	4te3
+0064144002320	Premium Beef Ravioli in Tomato and Meat Sauce, Beef by Pam	100	3.5	13.1	3.9	ONB		260|1 cup	4tfb
+0062058817979	Sharwood's, Mango & Ginger Chutney by Sharwood's	250	0.0	60.0	0.0	ONB		20|1 tbsp	4tpw
+0064170091633	Mia, Thin Pizza Crusts by Mia	211	7.0	35.1	4.4	ONB		57|57 g	4tr7
+0062058837519	Indian Puppodums by Sharwood's	267	20.0	43.3	0.0	ONB		30|4 piece	4tso
+0061500003250	Fruit Mist by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 oz	4u25
+0062110804572	Sugar Cookies by English Bay Batter Inc.	429	7.1	53.6	21.4	ONB		28|2 cookie	4ucd
+0067275001002	Crofter's, Organic Premium Spread, Pomegranate by Crofter's	167	0.0	44.4	0.0	ONB		18|18 g	4uf9
+0061500018735	Blueberry Lemonade Flavored Beverage, Blueberry Lemonade by Stars & Stripes	1	0.0	0.6	0.0	ONB		360|12 oz	4uue
+0064777816172	Organic Praline Peanuts by Johnvince Foods	560	20.0	42.0	34.0	ONB		50|50 g	4uv9
+0063100269142	Greenfield Meat co Uncured Smoked Pepperoni Pizza Shells by Royale	256	14.5	21.4	12.8	ONB		117|117 g	4uvk
+0067312006328	Bakery Raspberry Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	4v0p
+0064777814048	Johnvince Foods, Coffee Beans, Dark Chocolate by Johnvince Foods	520	8.0	62.0	26.0	ONB		50|50 g	4v5l
+0069276032405	Pataks Paste Biryani by Patak's	267	6.7	20.0	20.0	ONB		15|15 g	4v9j
+0068437912716	Dark Chocolate Whole Almonds by Brookside	529	9.8	51.0	37.2	ONB		51|51 g	4vbx
+0066857106111	Low Carb 7 Grain Fiber by Sami's Bakery	314	10.7	35.7	14.3	ONB		28|1 oz	4vg3
+0061998622735	Flora, Organic Extra-virgin Olive Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	4vh5
+0061500016304	Diet Cola by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	37ia
+0060788070179	Canola Oil Cooking Spray by Southern Home	0	0.0	0.0	0.0	ONB		0.2|0.25 g	4vio
+0068274345692	Sweet & Tart Black Cherry Sparkling Water Beverage, Sweet & Tart Black Cherry by Nestlé	0	0.0	0.0	0.0	ONB		500|500 ml	4vlh
+0060788017584	Long Grain Brown Rice by Southern Home	357	7.1	76.2	3.6	ONB		42|42 g	4vt5
+0064684530710	Golden Boy, Bc Currants by Golden Boy	333	3.3	83.3	1.7	ONB		30|30 g	4vxf
+0064721158006	Black Beluga Lentil by Zursun Idaho Heirloom Beans	343	25.7	60.0	0.0	ONB		35|35 g	4vy9
+0060788002192	Brussels Sprouts by Southern Home	41	3.5	8.2	0.0	ONB		85|85 g	4vyo
+0063054401100	Vanilla Pizzelle by Reko	467	6.7	66.7	20.0	ONB		30|30 g	4w1g
+0064144002160	Premium Lasagna Pasta in Tomato and Meat Sauce by Pam	104	3.5	11.5	5.0	ONB		260|1 cup	4w24
+0065776635474	Flax 4 Life, Sandwich Buns by Flax4life	294	10.6	35.3	14.1	ONB		85|85 g	4wf2
+0061500015796	Murphy, Classic Soda, Cherry, Limeade by Stars & Stripes	46	0.0	12.5	0.0	ONB		240|8 oz	4wfq
+0067312000623	Voortman, Classics Cookies, Almonette by Voortman	524	4.8	61.9	23.8	ONB		21|21 g	4wk6
+0066086120650	Artichoke Hearts by Pastene	36	0.0	7.1	0.0	ONB		28|1 oz	34h5
+0064684530925	Golden Boy, Apple Rings by Golden Boy	233	0.0	66.7	0.0	ONB		30|30 g	4wo0
+0069276070353	Patak Mango Chicken Sauce by Patak's	94	1.6	15.6	3.9	ONB		64|64 g	4wpz
+0060441430019	Sapp, Organic Birch Tree Water, Nettle by Sapp	3	0.0	1.0	0.0	ONB		300|10.2 oz	4wu1
+0064777812228	Johnvince Foods, Raw Pecans Halves by Johnvince Foods	767	10.0	13.3	73.3	ONB		30|0.25 cup	4x0f
+0061500016816	Ice Sparkling Water Beverage, Lemonade by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|8 oz	4x6a
+0063100275099	Diced Cooked Uncured Ham by Royale	107	17.9	0.0	2.7	ONB		56|56 g	4xde
+0062356500368	Rice Creal Mahalabia by Cedar Phoenicia	400	0.0	95.0	0.0	ONB		20|20 g	4xdi
+0061998622605	Organic Almond Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	4xg0
+0060788003723	Turkey Breast and White Turkey, Smoked by Southern Home	89	14.3	5.4	1.8	ONB		56|56 g	4xme
+0060788003596	Solid White Albacore Tuna in Water by Southern Home	107	23.2	0.0	1.8	ONB		56|56 g	2la1
+0061500016229	Key Lime Flavored Sparkling Water Beverage, Key Lime by Stars & Stripes	0	0.0	0.2	0.0	ONB		591|1 bottle	4xti
+0066909100913	Yves Thuries, Assortment of Coated Chocolate Eggs by Yves Thurie's	543	2.9	60.0	34.3	ONB		35|35 g	4xxd
+0067312050659	Voortman Bakery by Voortman	417	5.6	69.4	13.9	ONB		36|2 cookie	46vu
+0064144280063	Diced Tomatoes & Chilies by Pam	20	0.8	4.0	0.0	ONB		125|0.5 cup	4y4t
+0064777813829	Johnvince Foods, Spring & Summer Red, White & Blue Pretzels, Yogurt by Johnvince Foods	500	5.0	70.0	20.0	ONB		40|40 g	4y8b
+0064777813201	Poker Trail Mix by Johnvince Foods	600	20.0	30.0	43.3	ONB		30|30 g	4ybd
+0062768101078	Allison's Candy, Kabob by Allison's	300	2.9	60.0	0.0	ONB		35|35 g	2u14
+0064777814154	Johnvince Foods, Organic Banana Chips by Johnvince Foods	540	2.0	60.0	32.0	ONB		50|50 g	4yl1
+0067261101099	P. Nutty Sunflower Seeds by David Roberts Food Corp	533	13.3	53.3	30.0	ONB		30|30 g	4yrx
+0060788003724	Roasted Turkey Breast and White Turkey by Southern Home	89	14.3	5.4	1.8	ONB		56|56 g	4ys1
+0060788003489	Fiber Max Brownies, Chocolate Fudge by Southern Home	360	4.0	72.0	12.0	ONB		25|25 g	4yyl
+0066909100449	Yves Thurie's, the French Chocolate Macarons by Yves Thurie's	528	5.6	52.8	33.3	ONB		36|36 g	4z05
+0064777815274	Dark Chocolate Raisins by Johnvince Foods	425	5.0	67.5	17.5	ONB		40|40 g	4z13
+0060051292861	Grahams, Irish Oar Cookies by Grahams Bakery	467	6.7	36.7	30.0	ONB		30|2 cookie	4z5b
+0068826200059	Que Pasa, Organic Chipotle Medium Salsa by Que Pasa	48	0.0	9.7	0.0	ONB		31|31 g	4zcw
+0064144020775	Original Rings Pasta Made With Cauliflower by Pam	68	1.9	13.2	0.7	ONB		205|1 bowl	4zda
+0064777812976	Johnvince Foods, Roasted Salted Spanish Peanuts by Johnvince Foods	650	25.0	17.5	55.0	ONB		40|40 g	4zkv
+0069276012605	Medium Brinjal Eggplant Pickle by Patak's	333	0.0	40.0	23.3	ONB		15|15 g	4zvb
+0068867029066	Croutons, Cheese & Garlic by Ahold	429	14.3	71.4	14.3	ONB		7|7 g	4zx2
+0060788002868	Boil-in-bag Long Grain Brown Rice by Southern Home	357	7.1	76.2	3.6	ONB		42|42 g	4zzz
+0064777845257	Organically Yours, Changin' Pace, Trek Mix by Johnvince Foods	567	10.0	40.0	43.3	ONB		30|30 g	500s
+0067312005048	Bakery Pumpkin Spice Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	504n
+0060788000879	Premium Juice With Pulp, Orange by Southern Home	46	0.8	10.8	0.0	ONB		240|240 ml	507t
+0061998622698	Organic Sesame Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	509f
+0069455000027	Boned Salted Cod by Seal Island Marque	109	27.3	0.0	0.9	ONB		55|2 oz	50i1
+0061998622780	Organic Pumpkin Seed Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	50ix
+0067312002085	Chocolate Chip by Voortman	474	5.3	68.4	21.0	ONB		19|1 cookie	50k2
+0064563221906	Chicken Breast Tenders by Yummy	208	12.5	15.3	11.1	ONB		72|2 piece	50kl
+0064042103457	Chewy Dipped Chocolate Chip Coated With Granola Bar by Leclerc	452	3.2	71.0	16.1	ONB		31|31 g	50l2
+0062646070090	Chicken Bouillon by Knorr	300	0.0	20.0	20.0	ONB		5|5 g	50mn
+0067311966579	Peach Flavored Juice Drink by Lassonde	46	0.0	10.8	0.0	ONB		240|240 ml	50qc
+0064777813546	Johnvince Foods, Honey Roasted Peanuts by Johnvince Foods	540	16.0	50.0	32.0	ONB		50|50 g	50s3
+0064777813072	Roasted Unsalted Sunflower Seeds by Johnvince Foods	648	21.1	19.7	54.9	ONB		71|71 g	1xjo
+0060788000881	Premium 100% Juice, Orange by Southern Home	46	0.8	10.8	0.0	ONB		240|240 ml	50z3
+0069145102505	Traditional Italian Biscuits Cantuccini Almond by Pan Ducale	433	10.0	60.0	16.7	ONB		30|4 piece	50zd
+0064144002184	Premium Beef Ravioli in Tomato and Meat Sauce by Pam	100	3.5	13.1	3.9	ONB		260|1 cup	50zp
+0064144002146	Butter Noodles by Pam	80	1.9	9.4	3.8	ONB		212|1 bowl	519s
+0060788000231	Cooked Ham by Southern Home	107	17.9	3.6	3.6	ONB		28|28 g	1ovf
+0066857106166	Millet Bread by Sami's Bakery	304	10.7	57.1	3.6	ONB		28|1 oz	51o5
+0064777814123	Johnvince Foods, Organic Raw Walnut Halves & Pieces by Johnvince Foods	733	13.3	13.3	66.7	ONB		30|30 g	51ol
+0064777813102	Johnvince Foods, Sesame Sticks by Johnvince Foods	560	10.0	46.0	38.0	ONB		50|50 g	2dyn
+0061954000218	Silken Tofu by Vitasoy	44	4.4	1.1	2.2	ONB		90|90 g	51qd
+0068400209447	Chicken Soup Mix, Sweet Corn by Brooke Bond	333	5.6	72.2	2.8	ONB		18|18 g	51vc
+0064777813188	Cranberry Fitness Trail Mix by Johnvince Foods	485	13.2	48.5	26.5	ONB		68|68 g	2llp
+0067312006601	Apple Crisp Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	51zj
+0060788001838	Sandwich Cookies, Lemon Creme by Southern Home	471	2.9	73.5	20.6	ONB		34|34 g	51zy
+0061500123552	Flavored Sparkling Water Beverage, Pink Grapefruit by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|8 oz	52af
+0060945613774	High Fiber Egg Noodles by Amish Wedding	368	7.0	79.0	5.3	ONB		57|57 g	52f3
+0063054201359	Pizzelle by Reko	467	6.7	66.7	20.0	ONB		30|5 cookie	534d
+0060788001781	Real Mayonnaise by Southern Home	714	0.0	0.0	85.7	ONB		14|14 g	38zd
+0067311966357	Fruit Punch by Lassonde	46	0.0	10.8	0.0	ONB		240|240 ml	53a6
+0061500008668	Mandarina, Soda, Orange by Stars & Stripes	50	0.0	13.8	0.0	ONB		240|8 oz	53b1
+0060383654924	Dipping Snacks Breadsticks & Cheese by Pc	360	8.0	48.0	14.0	ONB		25|25 g	53gb
+0061998679050	Sunflower Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	1xsc
+0067312005925	Strawberries and Creme Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	53im
+0068826714080	Orange Slices Fruity Chewy Candy, Orange Slices by Que Pasa	333	0.0	85.2	0.0	ONB		27|27 g	53kf
+0064777813225	Super Energy Trek-it Trail Mix by Johnvince Foods	520	16.0	42.0	32.0	ONB		50|50 g	53n0
+0064777816318	Regular Sesame Sticks by Johnvince Foods	567	10.0	46.7	36.7	ONB		30|30 g	53nm
+0068949801003	Appleby, Chocolate Chip Cookies by Appleby	389	5.6	66.7	22.2	ONB		18|18 g	543k
+0068116501286	Organic Dark Chocolate by Chocxo	575	10.0	35.0	42.5	ONB		40|40 g	54ew
+0061500014522	Cott, Arctic Cooler, Diet Soda, Vanilla by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	54h2
+0060788002193	Steamable Mixed Vegetables by Southern Home	59	2.4	11.8	0.0	ONB		85|85 g	54h9
+0066676092466	Pure Maple Sugar by Shady Maple Farms	360	0.0	100.0	0.0	ONB		5|5 g	54t0
+0060788003948	Crushed Tomatoes in Heavy Puree by Southern Home	33	1.6	6.6	0.0	ONB		61|61 g	54xy
+0060788001290	Natural Applesauce by Southern Home	41	0.0	11.4	0.0	ONB		123|123 g	3wgb
+0064777812877	Quinoa by Johnvince Foods	370	13.0	69.6	5.4	ONB		46|46 g	5534
+0064144605507	Microwave Variety by Pam	85	2.8	14.2	1.9	ONB		212|1 bowl	55ei
+0068826706040	Gala Apples by Que Pasa	52	0.0	14.3	0.0	ONB		154|154 g	55f8
+0067312005123	Chocolate Wafers by Voortman	517	3.5	72.4	24.1	ONB		29|29 g	21g6
+0064777844687	Dark Chocolate Covered Coffee Beans by Johnvince Foods	467	6.7	50.0	30.0	ONB		30|30 g	55pb
+0067312002269	Oatmeal Chocolate Chip Cookies by Voortman	500	5.6	66.7	22.2	ONB		18|1 cookie	55vc
+0066242507654	Virgin Chocolate, Mint & Nibs by Raaka	560	8.0	44.0	40.0	ONB		25|25 g	565c
+0067312005109	Lemon Wafers by Voortman	467	3.3	66.7	20.0	ONB		30|30 g	45kp
+0060788003726	Rotisserie Seasoned Chicken Breast by Southern Home	107	17.9	1.8	1.8	ONB		56|56 g	26oz
+0067312010714	Oatmeal Blueberry Breakfast Biscuits, Oatmeal Blueberry by Voortman	400	6.0	74.0	16.0	ONB		50|2 cookie	56pz
+0060788003539	Thin Crust Pizza, Supreme by Southern Home	231	10.0	22.3	10.8	ONB		130|130 g	56vj
+0061954004735	Silken Tofu by Vitasoy	44	4.4	1.1	2.2	ONB		90|90 g	51qd
+0064777812464	Organic Peanut Butter by Johnvince Foods	594	25.0	21.9	50.0	ONB		32|32 g	57hp
+0064144044160	Pasta Shapes in Tomato Sauce by Pam	71	1.9	14.6	0.5	ONB		212|1 bowl	29jb
+0064777812334	Johnvince Foods, Sierra Trail Mix by Johnvince Foods	560	20.0	34.0	38.0	ONB		50|50 g	57rr
+0060788001783	Real Mayonnaise by Southern Home	714	0.0	0.0	85.7	ONB		14|14 g	38zd
+0064777812013	Johnvince Foods, Milk Chocolate Almonds by Johnvince Foods	550	10.0	55.0	32.5	ONB		40|40 g	4fgc
+0064777813089	Oriental Rice Cracker by Johnvince Foods	367	6.7	86.7	0.0	ONB		30|30 g	57v5
+0060788001198	California Blend by Southern Home	32	1.1	5.3	0.0	ONB		95|95 g	57zf
+0060788001669	Granulated Sugar by Southern Home	375	0.0	100.0	0.0	ONB		4|4 g	3cr5
+0068826719401	Mocha Coffee Creamer, Peppermint by Que Pasa	233	0.0	33.3	10.0	ONB		15|15 ml	5847
+0064777812983	Johnvince Foods, Roasted Unsalted Spanish Peanuts by Johnvince Foods	650	25.0	17.5	55.0	ONB		40|40 g	58hf
+0064777813195	Lower Manhattan Trail Mix by Johnvince Foods	640	20.0	24.0	52.0	ONB		50|50 g	58iq
+0064777813553	Johnvince Foods, Praline Pecans by Johnvince Foods	620	6.0	48.0	44.0	ONB		50|50 g	2qtv
+0060788002310	Halved Pears by Southern Home	28	0.0	6.4	0.0	ONB		125|125 g	58qz
+0066676466397	Organic Stroopwafels, Honey & Maple by Shady Maple Farms	533	0.0	70.0	23.3	ONB		30|30 g	58xc
+0060788002992	100% Liquid Egg Whites, Pasteurized Egg Product by Southern Home	54	10.9	0.0	0.0	ONB		46|46 g	593k
+0064563226406	Dinosaur-shaped Chicken Breast Patty Fritters With Rib Meat Nuggets, Chicken by Yummy	224	10.5	19.7	11.8	ONB		76|76 g	5962
+0061500123545	Zero Calories Kiwi Strawberry Flavored Sparkling Water Beverage by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|8 oz	598u
+0066086082200	Seasoned Starter Pasta Sauce by Pastene	28	0.8	4.8	0.8	ONB		125|0.5 cup	59fo
+0063378757570	Pickled Mushrooms by Mro-Cos	18	0.0	3.6	0.0	ONB		28|28 g	59me
+0064144041602	Mini Spaghetti Rings & Meatballs by Pam	54	1.9	6.3	2.4	ONB		425|1 can	59tu
+0061500003458	Orange Flavored Soda by Stars & Stripes	28	0.0	7.2	0.0	ONB		360|360 ml	59z8
+0067312005420	Voortman, Oatmeal Flaxseed Cookies, Sugar Free by Voortman	400	5.0	60.0	20.0	ONB		20|20 g	5a03
+0064170100458	Oven Fired Pizza Crusts by Mia	296	9.3	55.6	5.6	ONB		54|0.167 pizza	5a3c
+0068274911460	Water Beverage, Lemon by Nestlé	0	0.0	0.0	0.0	ONB		237|237 ml	5a3q
+0068826752678	Farm Raised Smoked Salmon by Que Pasa	179	21.4	0.0	10.7	ONB		56|2 oz	5a3y
+0061500127864	Dr. Murphy, Classic Soda by Stars & Stripes	42	0.0	11.7	0.0	ONB		240|240 ml	5acg
+0061500004585	Flavored Pineapple Soda by Stars & Stripes	25	0.0	6.8	0.0	ONB		355|355 ml	5aei
+0064777814291	Walnut Halves & Pieces by Johnvince Foods	733	13.3	13.3	66.7	ONB		30|30 g	5aeo
+0060788000998	Pasta Sauce, Tomato, Garlic & Onion by Southern Home	70	1.6	10.9	1.9	ONB		128|128 g	5af0
+0061243714857	Ray Coast Crisp Gingerbread and Spiced Pear by Lesley Stowe	400	13.3	60.0	10.0	ONB		15|15 g	5ajb
+0063783383753	Dark Chocolate by Jelina Chocolatier	575	7.5	45.0	42.5	ONB		40|40 g	5aov
+0064144038282	7 Oz by Pam	0	0.0	0.0	0.0	ONB		0.4|0.2 second	5arc
+0068274345982	Slash Blast by Nestlé	0	0.0	0.0	0.0	ONB		500|500 ml	5aub
+0063100038632	Uncured Smoked Ham Steak by Royale	107	16.7	0.0	3.6	ONB		84|84 g	5b7c
+0063100268824	Smoked Uncured Peppero by Royale	402	18.3	12.2	31.7	ONB		82|82 g	5bc9
+0061104154228	Limburger by Champignon	250	21.4	0.0	17.9	ONB		28|28 g	5bj1
+0067311966371	Tropical Grove, Mango Flavored Juice Drink, Mango by Lassonde	50	0.0	12.1	0.0	ONB		240|8 oz	5bwl
+0064777813249	Tahitian Paradise Trail Mix by Johnvince Foods	400	0.0	76.7	8.3	ONB		30|30 g	5byx
+0067275000951	Organic Premium Spread Wild Blueberry by Crofter's	167	0.0	44.4	0.0	ONB		18|18 g	5c2d
+0060788003648	Baked Beans, Country Style by Southern Home	123	5.4	24.6	0.8	ONB		130|130 g	5cbk
+0060737460553	Vachon, Original Brownies by Vachon	452	4.8	66.7	19.0	ONB		42|42 g	5cbq
+0060788001836	Sandwich Cookies, Vanilla Creme by Southern Home	471	2.9	73.5	20.6	ONB		34|34 g	5ccp
+0068274351761	Blast Raspberry by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	5cj8
+0066909100876	Milk Chocolate and Hazelnuts & Raspberries by Yves Thurie's	562	3.1	56.2	34.4	ONB		32|32 g	5cke
+0061998679302	Flora, Certified Organic Sesame Oil by Flora	800	0.0	0.0	93.3	ONB		15|15 ml	5czs
+0067311966333	Juice by Lassonde	46	0.0	10.8	0.0	ONB		240|240 ml	5d0q
+0060788001576	Jumbo Pitted Black Olives by Southern Home	139	0.0	5.6	11.1	ONB		18|18 g	5d5u
+0064777814109	Johnvince Foods, Malt Balls by Johnvince Foods	452	2.4	76.2	16.7	ONB		42|42 g	5d72
+0061202007365	Tasty Classics, Chili Sauce With Turkey & Beans by Tasty Classics	89	6.2	13.9	1.4	ONB		259|259 g	5d8n
+0067312006663	Banana Wafers, Banana by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	5dd9
+0065756111929	Naughty Pottie Reindeer Dispenser With Assorted Fruit Candies by Candy Craft	364	0.0	92.9	0.0	ONB		14|14 g	5dk3
+0068437911917	Dark Chocolate Cranberries by Brookside	450	2.5	70.0	22.5	ONB		40|40 g	5dum
+0069276070322	Mild Korma Curry Simmer Sauce by Patak's	141	1.6	14.1	10.9	ONB		64|64 g	5dz2
+0064144020720	Chef Boyardee Chicken Ravioli, 15 Oz by Pam	69	2.4	13.4	0.6	ONB		246|1 cup	5e8q
+0069276032207	Tikka Masala Marinade by Patak's	133	6.7	13.3	6.7	ONB		15|1 tbsp	5e9e
+0067312005680	Fudge Striped Shortbread Sugar Free Cookies by Voortman	481	3.7	63.0	29.6	ONB		27|1 cookie	5eac
+0061243100063	Lesley Stowe, Raincoast Crisps by Lesley Stowe	433	13.3	66.7	13.3	ONB		30|30 g	5ef6
+0068827141201	Penne Rigate No. 201, Enriched Macaroni Product by Foodhold	375	10.7	73.2	1.8	ONB		56|56 g	5ejf
+0068826709863	Pitted Queen Olives Seasoned in Brine by Que Pasa	176	0.0	0.0	20.6	ONB		17|17 g	5esg
+0060788003637	Almondmilk, Unsweetened Vanilla by Southern Home	12	0.4	0.4	1.0	ONB		240|1 cup	5evj
+0068826704634	White Corn, Red Peppers & Edamame in a Coconut Miso Sauce by Que Pasa	88	3.5	16.8	1.3	ONB		113|113 g	5ew3
+0060788003745	Chili Seasoning Mix by Southern Home	333	11.1	55.6	11.1	ONB		9|9 g	5fbb
+0061500128076	K Favorites, Pineapple Soda, Pineapple by Stars & Stripes	25	0.0	6.9	0.0	ONB		591|591 ml	5fdq
+0064144002450	Premium Meat Lovers Pasta in Tomato Sauce With Italian Sausage and Angus Beef by Pam	96	4.8	13.2	2.8	ONB		249|1 cup	5feb
+0069702900513	Tipsy Fiery Olives by Sable & Rosenfeld	133	0.0	6.7	10.0	ONB		15|15 g	5fey
+0067924697600	Marshmallow Pops in a Chocolate Coating by Original Foods Cantin Division	400	3.3	66.7	15.0	ONB		30|30 g	5fia
+0068826060127	Que Pasa, Organic White Corn Tortilla Chips by Que Pasa	500	7.1	64.3	25.0	ONB		28|28 g	5foo
+0061500127178	!ajua!, Caffeine Free Soda, Mandarin Orange by Stars & Stripes	50	0.0	12.5	0.0	ONB		240|240 ml	5fsc
+0068274833380	Resource, Natural Spring Water by Nestlé	0	0.0	0.0	0.0	ONB		237|237 ml	5ftr
+0068958355078	Organic Vegan Greens Protein Bar by Pgx	387	20.0	50.7	13.3	ONB		75|1 bar	5fwh
+0068062001953	Mostaccioli Enriched Macaroni Product by Italpasta Limited	364	14.6	74.6	1.8	ONB		55|0.5 cup	5fxe
+0068062001915	Angel Hair Enriched Macaroni Product, Angel Hair by Italpasta Limited	382	12.7	76.4	1.8	ONB		55|0.5 cup	5fyv
+0064777813447	California Pitted Dates by Johnvince Foods	275	2.5	75.0	0.0	ONB		40|40 g	5g1t
+0067312005734	Banana Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	5g3v
+0060038392348	Ultimate English, Perfectly Scrumptious Hazelnut Crunch by Ultimate English	450	2.5	65.0	20.0	ONB		40|40 g	5grc
+0065254862743	Breakfast & Dessert Topping by Natur	294	0.0	74.1	0.0	ONB		85|85 g	5gsj
+0068826708432	Carrots by Que Pasa	38	1.3	9.0	0.0	ONB		78|78 g	5gta
+0060788003710	Ham, Honey by Southern Home	125	17.9	7.1	3.6	ONB		28|28 g	5h3d
+0061500016281	Diet Cola by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	37ia
+0060788003599	Greek Nonfat Yogurt, Plain by Southern Home	57	10.1	4.4	0.0	ONB		227|227 g	5hih
+0068826186049	Blue Corn Tortilla Chips by Que Pasa	500	7.1	67.9	21.4	ONB		28|12 chip	5hwq
+0061500014515	Arctic Cooler, Sparkling Diet Citrus Soda, Citrus by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	5i7l
+0063783577466	Sea Salt Dark Chocolate by Jelina Chocolatier	550	10.0	30.0	40.0	ONB		20|0.7 oz	5ip8
+0068116501316	Organic Milk Chocolate by Chocxo	600	7.5	47.5	40.0	ONB		40|40 g	5ipw
+0061500118886	Clover Valley, Dr. Topper Soda by Stars & Stripes	46	0.0	12.1	0.0	ONB		240|240 ml	5irx
+0068437389105	Dark Chocolate by Brookside	425	2.5	70.0	17.5	ONB		40|1.4 oz	2nrl
+0067312002894	Rainbow Chip Cookies by Voortman	444	5.6	66.7	19.4	ONB		18|18 g	5j2w
+0069391100195	Minced Garlic by Derlea Foods	200	0.0	20.0	20.0	ONB		5|5 g	5jf5
+0064777815878	Trail Mix by Johnvince Foods	467	6.7	66.7	20.0	ONB		30|30 g	2o9p
+0063100004873	Applewood Smoked Uncured Bacon by Royale	500	50.0	0.0	33.3	ONB		12|2 pan	5jtz
+0068826764384	Simply Enjoy, Double Creme Brie, Soft Ripened Cheese With Herbs, Creamy & Savory Blend by Que Pasa	357	17.9	3.6	28.6	ONB		28|28 g	5jui
+0061500011804	Naturally Flavored Beverage, Mango Tropical by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	5jyo
+0061998622667	Organic Sunflower Oil by Flora	800	0.0	0.0	93.3	ONB		15|1 tbsp	5k28
+0064777813515	Johnvince Foods, Roasted Salted Cashew Snacks by Johnvince Foods	633	16.7	23.3	53.3	ONB		30|30 g	5k53
+0060737460546	Vachon, Cupcakes, Original by Vachon	400	2.5	65.0	15.0	ONB		80|80 g	5kbv
+0067312002696	Peanut Butter Wafers, Peanut Butter by Voortman	519	3.7	59.3	22.2	ONB		27|3 wafer	5kgd
+0061500111191	Cott, Bubbling Cauldron Soda, Orange by Stars & Stripes	29	0.0	7.5	0.0	ONB		240|240 ml	5khe
+0064042558073	Go Pure - Fruits Et Avoine by Leclerc	475	7.5	57.5	25.0	ONB		40|40 g	5kho
+0064777813027	Johnvince Foods, Flax Seeds by Johnvince Foods	500	20.0	35.0	35.0	ONB		40|40 g	5kn1
+0060788003541	Organic Pizza, Spinach & Feta by Southern Home	183	9.9	19.8	6.9	ONB		131|131 g	5kne
+0065776631537	Flax4life, Delicious Flax Muffins, Wild Blueberry by Flax4life	300	10.0	40.0	14.0	ONB		50|50 g	5koj
+0064777813300	Johnvince Foods, Gummi Bears by Johnvince Foods	300	5.0	72.5	0.0	ONB		40|40 g	5krq
+0064777813560	Johnvince Foods, Roasted Salted Pistachios by Johnvince Foods	620	22.0	26.0	48.0	ONB		50|50 g	5ktq
+0066909100272	Yves Thurie's, Exquisite Marble Truffles by Yves Thurie's	543	5.7	54.3	34.3	ONB		35|35 g	5kx0
+0067312050796	Oatmeal Cranberry Flaxseed Cookies by Voortman	487	7.7	64.1	20.5	ONB		39|2 cookie	5l18
+0068274351587	Splash Nrg by Nestlé	10	0.0	2.4	0.0	ONB		340|1 can	5l38
+0064042198088	Almond & Cranberry Fruit & Nut Bars by Leclerc	475	10.0	50.0	30.0	ONB		40|1 bar	5l50
+0064912086842	Coconut Based Yogurt Alternative by Maison Riviera	92	2.5	11.7	3.8	ONB		120|120 g	5l5x
+0064777812631	Johnvince Foods, Ground Blanched Almonds by Johnvince Foods	667	20.0	23.3	53.3	ONB		30|30 g	5l7h
+0063783577039	Maple Crunch Milk Chocolate by Jelina Chocolatier	550	5.0	55.0	35.0	ONB		20|0.7 oz	5lbx
+0067312006625	Strawberry Banana Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	5lhf
+0060788003540	Ultra Thin Crust Pizza, Margherita by Southern Home	193	8.6	20.7	8.6	ONB		140|140 g	5lqw
+0066086080244	Chunky Style Ground Peeled Tomatoes by Pastene	33	1.6	6.6	0.0	ONB		61|0.25 cup	5lsu
+0060788002470	Chewy Granola Bars, Peanut Butter Chocolate Chip by Southern Home	417	8.3	75.0	10.4	ONB		24|24 g	5lzc
+0067312003587	Assorted Festive Cookies by Voortman	500	5.0	70.0	20.0	ONB		20|20 g	5m3r
+0064777813621	Johnvince Foods, Trail Mix by Johnvince Foods	567	20.0	30.0	40.0	ONB		30|30 g	3yii
+0064777813751	Johnvince Foods, Almonds, Hickory by Johnvince Foods	667	20.0	20.0	53.3	ONB		30|30 g	5ma7
+0060788000878	100% Juice Blend, Orange Pineapple Banana by Southern Home	50	0.4	12.5	0.0	ONB		240|240 ml	5mfn
+0063054543213	Whole Foods Market, Pizzelle, Italian Waffle Cookie, Vanilla by Reko	467	10.0	63.3	20.0	ONB		30|30 g	5mmh
+0060788003585	100% Juice, Orange, Strawberry, Banana by Southern Home	50	0.4	12.1	0.0	ONB		240|240 ml	5msd
+0062356507152	Black Eye Peas by Cedar Phoenicia	333	23.8	59.5	1.2	ONB		42|42 g	5mtx
+0064777813119	Johnvince Foods, S'mores Snack Mix by Johnvince Foods	467	3.3	70.0	23.3	ONB		30|30 g	5n51
+0060788003746	Spaghetti Sauce Mix by Southern Home	375	0.0	75.0	0.0	ONB		8|8 g	5n5y
+0062482008202	Soft Unripened Goat Cheese by Woolwich Dairy Inc.	250	14.3	7.1	21.4	ONB		28|1 oz	29xs
+0064777815564	Peanut Brittle by Johnvince Foods	464	7.1	71.4	16.1	ONB		28|28 g	5n81
+0066909100906	Yves Thurie's, Assortment of Fine Chocolate Eggs by Yves Thurie's	550	5.0	57.5	35.0	ONB		40|40 g	5n85
+0067312002801	Coconut Creme by Voortman	520	4.0	64.0	32.0	ONB		25|3 wafer	5ndk
+0061500016328	Low-cal Silver Energy Drink by Stars & Stripes	2	0.0	0.4	0.0	ONB		473|1 can	5nhy
+0063783577060	72% Cocoa Sea Salt Dark Chocolate by Jelina Chocolatier	550	10.0	30.0	40.0	ONB		20|0.7 oz	5niu
+0060788003733	Virginia Brand Ham by Southern Home	107	16.1	5.4	2.7	ONB		56|56 g	5nor
+0060788002729	Stir Fry Vegetables by Southern Home	37	1.1	6.3	0.0	ONB		95|95 g	5ns5
+0060788003933	Diced Tomatoes With Roasted Garlic and Onion by Southern Home	25	0.8	5.8	0.0	ONB		121|121 g	5nvm
+0060788001166	Broccoli Florets by Southern Home	35	1.2	4.7	0.0	ONB		85|85 g	3a5s
+0066909100531	Yves Thurie's, Exquisite French Chocolate by Yves Thurie's	529	5.9	55.9	32.4	ONB		34|34 g	1zgp
+0064563225027	Nugget-shaped Chicken Breast Patty Fritters With Rib Meat, Chicken by Yummy	207	12.0	18.5	9.8	ONB		92|4 nugget	5oaq
+0064777815137	Raw Hazelnuts by Johnvince Foods	567	13.3	40.0	40.0	ONB		30|0.25 cup	5on1
+0066613612566	Black Olive and Herb Soices Sardines by Brunswick	231	16.7	1.3	18.0	ONB		78|1 can	5orf
+0068274351891	Splash Fizz Raspberry Blackberry Flavor by Nestlé	2	0.0	0.0	0.0	ONB		591|1 bottle	5oxp
+0064684530888	Mango Slices by Golden Boy	367	0.0	90.0	0.0	ONB		30|30 g	5p4j
+0060788003707	Pork Gravy Mix by Southern Home	333	0.0	66.7	0.0	ONB		6|6 g	5p7a
+0061998679203	Pumpkin Oil by Flora	800	0.0	0.0	93.3	ONB		15|1 tbsp	2yhp
+0064331380378	Welch's, Soda Flavored Freeze Pops, Strawberry Grape by Welch's	71	0.0	14.3	0.0	ONB		21|21 g	5pj1
+0069702900445	Sable & Rosenfeld, Tipsy, Garlic & Dill Cocktail Stirrers by Sable & Rosenfeld	17	0.0	0.0	0.0	ONB		30|30 g	5pjv
+0064684530598	Golden Boy, Pecan Halves by Golden Boy	700	10.0	13.3	73.3	ONB		30|30 g	3e87
+0064777813164	Colorado, Trail Mix by Johnvince Foods	560	20.0	34.0	38.0	ONB		50|50 g	5pmi
+0066086143260	Plain Bread Crumbs by Pastene	357	14.3	71.4	3.6	ONB		28|0.25 cup	5pyq
+0068826717588	Peppermint Candy Canes, Peppermint by Que Pasa	357	0.0	100.0	0.0	ONB		14|1 candy	5q8o
+0064777817551	Spicy Plantain Chips by Johnvince Foods	500	3.3	66.7	26.7	ONB		30|30 chip	5qeb
+0061243718008	Raincoast Crispcotti by Lesley Stowe	400	6.7	66.7	16.7	ONB		15|15 g	5qed
+0060112966533	Hope and Greenwood, Handmade Lemon Meringue Pie Sweets by Hope And Greenwood	417	0.9	91.6	4.5	ONB		100|100 g	5qhc
+0064777816578	Deluxe Sweet & Salty Nuts by Johnvince Foods	633	20.0	30.0	46.7	ONB		30|30 g	5qk4
+0060788003904	Milk Chocolate Covered Peanuts by Southern Home	550	12.5	45.0	37.5	ONB		40|40 g	5qox
+0060788001287	Natural Applesauce by Southern Home	41	0.0	11.4	0.0	ONB		123|123 g	3wgb
+0067312040544	Tropical Fruit Wafers by Voortman	533	3.3	73.3	23.3	ONB		30|3 wafer	5qri
+0061243718107	Raincoast Crisps by Lesley Stowe	400	13.3	60.0	16.7	ONB		15|15 g	5qwo
+0060788015152	Deluxe Shells & Cheese Dinner by Southern Home	327	9.7	46.0	11.5	ONB		113|113 g	5qzx
+0067312002184	Voortman, Iced Almonette Cookies by Voortman	500	5.0	65.0	22.5	ONB		20|20 g	5r1a
+0060788003717	Chicken Franks by Southern Home	214	14.3	8.9	14.3	ONB		56|56 g	5r25
+0067312002924	Voortman, Strawberry Wafers by Voortman	467	3.3	66.7	20.0	ONB		30|30 g	5r99
+0064777812648	Johnvince Foods, Slivered Blanched Almonds by Johnvince Foods	667	20.0	23.3	53.3	ONB		30|30 g	5rct
+0064777814192	Johnvince Foods, Organic Cranberry Splash Trail Mix by Johnvince Foods	467	16.7	43.3	26.7	ONB		30|30 g	5rek
+0067312050062	Mini Iced Oatmeal by Voortman	429	7.1	67.9	21.4	ONB		28|6 piece	5rgf
+0064563223320	Chicken Breast Fries, Chicken Breast Patty Fritters With Rib Meat by Yummy	225	11.2	21.2	10.0	ONB		80|4 piece	5rm1
+0060788003713	Jumbo Hot Dogs Franks by Southern Home	340	11.3	7.5	28.3	ONB		53|53 g	5rw7
+0063054401339	Gingerbread the Authentic Italian Waffle Cookie by Reko	467	6.7	66.7	20.0	ONB		30|6 cookie	5ry1
+0061500004264	Flavored Sparkling Water Beverage, Black Cherry by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 oz	5s0b
+0064827000179	Otterbein's Cookies, Sugar Cookies by Otterbein's Cookies	444	3.7	81.5	13.0	ONB		27|27 g	5s9j
+0064144020690	Rings With Vegetables Pasta Made With Cauliflower and Vegetables in Sauce by Pam	61	1.4	10.4	1.4	ONB		212|1 bowl	5sa6
+0067312017515	Bakery Banana Wafers by Voortman	500	2.8	69.4	22.2	ONB		36|36 g	5sd7
+0062768800049	Allison's Candy, Kabob by Allison's	300	2.9	60.0	0.0	ONB		35|35 g	2u14
+0064777817261	Milk Chocolate Banana Chips by Johnvince Foods	525	0.0	60.0	32.5	ONB		40|40 g	5sg7
+0068400657040	Mayonnaise, Roasted Garlic Ail Roti by Brooke Bond	667	1.3	0.0	73.3	ONB		15|15 ml	5shd
+0064721151441	Zursun Idaho Heirloom Beans, Trout Beans by Zursun Idaho Heirloom Beans	343	22.9	60.0	0.0	ONB		35|35 g	5sii
+0063209148553	Tim Hortons Double Delight by Tim Hortons	444	5.6	66.7	19.4	ONB		18|18 g	5sn2
+0064331101751	Freeze Pops by Welch's	44	0.0	12.3	0.0	ONB		57|57 g	2x4s
+0061202007266	Meatballs & Rice Soup by Tasty Classics	48	2.0	6.8	1.4	ONB		251|251 g	5sq6
+0060556002170	Spinach by Queen Victoria	24	2.4	3.5	0.0	ONB		85|2.5 cup	5swe
+0060788002569	Pudding, Butterscotch by Southern Home	109	0.0	21.7	2.2	ONB		92|92 g	5t24
+0060822001111	Veggie Salami by Yves Veggie Cuisine	154	23.1	9.6	1.9	ONB		52|52 g	5t4n
+0060719721955	Candied Salmon by True North Salmon Co.	474	21.0	28.1	29.8	ONB		57|57 g	5t6u
+0064777841822	Stock & Barrel Bulk Foods, Sesame Sticks by Johnvince Foods	560	10.0	46.0	38.0	ONB		50|50 g	5t92
+0062482010564	Woolwich Dairy Inc., Chevrai Goat Cheese by Woolwich Dairy Inc.	286	10.7	25.0	16.1	ONB		28|1 oz	5t9o
+0064777813362	Johnvince Foods, Assorted Jelly Beans by Johnvince Foods	350	0.0	85.0	0.0	ONB		40|40 g	5tc7
+0064777812075	Thompson Raisins by Johnvince Foods	325	2.5	77.5	0.0	ONB		40|40 g	5tc9
+0064777814093	Johnvince Foods, Traditional Trail Mix With Chocolate Peanut Gems by Johnvince Foods	520	12.0	50.0	30.0	ONB		50|50 g	5tiu
+0061243714659	Hazelnut and Dark Cocoa Crackers by Lesley Stowe	400	13.3	66.7	13.3	ONB		15|15 g	5tj3
+0061500017196	Murphy, Classic Soda, Cream Soda by Stars & Stripes	50	0.0	13.8	0.0	ONB		240|240 ml	5tn5
+0061500015574	Lemon Lime Flavored Soda by Stars & Stripes	21	0.0	5.8	0.0	ONB		240|240 ml	5tny
+0060788003628	Steamable Broccoli With Cheese Sauce by Southern Home	41	3.5	4.7	1.2	ONB		85|85 g	5to1
+0060788040861	Rising Crust Pizza, Four Cheese by Southern Home	218	9.0	30.8	6.8	ONB		133|133 g	5tqo
+0068062001984	Spaghetti Enriched Macaroni Product by Italpasta Limited	382	12.7	76.4	1.8	ONB		55|0.5 cup	5tvi
+0060788003512	Macaroni & Cheese by Southern Home	379	10.3	70.7	6.0	ONB		58|58 g	5u25
+0060788011700	Original Quick Oats by Southern Home	375	12.5	70.0	6.2	ONB		40|40 g	5u5c
+0064042198071	Fruit & Nut Bars by Leclerc	475	7.5	57.5	25.0	ONB		40|1 bar	5u92
+0064777814079	Johnvince Foods, Creamy Peanut Butter Pretzels by Johnvince Foods	500	7.1	54.8	23.8	ONB		42|42 g	5u9v
+0064144030033	Pam Organic Canola Cooking Spray, 5 Oz by Pam	0	0.0	0.0	0.0	ONB		0.4|0.2 second	5ugx
+0067312000630	Classic Almond Crunch Cookies by Voortman	464	3.6	67.9	17.9	ONB		28|28 g	5uj3
+0069276070339	Tomato, Cardamom & Spices Medium Simmer Sauce by Patak's	70	1.6	9.4	3.1	ONB		64|64 g	5uke
+0060788012458	Wafers, Vanilla by Southern Home	379	3.5	58.6	13.8	ONB		29|29 g	5uq9
+0064777813171	Cranberry Craze Trail Mix by Johnvince Foods	540	12.0	42.0	36.0	ONB		50|50 g	3yyx
+0060788003514	Hot Dog Chili Sauce by Southern Home	62	6.2	12.5	0.0	ONB		16|16 g	5uyq
+0061232200989	Mixed Berries Oat Biscuits by Nairn's	450	10.0	70.0	15.0	ONB		20|20 g	5uzv
+0064563221845	Chicken Breast Tenders by Yummy	208	12.5	15.3	11.1	ONB		72|2 piece	50kl
+0060051292854	Grahams Bakery, Irish Shortbread by Grahams Bakery	500	3.3	53.3	30.0	ONB		30|2 cookie	5v29
+0060788002196	Steamable Green Peas by Southern Home	82	4.7	14.1	0.0	ONB		85|85 g	5v3h
+0068826709860	Extra Jumbo Kalamata Olives in Brine by Que Pasa	194	0.0	5.6	19.4	ONB		18|18 g	5v7b
+0064144863620	Lasagna Pasta With Beef in Tomato Sauce by Pam	98	4.4	12.7	3.4	ONB		205|205 g	5va4
+0064777814970	Chocolate Covered Fruits & Nuts by Johnvince Foods	500	7.5	57.5	27.5	ONB		40|0.25 cup	5vam
+0063100004804	Uncured Smoked Ham by Royale	107	17.9	0.0	3.6	ONB		56|56 g	5vcz
+0061500210283	Acai Blueberry Pomegranate Flavored Sparkling Ice Water Beverage, Pomegranate Blue Acai by Stars & Stripes	2	0.0	0.4	0.0	ONB		503|1 bottle	5vib
+0062385061731	Jamonilla Classic Precooked Ham by Tulip	304	12.5	3.6	26.8	ONB		56|2 oz	5vl0
+0067312003631	Chocolate Mint by Voortman	500	3.3	70.0	23.3	ONB		30|3 wafer	5vm3
+0067312005864	Bakery Orange Creme Wafers by Voortman	519	3.7	66.7	29.6	ONB		27|27 g	264z
+0061998622650	Organic Sunflower Oil by Flora	800	0.0	0.0	93.3	ONB		15|1 tbsp	5k28
+0063783577190	Dark Chocolate by Jelina Chocolatier	575	7.5	45.0	42.5	ONB		40|40 g	5aov
+0061500014508	Cott, Artic Cooler Sparkling Soda, Berry by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	5vu8
+0061500010142	Kid Connection, Grape Soda, Garpe by Stars & Stripes	48	0.0	12.8	0.0	ONB		250|250 ml	5w1b
+0064777851821	Large Rolled Oats by Johnvince Foods	375	0.0	67.5	6.2	ONB		40|0.5 cup	5w55
+0061500004141	Orange Flavored Soda by Stars & Stripes	28	0.0	7.2	0.0	ONB		360|360 ml	59z8
+0067312002108	Coconut Cookies by Voortman	500	5.6	61.1	27.8	ONB		18|1 cookie	5w6u
+0063055802203	Artisan Italian Crackers by Reko	444	11.1	77.8	8.3	ONB		18|18 g	26so
+0064777849910	Gummi Crocodiles by Johnvince Foods	312	6.2	75.0	0.0	ONB		32|1 piece	5wky
+0066613181062	Boneless Herring Fillets Seafood Snacks by Brunswick	162	20.0	0.0	10.0	ONB		80|80 g	5wqr
+0064144009824	Chef Boyardee Lasagna by Pam	63	1.9	12.2	0.7	ONB		411|1 bowl	5x06
+0069065041090	Corned Mutton With Juices by Bedessee	161	21.4	1.8	7.1	ONB		56|2 oz	5x1w
+0061500004226	Orange Flavored Soda by Stars & Stripes	28	0.0	7.2	0.0	ONB		360|360 ml	59z8
+0064777813812	Johnvince Foods, March Madness Snack Mix, Cajun by Johnvince Foods	520	12.0	50.0	30.0	ONB		50|0.33 cup	5xf9
+0060822003016	Yves Veggie Cuisine Sans-viande Haché Original by Yves Veggie Cuisine	109	18.2	9.1	0.9	ONB		55|0.33 cup	5xhh
+0066613609566	Skinless Boneless Sardines by Brunswick	241	24.1	0.0	16.1	ONB		87|1 can	5xnn
+0067312007974	Strawberry Wafers, Strawberry by Voortman	500	3.3	73.3	23.3	ONB		30|30 g	5xuz
+0064777815052	Turkish Apricots by Johnvince Foods	300	2.5	70.0	0.0	ONB		40|40 g	5xyy
+0061500016755	Vintage, Sparkling Water, Original by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|240 ml	5y32
+0064777815083	Crystallized Ginger Slices by Johnvince Foods	350	0.0	87.5	0.0	ONB		40|40 g	4gel
+0064777813010	Johnvince Foods, Roasted Unsalted Soy Nuts by Johnvince Foods	480	42.0	30.0	22.0	ONB		50|50 g	5yby
+0068274345777	Tangy Sweet Lemon Flavored Sparkling Water Beverage, Tangy Sweet Lemon by Nestlé	0	0.0	0.0	0.0	ONB		591|591 ml	5yec
+0061763012020	Panés Croustillants by Sea Cuisine	216	9.8	22.6	9.8	ONB		102|2 fillet	5yhk
+0068274359873	Mandarin Orange Fruity Water by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	5ys9
+0067312005642	Bakery Almonette Cookies by Voortman	500	6.7	60.0	26.7	ONB		30|2 cookie	5yuu
+0068055688505	Organic Crackers by Breton	500	7.1	64.3	21.4	ONB		14|3 cracker	5yxe
+0064563227960	Alphabet-Shaped Chicken Breast Nuggets by Yummy	237	12.9	18.3	12.9	ONB		93|4 piece	5z09
+0061500127789	Sparkling Water, Pink Grapefruit by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|1 can	5z6g
+0066086080268	Whole Peeled Tomatoes by Pastene	21	0.8	4.1	0.0	ONB		121|0.5 cup	5z7d
+0068274911620	Splash Lemon Flavor Water Beverage by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	5z7j
+0068274911477	Splash Water Beverage by Nestlé	0	0.0	0.0	0.0	ONB		237|8 cup	5zcr
+0066676290121	Maple Syrup by Shady Maple Farms	350	0.0	88.3	0.0	ONB		60|4 tbsp	5zdc
+0064144641512	Rotel Original Diced Tomatoes & Green Chilies by Pam	24	0.8	4.8	0.0	ONB		125|0.5 cup	5zfj
+0064563221883	Chicken Breast Tenders by Yummy	208	12.5	15.3	11.1	ONB		72|2 piece	50kl
+0067312002153	Oatmeal Raisin Cookies by Voortman	444	5.6	66.7	19.4	ONB		18|18 g	3003
+0064563226963	Chicken & Veggie Chicken Breast Nuggets by Yummy	224	11.8	16.5	11.8	ONB		85|5 piece	609l
+0064144047185	ABC's & 123's with Meatballs Mini Pasta and Meatballs by Pam	108	3.3	13.7	4.2	ONB		212|212 g	60bb
+0067275000944	Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	60cg
+0067275000364	Organic Apricot Fruit Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	60ln
+0064144031351	Coconut Oil No-Stick Cooking Spray by Pam	0	0.0	0.0	0.0	ONB		0.2|0.25 g	60mg
+0068055688406	Organic 7 Grain Crackers by Breton	500	7.1	64.3	21.4	ONB		14|3 cracker	60ru
+0064144281459	Chili Fixin's Seasoned Diced Tomatoes & Green Chilies by Pam	28	0.8	6.4	0.0	ONB		125|125 g	60wb
+0069276020136	Mild Major Grey Chutney by Patak's	237	0.0	57.9	0.0	ONB		19|1 tbsp	60zp
+0067275000319	Organic Strawberry Fruit Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	6106
+0066086080770	San Marzano Tomato of Agro Sarnese-Nocerino Area with Basil Leaf by Pastene	17	0.9	2.6	0.0	ONB		115|0.5 cup	6109
+0067312005260	Zero Sugar Chocolate Wafers by Voortman	519	3.7	63.0	29.6	ONB		26|3 wafer	618c
+0066613028619	Sardine Fillets in Mustard & Dill Sauce by Brunswick	160	16.0	0.9	9.4	ONB		106|1 can	619a
+0069276032108	Hot Vindaloo Curry Spice Paste by Patak's	300	6.7	20.0	23.3	ONB		15|1 tbsp	61ge
+0064144040759	Mac & Cheese Pasta in Cheese Flavored Sauce by Pam	45	1.4	6.6	1.4	ONB		232|232 g	61mp
+0069276020037	Mild Sweet Mango Chutney by Patak's	263	0.0	63.2	0.0	ONB		19|1 tbsp	61qz
+0064563226345	Dinosaur-shaped Chicken Breast Patty Fritters With Rib Meat by Yummy	224	10.5	18.4	11.8	ONB		76|76 g	2034
+0060822000060	Veggie Bologna by Yves Veggie Cuisine	128	21.3	4.3	2.1	ONB		62|3 slice	61we
+0066613000097	Gourmet Style Sardine Fillets in Spring Water by Brunswick	167	21.4	1.2	9.5	ONB		84|84 g	627l
+0064563686835	Dinosaur Shaped Chicken Breast Nuggets Chicken Breast Patty Fritters with Rib Meat by Yummy	235	11.8	20.0	11.8	ONB		85|4 piece	62ae
+0064144033164	Butter No-Stick Cooking Spray by Pam	0	0.0	0.0	0.0	ONB		0.2|0.25 g	62h8
+0064144047178	Spaghetti & Meatballs by Chef Boyardee	99	3.3	11.8	4.2	ONB		212|1 bowl	jsh
+0064144000708	Avocado Oil Cooking Spray by Pam	0	0.0	0.0	0.0	ONB	no stick	0.4|0.2 second spray	jus
+0067275006502	Organic Raspberry Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB	seedless	18|1 tbsp	k1i
+0061243710750	Cranberry & Hazelnut Crackers by Lesley Stowe	400	13.3	60.0	13.3	ONB	and	15|3 cracker	k8h
+0064144030941	Original Cooking Spray by Pam	0	0.0	0.0	0.0	ONB	no stick	0.2|0.25 second spray	ka4
+0067275006557	Berry Harvest Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	kig
+0068274342158	Splash Blast Wild Berry by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	kqw
+0064144030958	Original Cooking Spray by Pam	0	0.0	0.0	0.0	ONB	no stick	0.2|0.25 second spray	ka4
+0064144282630	Mild Diced Tomatoes & Green Chilies by Ro-Tel	20	0.8	4.0	0.0	ONB		125|0.5 cup	ktc
+0067275006564	Organic Seedless Blackberry Spread by Crofter's	167	0.0	44.4	0.0	ONB	premium	18|1 tbsp	ktg
+0068437389754	Dark Chocolate Acai And Blueberry by Brookside	400	3.3	73.3	16.7	ONB		30|12 piece	l12
+0067275006519	Organic Strawberry Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	lhl
+0067275007844	Strawberry Organic Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	lt3
+0064144000173	Ultimate No-Stick Cooking Spray by Pam	0	0.0	0.0	0.0	ONB		0.3|0.25 spray	m2m
+0068437389716	Acai and Blueberry Dark Chocolate by Brookside	400	3.3	73.3	16.7	ONB		30|12 piece	m9v
+0061243711054	Fig and Olive Crackers by Lesley Stowe	400	20.0	53.3	16.7	ONB		15|3 cracker	mbh
+0069276070315	Medium Tikka Masala Curry Simmer Sauce by Patak's	78	1.6	9.4	4.7	ONB		64|1 cup	me4
+0069276032009	Hot Curry Spice Paste by Patak's	267	6.7	20.0	23.3	ONB		15|1 tbsp	mk2
+0068437911450	Dark Chocolate Candy by Brookside	400	3.3	73.3	16.7	ONB		30|12 piece	ml1
+0068274611667	Nestle Pure Life Purified Water Jug by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	mra
+0066086080367	Fancy Tomato Paste by Pastene	106	6.1	18.2	0.0	ONB		33|2 tbsp	mt9
+0064144080373	Instant Maple Oatmeal by Pam	386	11.4	72.7	5.7	ONB		44|	muz
+0064042198132	Chewy Granola Bars by Leclerc	417	4.2	75.0	12.5	ONB		24|	n3e
+0060556555003	Brussels Sprouts by Queen Victoria	47	2.4	9.4	0.0	ONB		85|4 sprout	n58
+0061998649602	Red Beet Soluble Crystals by Flora	350	10.0	80.0	0.0	ONB		10|	n7s
+0066857103240	Millet & Flax Italian Herb Chips by Sami's Bakery	321	3.6	60.7	7.1	ONB		28|1 oz	n8z
+0060501587615	Macdonald's, Maple Syrup by Macdonald's	350	0.0	88.3	0.0	ONB		60|	n9a
+0062058103102	Tikka Masala Indian Cooking Sauce by Sharwood's	112	1.6	10.4	7.2	ONB		125|0.5 cup	ndt
+0064144281251	Mexican Style Lime & Cilantro Diced Tomatoes with Lime Juice & Cilantro by Pam	24	0.8	4.8	0.0	ONB		125|	nht
+0067275000333	Organic Blackberry by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	o0t
+0064144030026	Organic Olive Oil Cooking Spray by Pam	0	0.0	0.0	0.0	ONB		0.4|	o39
+0067312005277	Sugar Free Strawberry Wafer Cookies by Voortman	481	3.7	63.0	29.6	ONB		27|3 cookie	oje
+0064144041640	ABC's & 123's with Meatballs by Pam	59	1.9	7.3	2.4	ONB		247|	olj
+0068274322297	Nestlé Pure Life by Nestlé	0	0.0	0.0	0.0	ONB		240|8 cup	on9
+0064144282661	Hot Diced Tomatoes with Habaneros by Pam	20	0.8	4.0	0.0	ONB		125|	onb
+0064563227014	Whole Grain Breaded Dinosaur-Shaped Chicken Breast Nuggets Patties with Rib Meat by Yummy	224	11.8	14.1	12.9	ONB		85|	ovj
+0067275006595	Organic Wild Blueberry Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	ox9
+0063100251277	Bacon by Royale	375	33.3	8.3	25.0	ONB		12|2 slice	p1q
+0066086080015	Italian Peeled Tomatoes in Puree with Basil Leaf by Pastene	20	0.8	3.2	0.0	ONB		125|0.5 cup	p5w
+0064144009428	Canola Oil Non-Stick Cooking Spray by Pam	0	0.0	0.0	0.0	ONB		0.3|	p85
+0067275000326	Organic Raspberry Fruit Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	pff
+0061500015512	Soda, Fruit Punch by Stars & Stripes	25	0.0	6.2	0.0	ONB		240|	pjm
+0069276032054	Mild Curry Spice Paste by Patak's	267	6.7	20.0	23.3	ONB		15|1 tbsp	plf
+0067312050758	Shortbread Cookies Baked with Real Vanilla by Voortman	520	4.0	64.0	28.0	ONB		25|1 cookie	plr
+0068274342233	Splash by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	pzy
+0068274351938	Splash Fizz by Nestlé	2	0.0	0.0	0.0	ONB		591|1 bottle	q16
+0067312002672	Strawberry Wafers by Voortman	519	3.7	63.0	29.6	ONB		27|3 wafer	q27
+0067312005253	Sugar Free Vanilla Wafer Cookies by Voortman	481	3.7	66.7	29.6	ONB		27|3 wafer	qc8
+0067275006540	Organic Concord Grape Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	qh8
+0064144282418	Chunky Diced Tomatoes & Green Chilies by Pam	20	0.8	4.0	0.0	ONB		125|	qmn
+0068437911443	Pomegranate Flavor Dark Chocolate by Brookside	400	3.3	73.3	16.7	ONB		30|12 piece	qpg
+0067275006687	Organic Four Fruit Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	r0m
+0068116103435	Choco Keto Snaps by Chocxo	643	10.7	21.4	53.6	ONB		28|2 snap	r6e
+0068116103381	Chocxo Dark Chocolate Coconut Almond & Sea Salt Snaps by Chocxo	625	12.5	25.0	50.0	ONB		28|2 snap	re6
+0060822008684	Kale & Quinoa Bites by Yves Veggie Cuisine	161	5.4	23.2	4.5	ONB		56|4 piece	reg
+0064563223382	Chicken Breast Whole Grain Fries by Yummy	231	12.8	19.2	11.5	ONB		78|4 piece	ri3
+0064563226819	The Original Dinosaur-Shaped Chicken Breast Nuggets by Yummy	235	11.8	20.0	11.8	ONB		85|4 piece	rjm
+0064144045518	Overstuffed Beef Ravioli in Pasta Sauce by Pam	42	1.2	7.1	1.1	ONB		425|	rn9
+0067312005116	Vanilla Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	rt6
+0061243710453	Raincoast Crisps Crackers by Lesley Stowe	400	13.3	66.7	10.0	ONB		15|3 cracker	rxk
+0063100275198	Uncured Ham & Cheese Lunch Kit by Royale	321	14.8	29.6	16.0	ONB		81|1 package	rxv
+0064144043033	Beefaroni Pasta in Tomato and Meat Sauce by Pam	80	2.4	10.8	2.8	ONB		249|	sj2
+0069276020235	Hot Mango Chutney by Patak's	263	0.0	63.2	0.0	ONB		19|1 tbsp	slg
+0067312005659	Sugar Free Pecan Shortbread Cookies by Voortman	500	5.0	65.0	30.0	ONB		20|1 cookie	spl
+0066676290084	Organic Maple Syrup by Shady Maple Farms	350	0.0	88.3	0.0	ONB		60|0.25 cup	sq3
+0069276070100	Medium Jalfrezi Curry Simmer Sauce by Patak's	94	1.6	10.9	6.2	ONB		64|1 cup	swv
+0066613175061	Kippered Herring Fillets Seafood Snacks by Brunswick	188	18.8	0.0	12.9	ONB		85|	t2k
+0068116102919	Dark Chocolate Almond Butter Cups by Chocxo	571	7.1	42.9	42.9	ONB		14|1 cup	t77
+0068274359781	Splash by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	pzy
+0064563226932	Dino Buddies by Yummy	235	11.8	20.0	11.8	ONB		85|4 piece	th4
+0067312005741	Key Lime Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	tis
+0067275006700	Organic Morello Cherry Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	tlw
+0064563450016	Meatless Plant-Based Breaded Dinosaur-Shaped Protein Nuggets by Yummy	244	10.3	24.4	11.5	ONB		78|4 piece	u7l
+0068274911699	Splash Blast Mandarin Orange Flavor Water Beverage by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	ucv
+0064777813409	Johnvince Foods, Milk Chocolate Cranberries by Johnvince Foods	475	5.0	67.5	22.5	ONB		40|	ujd
+0067312003808	Voortman, Assorted Festive Cookies by Voortman	450	5.0	75.0	17.5	ONB		20|	uwk
+0064777813355	Johnvince Foods, Candied Corn by Johnvince Foods	375	0.0	92.5	0.0	ONB		40|	v1d
+0064777812204	Johnvince Foods, Walnuts by Johnvince Foods	733	13.3	13.3	66.7	ONB		30|	v72
+0060788040857	Three Meat Rising Crust Pizza by Southern Home	236	9.0	28.5	9.0	ONB		144|	v7f
+0069702900216	Vodka Kicked Jalapeno Tipsy Olives by Sable & Rosenfeld	33	0.0	6.7	3.3	ONB		15|2 olive	vji
+0061998679500	Flora, Walnut Oil by Flora	800	0.0	0.0	93.3	ONB		15|	vw4
+0061500003793	Peach Flavored Sparkling Water Beverage by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 oz	w3p
+0069276012100	Hot Lime Pickle by Patak's	200	0.0	6.7	20.0	ONB		15|	w5k
+0060788001848	Graham Crackers, Cinnamon by Southern Home	419	6.5	77.4	11.3	ONB		31|	wfo
+0064563682011	Yummy Chicken Breast Bites by Yummy	247	17.3	9.9	14.8	ONB		81|7 piece	woh
+0064777813508	Johnvince Foods, Almonds, Wasabi by Johnvince Foods	633	20.0	23.3	53.3	ONB		30|	wrb
+0068826714791	Sweet & Gummy Candy, Fruit Slices by Que Pasa	333	0.0	85.2	0.0	ONB		27|	x12
+0064777814185	Johnvince Foods, Organic Raw Pumpkin Seed by Johnvince Foods	580	36.0	8.0	46.0	ONB		50|0.25 cup	x1i
+0067312002344	Pumpkin Spice Cookies by Voortman	440	8.0	56.0	20.0	ONB		25|	x7k
+0060788016702	Brown Gravy Mix by Southern Home	417	16.7	50.0	8.3	ONB		6|	x7m
+0060788001839	Sandwich Cookies, Chocolate Creme by Southern Home	471	2.9	73.5	20.6	ONB		34|	xbi
+0061500127758	Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|	xe5
+0064777812341	Johnvince Foods, Deluxe Mixed Nuts by Johnvince Foods	667	16.7	20.0	56.7	ONB		30|	xqn
+0060788003729	Chicken Bologna by Southern Home	235	8.8	8.8	14.7	ONB		34|	xwg
+0063054170105	Vanilla by Reko	467	6.7	66.7	20.0	ONB		30|5 cookie	xwj
+0066086100294	Marinated Artichokes by Pastene	33	0.0	6.7	0.0	ONB		30|	y0c
+0069391100171	Derlea Foods, Garlic Puree by Derlea Foods	200	0.0	20.0	20.0	ONB		5|	y75
+0064777845226	Trek Mix by Johnvince Foods	500	16.7	40.0	30.0	ONB		30|	yee
+0060788002612	Pepperoni Pizza Bites by Southern Home	259	8.2	34.1	10.6	ONB		85|	yid
+0061500127536	Seltzer by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|1 can	yje
+0068065330036	Pastry Pocket by Del's Pastry	350	3.8	38.8	20.0	ONB		80|	ykw
+0067312007998	Vanilla Wafers, Vanilla by Voortman	500	3.3	73.3	23.3	ONB		30|	ylk
+0061500210443	Ice Sparkling Water Beverage by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|8 oz	ysp
+0062058816323	Bengal Spice Mango Chutney by Sharwood's	227	0.0	59.1	0.0	ONB		22|1.5 tbsp	yta
+0065776634118	Salt and Pepper Breadsticks by Flax4life	321	7.1	50.0	8.9	ONB		28|8 breadstick	yza
+0060383736439	Pc, Baby-cut Carrots by Pc	35	1.2	8.2	0.0	ONB		85|	yzn
+0064684953663	Organic Walnut Halves & Pieces by Golden Boy	667	16.7	13.3	66.7	ONB		30|	z10
+0068274342172	Natural Berry Flavored Water Beverage, Wild Berry by Nestlé	0	0.0	0.0	0.0	ONB		237|	z4y
+0064777813263	Yogurt Pretzels by Johnvince Foods	475	5.0	70.0	20.0	ONB		40|	z9y
+0061500009900	Wild Cherry Seltzer by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|1 can	za1
+0061500010111	Raspberry Seltzer by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|1 can	zkp
+0060788001575	Small Pitted Black Olives by Southern Home	167	0.0	6.7	16.7	ONB		15|	zn7
+0066613019617	Brunswick, Sardines in Tomato Basil Sauce by Brunswick	142	15.1	2.8	7.5	ONB		106|	zrt
+0067312000616	Voortman, Classic Cookies, Orange Cranberry by Voortman	476	4.8	66.7	19.0	ONB		21|	zs7
+0068116106269	Chocoxo by Chocxo	571	7.1	42.9	42.9	ONB		14|	zub
+0061500122753	Seltzer by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|1 can	yje
+0061500008255	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0060788003728	Thick Sliced Chicken Bologna by Southern Home	233	9.3	9.3	16.3	ONB		43|	10jk
+0069276169965	Simmer Sauce for Spicy Butter Chicken by Patak's	94	1.6	12.5	6.2	ONB		64|	10ob
+0064144009831	Beefaroni by Pam	69	2.5	13.4	0.7	ONB		403|1 bowl	10ym
+0061500015611	Orange Flavored Soda With Other Natural Flavors by Stars & Stripes	29	0.0	7.5	0.0	ONB		240|	1132
+0061500004233	Flavored Grape Soda by Stars & Stripes	25	0.0	6.5	0.0	ONB		355|	1153
+0064777813324	Gummi Peach Slices by Johnvince Foods	342	0.0	84.2	0.0	ONB		38|	11bp
+0061500016632	Seltzer by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|1 can	yje
+0064777812433	Cashew Butter by Johnvince Foods	594	15.6	28.1	50.0	ONB		32|	11i4
+0068400228172	Taj Mahal, Orange Pekoe Black Tea by Brooke Bond	0	0.0	0.0	0.0	ONB		2|	11va
+0060822003061	Yves Veggie Turkey by Yves Veggie Cuisine	157	23.5	7.8	2.0	ONB		51|5 slice	11yx
+0063054406600	Pizzelle Italian Waffle Cookie by Reko	467	10.0	63.3	20.0	ONB		30|	11zf
+0060788012275	Yellow Mustard by Southern Home	0	0.0	0.0	0.0	ONB		5|	123m
+0063783643802	Fine Imported Chocolate by Jelina Chocolatier	553	6.6	50.9	35.4	ONB		45.2|	123o
+0064144814305	Beef Ravioli Chef Special, #10 Can, 108 Oz by Pam	86	2.4	14.1	2.4	ONB		255|1 cup	126r
+0064144431038	Whole Grain Quick Oats by Pam	375	12.5	67.5	6.2	ONB		40|	1294
+0064777812846	Pitted Prunes by Johnvince Foods	250	2.5	60.0	0.0	ONB		40|	12c6
+0064144042364	Pizza Sauce With Cheese by Pam	51	1.7	6.8	2.5	ONB		59|0.25 cup	12eb
+0065278308906	Milk Chocolate Truffles, Candy Corn by Splendid Chocolates	460	4.0	42.0	46.0	ONB		50|	12gg
+0061500015697	Dr. Stripes Soda by Stars & Stripes	22	0.0	5.6	0.0	ONB		360|	12mj
+0064144041350	Chef Boyardee Whole Grain Abc and 123 With Meatballs, 15 Oz by Pam	105	3.6	13.0	4.5	ONB		247|1 cup	12n9
+0060556900001	Hearts by Queen Victoria	24	1.2	3.5	0.6	ONB		85|6 leave	12ow
+0068826705436	Mushroom Fettuccine by Que Pasa	135	4.7	19.3	3.5	ONB		171|	12qk
+0060569005229	Dimpilemeier, Organic Rye Bread With Sunflower Seeds by Dimpilemeier	239	6.5	50.0	2.2	ONB		46|1 slice	12tp
+0064777816493	Pretzels by Johnvince Foods	475	5.0	72.5	17.5	ONB		40|6 piece	1355
+0068055682909	Sprouted Grains Crackers by Breton	500	11.1	66.7	19.4	ONB		18|	1373
+0068062023405	Italpasta, Enriched Macaroni Product Orzo by Italpasta Limited	357	12.5	73.2	0.9	ONB		56|	13ez
+0068274195365	Sparkling Water, Key Lime by Nestlé	0	0.0	0.0	0.0	ONB		355|	13qm
+0064563450009	Yummy Meatless Plant-based Protein Nuggets by Yummy	227	10.2	23.9	10.2	ONB		88|4 piece	143p
+0060788000999	Pasta Sauce, Mushroom & Green Pepper by Southern Home	62	1.6	10.2	1.9	ONB		128|	146o
+0064777812853	Golden Raisins by Johnvince Foods	325	2.5	80.0	0.0	ONB		40|	147r
+0068826700967	Chopped Leaf Kale by Que Pasa	30	2.4	3.6	0.0	ONB		83|	14dt
+0061500003397	Grape Soda by Stars & Stripes	25	0.0	6.4	0.0	ONB		360|	14s2
+0061500010524	Stars & Stripes, Purified Drinking Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|	14st
+0064777813140	Johnvince Foods, Green Peas, Roasted Salted by Johnvince Foods	440	20.0	56.0	14.0	ONB		50|	14we
+0068208002141	Duros De Cuadro With Hot Sauce by El Club Mexicano	429	10.7	67.9	12.5	ONB		28|	14ys
+0060556603001	Brussels Sprouts by Queen Victoria	47	2.4	9.4	0.0	ONB		85|4 sprout	n58
+0064042103631	Crunch by Leclerc	417	4.2	75.0	10.4	ONB		24|	15em
+0067312050048	Super Grains by Voortman	417	5.6	66.7	16.7	ONB		36|2 cookie	15gq
+0064777842249	Snack Mix by Johnvince Foods	467	3.3	70.0	23.3	ONB		30|	15i0
+0067275000357	Just Fruit Spread Organic Wild Blueberry by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	15lf
+0067312010707	Apple Cinnamon Breakfast Biscuits, Apple Cinnamon by Voortman	400	6.0	74.0	16.0	ONB		50|2 cookie	163d
+0068274833137	Natural Spring Water by Nestlé	0	0.0	0.0	0.0	ONB		237|	16bb
+0064144009138	Beefaroni by Pam	69	2.5	13.4	0.7	ONB		403|1 bowl	10ym
+0068274311628	Still Water Beverage With Potassium - Orange Flavored by Nestlé	3	0.0	0.7	0.0	ONB		591|	16kj
+0066857106227	Millet & Flax Bagels by Sami's Bakery	269	7.0	52.3	3.5	ONB		86|3 oz	16sq
+0066909100852	Yves Thuries, Dark Chocolate by Yves Thurie's	562	6.2	37.5	40.6	ONB		32|	16t3
+0068274359842	Fruity Water Wild Berry Flavor by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	16zk
+0067312006595	Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|	173x
+0064777812037	Johnvince Foods, Milk Chocolate Raisins by Johnvince Foods	425	5.0	67.5	17.5	ONB		40|	177i
+0068400521266	Original Liquid Seasoning by Brooke Bond	111	5.6	22.2	0.0	ONB		18|	178p
+0067312003037	Fudge Coated Salted Caramel Wafers, Salted Caramel by Voortman	533	3.3	66.7	30.0	ONB		30|	17mu
+0061500016854	Stars & Stripes, Ginger Ale, Cranberry by Stars & Stripes	19	0.0	5.0	0.0	ONB		240|	17y6
+0060788003925	Belgian Waffles by Southern Home	338	6.2	46.2	13.8	ONB		65|	18ka
+0060788003721	Smoked Ham by Southern Home	125	16.1	3.6	2.7	ONB		56|	18ku
+0068274347283	Quirk Spiked Sparkling Pear Yuzu Hard Seltzer by Nestlé	0	0.0	0.0	0.0	ONB		591|	18nv
+0068877007515	Brockmann's, Milk Chocolate, Almonds by Brockmann's	542	12.5	50.0	33.3	ONB		24|	18y4
+0065265070656	Ashby's Sterling, Ice Cream, Eskimo Kisses by Ashby's Sterling	306	4.2	30.6	18.1	ONB		72|0.5 cup	190f
+0068826212625	Que Pasa Tortilla Chips by Que Pasa	500	3.6	71.4	21.4	ONB		28|15 chip	192l
+0062058816330	Sharwood's, Major Grey Mango Chutney by Sharwood's	250	0.0	60.0	0.0	ONB		20|1 tbsp	192n
+0065776631520	Flax Muffins, Chunky Chocolate Chip by Flax4life	360	10.0	46.0	16.0	ONB		50|	1960
+0061500127666	Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|	xe5
+0064777848562	Sour Neon Gummi Worms by Johnvince Foods	333	3.3	80.0	0.0	ONB		30|	19dv
+0061391902205	Seafood Medley by Northern Chef	80	15.0	2.2	1.3	ONB		113|	19ia
+0060788001164	Chopped Broccoli by Southern Home	35	1.2	4.7	0.0	ONB		85|	19kq
+0060788002195	Steamable Cut Green Beans by Southern Home	29	1.2	5.9	0.0	ONB		85|	19ox
+0069276102474	Tikka Masala by Patak's	78	1.6	9.4	4.7	ONB		64|0.25 cup	19r0
+0068267154577	Organic Baby Spinach by Giant	24	2.4	3.5	0.0	ONB		85|	19sg
+0064777812136	Sweetened Banana Chips by Johnvince Foods	540	2.0	60.0	32.0	ONB		50|	19te
+0067275000371	Organic Super Fruit Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|	19tp
+0061500004134	Root Beer by Stars & Stripes	25	0.0	6.4	0.0	ONB		360|	1a1k
+0068400611776	Red Label Loose Leaf Black Tea by Brooke Bond	0	0.0	0.0	0.0	ONB		2|	1a2x
+0064537699015	Gouda Dutch Cheese by Uniekaas	393	25.0	0.0	32.1	ONB		28|	1a8f
+0064777814161	Johnvince Foods, Organic Dried Cranberries by Johnvince Foods	325	0.0	82.5	0.0	ONB		40|	1a9c
+0060920761776	Long Sliced Natural Banana by Nutty & Fruity	336	0.0	78.6	1.1	ONB		28|	1aeu
+0061998679357	Toasted Sesame Oil by Flora	800	0.0	0.0	93.3	ONB		15|1 tbsp	1alc
+0064777822807	Raw Almonds by Johnvince Foods	633	20.0	20.0	53.3	ONB		30|0.25 cup	1aqi
+0067312006373	Oatmeal Cookies by Voortman	457	5.7	60.0	20.0	ONB		35|	1ary
+0066086130253	Stuffed Manzanilla Olives by Pastene	167	6.7	6.7	13.3	ONB		15|	1asx
+0061500014492	Sparkling Soda by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|	1avf
+0064777812839	Dried Pineapple Chunks by Johnvince Foods	360	0.0	88.0	0.0	ONB		50|	1avt
+0064777813133	Johnvince Foods, Dry Roasted Edamame by Johnvince Foods	475	42.5	30.0	22.5	ONB		40|	1awq
+0064777816363	Veggie Crisps by Johnvince Foods	467	3.3	80.0	15.0	ONB		30|	1axf
+0060788002613	Combination Pizza Bites by Southern Home	247	7.1	32.9	10.6	ONB		85|	1axu
+0061500123538	Flavored Sparkling Water Beverage, Orange Mango by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|8 oz	1b34
+0061500003694	Artificially Flavored Grape Soda by Stars & Stripes	25	0.0	6.5	0.0	ONB		355|	1b6q
+0064777815724	Flax Seed by Johnvince Foods	500	20.0	33.3	33.3	ONB		30|	1b7f
+0069394132131	Hardy Farms, Georgia Fried Peanuts, Southern Sriracha by Hardy Farms	643	25.0	21.4	53.6	ONB		28|1 oz	1baa
+0064777813591	Johnvince Foods, Hot Cajun Corn Sticks by Johnvince Foods	480	8.0	66.0	22.0	ONB		50|	1bao
+0063805080400	Corn Tortillas by Buy Low	267	4.4	48.9	3.3	ONB		45|	1bd4
+0064721151021	Zursun Idaho Heirloom Beans, Anasazi Beans by Zursun Idaho Heirloom Beans	343	22.9	60.0	0.0	ONB		35|	1bhs
+0064144112395	Crunch N Munch Hot and Sweet, 6 Oz by Pam	452	6.5	77.4	11.3	ONB		31|0.66 cup	1bkr
+0061500005353	Red Soda by Stars & Stripes	23	0.0	5.9	0.0	ONB		355|	1bob
+0061500016618	Vintage, Seltzer, Pineapple by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|	1bs5
+0068958029535	Caramel Apple Fruit & Nut Bar by Pgx	457	8.6	60.0	20.0	ONB		35|	1bw8
+0067312005000	Bakery Apple Crisp Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|	1bwz
+0067312006694	Peanut Butter Wafers Baked With Real Peanut Butter, Peanut Butter by Voortman	500	6.7	63.3	26.7	ONB		30|	1bzt
+0065776635177	Gluten-free Flax Muffins, Apple Cinnamon by Flax4life	340	8.0	48.0	14.0	ONB		50|0.5 muffin	1c6j
+0064563225089	Maple Waffle Chicken Breast Nuggets, Maple by Yummy	227	11.4	18.2	11.4	ONB		88|	1cb2
+0064684953632	Golden Boy, Organic Roasted Sea Salted Whole Cashews by Golden Boy	567	16.7	30.0	46.7	ONB		30|	1cew
+0064684530550	Golden Boy, Dry Roasted Unsalted Almonds by Golden Boy	600	20.0	20.0	53.3	ONB		30|	1cez
+0069624004047	Sorrell Ridge, Marmalade Spreadable Fruit, Orange by Sorrell Ridge Farm	200	0.0	50.0	0.0	ONB		18|1 tbsp	1chb
+0066086920700	Quartered Artichoke Hearts by Pastene	19	1.5	4.6	0.0	ONB		130|0.5 cup	1ci6
+0067312006878	Voortman, Oatmeal Cookies, Cranberry Orange by Voortman	429	5.7	62.9	14.3	ONB		35|	1cmg
+0062356507312	Cedar Phoenicia, Brown Lentils - Balady by Cedar Phoenicia	354	27.1	60.4	1.0	ONB		48|	1cp8
+0064563223337	Chicken Breast Patty Fritters With Rib Meat by Yummy	225	11.2	21.2	10.0	ONB		80|	1csv
+0066086080404	Tomato Puree by Pastene	40	1.6	9.5	0.0	ONB		63|0.25 cup	1cv5
+0064563225140	Chicken Breast Nuggets by Yummy	217	13.2	14.5	12.0	ONB		83|4 nugget	1czz
+0064777841754	Stock & Barrel, Milk Chocolate, Almonds by Johnvince Foods	550	10.0	55.0	32.5	ONB		40|	1d04
+0064144042258	Chef Boyardee Sauce With Meat, 15 Oz by Pam	70	1.6	9.4	2.7	ONB		128|0.5 cup	1d1b
+0063444159963	Pepperoni Pizza by Archer Farms	231	9.1	25.6	8.3	ONB		121|	1d4q
+0067312007585	Cookies'n Creme Wafers by Voortman	478	4.3	73.9	17.4	ONB		23|	1d61
+0068274346606	Splash by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	pzy
+0061500016144	Seltzer Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		360|12 oz	1drt
+0062482000053	Woodwich Dairy, Goat Mozzarella Cheese by Woolwich Dairy Inc.	357	25.0	3.6	28.6	ONB		28|1 oz	1duo
+0061500127376	Energy Drink by Stars & Stripes	0	0.0	0.4	0.0	ONB		240|8 oz	1e0m
+0060788000213	Chopped Ham by Southern Home	257	14.3	8.6	17.1	ONB		35|	1e37
+0066086100652	Sliced Sweet Garlic Peppers by Pastene	54	0.0	7.1	0.0	ONB		28|	1e47
+0060788003538	Combination Thin Crust Pizza, Sausage & Pepperoni by Southern Home	237	9.9	23.7	11.2	ONB		152|	1elg
+0065278307015	Milk Chocolate Sprinkled With Hemp Hearts by Splendid Chocolates	500	8.3	50.0	33.3	ONB		24|3 piece	1enb
+0068437911566	Dark Chocolate Crunchy Clusters Berry Medley by Brookside	475	5.0	67.5	25.0	ONB		40|	1eoc
+0067312005505	Sugar Free Chocolate Chip by Voortman	450	5.0	70.0	22.5	ONB		20|	1eq8
+0060788003932	Petite Diced Tomatoes With Onion, Celery and Green Peppers by Southern Home	24	0.8	5.7	0.0	ONB		123|	1esw
+0064563224082	Smoky Bbq Flavor Chicken Dippers Breast Patty Fritters With Rib Meat, Smoky Bbq by Yummy	221	11.7	20.8	10.4	ONB		77|4 piece	1et0
+0066676692604	Organic Maple Butter by Shady Maple Farms	350	0.0	85.0	0.0	ONB		20|	1evz
+0065571637475	Original Foods, Caramels by Original Foods Ltd.	325	2.5	65.0	7.5	ONB		40|	1ex0
+0060788002469	Chewy Granola Bars, Chocolate Chip by Southern Home	417	4.2	79.2	10.4	ONB		24|	1f0z
+0064684530734	Black Currant Infused Rhubarb by Golden Boy	367	0.0	90.0	0.0	ONB		30|	1f11
+0064777813850	Johnvince Foods, Sour Gummi, Cherries by Johnvince Foods	350	7.5	77.5	0.0	ONB		40|	1f51
+0062482018003	Fresh Goat Cheese by Woolwich Dairy Inc.	179	10.7	7.1	10.7	ONB		28|1 oz	1f6u
+0068274195440	Sparkling Water, Mango Peach Pineapple by Nestlé	0	0.0	0.0	0.0	ONB		355|	1f9s
+0061148199360	Tuscany Style Minestrone Organic Soup by Sprague	57	2.0	9.8	1.0	ONB		245|1 cup	1fen
+0069276012407	Medium Garlic Pickle by Patak's	300	6.7	26.7	20.0	ONB		15|1 tbsp	1fh1
+0068958029573	Organic Snack Bar by Pgx	486	2.9	57.1	25.7	ONB		35|	1fiy
+0064777814116	Johnvince Foods, Organic Raw Almonds by Johnvince Foods	667	20.0	23.3	53.3	ONB		30|	1fsc
+0064170020398	Pizza Crusts + Pizza Sauce by Mia	246	8.8	40.4	5.3	ONB		57|	1ftr
+0068826704633	Herbed Spring Medley by Que Pasa	62	1.8	9.7	2.2	ONB		113|	1fv1
+0060788001748	Instant Oatmeal, Cinnamon Roll by Southern Home	372	9.3	74.4	4.7	ONB		43|	1fxu
+0064331381276	Giant Freeze Pops by Welch's	51	0.0	12.2	0.0	ONB		156|	1g0i
+0064777812211	Johnvince Foods, Brazil Nuts by Johnvince Foods	725	15.0	7.5	70.0	ONB		40|	1g2i
+0061500011651	Vintage, Martini Mocktail, Raspberry, Strawberry by Stars & Stripes	52	0.0	13.6	0.0	ONB		250|	1g76
+0066676990328	Shady Maple Farms, 100% Pure Organic Maple Syrup by Shady Maple Farms	350	0.0	88.3	0.0	ONB		60|	1gg7
+0060788000993	Pasta Sauce, Traditional by Southern Home	64	1.6	8.0	2.0	ONB		125|	1gtq
+0068274345722	Wild & Sweet Raspberry Sparkling Water Beverage, Wild & Sweet Raspberry by Nestlé	0	0.0	0.0	0.0	ONB		500|	1h40
+0068826045131	Que Pasa Tortilla Chips by Que Pasa	500	3.6	71.4	21.4	ONB		28|15 chip	192l
+0069391100430	Organic Minced Ginger by Derlea Foods	100	0.0	20.0	0.0	ONB		5|1 tsp	1hf8
+0066718300023	Cuoco, Seasoning for Macaroni With Sardines by F.Lli Contorno	91	5.5	3.6	5.5	ONB		55|	1hfc
+0065278301549	Caramel and Sea Salt Truffles by Splendid Chocolates	460	4.0	64.0	22.0	ONB		50|	1hip
+0068400563419	Yellow Label Orange Pekoe Loose Tea by Brooke Bond	0	0.0	0.0	0.0	ONB		2|1 tsp	1hjq
+0067312006687	Coconut Creme Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|	1hle
+0063268705152	All Natural Sweet Jalapenos by Granny's Kitchen	71	0.0	17.9	0.0	ONB		28|	1hpw
+0067312050086	Mini Vanilla Shortbread by Voortman	467	3.3	66.7	26.7	ONB		30|6 piece	1hq7
+0063054402206	Anise Pizzelle by Reko	467	10.0	63.3	20.0	ONB		30|6 cookie	1hxp
+0069276102467	Vindaloo Spicy Curry by Patak's	94	1.6	9.4	6.2	ONB		64|0.25 cup	1hyw
+0061500117254	Flavored Soda by Stars & Stripes	53	0.0	14.4	0.0	ONB		473|	1i9t
+0060737460256	Vachon, Joe Louis, Cakes by Vachon	463	1.9	64.8	22.2	ONB		54|	1ikj
+0061104172734	Marinated Grilling Cheese by Champignon	393	17.9	0.0	35.7	ONB		28|	1ilw
+0064777813577	Johnvince Foods, Natural Roasted Unsalted Pistachios by Johnvince Foods	660	20.0	24.0	54.0	ONB		50|	1irg
+0061500005278	Flavored Energy Drink With Other Natural Flavors by Stars & Stripes	50	0.0	12.5	0.0	ONB		240|8 oz	1iyy
+0062058103119	Makhani Butter Chicken Indian Cooking Sauce by Sharwood's	104	0.8	8.8	7.2	ONB		125|	1j0o
+0060788003645	Pork & Beans in Tomato Sauce by Southern Home	100	5.4	17.7	1.1	ONB		130|	1j3m
+0063054450108	Pizzelle Italian Waffle Cookie, Vanilla by Reko	467	6.7	66.7	20.0	ONB		30|5 cookie	1j6b
+0068826709861	Olive Medley by Que Pasa	179	0.0	7.1	17.9	ONB		14|	1j6i
+0068826719073	Belgian Waffles by Que Pasa	308	6.2	46.2	10.8	ONB		65|1 waffle	1j8u
+0060788002354	Skillet Dinner, Double Cheeseburger by Southern Home	345	10.3	69.0	3.5	ONB		29|	1j9t
+0061243100346	Cranberry and Hazelnut Crackers by Lesley Stowe	450	15.0	60.0	15.0	ONB		20|	1jch
+0064777816158	Almonds by Johnvince Foods	525	10.0	50.0	32.5	ONB		40|	1jvw
+0066086100645	Roasted Peppers by Pastene	19	0.8	7.7	0.0	ONB		130|1 piece	1jwj
+0061500117278	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061500015475	Cola by Stars & Stripes	21	0.0	6.2	0.0	ONB		240|	1km2
+0064114500283	Potato Skins Stuffed With Bacon & Cheddar Cheese by Chef Gusto	212	6.1	16.7	13.6	ONB		66|	1kxx
+0061500120292	My Fizz, Green Watermelon Soda, Green Watermelon by Stars & Stripes	50	0.0	13.3	0.0	ONB		240|	1kyy
+0064144323012	Sriracha Mustard Squeeze Bottle by Pam	100	0.0	20.0	0.0	ONB		5|1 tsp	1l1e
+0065265070625	Ice Cream by Ashby's Sterling	250	2.8	36.1	11.1	ONB		72|	1ley
+0062356507336	Green Peas by Cedar Phoenicia	449	24.5	61.2	2.0	ONB		49|	1lgq
+0060788002565	Pudding, Chocolate by Southern Home	120	1.1	21.7	2.7	ONB		92|	1lj7
+0060466863427	Classic Blue Brie Soft Ripened Blue-veined Cheese by Arla Foods Amba	464	14.3	0.0	42.9	ONB		28|	1ljz
+0064563224075	Nacho Cheese Seasoned Chicken Breast Patty Fritters With Rib Meat Dippers by Yummy	221	11.7	20.8	10.4	ONB		77|	1llg
+0067311966340	Flavored Juice Drink by Lassonde	50	0.0	12.5	0.0	ONB		240|	1lpy
+0069276032177	Marinade Tandoori by Patak's	100	2.9	17.1	2.9	ONB		35|	1lti
+0068274346088	Splash Blast Wild Berry by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	kqw
+0064563226857	Dino Buddies by Yummy	235	11.8	20.0	11.8	ONB		85|4 piece	th4
+0061500117292	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0064144868056	Beefaroni Pasta in Tomato and Meat Sauce by Pam	80	2.4	10.8	2.8	ONB		249|	sj2
+0061500008262	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061500128106	Cola by Stars & Stripes	21	0.0	6.2	0.0	ONB		240|	1km2
+0064563226956	Dino Buddies by Yummy	235	11.8	20.0	11.8	ONB		85|4 piece	th4
+0061500015659	Root Beer by Stars & Stripes	25	0.0	6.4	0.0	ONB		360|	1a1k
+0061500003472	Root Beer by Stars & Stripes	25	0.0	6.4	0.0	ONB		360|	1a1k
+0064777815472	Raw Almonds by Johnvince Foods	633	20.0	20.0	53.3	ONB		30|0.25 cup	1aqi
+0064777812662	Golden Raisins by Johnvince Foods	325	2.5	80.0	0.0	ONB		40|	147r
+0067312050116	Vanilla Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	rt6
+0061500003717	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0064563226727	Chicken Breast Nuggets by Yummy	217	13.2	14.5	12.0	ONB		83|4 nugget	1czz
+0067312017508	Vanilla Wafers, Vanilla by Voortman	500	3.3	73.3	23.3	ONB		30|	ylk
+0061500008606	Cola by Stars & Stripes	21	0.0	6.2	0.0	ONB		240|	1km2
+0064042103587	Chewy Granola Bars by Leclerc	417	4.2	75.0	12.5	ONB		24|	n3e
+0064563226291	Chicken Breast Nuggets by Yummy	217	13.2	14.5	12.0	ONB		83|4 nugget	1czz
+0068826045162	Que Pasa Tortilla Chips by Que Pasa	500	3.6	71.4	21.4	ONB		28|15 chip	192l
+0068437383509	Dark Chocolate Candy by Brookside	400	3.3	73.3	16.7	ONB		30|12 piece	ml1
+0064325151021	Zursun Idaho Heirloom Beans, Anasazi Beans by Zursun Idaho Heirloom Beans	343	22.9	60.0	0.0	ONB		35|	1bhs
+0067312006939	Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|	173x
+0064777845219	Trek Mix by Johnvince Foods	500	16.7	40.0	30.0	ONB		30|	yee
+0067312007943	Coconut Creme Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|	1hle
+0061500127765	Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|	xe5
+0064042103594	Chewy Granola Bars by Leclerc	417	4.2	75.0	12.5	ONB		24|	n3e
+0068274345739	Wild & Sweet Raspberry Sparkling Water Beverage, Wild & Sweet Raspberry by Nestlé	0	0.0	0.0	0.0	ONB		500|	1h40
+0061500005445	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0068055683005	Sprouted Grains Crackers by Breton	500	11.1	66.7	19.4	ONB		18|	1373
+0067312005130	Strawberry Wafers by Voortman	519	3.7	63.0	29.6	ONB		27|3 wafer	q27
+0064777815465	Sweetened Banana Chips by Johnvince Foods	540	2.0	60.0	32.0	ONB		50|	19te
+0061500013983	Flavored Soda by Stars & Stripes	53	0.0	14.4	0.0	ONB		473|	1i9t
+0064563226642	Chicken Breast Nuggets by Yummy	217	13.2	14.5	12.0	ONB		83|4 nugget	1czz
+0061500003441	Flavored Soda by Stars & Stripes	53	0.0	14.4	0.0	ONB		473|	1i9t
+0061500003410	Cola by Stars & Stripes	21	0.0	6.2	0.0	ONB		240|	1km2
+0067312006847	Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|	173x
+0061500004240	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0065265070700	Ice Cream by Ashby's Sterling	250	2.8	36.1	11.1	ONB		72|	1ley
+0064042103358	Chewy Granola Bars by Leclerc	417	4.2	75.0	12.5	ONB		24|	n3e
+0068274351242	Splash Blast Wild Berry by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	kqw
+0067312002962	Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|	173x
+0061500127390	Energy Drink by Stars & Stripes	0	0.0	0.4	0.0	ONB		240|8 oz	1e0m
+0061500003304	Cola by Stars & Stripes	21	0.0	6.2	0.0	ONB		240|	1km2
+0060788003644	Pork & Beans in Tomato Sauce by Southern Home	100	5.4	17.7	1.1	ONB		130|	1j3m
+0064777816332	Sweetened Banana Chips by Johnvince Foods	540	2.0	60.0	32.0	ONB		50|	19te
+0061500016397	Energy Drink by Stars & Stripes	0	0.0	0.4	0.0	ONB		240|8 oz	1e0m
+0066718300030	Cuoco, Seasoning for Macaroni With Sardines by F.Lli Contorno	91	5.5	3.6	5.5	ONB		55|	1hfc
+0061500014485	Sparkling Soda by Stars & Stripes	0	0.0	0.0	0.0	ONB		240|	1avf
+0060788001544	Pork & Beans in Tomato Sauce by Southern Home	100	5.4	17.7	1.1	ONB		130|	1j3m
+0061500127338	Cola by Stars & Stripes	21	0.0	6.2	0.0	ONB		240|	1km2
+0064777816646	Raw Almonds by Johnvince Foods	633	20.0	20.0	53.3	ONB		30|0.25 cup	1aqi
+0067312002665	Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|	173x
+0065265070694	Ice Cream by Ashby's Sterling	250	2.8	36.1	11.1	ONB		72|	1ley
+0068274345869	Wild & Sweet Raspberry Sparkling Water Beverage, Wild & Sweet Raspberry by Nestlé	0	0.0	0.0	0.0	ONB		500|	1h40
+0061500014850	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0067312006335	Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|	173x
+0064563226888	Dino Buddies by Yummy	235	11.8	20.0	11.8	ONB		85|4 piece	th4
+0064777841792	Raw Almonds by Johnvince Foods	633	20.0	20.0	53.3	ONB		30|0.25 cup	1aqi
+0067312002276	Oatmeal Cookies by Voortman	457	5.7	60.0	20.0	ONB		35|	1ary
+0061500127406	Energy Drink by Stars & Stripes	0	0.0	0.4	0.0	ONB		240|8 oz	1e0m
+0068274351860	Splash Fizz by Nestlé	2	0.0	0.0	0.0	ONB		591|1 bottle	q16
+0067312007295	Vanilla Wafers, Vanilla by Voortman	500	3.3	73.3	23.3	ONB		30|	ylk
+0064042103396	Chewy Granola Bars by Leclerc	417	4.2	75.0	12.5	ONB		24|	n3e
+0067312002405	Vanilla Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	rt6
+0064042103389	Chewy Granola Bars by Leclerc	417	4.2	75.0	12.5	ONB		24|	n3e
+0061500013587	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0062482101095	Fresh Goat Cheese by Woolwich Dairy Inc.	179	10.7	7.1	10.7	ONB		28|1 oz	1f6u
+0064777816844	Yogurt Pretzels by Johnvince Foods	475	5.0	70.0	20.0	ONB		40|	z9y
+0062482000633	Fresh Goat Cheese by Woolwich Dairy Inc.	179	10.7	7.1	10.7	ONB		28|1 oz	1f6u
+0061500003632	Cola by Stars & Stripes	21	0.0	6.2	0.0	ONB		240|	1km2
+0065265070670	Ice Cream by Ashby's Sterling	250	2.8	36.1	11.1	ONB		72|	1ley
+0063805080202	Corn Tortillas by Buy Low	267	4.4	48.9	3.3	ONB		45|	1bd4
+0061500127727	Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|	xe5
+0060788003635	Combination Pizza Bites by Southern Home	247	7.1	32.9	10.6	ONB		85|	1axu
+0061500013617	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0060788012270	Yellow Mustard by Southern Home	0	0.0	0.0	0.0	ONB		5|	123m
+0061243714758	Raincoast Crisps Crackers by Lesley Stowe	400	13.3	66.7	10.0	ONB		15|3 cracker	rxk
+0067312015580	Key Lime Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	tis
+0061500128328	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0062482018010	Fresh Goat Cheese by Woolwich Dairy Inc.	179	10.7	7.1	10.7	ONB		28|1 oz	1f6u
+0061500003366	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0066676280160	Shady Maple Farms, 100% Pure Organic Maple Syrup by Shady Maple Farms	350	0.0	88.3	0.0	ONB		60|	1gg7
+0061500210566	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061500117285	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061500004196	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061500127703	Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|	xe5
+0061500013594	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0068116103367	Dark Chocolate Almond Butter Cups by Chocxo	571	7.1	42.9	42.9	ONB		14|1 cup	t77
+0064563225782	Chicken Breast Nuggets by Yummy	217	13.2	14.5	12.0	ONB		83|4 nugget	1czz
+0063054543220	Pizzelle Italian Waffle Cookie by Reko	467	10.0	63.3	20.0	ONB		30|	11zf
+0061500004202	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0067312006670	Key Lime Wafers by Voortman	500	3.3	73.3	23.3	ONB		30|3 wafer	tis
+0061500117261	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061500013563	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0068274351402	Splash by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	pzy
+0061500128090	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061500210559	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061500127734	Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|	xe5
+0064563226772	Chicken Breast Nuggets by Yummy	217	13.2	14.5	12.0	ONB		83|4 nugget	1czz
+0068274351389	Splash by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	pzy
+0061500003342	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0068065330098	Pastry Pocket by Del's Pastry	350	3.8	38.8	20.0	ONB		80|	ykw
+0061500003373	Dr. Stripes Soda by Stars & Stripes	22	0.0	5.6	0.0	ONB		360|	12mj
+0061500121374	Dr. Stripes Soda by Stars & Stripes	22	0.0	5.6	0.0	ONB		360|	12mj
+0061500016311	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061500003335	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0061243711955	Raincoast Crisps Crackers by Lesley Stowe	400	13.3	66.7	10.0	ONB		15|3 cracker	rxk
+0065265070632	Ice Cream by Ashby's Sterling	250	2.8	36.1	11.1	ONB		72|	1ley
+0060788003636	Combination Pizza Bites by Southern Home	247	7.1	32.9	10.6	ONB		85|	1axu
+0060788003133	Yellow Mustard by Southern Home	0	0.0	0.0	0.0	ONB		5|	123m
+0061500004110	Cola by Stars & Stripes	21	0.0	6.2	0.0	ONB		240|	1km2
+0064563227199	Dino Buddies by Yummy	235	11.8	20.0	11.8	ONB		85|4 piece	th4
+0061500015819	Energy Drink by Stars & Stripes	0	0.0	0.4	0.0	ONB		240|8 oz	1e0m
+0061500005285	Energy Drink by Stars & Stripes	0	0.0	0.4	0.0	ONB		240|8 oz	1e0m
+0061500127796	Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|	xe5
+0064563227915	Chicken Breast Patty Fritters With Rib Meat by Yummy	225	11.2	21.2	10.0	ONB		80|	1csv
+0066528800050	Horseradish & Cream Sauce by Tracklements	300	0.0	20.0	30.0	ONB		5|	11vu
+0061500127697	Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|	xe5
+0061500009023	Seltzer by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|1 can	yje
+0061500127826	Sparkling Water by Stars & Stripes	0	0.0	0.0	0.0	ONB		355|	xe5
+0064777841785	Sweetened Banana Chips by Johnvince Foods	540	2.0	60.0	32.0	ONB		50|	19te
+0068958029559	Organic Snack Bar by Pgx	486	2.9	57.1	25.7	ONB		35|	1fiy
+0061500004417	Soda by Stars & Stripes	51	0.0	13.8	0.0	ONB		355|12 oz	10ay
+0063783641501	Fine Imported Chocolate by Jelina Chocolatier	553	6.6	50.9	35.4	ONB		45.2|	123o
+0064777841846	Almonds by Johnvince Foods	525	10.0	50.0	32.5	ONB		40|	1jvw
+0068274351495	Splash by Nestlé	0	0.0	0.0	0.0	ONB		500|1 bottle	pzy
+0064042103556	Chewy Granola Bars by Leclerc	417	4.2	75.0	12.5	ONB		24|	n3e
+0067275000913	Organic Strawberry Premium Spread by Crofter's	167	0.0	44.4	0.0	ONB		18|1 tbsp	lhl
+0066676320514	Organic Maple Syrup by Shady Maple Farms	350	0.0	88.3	0.0	ONB		60|0.25 cup	sq3

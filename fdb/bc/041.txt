@@ -1,0 +1,33 @@
+0410014313094	Cuetara, Frescoco by Cuetara	533	6.0	61.0	29.0	ONB		100|100 g	1u1k
+0411010985001	Fresh Finds, Paprika by Fresh Finds	0	0.0	0.0	0.0	ONB		0.5|0.25 tsp	23rl
+0412956120723	Kim's Chocolates, Seasons Greetings Cachet Milk, Dark, & White Assorted Chocolates, Milk, Dark & White Assortment by Kim's Chocolates Nv	541	4.6	50.3	35.7	ONB		100|100 g	246d
+0411010984004	Fresh Finds, French Fry Seasoning by Fresh Finds	0	0.0	0.0	0.0	ONB		1.3|0.25 tsp	26dx
+0411010984103	Fresh Finds, Garlic Pepper Seasoning by Fresh Finds	0	0.0	0.0	0.0	ONB		1.1|0.25 tsp	26rl
+0413907757104	Chocolate Amatller, Dark Chocolate by Chocolate Amatller	600	10.0	42.5	42.5	ONB		40|0.5 package	2e6u
+0410109051245	Valor, Dark Chocolate by Valor	545	12.1	42.4	36.4	ONB		33|4 square	2kty
+0410525119017	Fini, Gummy Candy by Fini Golosinas Espana	314	2.9	77.1	0.0	ONB		35|5 piece	2of6
+0411014701300	Fresh Finds, Curry Powder by Fresh Finds	0	0.0	0.0	0.0	ONB		1|0.5 tsp	2xsz
+0411009275304	Iodized Salt by Fresh Finds	0	0.0	0.0	0.0	ONB		1.5|0.25 tsp	31n3
+0410495080782	Jicens, Agramunt by Vicens	502	12.5	30.0	35.0	ONB		40|1.4 oz	335n
+0410525116719	Fini, Sour Worms Gummy Candy by Fini Golosinas Espana	333	5.6	77.8	0.0	ONB		36|6 piece	3afy
+0410495010444	Vicens, Almond Souffle Round by Vicens	508	11.8	32.5	35.0	ONB		40|1.4 oz	3bat
+0411010983106	Chicken Soup Base by Fresh Finds	0	0.0	0.0	0.0	ONB		3|0.75 tsp	3kro
+0410525221581	Fini, Wiggly Worms Gummy Candy by Fini Golosinas Espana	333	7.7	76.9	0.0	ONB		39|13 piece	3ztr
+0411010984509	Fresh Finds, Lemon Pepper Seasoning by Fresh Finds	0	0.0	0.0	0.0	ONB		1|0.25 tsp	44i8
+0411010983502	Fresh Finds, Garlic Salt With Parsley by Fresh Finds	0	0.0	0.0	0.0	ONB		1.1|0.25 tsp	44ij
+0411010983007	Cajun Spice by Fresh Finds	0	0.0	0.0	0.0	ONB		0.9|0.25 tsp	46tn
+0410495080348	Vicens, Toasted Egg Yolk Nougat by Vicens	482	10.0	45.0	25.0	ONB		40|1.4 oz	4ftt
+0411003191105	Sliced Jalapeno Peppers by Fresh Finds	0	0.0	3.6	0.0	ONB		28|1 oz	4kv9
+0416999764050	Beef Jerky by Link Snacks	286	39.3	25.0	3.6	ONB		28|1 oz	4n40
+0412565011092	Luxury Bakery, Chocolate Stripes, Honey by Luxury Bakery	439	2.4	58.5	22.0	ONB		41|1 piece	4p0f
+0414982022910	New Zealand Native, Sparkling Green Tea With Manuka Honey, Tangerine by New Zealand Native	26	0.6	5.8	0.0	ONB		330|11 oz	59gf
+0411010984301	Fresh Finds, Garlic Salt by Fresh Finds	0	0.0	0.0	0.0	ONB		1.2|0.25 tsp	5dij
+0410525152410	Fini, Mini Sour Tubes Candy by Fini Golosinas Espana	350	2.5	85.0	0.0	ONB		40|8 oz	5dxr
+0410481054001	Carlier, Soft Nougat, Almonds Hazelnuts by Carlier	487	8.0	58.0	24.0	ONB		45|45 g	5lo1
+0411010983403	Crushed Red Pepper by Fresh Finds	0	0.0	0.0	0.0	ONB		0.5|0.25 tsp	5shm
+0410495080829	Vicens, Hard Almond Nougat by Vicens	500	12.2	32.5	35.0	ONB		40|1.4 oz	5vwt
+0411401179903	Coconut Milk by Fresh Finds	21	0.4	1.2	1.9	ONB		240|1 cup	zzp
+0412115013552	Pico, Alta Seleccion Hard Almonds Nougat by Turrones Pico	507	16.0	40.0	37.3	ONB		37.5|0.25 bar	170b
+0411010983908	Cayenne Pepper by Fresh Finds	0	0.0	0.0	0.0	ONB		0.4|0.25 tsp	170h
+0412565011108	Luxury Bakery, Chocolate Palmiers by Luxury Bakery	538	3.9	57.7	30.8	ONB		26|2 piece	1da3
+0411010983205	Fresh Finds, Chili Powder by Fresh Finds	0	0.0	0.0	0.0	ONB		0.5|0.25 tsp	1dhf

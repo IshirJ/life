@@ -1,0 +1,112 @@
+0210320802356	Lean, Applewood Smoked Boneless Ham Steak, With Natural Juices by Archer Farms	119	17.9	1.2	5.4	ONB		84|3 oz	1n32
+0211190905031	Belgioioso, Ricotta Salata, the Italian Feta by Belgioioso	250	17.9	3.6	21.4	ONB		28|1 oz	1nyf
+0216174505597	Sharp Cheddar Cheese by Mariano's	393	25.0	0.0	32.1	ONB		28|1 oz	1oi8
+0210093905759	Yangtze, Barbeque Pork by Yangtze	173	24.7	7.4	4.9	ONB		81|3 oz	1tsw
+0210262900004	Mash's, Corned Beef Brisket, Mild by Mash's	125	18.8	0.0	5.4	ONB		112|4 oz	1vpv
+0211158305637	Beef Chunk Steak by Hormel	196	16.1	0.0	14.3	ONB		112|4 oz	1y59
+0217526202515	Winco Foods, Myzithra by Winco Foods	286	14.3	7.1	21.4	ONB		28|1 oz	21gj
+0217250308200	Markets of Meijer, Don Juan Fresh Marcona Almonds Fried in Olive Oil by Markets Of Meijer	643	25.0	14.3	57.1	ONB		28|1 oz	22qs
+0218051205897	New Bridge, Peppe Jack by Spartan Stores	357	25.0	0.0	28.6	ONB		28|1 oz	247a
+0213296604801	Sartori, Black Pepper Bella Vitano Cheese by Sartori	429	25.0	0.0	35.7	ONB		28|1 oz	24ph
+0211300788668	Light Nonfat Yogurt by Lucerne	53	3.5	8.8	0.0	ONB		170|170 g	25rc
+0218060608290	Rio Briati, Provolone by Rio Briati	357	25.0	3.6	28.6	ONB		28|1 oz	26bf
+0213162061530	Cream of Wheat, Instant Hot Cereal, Maple Brown Sugar by Cream Of Wheat	371	5.7	80.0	0.0	ONB		35|1 packet	2clz
+0216211100006	Applegate Naturals, Changing the Meat We Eat, Provolone Cheese by Applegate Naturals	368	26.3	0.0	26.3	ONB		19|1 oz	2fk1
+0218469711508	The Drunken Goat, Semi-soft Goat Cheese Bathed in Red Wine, Mild by Central Quesera Montesinos	400	23.3	3.3	33.3	ONB		30|1 oz	2l42
+0218559107471	Asiago Cheese by Belgioioso Cheese Inc.	357	25.0	0.0	28.6	ONB		28|1 oz	2l96
+0218236003133	Markets of Meijer, Fresh Chicken Caesar Salad by Markets Of Meijer	150	13.0	10.0	7.0	ONB		100|2.5 cup	2m6p
+0217526402809	Winco Foods, Deli Myzithra Cheese by Winco Foods	286	14.3	7.1	21.4	ONB		28|1 oz	2mis
+0218208407891	New Bridge, Farmhouse Gouda by New Bridge	357	25.0	0.0	28.6	ONB		28|1 oz	2pnt
+0217111807057	Landana, Goat Cheese, Mild by Landana	393	21.4	0.0	32.1	ONB		28|1 oz	2pu2
+0216160309680	Cheese Made From Pasteurized Milk by Port Salut	321	21.4	0.0	28.6	ONB		28|1 oz	2qt4
+0217163806015	El Mexicano, Queso Cotija Cheese by El Mexicano	321	25.0	0.0	21.4	ONB		28|1 oz	2sqo
+0216410306162	English Cheddar Cheese by Mariano's	393	21.4	0.0	32.1	ONB		28|1 oz	2t3h
+0216386703828	Mariano's, Ricotta Salata Cheese by Marianos	286	14.3	7.1	21.4	ONB		28|1 oz	2v1q
+0210604801051	Hamdan, Ghraybeh by Hamdan Co.	464	7.1	46.4	28.6	ONB		28|28 g	2xmw
+0217321505590	Jarlsberg, Semi Soft Part-skim Cheese by Tine Sa	357	28.6	0.0	28.6	ONB		28|1 oz	2yn2
+0216245004288	String Cheese by Henning's Cheese	286	28.6	0.0	17.9	ONB		28|1 oz	315k
+0217118603362	Uniekaas, Smoked Gouda by Best Cheese Corp.	317	23.3	0.0	26.7	ONB		30|1 oz	33bz
+0217117306721	Alpenhaus, Swiss Gruyere Cheese by Alpenhaus	393	28.6	0.0	32.1	ONB		28|1 oz	33ns
+0218324106159	Jarlsberg, Lite Reduced Fat Swiss Cheese, Mild, Mellow, Nutty by Jarlsberg	250	32.1	0.0	12.5	ONB		28|1 oz	36yx
+0218320810197	Grand Suisse, Emmentaler by Grand Suisse	393	28.6	0.0	32.1	ONB		28|1 oz	2vjo
+0216053006023	Queso Blanco by Cocina Selecta	321	21.4	3.6	28.6	ONB		28|1 oz	3clb
+0215491100003	Simply Enjoy, Double Creme Brie, Soft Ripened Cheese by Simply Enjoy	357	17.9	0.0	28.6	ONB		28|1 oz	3gwf
+0217871006301	Belgioioso, Fontina, All Natural Cheese by Belgioioso	357	21.4	0.0	28.6	ONB		28|1 oz	3kdi
+0216430507402	Wine Cured Goat by Villa Vieja	425	25.0	2.0	35.3	ONB		30|1 oz	3oke
+0217900405181	Daneko, Havarti With Dill by Daneko	393	25.0	0.0	35.7	ONB		28|1 oz	3ppg
+0217703006745	Rio Briati, Mozzarella Cheese by Rio Briati	321	28.6	3.6	21.4	ONB		28|1 oz	3uf4
+0217909908119	Daneko, Creamy Havarti by Spartan Stores	393	25.0	0.0	35.7	ONB		28|1 oz	3vv5
+0211300455181	Sliced Aged Swiss by Lucerne	381	28.6	4.8	28.6	ONB		21|21 g	3vzv
+0218042411757	Mccall's Shamrock Cheese, Irish Cheddar Cheese by Mccall's Shamrock Cheese	429	28.6	0.0	32.1	ONB		28|1 oz	3zvn
+0211197722372	Beef Pot Roast by Sutton & Dodge	131	17.9	0.0	7.1	ONB		84|3 oz	4010
+0213251604686	Salemville, Smokehaus Blue Cheese by Salemville	357	25.0	0.0	28.6	ONB		28|1 oz	40bs
+0218595208811	Trapper's Creek, Wild Alaska Smoked Salmon by Trapper's Creek	158	24.6	1.8	6.1	ONB		57|2 oz	40va
+0213211105048	Meijer, King's Choice, Danish Blue Cheese by Meijer	357	21.4	0.0	28.6	ONB		28|1 oz	43es
+0218737605980	Belgioioso, Asiago by Belgioioso	357	25.0	0.0	28.6	ONB		28|1 oz	461t
+0213346209857	El Cortijo, Manchego Cheese by El Cortijo	429	25.0	0.0	35.7	ONB		28|1 oz	47q7
+0216287807823	Reduced Fat Swiss Cheese by Jarlsberg	250	32.1	0.0	12.5	ONB		28|1 oz	4b4p
+0217260803726	Cheese by Gourmet	317	23.3	10.0	23.3	ONB		30|1 oz	4c31
+0215163003472	Gream Bay, Muenster Cheese by Castello	393	25.0	0.0	32.1	ONB		28|1 oz	4dkw
+0213200703330	Applewood, Smoke Flavored Cheddar Cheese by Norseland Inc	411	25.0	0.0	35.7	ONB		28|1 oz	4gdq
+0216442003961	Ilchester, Sage Derby Cheese by Norseland Inc	367	23.3	0.0	33.3	ONB		30|1 oz	4hk1
+0217522403121	Cady Creek Farms, Muenster Cheese by Cady Creek Farms	357	25.0	0.0	28.6	ONB		28|1 oz	4iqe
+0210602301058	Hamdan, Barazek by Hamdan Co.	500	13.3	36.7	33.3	ONB		30|30 g	4j7q
+0218333406622	Smoky Park, Smoked Swiss by Spartan Stores	393	28.6	3.6	28.6	ONB		28|1 oz	4k3t
+0217522303018	Cady Creek Farms, Muenster Cheese by Cady Creek Farms	357	25.0	0.0	28.6	ONB		28|1 oz	4iqe
+0217703007292	Rio Briati, Mozzarella Cheese by Rio Briati	321	28.6	3.6	21.4	ONB		28|1 oz	3uf4
+0212800108071	Facerock Creamery, Vampire Slayer Premium Handmade Cheese, Garlic Cheddar by Facerock Creamery	429	25.0	3.6	32.1	ONB		28|1 oz	4mgq
+0214601011314	Boneless Honey Ham by Archer Farms	131	17.9	7.1	3.6	ONB		84|3 oz	4mgu
+0217321905192	Jarlsberg, Semi Soft Part-skim Cheese by Tine Sa	357	28.6	0.0	28.6	ONB		28|1 oz	2yn2
+0217906105603	Denmark's Finest, Jalapenos Havarti, Jalapenos by Spartan Stores	393	21.4	0.0	35.7	ONB		28|1 oz	4nw0
+0216114804766	Asadero Cheese by Cocina Selecta	321	21.4	3.6	28.6	ONB		28|1 oz	4t74
+0217910405188	Daneko, Havarti With Caraway by Spartan Stores	393	25.0	0.0	35.7	ONB		28|1 oz	4vx9
+0218052304100	New Bridge, Garlic & Herb Cheddar Cheese by Spartan Stores	393	25.0	0.0	32.1	ONB		28|1 oz	54vr
+0218321308648	Grand + Suisse, Le Gruyere by Grand + Suisse	429	28.6	0.0	32.1	ONB		28|1 oz	57kr
+0217913105320	Castello, Havarti Cheese by Castello	393	21.4	0.0	32.1	ONB		28|1 oz	58bt
+0217874710342	Daneko, Fontina by Daneko	321	25.0	0.0	25.0	ONB		28|1 oz	5aic
+0215163504788	Creamy Bay, Pepperjack Cheese by Castello	393	25.0	0.0	32.1	ONB		28|1 oz	5axv
+0214723900008	Point Reyes, Original Blue, Blue Cheese by Point Reyes	357	21.4	0.0	28.6	ONB		28|1 oz	5bc0
+0215163304265	Muenster Cheese by Castello	393	25.0	0.0	32.1	ONB		28|1 oz	5c6h
+0218202706112	Van Kaas, Gouda Cheese by Van Kaas	357	25.0	3.6	32.1	ONB		28|1 oz	5co6
+0213357305401	Yancey's Fancy, Pasteurized Process Aged Cheddar Cheese, Hot Wasabi Horshradish by Yancey's Fancy Inc.	393	21.4	3.6	32.1	ONB		28|1 oz	5crc
+0215163709077	Brie Soft Ripened Cheese by Castello	357	17.9	0.0	32.1	ONB		28|1 oz	5etn
+0212719804323	Primo Taglio, Muenster Cheese by Primo Taglio	393	25.0	3.6	32.1	ONB		28|1 oz	5g3k
+0218880010839	Havarti Cheese With Dill by Danamark	393	25.0	0.0	32.1	ONB		28|1 oz	5htz
+0217990607533	Smoky Park, Smoked Cheddar by Smoky Park	393	25.0	3.6	32.1	ONB		28|1 oz	5l5u
+0218879810037	Danish Havarti Cheese by Danamark	393	21.4	0.0	35.7	ONB		28|1 oz	5m85
+0216326003964	Pecorino Romano by Genuine Locatelli	393	28.6	3.6	32.1	ONB		28|1 oz	5mw0
+0213392806895	Sliced Boneless Ham by Archer Farms	125	17.9	1.8	5.4	ONB		56|2 oz	5olp
+0217486214801	Seasoned Pork Cubes by Lupo's Spiedies	179	19.6	0.9	10.7	ONB		112|4 oz	5rud
+0216158904941	Queso Quesadilla Cheese by Cocina Selecta	321	21.4	3.6	28.6	ONB		28|1 oz	5sgx
+0218053905191	New Bridge, Co-jack Cheese by New Bridge	393	21.4	3.6	32.1	ONB		28|1 oz	5sk1
+0217163605267	El Mexicano, Queso Cotija Aged Part Skim Milk Cheese by El Mexicano	321	25.0	0.0	21.4	ONB		28|1 oz	5tqk
+0212799509118	Face Rock Creamery, Aged Cheddar Cheese by Face Rock Creamery	429	25.0	3.6	32.1	ONB		28|1 oz	5tw0
+0215163205173	Havarti Cheese Dill by Castello	393	21.4	0.0	32.1	ONB		28|1 oz	5u2p
+0216416012319	Lemon Zest by Clawson	357	14.3	10.7	25.0	ONB		28|1 oz	5unj
+0218227610449	Van Kaas, Aged Gouda by Spartan Stores	400	23.3	0.0	33.3	ONB		30|1 oz	5urn
+0218240002368	Markets of Meijer, House Salad by Markets Of Meijer	93	3.7	9.3	4.2	ONB		108|2 cup	5wd9
+0212522405304	Queso Fresco by Cocina Selecta	321	21.4	3.6	28.6	ONB		28|1 oz	vcn
+0218480510982	Sharp Cheddar Cheese by Black Diamond	429	25.0	3.6	35.7	ONB		28|1 oz	vmc
+0218047706995	New Bridge, Muenster Cheese by New Bridge	357	21.4	3.6	28.6	ONB		28|1 oz	zr0
+0213351804559	Port Salut, Port Sault Cheese by Port Salut	321	21.4	0.0	28.6	ONB		28|1 oz	ztj
+0219309309312	Smoked Gouda Cheese by Dci Cheese Co.	357	21.4	3.6	28.6	ONB		28|1 oz	10nw
+0219215608578	Colby Jack Cheese by Great Midwest	393	21.4	0.0	32.1	ONB		28|1 oz	11s4
+0217831909437	Saint Paulin, Semi-soft Washed Rind Cheese by Saint Paulin	300	23.3	0.0	23.3	ONB		30|1 oz	11zv
+0216221709121	Cheddar Cheese by Black Diamond	429	25.0	3.6	35.7	ONB		28|1 oz	12k8
+0218319810757	Emmi, Raclette Semisoft Cheese by Emmi	357	25.0	0.0	28.6	ONB		28|1 oz	157d
+0211300926963	Broccoli, Carrots, Sugar Snap Peas & Water Chestnuts by Lucerne	41	1.2	7.1	0.0	ONB		85|	164p
+0218043405694	New Bridge, Mediterranean Cheddar Cheese by New Bridge	393	25.0	3.6	32.1	ONB		28|1 oz	17t7
+0216385204715	Dpi Specialty Foods, Myzithra Cheese by Dpi Specialty Foods	286	14.3	7.1	21.4	ONB		28|1 oz	19hs
+0218183705395	Van Kaas, Smoked Gouda by Van Kaas	321	17.9	10.7	21.4	ONB		28|1 oz	1cwy
+0212410305402	Smoked Gouda Cheese by Uniekaas	317	23.3	0.0	26.7	ONB		30|1 oz	1drv
+0218063407661	Tillamook, Sharp Cheddar Cheese by Tillamook	393	25.0	0.0	32.1	ONB		28|1 oz	1exd
+0210646006162	Heritage Farm, Chicken Thighs by Heritage Farm	188	13.4	0.0	14.3	ONB		112|4 oz	1ezy
+0219583004477	Qfc, Cajun Krab Spread by Qfc	219	6.2	12.5	14.1	ONB		32|2 tbsp	1jps
+0217142711019	Markets of Meijer, White Stilton, Ilchester White Stiltion Blueberry Cheese by Markets Of Meijer	364	14.3	14.3	25.0	ONB		28|1 oz	1jqm
+0217140007411	Vincent, Gouda Cheese by Vincent	393	28.6	0.0	32.1	ONB		28|1 oz	1k1h
+0218319110505	Emmi, Raclette Semisoft Cheese by Emmi	357	25.0	0.0	28.6	ONB		28|1 oz	157d
+0213311105764	Applewood Smoked Ham by Hormel	107	19.0	2.4	3.0	ONB		84|	1j25
+0215163605980	Creamy Havarti Cheese by Castello	429	17.9	0.0	39.3	ONB		28|	rd9
+0213299204640	Espresso Bellavitano Cheese by Sartori	393	25.0	0.0	32.1	ONB		28|1 oz	1jli
+0217164604689	El Mexicano, Queso Casero Whole Milk Fresh Cheese by El Mexicano	321	21.4	0.0	28.6	ONB		28|1 oz	13p1
+0210646006407	Heritage Farm, Chicken Thighs by Heritage Farm	188	13.4	0.0	14.3	ONB		112|4 oz	1ezy

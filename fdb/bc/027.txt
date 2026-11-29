@@ -1,0 +1,29 @@
+0275148002838	Pepper Jack Cheese by Western Select	393	25.0	0.0	32.1	ONB		28|1 oz	1pgn
+0271758303501	Pacific Sustainable Seafood, Hot Smoked Steelhead by Pacific	211	26.3	1.8	12.3	ONB		57|2 oz	1qrj
+0271131024924	Boneless Beef Shoulder Cross-rib Roast by Food4less	241	19.6	0.0	17.0	ONB		112|4 oz	1v9g
+0275303304616	Natural Cheese, Swiss Cheese by Natural Cheese	357	28.6	3.6	28.6	ONB		28|1 oz	1zin
+0277312705002	Gouda Style Pasteurized Processed Smoked Cheese by King's Choice	300	20.0	0.0	26.7	ONB		30|1 oz	27c5
+0275303404729	Key Food, Natural Swiss Cheese by Natural Cheese	357	28.6	3.6	28.6	ONB		28|1 oz	2dw0
+0271259007434	Food4less, Beef Flanken Ribs by Food4less	223	17.9	0.0	17.0	ONB		112|4 oz	2e8a
+0277556905800	Global Cheese Market, Colby Longhorn Cheese by Global Cheese Market	393	25.0	3.6	32.1	ONB		28|1 oz	2egp
+0275273706601	Swiss Cheese by White Rose	357	28.6	3.6	28.6	ONB		28|1 oz	32jc
+0275030603594	Mild Cheddar Cheese by White Rose	393	25.0	3.6	32.1	ONB		28|1 oz	35im
+0277188719233	Edelweiss Creamery, Aged Emmentaler Swiss Cheese by Edelweiss Creamery	357	28.6	0.0	28.6	ONB		28|1 oz	384c
+0277810002542	Sugar Brook, Imported Gouda by Sugar Brook	357	25.0	3.6	28.6	ONB		28|1 oz	3aa5
+0273460005063	Ahold, Boneless Ham by Ahold	119	14.3	6.0	3.0	ONB		84|3 oz	3doh
+0275103003412	Cheddar Cheese - Extra Sharp by Key Food	393	25.0	3.6	32.1	ONB		28|1 oz	41ap
+0277188710131	Edelweiss Creamery, Emmentaler Swiss Cheese by Edelweiss Creamery	357	28.6	0.0	28.6	ONB		28|1 oz	42iy
+0275146003066	Premium Colby - Jack Cheese by Western Select	393	25.0	0.0	32.1	ONB		28|1 oz	46qw
+0277054004401	Henning's, Henning's String by Henning's Chesse	286	28.6	0.0	17.9	ONB		28|1 oz	4byd
+0270271508677	Meijer, Boneless Sliced Honey Ham, Hickory Smoked by Meijer	119	15.5	3.6	4.2	ONB		84|3 oz	4n8o
+0270150609730	Split Chicken Breast by Northgate Market	179	21.4	0.0	8.9	ONB		112|4 oz	4pkn
+0276338607925	Genuine Pecorino Romano Superior Quality Cheese by Cello	400	20.0	0.0	30.0	ONB		5|1 tbsp	59a0
+0277238408827	Goat Cheese Bathed in Red Wine by Winey Goat	389	25.0	3.6	30.4	ONB		28|1 oz	5bcq
+0271515010024	Beef London Broil F/p by Food 4 Less	170	22.3	0.0	8.0	ONB		112|4 oz	5chb
+0278564741350	Cod Fillet by Courageous Captain Brand	153	8.2	12.2	7.1	ONB		98|3.5 oz	5qei
+0277200505202	Roth, Buttermilk Blue Cheese by Roth	357	21.4	3.6	28.6	ONB		28|1 oz	5v3r
+0275205103652	Monterey Jack Cheese by White Rose	357	25.0	3.6	28.6	ONB		28|1 oz	5vdw
+0277626204871	Cheddar Cheese - Extra Sharp by Cabot Creamery Cooperative	393	25.0	3.6	32.1	ONB		28|1 oz	11po
+0277504211724	Emmi, Le Gruyere, Gruyere Cheese, Mild by Emmi	393	28.6	0.0	32.1	ONB		28|1 oz	1gz4
+0275076003242	Sharp Cheddar Cheese by Key Food	393	25.0	3.6	32.1	ONB		28|1 oz	1lqe
+0275076103652	Sharp Cheddar Cheese by Key Food	393	25.0	3.6	32.1	ONB		28|1 oz	1lqe

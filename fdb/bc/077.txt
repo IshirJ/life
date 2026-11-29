@@ -1,0 +1,554 @@
+0770981063423	Apple Spice Scones by Two-Bite	393	4.9	55.7	18.0	ONB		61|3 scone	1mer
+0776834930003	Chicken Broth by Fresh Finds	2	0.4	0.0	0.0	ONB		240|1 cup	1ogp
+0770981251400	Wild Blueberry Muffins by Two-Bite	378	4.0	50.0	17.6	ONB		74|3 muffin	1p5x
+0779566112600	Ravioloni by Les Aliments O'sole Mio Inc.	243	8.7	34.8	7.8	ONB		115|6 unit	1pho
+0770981050850	Two Bite, Cupcake, Salted Velvety Caramel by Two-Bite	425	2.5	57.5	20.0	ONB		80|3 cake	1q87
+0770218300192	Brown Rice Mac & Cheese by Maplegrove Foods	379	10.7	67.9	7.1	ONB		56|1 container	1qz6
+0777890279891	Sweet Relish by Wegmans	100	0.0	26.7	0.0	ONB		15|1 tbsp	1qzu
+0778521100331	Gourmet Cinnamon Rolls by Cinnaroll	371	5.7	55.7	12.9	ONB		70|1 roll	1raq
+0777762004378	Palak Spinich Chips by Indianlife Food Corp.	500	7.1	46.4	42.9	ONB		28|28 g	1ro2
+0777762001506	Authentic Papadums by Indianlife Food Corp.	250	20.0	40.0	0.0	ONB		10|10 g	1si4
+0770981061962	Orange Cranberry Scones by Two-Bite	375	4.7	54.7	15.6	ONB		64|3 scone	1ti8
+0770981630021	Fruit Trio Danish, Fruit Trio by Two-Bite	340	6.4	48.9	12.8	ONB		47|2 danishe	1tz8
+0773200718098	Moroccan Carrot Couscous by Summer Fresh	190	2.0	18.0	12.0	ONB		100|0.5 cup	1u06
+0773200718005	Crunchy Detox Salad by Summer Fresh	150	3.0	15.0	9.0	ONB		100|0.5 cup	1ums
+0779566110958	Tortellini by Les Aliments O'sole Mio Inc.	287	12.2	48.7	5.2	ONB		115|1 cup	1usu
+0770981060255	Vanilla Bean Scones by Two-Bite	400	5.0	55.0	17.5	ONB		20|1 scone	1uvu
+0772291023883	Hot Chocolate Mix by Gourmet Du Village	457	5.7	80.0	14.3	ONB		35|35 g	1v69
+0776455940207	Chicago Steak Spice by Encore	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	1vco
+0773200715196	Dip by Summer Fresh	211	3.5	8.8	24.6	ONB		57|57 g	1vfm
+0770118709026	Simply Original, Tuxedo Truffle Mouse Cake by Simply	364	4.7	35.7	24.0	ONB		129|0.25 of	1vle
+0772291026662	Roasted Pepper Dip Mix by Gourmet Du Village	333	0.0	83.3	8.3	ONB		1.2|0.5 tsp	1vmt
+0770981050768	Pink Velvet Cupcakes by Two-Bite	412	2.9	48.5	23.5	ONB		68|3 cupcake	1vpd
+0770118760027	Chocoholic Cake by Simply	351	5.2	45.4	18.2	ONB		77|77 g	1w2l
+0770981310282	Gourmet Cupcakes Filled With Cream Cheese, Pumpkin Spice by Two-Bite	420	3.7	55.6	21.0	ONB		81|1 cake	1wcd
+0770981310497	Gourmet Tiramisu Cupcakes by Two-Bite	398	3.6	45.8	21.7	ONB		83|1 cake	1wpr
+0770981063461	Original Orange Cranberry Scones, Orange Cranberry by Two-Bite	393	4.9	52.5	16.4	ONB		61|3 scone	1wxt
+0770981810126	Super Fruit & Seed Soft & Chewy Bars by Two-Bite	406	9.4	53.1	18.8	ONB		32|1 bar	1x92
+0770118709019	Simply Original Strawberry Shortcake by Simply	274	3.0	31.1	13.3	ONB		135|0.25 of	1xib
+0770981251042	Chocolate Chip Muffins by Two-Bite	408	4.1	53.1	20.4	ONB		49|2 muffin	1ypl
+0770981000909	Whole Foods Market, Two-bite, Lemon Poppyseeds Scones by Two-Bite	400	6.7	51.7	18.3	ONB		60|3 scone	1yvm
+0770981301020	Frosted Soft Sugar Cookies by Two-Bite	421	2.6	63.2	15.8	ONB		38|1 cookie	1z1c
+0779566111863	Tortelloni Pork, Prosciutto & Parmesan by Les Aliments O'sole Mio Inc.	278	13.0	41.7	7.0	ONB		115|1 cup	1zdo
+0779566110804	4 Cheese Tortellini by Les Aliments O'sole Mio Inc.	270	12.2	43.5	6.1	ONB		115|1 cup	1zqh
+0777762004323	Indianlife, Authentic Indian Savouries Hot Punjabi Mix by Indianlife Food Corp.	500	14.3	28.6	39.3	ONB		28|0.33 cup	1zwy
+0770981310756	Halloween Blackout Gourmet Cupcakes by Two-Bite	410	3.6	48.2	22.9	ONB		83|83 g	2051
+0770981310015	Triple Chocolate Filled Gourmet Cupcakes, Triple Chocolate by Two-Bite	398	3.6	49.4	21.7	ONB		83|1 cupcake	206f
+0770981080468	Chocolatey Glazed Cinnamon Rolls by Two-Bite	333	4.4	53.3	11.1	ONB		45|2 roll	20ar
+0770981100821	Very Vanilla Jumbo Cupcake by Two-Bite	400	2.4	49.4	22.4	ONB		85|0.5 cupcake	20dy
+0773479932751	Gourmet Fudge Brownie by Bon Appe	422	4.4	55.6	22.2	ONB		45|0.1 slice	20gd
+0770981061696	Arisan Pumpkin Spice Scones by Two-Bite	360	5.3	48.0	14.7	ONB		75|1 scone	20y8
+0770333032022	Dil Pickle Hummus by Fontaine Sante Food Inc.	233	6.7	16.7	15.0	ONB		30|2 tbsp	21kt
+0770981008417	Two-bite, Cupcakes, Chocolate by Two-Bite	413	2.7	57.3	20.0	ONB		75|3 cupcake	21mg
+0773200711891	Spicy Tzatziki by Summer Fresh	167	3.3	6.7	15.0	ONB		30|30 g	226l
+0776455301114	Steak Spice by Encore	0	0.0	0.0	0.0	ONB		1.2|0.25 tsp	22r6
+0770981920009	Red Velvet Cupcakes by Two-Bite	437	2.8	50.7	23.9	ONB		71|3 cupcake	23r6
+0770118227971	Confetti Cakeire Bar Cake by Simply	370	3.7	34.6	24.7	ONB		162|0.028 of	24cp
+0779566112730	Cheese & Pesto Saccottini by Les Aliments O'sole Mio Inc.	304	11.3	43.5	10.4	ONB		115|1 cup	250j
+0770981030685	Snickerdoodle Cupcakes by Two-Bite	423	2.8	53.5	21.1	ONB		71|3 cupcake	25i6
+0776455940269	Seasoning by Encore	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	2620
+0770981310725	Kimberley's Bakeshoppe, Cupcakes, Hot Chocolate by Two-Bite	434	3.8	52.8	22.6	ONB		53|1 cake	268h
+0770981810027	Energy Bars by Two-Bite	444	6.7	55.6	22.2	ONB		45|45 g	26ww
+0770118760034	Simply Original, Red Velvet Dream Cake by Simply	364	3.9	49.4	16.9	ONB		77|77 g	2746
+0776100154119	British Columbia Salmon Rub by Famous	333	0.0	86.7	0.0	ONB		15|1 tbsp	28rt
+0779566114994	Tortellini by Les Aliments O'sole Mio Inc.	287	12.2	48.7	5.2	ONB		115|1 cup	1usu
+0772291023036	Gourmet Du Village, Lemonade, Meyer Lemon by Gourmet Du Village	400	0.0	94.3	0.0	ONB		35|35 g	29m3
+0770981052250	Game Day Cupcakes by Two-Bite	408	2.8	56.3	19.7	ONB		71|3 cupcake	2a3z
+0770981099620	Mermaid Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	2b1g
+0770981031026	Two-bite, Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|71 g	2bfi
+0776455303019	Chopped Garlic by Encore	500	0.0	100.0	0.0	ONB		1|1 g	2bsf
+0770981810560	Granola Chocolate Chunk by Two-Bite	436	7.3	45.4	23.6	ONB		55|0.333 cup	2c3q
+0770981044224	Orangesicle Cupcakes by Two-Bite	423	1.4	56.3	21.1	ONB		71|71 g	2d2e
+0778367517515	Mini Canes by Ferrara	389	0.0	100.0	0.0	ONB		18|18 g	2dup
+0770118709040	Triple Chocolate Tiger Cake by Simply	402	3.3	42.6	24.6	ONB		122|122 g	2dwu
+0773479072709	Bon Appe, Nutella, Swirl Cookies by Bon Appe	464	7.1	64.3	21.4	ONB		28|2 cookie	2e2b
+0776834920004	Reduced Sodium Chicken Broth by Fresh Finds	2	0.0	0.0	0.0	ONB		240|1 cup	2e4d
+0770981093789	Original Lemon Bites, Original by Two-Bite	462	2.6	53.8	25.6	ONB		39|2 piece	2ejk
+0770338510518	Cedar Phoenicia, Split Yellow Peas by Cedar Phoenicia	449	24.5	61.2	2.0	ONB		49|0.25 cup	2f8a
+0770981031071	Vanilla & Chocolate Cupcakes, Vanilla & Chocolate by Two-Bite	423	2.8	56.3	21.1	ONB		71|71 g	2fsn
+0772291018872	Margarita Mix by Gourmet Du Village	350	0.0	80.0	0.0	ONB		20|4 tsp	2g32
+0779566111689	Ravioli Cheese by Les Aliments O'sole Mio Inc.	261	14.8	37.4	6.1	ONB		115|1 cup	2gl7
+0775026796151	Milk Chocolate Coated Raisins by Paradise	400	2.5	67.5	15.0	ONB		40|40 g	2gmg
+0770981091907	Brownies With Chocolatey Pumpkins by Two-Bite	460	2.0	60.0	24.0	ONB		50|2 brownie	2h7v
+0770981099859	Original Daisy Brownies, Original by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	2hgf
+0770981050454	Salty Caramel Cakes by Two-Bite	400	4.0	56.0	18.0	ONB		25|1 cake	2hly
+0773200718326	Chocolate Brownie Dessert Hummus by Summer Fresh	300	6.7	30.0	16.7	ONB		30|2 tbsp	2hlz
+0770981051932	Gourmet Cupcake by Two-Bite	414	2.9	50.0	22.9	ONB		70|3 cupcake	2hm2
+0770981098746	Pumpkin Tarts by Two-Bite	341	4.7	42.4	17.6	ONB		85|3 tart	2hp1
+0770981098951	Brownies Cookies 'n Creme by Two-Bite	460	2.0	58.0	26.0	ONB		50|2 brownie	2hsw
+0773200718135	Tomato Basil Pasta Salad by Summer Fresh	180	4.0	17.0	11.0	ONB		100|0.5 cup	2iw6
+0770981310879	Caramel Macchiato Gourmet Cupcakes by Two-Bite	398	2.4	48.2	21.7	ONB		83|1 cupcake	2ka9
+0770118709095	Lemon & Cream Shortcake by Simply	318	3.9	34.1	18.6	ONB		129|129 g	2ksd
+0773200718487	Apple Cinnamon Dairy-free Oat Bowl by Summer Fresh	153	4.7	19.3	7.3	ONB		150|167 ml	2l4x
+0770981041094	Chocolate Cupcake by Two-Bite	408	2.8	56.3	21.1	ONB		71|3 cupcake	2ljg
+0774807069958	White Rose, Imitation Cheese Singles by White Rose	184	0.0	15.8	13.2	ONB		19|1 slice	2ls1
+0770981061108	Poppyseed Scones by Two-Bite	400	6.7	51.7	18.3	ONB		60|3 scone	2mmw
+0770981044231	Two Bite Cookies 'n Creme by Two-Bite	423	2.8	57.8	21.1	ONB		71|3 cupcake	2mvr
+0772291028123	Elf Wishes Jelly Beans by Gourmet Du Village	373	0.3	93.3	0.3	ONB		37.5|13 candie	2nci
+0770981310688	S'mores Cupcakes by Two-Bite	434	3.8	54.7	24.5	ONB		53|1 cupcake	2njh
+0770981160139	Spiced Pumpkin Cupcakes With Real Cream Cheese by Two-Bite	386	3.6	48.2	19.3	ONB		83|4 cupcake	2ns6
+0776011611527	German Rye by Morning Mills Bakery	304	10.7	60.7	1.8	ONB		56|1 slice	2nsk
+0770981034669	Vanilla and Chocolate Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|71 g	2oel
+0770981099880	Red Velvet Brownies, Original by Two-Bite	440	4.0	52.0	26.0	ONB		50|2 brownie	2pbt
+0773200714700	Dark & White Chocolate Mousse by Summer Fresh	397	6.9	22.4	34.5	ONB		58|58 g	2pwl
+0770981052212	Game Day Cupcakes by Two-Bite	408	2.8	56.3	19.7	ONB		71|3 cupcake	2a3z
+0770981810188	Berry Crunch Granola, Berry Crunch by Two-Bite	418	7.3	52.7	21.8	ONB		55|0.333 cup	2qvw
+0770981061993	Two Bite, Vanilla Beans Scones by Two-Bite	391	4.7	56.2	15.6	ONB		64|3 scone	2shk
+0770981061627	Two-bite, Meyer Lemon Cranberry Scones by Two-Bite	391	4.7	57.8	14.1	ONB		64|3 scone	2tj1
+0772291024439	Coal Candy by Gourmet Du Village	333	0.0	100.0	0.0	ONB		15|0.5 oz	2upq
+0770734800336	Fully Baked Pie by Chudleigh's	278	2.8	37.0	13.0	ONB		108|1 blossom	2uqc
+0770981020235	Pecan Tarts, Pecan by Two-Bite	448	4.6	55.2	23.0	ONB		87|3 tart	2vek
+0773200714717	Mmm Mousse! by Summer Fresh	293	1.7	31.0	19.0	ONB		58|58 g	2vpm
+0770981044606	Chocolate Cupcakes, Original by Two-Bite	423	2.8	56.3	21.1	ONB		71|71 g	2vu9
+0770981099897	Two Bite Pecan Tarts by Two-Bite	417	3.5	52.2	20.9	ONB		115|4 tart	2we5
+0770981052229	Game Day Cupcakes by Two-Bite	408	2.8	56.3	19.7	ONB		71|3 cupcake	2a3z
+0775075324329	Greek Yogurt Dip by Skotidakis	167	6.7	13.3	11.7	ONB		30|30 g	2wp2
+0773200714960	Kale Dip by Summer Fresh	267	3.3	6.7	26.7	ONB		30|30 g	2wxa
+0770981080475	Glazed Cinnamon Rolls by Two-Bite	333	4.4	53.3	10.0	ONB		45|2 roll	2x2c
+0770734821669	Tart by Chudleigh's	312	3.1	35.6	16.9	ONB		160|160 g	2x4g
+0778367517737	Candy Canes by Ferrara	357	0.0	100.0	0.0	ONB		14|14 g	2xaq
+0773479106442	Quinoa by Bon Appe	308	12.8	48.7	6.4	ONB		39|39 g	2xia
+0770118709033	Simply Original, Tiramisu Layer Cake by Simply	314	4.1	29.8	19.8	ONB		121|0.25 of	2xvr
+0778367517713	Candy Canes Red and White by Ferrara	357	0.0	100.0	0.0	ONB		14|14 g	2ya7
+0770981044187	Original Birthday Cake Cupcakes by Two-Bite	423	2.8	57.8	21.1	ONB		71|3 cupcake	2z3k
+0770981099583	Breakfast Trio by Two-Bite	404	6.4	55.3	17.0	ONB		47|2 assorted	2z6w
+0770981072029	Gourmet Trat by Two-Bite	392	4.0	52.7	16.2	ONB		74|0.125 crostata	2zgc
+0770981090146	Red Velvet Macaroon Treats by Two-Bite	432	4.5	47.7	25.0	ONB		44|3 assorted	2zlf
+0775001079057	Candy by Lannaman's Candy Co	353	0.0	94.1	0.0	ONB		17|3 piece	30af
+0770981097442	Valentine's Day Iced Sugar Cookies by Two-Bite	500	0.0	58.3	25.0	ONB		12|1 cookie	30nr
+0770981055206	Two Bite Red Velvet by Two-Bite	437	2.8	50.7	23.9	ONB		71|3 cupcake	31fz
+0777890477815	Plain Whipped Cream Cheese, Plain by Wegmans	321	7.1	7.1	32.1	ONB		28|28 g	31vs
+0770981810140	Bars by Two-Bite	375	6.2	62.5	14.1	ONB		32|1 bar	31x7
+0772291021155	Gourmet Du Village, Lemonade Drink Mix, Raspberry by Gourmet Du Village	400	0.0	94.3	0.0	ONB		35|35 g	31xy
+0772291008033	Cranberry Cider Mix by Gourmet Du Village	371	0.0	91.4	0.0	ONB		35|1.2 oz	31z5
+0779150143652	Sea Star Seafoods, Smoked Herring Fillets by Sea Star Seafoods	200	20.0	0.0	12.5	ONB		40|1 average	326o
+0770981098739	Tarts With Pecan Crumble by Two-Bite	356	5.6	42.2	18.9	ONB		90|3 tart	32i0
+0772291031482	Grilled Vegetable Seasoning, Vegetable by Gourmet Du Village	114	8.6	28.6	0.0	ONB		3.5|1 tsp	32rc
+0772291022046	Gourmet Village, Naughty or Nice Flavored Candy, Cherry by Gourmet Du Village	333	0.0	100.0	0.0	ONB		15|0.5 oz	32sd
+0770981050744	Triple Lemon Cupcakes by Two-Bite	414	2.9	48.6	22.9	ONB		70|3 cupcake	32xb
+0773798025035	Sun Dried Pesto Tomato by Legrand	536	7.1	17.9	50.0	ONB		28|2 tbsp	335g
+0770981091976	Macaroon Trio With Sweet Toasted Coconut by Two-Bite	400	4.0	48.0	24.0	ONB		25|1 macaroon	3559
+0776455302555	Poultry Seasoning by Encore	0	0.0	0.0	0.0	ONB		0.7|0.25 tsp	35ed
+0778521100515	Sixteen Gourmet Cinnamon Rolls by Cinnaroll	371	5.7	61.4	11.4	ONB		70|1 roll	35h2
+0773798022522	Creamy Lemon Plant-based Yogurt Alternative, Creamy Lemon by Legrand	97	1.8	15.0	4.0	ONB		113|113 g	35jy
+0770981050751	Two-bite, Cupcakes, Strawberry Dream by Two-Bite	400	1.4	54.3	20.0	ONB		70|3 cupcake	363p
+0770981050560	Fruit Drop Cakes by Two-Bite	375	4.2	54.2	16.7	ONB		24|1 cake	36oa
+0770981031019	Original Vanilla & Chocolate Cupcakes, Vanilla & Chocolate by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	36rl
+0770981051949	Gourmet Cupcake by Two-Bite	414	2.9	50.0	22.9	ONB		70|3 cupcake	2hm2
+0777890376576	Yellow Cling Diced Peaches in Pear Juice From Concentrate by Wegmans	44	0.0	11.5	0.0	ONB		113|4 oz	3718
+0772291018834	Margarita Mix by Gourmet Du Village	350	0.0	80.0	0.0	ONB		20|4 tsp	2g32
+0772291020905	Baked Dip Mix by Gourmet Du Village	141	4.0	40.0	0.0	ONB		2.5|2.5 ml	37fi
+0777890477778	Scallion Cream Cheese, Scallion by Wegmans	321	7.1	7.1	28.6	ONB		28|28 g	3926
+0775075000032	Greek Yogurt Dip, Tzatziki by Skotidakis	167	6.7	10.0	11.7	ONB		30|30 g	396z
+0770981099958	Original Brownies, Original by Two-Bite	460	2.0	56.0	26.0	ONB		50|50 g	39lt
+0770338510211	Split Red Lentils by Cedar Phoenicia	354	27.1	60.4	1.0	ONB		48|0.25 cup	3abj
+0770981044170	Unicorn Cupcakes by Two-Bite	423	1.4	56.3	21.1	ONB		71|71 g	3ag6
+0770981055213	Triple Chocolate Cupcakes, Triple Chocolate by Two-Bite	408	4.2	50.7	22.5	ONB		71|3 cupcake	3ao1
+0770981044200	S'mores Cupcakes by Two-Bite	434	3.8	54.7	24.5	ONB		53|1 cupcake	2njh
+0770981099668	Original Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	3bwd
+0779566110750	Organic Tortellini by Les Aliments O'sole Mio Inc.	261	13.0	40.0	5.2	ONB		115|1 cup	3clu
+0770981061146	Pumpkin Scones by Two-Bite	372	4.7	51.2	16.3	ONB		43|2 scone	3cni
+0776455220101	Clover Valley, Sea Salt Grinder by Encore	0	0.0	0.0	0.0	ONB		1.4|0.25 tsp	3d2v
+0770981095950	Salted Caramel Brownies by Two-Bite	419	3.2	61.3	19.4	ONB		31|1 brownie	3ddl
+0770981020198	Raspberry Tarts, Raspberry by Two-Bite	370	3.7	54.3	14.8	ONB		81|3 tart	3e1h
+0770981310640	Strawberry Shortcake Filled Gourmet Cupcakes, Strawberry Shortcake by Two-Bite	386	2.4	48.2	20.5	ONB		83|1 cupcake	3ej2
+0777762001629	Spinach Wrap by Indianlife Food Corp.	290	6.0	46.0	7.0	ONB		100|100 g	3er0
+0770981099903	Coconut Macaroons With Chocolatey Drizzle by Two-Bite	400	4.0	52.0	24.0	ONB		25|1 macaroon	3fhm
+0773479072655	Bon Appe, Mini Brownie Cookies by Bon Appe	464	7.1	60.7	21.4	ONB		28|2 cookie	3fmn
+0770981032061	Fruit Drop Cakes, Mango by Two-Bite	360	2.7	49.3	17.3	ONB		75|3 cupcake	3fr9
+0777762001292	Naan by Indianlife Food Corp.	320	8.0	48.0	9.0	ONB		50|0.5 naan	3ga5
+0772291013365	Beer Can Chicken by Gourmet Du Village	294	4.7	70.6	2.4	ONB		8.5|2.25 tsp	3gft
+0770333526576	Organic Caramelized Onions Hummus by Fontaine Sante Food Inc.	267	6.7	16.7	20.0	ONB		30|2 tbsp	3goi
+0770333524169	Fountain of Health, Hummus Cocktail Greek Olives by Fontaine Sante Food Inc.	267	6.7	20.0	16.7	ONB		30|2 tbsp	3gqq
+0777762001025	Indianlife, Garlic Naan by Indianlife Food Corp.	270	7.0	49.0	6.0	ONB		100|100 g	3gyc
+0770218300116	Maplegrove Foods, Pastariso Brown Rice Macaroni & Yellow Cheddar Cheese by Maplegrove Foods	302	14.3	57.1	1.8	ONB		56|2 oz	3h8b
+0770981096124	Macaroons by Two-Bite	400	3.3	50.0	23.3	ONB		30|2 macaroon	3hxn
+0776455309301	Green Seasoning by Encore	0	0.0	0.0	0.0	ONB		0.6|0.25 tsp	3ib2
+0772291018285	Apple Bourbon Bbq Sauce by Gourmet Du Village	200	0.7	46.7	1.7	ONB		30|2 tbsp	3iil
+0770981041087	Two-bite, Chocolate Cupcakes by Two-Bite	408	2.8	54.9	21.1	ONB		71|3 cupcake	3ik0
+0773479762907	Pretzel Sandwich Rolls by Bon Appe	282	7.7	56.4	3.2	ONB		78|1 roll	3ipy
+0770218300161	Maplegrove Foods, Pastariso, White Rice Mac & Cheese by Maplegrove Foods	379	10.7	67.9	7.1	ONB		56|1 container	3iti
+0770981051505	Two-bite, Carrot Cake by Two-Bite	408	2.8	47.9	22.5	ONB		71|3 cake	3j2r
+0777762001100	Indianlife, Whole Wheat Naan by Indianlife Food Corp.	260	9.0	45.0	6.0	ONB		100|100 g	3kse
+0770981540009	White Cupcakes Cake by Two-Bite	448	1.7	50.0	25.9	ONB		58|1 cake	3lb5
+0778521999096	Gourmet Cinnamon Rolls With Cream Cheese Frosting by Cinnaroll	364	4.5	59.1	13.6	ONB		66|0.5 roll	3lbc
+0773798020023	Le Grand Classic by Legrand	500	7.1	7.1	50.0	ONB		28|2 tbsp	3llr
+0770981310787	Kimberley's, Bakeshoppe, Gourmet Cupcake, Bluberry by Two-Bite	407	2.5	48.2	23.5	ONB		81|1 cake	3lu2
+0770981051079	Salted Caramel Cupcakes With a Caramel Swirl by Two-Bite	377	2.9	55.1	15.9	ONB		69|3 cupcake	3m87
+0778521999058	Cinnamon Twists Danish Style Pastry by Cinnaroll	393	5.4	60.7	14.3	ONB		56|1 twist	3mra
+0770118782043	Pumpkin Cream Latte Cake by Simply	319	4.2	30.6	16.7	ONB		72|0.1 cake	3mu3
+0770734802101	Apple Crumble by Chudleigh's	316	2.6	36.8	14.9	ONB		114|4 oz	3nii
+0770981055251	Two-bite, Carrot Cake by Two-Bite	408	2.8	47.9	22.5	ONB		71|3 cake	3j2r
+0770981310466	Gourmet Cupcakes Filled With Velvety Caramel by Two-Bite	407	2.5	49.4	21.0	ONB		81|1 cake	3okh
+0770981310831	Cookies & Creme Filled Gourmet Cupcakes, Cookies & Creme by Two-Bite	422	2.4	55.4	21.7	ONB		83|1 cupcake	3ool
+0770333050071	Lantana Restaurant Salsa by Fontaine Sante Food Inc.	17	0.0	3.3	0.0	ONB		30|2 tbsp	3oz0
+0773948201012	Natural Peanut Free Crunchyjars by Wowbutter Foods	625	21.9	25.0	46.9	ONB		32|32 g	3pbs
+0777762004316	Masala Peas by Indianlife Food Corp.	500	3.6	14.3	50.0	ONB		28|0.75 cup	3pe1
+0777762001315	Indianlife, Spinach Naan by Indianlife Food Corp.	300	8.0	48.0	8.0	ONB		50|50 g	3r1m
+0770981031095	Vanilla Cupcake by Two-Bite	423	1.4	56.3	21.1	ONB		71|3 cupcake	3rn4
+0772291021742	Hot Chocolate Mix by Gourmet Du Village	457	5.7	80.0	14.3	ONB		35|35 g	1v69
+0772291015840	Pulled Pork Seasoning by Gourmet Du Village	395	13.2	79.0	5.3	ONB		3.8|3.8 g	3s42
+0777762001988	Almond Korma by Indianlife Food Corp.	96	2.4	8.8	6.4	ONB		125|0.5 cup	3scm
+0770981099774	Original Brownies With Candy Cane Sprinkles, Original by Two-Bite	460	2.0	56.0	26.0	ONB		50|50 g	3sqs
+0776653005081	Lottie & Beck, Instant Pudding & Pie Fiiling, Vanilla by Lottie & Beck	400	0.0	92.0	0.0	ONB		25|0.25 package	3ssy
+0779566160212	Manicotti by Les Aliments O'sole Mio Inc.	207	11.4	22.9	7.1	ONB		140|140 g	3t4d
+0774005104000	Mini Croissants by Milia	280	8.0	50.0	6.0	ONB		50|3 mini	3t5x
+0770981320007	Two-bite Cheesecake Cupcakes, Chocolate by Two-Bite	352	5.6	33.8	22.5	ONB		71|2 cake	3tjv
+0770981034775	Candy Corn Cupcakes by Two-Bite	423	1.4	54.9	21.1	ONB		71|71 g	3tp2
+0772291023043	Hearty Garlic Burgers Seasoning by Gourmet Du Village	286	8.6	57.1	0.0	ONB		3.5|3.5 g	3tsh
+0778521100157	Gourmet Cinnamon Rolls by Cinnaroll	371	5.7	55.7	12.9	ONB		70|1 roll	1raq
+0770981055138	Meyer Lemon Cupcakes by Two-Bite	387	2.7	53.3	17.3	ONB		75|3 cupcake	3v5k
+0778998117108	Mocktail Sparkling Juice by Xavier	20	0.0	5.0	0.0	ONB		240|8 oz	3v7a
+0770981034607	Vannilla Cupcakes by Two-Bite	423	1.4	56.3	21.1	ONB		71|71 g	3vjb
+0771410519832	Purnature, Maple Vinegar by Purnature	133	0.0	33.3	0.0	ONB		15|1 tbsp	3x2h
+0772291018278	Maple Chipotle Erable by Gourmet Du Village	118	2.4	35.3	0.0	ONB		8.5|2.25 tsp	3x2i
+0770218300185	White Rice Mac & Cheese by Maplegrove Foods	379	10.7	67.9	7.1	ONB		56|1 container	3xo7
+0779566112587	Ravioloni by Les Aliments O'sole Mio Inc.	243	8.7	34.8	7.8	ONB		115|6 unit	1pho
+0770338510433	Soup Mix by Cedar Phoenicia	449	24.5	61.2	2.0	ONB		49|0.25 cup	3yl8
+0770981301006	Frosted Soft Sugar Cookies by Two-Bite	421	2.6	63.2	15.8	ONB		38|1 cookie	1z1c
+0770981099170	Two-bite Brownies With Candy Cane Pieces by Two-Bite	460	2.0	60.0	24.0	ONB		50|2 brownie	3z6m
+0770981630045	Cheese Danish, Cheese by Two-Bite	340	6.4	48.9	12.8	ONB		47|2 danishe	3zzw
+0770981055237	Two Bite Salted Caramel by Two-Bite	394	2.8	50.7	21.1	ONB		71|3 cupcake	4078
+0772291026501	Chili Seasonings Assaisonnements, Chili by Gourmet Du Village	333	16.7	66.7	3.3	ONB		6|6 g	41q3
+0779566111504	Ravioli by Les Aliments O'sole Mio Inc.	226	11.3	31.3	6.1	ONB		115|1 cup	424s
+0770981000725	Enrobed Brownies by Two-Bite	462	3.9	57.7	26.9	ONB		26|1 brownie	425x
+0770981055503	Original Swirled With Apple Flavored Filling Cupcakes, Apple Caramel by Two-Bite	408	2.8	49.3	22.5	ONB		71|3 cupcake	42eu
+0770981311333	Vanilla & Chocolate Cupcakes by Two-Bite	403	3.2	53.2	21.0	ONB		62|1 cupcake	42w0
+0778367516655	Peppermint Mini Canes by Ferrara	389	0.0	100.0	0.0	ONB		18|18 g	42z7
+0772291023807	Hot Chocolate Mix by Gourmet Du Village	457	5.7	80.0	14.3	ONB		35|35 g	1v69
+0770981055534	Lemon Zing Cupcakes by Two-Bite	393	2.2	51.7	19.1	ONB		89|4 cupcake	44bb
+0770981030647	Graduation Cupcakes by Two-Bite	413	2.7	60.0	21.3	ONB		75|3 assorted	44eb
+0773200715172	Tzatziki Yogurt Cucumber Dip by Summer Fresh	140	3.5	7.0	10.5	ONB		57|57 g	44l1
+0779880110078	Country Magic, 100% Juice Blend, Blueberry Citrus by Country Magic	49	0.4	12.2	0.0	ONB		247|8.35 oz	44rk
+0778262181835	100% Pure Coconut Water by Paradise	20	0.0	4.8	0.0	ONB		250|250 mlt	4504
+0776455940092	Greek All Purpose Seasoning by Encore	0	0.0	0.0	0.0	ONB		1.2|0.25 tsp	45is
+0770981310268	Carrot Filled Gourmet Cupcakes, Carrot by Two-Bite	434	2.4	48.2	25.3	ONB		83|1 cupcake	45lb
+0770118227513	Original Cakerie Autumn Spice Cake for 2 by Simply	358	4.1	32.5	22.8	ONB		123|4.33 oz	45sd
+0773200717367	Pad Thai in a Spicy Chili Garlic Vinaigrette by Summer Fresh	280	6.0	37.0	12.0	ONB		100|0.5 cup	46by
+0773200714694	Summer Fresh, Mmm Mousse, Chocolate by Summer Fresh	379	5.2	20.7	34.5	ONB		58|58 g	46fw
+0770981099965	Pumpkin Tarts by Two-Bite	341	4.7	42.4	17.6	ONB		85|3 tart	2hp1
+0772291022008	Bah Humbug by Gourmet Du Village	333	0.0	83.3	0.0	ONB		18|0.5 oz	47t2
+0770981310077	Chocolate Cupcakes, Chocolate by Two-Bite	415	3.8	54.7	22.6	ONB		53|1 cake	47wu
+0779566110828	Tortellini Tri-color Pasta & Cheese by Les Aliments O'sole Mio Inc.	270	12.2	43.5	6.1	ONB		115|1 cup	48bx
+0779566111719	Mini Ravioli, 3 Cheese by Les Aliments O'sole Mio Inc.	283	12.5	49.2	5.0	ONB		120|1 cup	48vz
+0770981099606	Mini Lemon Tarts by Two-Bite	324	2.9	46.3	14.7	ONB		136|5 tart	496q
+0770981812021	Chewy & Crunchy Granola Bars by Two-Bite	367	10.0	50.0	16.7	ONB		30|1 bar	49gb
+0770981041209	Two-bite, Chocolate Cupcakes by Two-Bite	408	2.8	54.9	21.1	ONB		71|3 cupcake	3ik0
+0772291021803	Hot Chocolate Mix by Gourmet Du Village	457	5.7	80.0	14.3	ONB		35|35 g	1v69
+0776455940153	Greek Fish Seasoning by Encore	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	49vm
+0770981050935	Cupcakes Filled With Rich Chocolate Fudge by Two-Bite	437	2.8	50.7	25.4	ONB		71|3 cupcake	4a9u
+0770795550850	Sea Salted Roasted Peanuts by Dan-D-Pak	629	28.6	14.3	51.4	ONB		35|0.25 cup	4afn
+0770981810003	Granola by Two-Bite	418	7.3	45.4	21.8	ONB		55|0.33 cup	4agi
+0770981812007	Chewy & Crunchy Granola Bars by Two-Bite	367	10.0	50.0	16.7	ONB		30|1 bar	49gb
+0772291021766	Gourmet Du Village, Hot Chocolate Mix, Double Truffle by Gourmet Du Village	400	5.7	82.9	8.6	ONB		35|35 g	4cp8
+0770981099590	Original Brownies, Original by Two-Bite	460	2.0	56.0	26.0	ONB		50|50 g	39lt
+0778367501637	Milk Chocolate by Ferrara	512	4.7	67.4	25.6	ONB		43|43 g	4cys
+0772291019749	Hot Chocolate Mix by Gourmet Du Village	457	5.7	80.0	14.3	ONB		35|35 g	1v69
+0773200717398	Tuscan Chickpea in a Red Wine Vinaigrette by Summer Fresh	120	3.0	11.0	8.0	ONB		100|0.5 cup	4d83
+0774034226001	Signature Sourdough Loaf by Bäckerhaus	214	8.9	44.6	0.9	ONB		56|1 slice	4dep
+0773798020092	Le Grand Power of Plants by Legrand	107	3.6	7.1	7.1	ONB		28|2 tbsp	4drk
+0770981061689	The Worthy Crumb Pastry co Artisan Blueberry by Two-Bite	373	5.3	48.0	17.3	ONB		75|1 scone	4g6c
+0770981907093	Valentine's Sugar Cookies by Two-Bite	426	3.7	66.7	16.7	ONB		54|2 cookie	4gjq
+0770981000862	Whole Foods Market, Two-bite, Cupcakes, Vanilla by Two-Bite	427	2.7	54.7	21.3	ONB		75|3 cupcake	4gr0
+0770981093420	Lemon Coconut Macaroons With Yogurt Drizzle by Two-Bite	400	3.3	50.0	23.3	ONB		30|2 macaroon	4h44
+0777762004286	Chips by Indianlife Food Corp.	450	7.5	37.5	30.0	ONB		40|40 g	4hbz
+0770981099798	Original Brownies, Original by Two-Bite	460	2.0	56.0	26.0	ONB		50|50 g	39lt
+0776455301039	Encore, Chicken Seasoning by Encore	0	0.0	0.0	0.0	ONB		1|1 g	4hwe
+0770981050829	Apple Caramel Cupcakes by Two-Bite	424	3.0	47.0	25.8	ONB		66|3 cupcake	4iqw
+0776455301503	Curry Powder by Encore	0	0.0	0.0	0.0	ONB		0.7|0.25 tsp	4j74
+0776455940238	Deli Sizzlers French Fry Seasoning by Encore	0	0.0	0.0	0.0	ONB		0.6|0.25 tsp	4jbq
+0773479772609	Bon Appe, Nutella, Gourmet Fudge Brownie by Bon Appe	410	5.1	53.8	20.5	ONB		39|0.05 slice	4lhe
+0776455301015	Premium Imitation Bacon Bites by Encore	429	42.9	28.6	14.3	ONB		7|7 g	4lqk
+0770981032146	Original Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	4m9n
+0773798020016	Vegan Garden Pesto Sauce by Legrand	393	0.0	3.6	42.9	ONB		28|2 tbsp	4men
+0770981044255	Unicorn Cupcakes by Two-Bite	423	1.4	56.3	21.1	ONB		71|71 g	3ag6
+0775026796298	Peanuts & Caramel Candy by Paradise	500	10.0	55.0	30.0	ONB		40|40 g	4n41
+0773200714748	Mousse Raspberry by Summer Fresh	224	1.7	15.5	19.0	ONB		58|58 g	4nrg
+0777890376583	Pear Juice by Wegmans	40	0.0	10.6	0.0	ONB		113|4 oz	4o28
+0770118900041	Tuxedo Cake Pastel Elegancia by Simply	338	3.9	33.8	22.1	ONB		77|0.1 of	4o6v
+0770981044217	Cotton Candy Cupcakes by Two-Bite	423	1.4	54.9	21.1	ONB		71|71 g	4oac
+0773200715189	Baba Ghanouj Creamy Roasted Eggplant Dip by Summer Fresh	368	1.8	5.3	36.8	ONB		57|57 g	4or0
+0770118760010	Heavenly Lemon Cake by Simply	364	3.9	50.6	15.6	ONB		77|77 g	4oru
+0770981099613	Apple Crumble Mini Tarts by Two-Bite	344	3.0	48.8	15.3	ONB		131|4 tart	4p8t
+0770734821881	Fully Baked Blossoms by Chudleigh's	316	2.6	36.8	14.9	ONB		114|4 oz	4pdr
+0770981310039	Kimberley's Gourmet Cupcakes by Two-Bite	434	2.4	48.2	25.3	ONB		83|1 cupcake	4phh
+0772291022015	Elf Droppings Jelly Beans by Gourmet Du Village	366	0.0	90.2	0.0	ONB		41|41 g	4qew
+0772291031444	Classic Beer Can Chicken Seasoning, Classic by Gourmet Du Village	171	11.4	22.9	5.7	ONB		8.8|8.75 g	4qlv
+0770981031088	Vanilla & Chocolate Cupcakes, Vanilla & Chocolate by Two-Bite	423	2.8	56.3	21.1	ONB		71|71 g	2fsn
+0779566111207	Italian Sausage by Les Aliments O'sole Mio Inc.	287	13.0	45.2	6.1	ONB		115|1 cup	4sne
+0773200718104	Five Bean Salad by Summer Fresh	150	5.0	22.0	5.0	ONB		100|0.5 cup	4spk
+0770981061986	Caramel Toffee Scones by Two-Bite	406	4.7	56.2	17.2	ONB		64|3 scone	4st4
+0770981310053	Kimberley's Bakeshoppe Red Velvet Filled Gourmet by Two-Bite	422	2.4	50.6	24.1	ONB		83|1 cupcake	4t2a
+0773798020122	Chimichurri by Legrand	357	0.0	7.1	39.3	ONB		28|2 tbsp	4t7w
+0770981099910	Original Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	3bwd
+0770981031293	Two-bite, Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|71 g	2bfi
+0772291022992	Maple Balsamic Vinaigrette by Gourmet Du Village	533	0.0	6.7	53.3	ONB		30|2 tbsp	4twj
+0770333524381	Humm! Hummus by Fontaine Sante Food Inc.	233	6.7	16.7	15.0	ONB		30|2 tbsp	4up8
+0770734856579	Mini Triple Chocolate Cookies by Chudleigh's	444	5.6	61.1	22.2	ONB		18|1 cookie	4wgd
+0770981907048	Valentine's Sugar Cookies by Two-Bite	426	3.7	66.7	16.7	ONB		54|2 cookie	4gjq
+0772291031420	Hearty Garlic Burger Seasoning, Hearty Garlic by Gourmet Du Village	429	12.9	85.8	0.0	ONB		2.3|0.5 tsp	4x3m
+0773479106459	Artisan Loaf by Bon Appe	339	13.6	57.6	4.2	ONB		59|59 g	4xo1
+0770981061979	Lemon Poppyseed Scones by Two-Bite	391	6.2	54.7	17.2	ONB		64|3 scone	4xow
+0770981040424	Happy Holidays Cupcakes by Two-Bite	467	2.7	64.0	22.7	ONB		75|3 cupcake	4yf7
+0770981030678	Gingerbread Man Cupcakes by Two-Bite	423	2.8	53.5	21.1	ONB		71|3 cupcake	4yjo
+0772291023852	Hot Chocolate Mix by Gourmet Du Village	457	5.7	80.0	14.3	ONB		35|35 g	1v69
+0770734856876	Mini Oh My! Cookies by Chudleigh's	444	5.6	55.6	16.7	ONB		18|1 cookie	4zkp
+0770981050775	Two-bite, Red Velvet Cupcakes, Cream Cheese by Two-Bite	417	2.8	51.4	22.2	ONB		72|3 cupcake	4zrf
+0770981044316	Original Back to School Cupcakes by Two-Bite	423	1.4	56.3	21.1	ONB		71|3 cupcake	4zuk
+0770981055220	Two Bite Vanilla Cake Filled With Strawberry by Two-Bite	380	1.4	52.1	18.3	ONB		71|71 g	4zvs
+0770981097978	Patriotic Sugar Cookies by Two-Bite	455	3.0	60.6	24.2	ONB		33|3 assorted	50l8
+0773200718074	Lemon Basil Pesto Tortellini by Summer Fresh	320	12.0	30.0	18.0	ONB		100|0.5 cup	50qf
+0770333524336	Humm! by Fontaine Sante Food Inc.	267	6.7	20.0	20.0	ONB		30|2 tbsp	50un
+0770981050867	Two-bite, Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|71 g	2bfi
+0776455301022	Celery Salt by Encore	0	0.0	0.0	0.0	ONB		1|0.25 tsp	51tt
+0779566113355	Tortellini Chicken by Les Aliments O'sole Mio Inc.	261	12.2	45.2	3.9	ONB		115|1 cup	51y1
+0770118300001	Inspired, Brownie, Heavenly Chocolate by Simply	407	5.6	53.7	18.5	ONB		54|1 brownie	522q
+0770981810164	Apple Cinnamon & Oat Bars by Two-Bite	375	6.2	62.5	12.5	ONB		32|1 bar	52bd
+0770981093451	Almond Macaroons With Chocolatey Drizzle by Two-Bite	458	4.2	50.0	29.2	ONB		24|1 macaroon	52en
+0770981167312	Two Bite Muffins by Two-Bite	405	4.0	48.6	21.6	ONB		74|1 pack	52o3
+0778702598360	Evergreen, Wheat Grass Juice by Evergreen Juices Inc.	14	0.0	2.9	0.0	ONB		35|35 ml	537d
+0770734801661	Blossoms by Chudleigh's	308	2.5	35.8	16.7	ONB		120|1 pastry	538w
+0770981095981	Rainbow Brookies, Rainbow by Two-Bite	433	6.7	56.7	23.3	ONB		30|30 g	541e
+0770981310800	Gourmet Cupcake Filled With Sweet Strwberry, Strawberry Shortcake by Two-Bite	386	2.4	47.0	20.5	ONB		83|1 cake	543r
+0772291022084	Festive Pop by Gourmet Du Village	83	3.3	20.0	1.3	ONB		30|30 g	54cx
+0777762001308	Tandoori Naan by Indianlife Food Corp.	300	8.0	48.0	8.0	ONB		50|50 g	552q
+0777762002220	Clarified Butter Ghee by Indianlife Food Corp.	857	0.0	0.0	100.0	ONB		14|1 tbsp	567b
+0775026796168	Milk Chocolate Coated Peanuts by Paradise	550	15.0	42.5	40.0	ONB		40|40 g	577g
+0770981010069	Tarts by Two-Bite	353	3.5	42.4	18.8	ONB		85|1 tart	57if
+0770981904108	Duo Strawberry & Lemon Cookies by Two-Bite	400	5.7	62.9	14.3	ONB		35|1 cookie	57nr
+0770981061948	Scones by Two-Bite	406	4.7	57.8	17.2	ONB		64|3 scone	57su
+0773200713529	Couscous Salad by Summer Fresh	160	5.0	21.0	7.0	ONB		100|0.5 cup	57tc
+0777762004149	Samosa Chips by Indianlife Food Corp.	357	7.1	42.9	17.9	ONB		28|28 g	57uh
+0770981093291	Coconut Macaroons, Coconut by Two-Bite	406	3.1	53.1	25.0	ONB		32|2 macaroon	5863
+0776455301145	Encore, Premium French Fry Seasoning by Encore	0	0.0	0.0	0.0	ONB		1.5|1.5 g	587a
+0770981908021	Gingerbread Cookies by Two-Bite	412	5.9	67.6	14.7	ONB		34|3 cookie	58b0
+0770118760041	Celebration Cake by Simply	364	3.9	50.6	15.6	ONB		77|77 g	58lm
+0770981310862	Maple Pecan Filled Gourmet Cupcakes, Maple Pecan by Two-Bite	434	2.4	48.2	25.3	ONB		83|1 cupcake	591n
+0776476241031	Himalayan Pink Salt by Himalayan	0	0.0	0.0	0.0	ONB		1.5|0.25 tsp	599l
+0770981810522	Granola, Pumpkin Spice by Two-Bite	418	7.3	45.4	21.8	ONB		55|0.333 cup	5ai8
+0770118300162	Cravin' for Cookies & Cream Layered Cake by Simply	359	3.9	39.7	20.5	ONB		78|0.167 cake	5bix
+0773479106572	Artisan Loaf by Bon Appe	339	13.6	57.6	4.2	ONB		59|59 g	4xo1
+0776455301121	Onion Salt by Encore	0	0.0	0.0	0.0	ONB		1.6|0.25 tsp	5c5l
+0770981093468	Kimberley's Bakeshoppe, Shortbread Cookies, Salted Caramel by Two-Bite	481	3.7	55.6	25.9	ONB		27|1 cookie	5cd5
+0772291018261	Beer Can Chicken Seasoning by Gourmet Du Village	235	11.8	35.3	11.8	ONB		8.5|8.5 g	5ce2
+0770981302188	Frosted Soft Sugar Cookies by Two-Bite	421	2.6	63.2	15.8	ONB		38|1 cookie	1z1c
+0770981063003	Two-bite, Original Cookies, Ginger Molasses by Two-Bite	419	6.5	64.5	14.5	ONB		31|3 cookie	5dwv
+0776455301091	Seasoned Meat Tenderizer by Encore	0	0.0	0.0	0.0	ONB		1.4|0.25 tsp	5ejn
+0776455301046	Garlic Pepper Seasoning by Encore	0	0.0	0.0	0.0	ONB		1.3|0.25 tsp	5el4
+0770981561011	Cinnamon Croissants, Cinnamon by Two-Bite	310	4.8	38.1	14.3	ONB		42|2 croissant	5ers
+0770981810423	Oatmeal Bars by Two-Bite	375	6.2	62.5	14.1	ONB		32|1 bar	5ey0
+0770981315027	Filled Gourmet Jumbo Cupcake by Two-Bite	447	3.5	50.6	24.7	ONB		85|0.5 cupcake	5fc4
+0770981908038	Gingerbread With Chocolate Bottom Cookies by Two-Bite	441	2.9	64.7	20.6	ONB		34|3 cookie	5g4e
+0776455303378	Seasoning by Encore	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	2620
+0770981042138	Watermelon Cupcakes by Two-Bite	423	2.8	53.5	21.1	ONB		71|3 cupcake	5h06
+0770981000879	Whole Foods Market, Two-bite Chocolate Cupcakes by Two-Bite	413	2.7	56.0	20.0	ONB		75|3 cupcake	5ih7
+0778367509855	Milk Chocolate by Ferrara	512	4.7	67.4	25.6	ONB		43|43 g	4cys
+0770734850010	Cakes by Chudleigh's	342	5.3	37.7	20.2	ONB		114|4 oz	5inj
+0773200705456	5 Cheese Dip by Summer Fresh	467	6.7	3.3	46.7	ONB		30|2 tbsp	5ith
+0770981063478	Lemon Poppyseed Scones Snack, Lemon Poppyseed by Two-Bite	393	4.9	52.5	18.0	ONB		61|3 scone	5j2u
+0779150000115	Boned Salted Cod Bites by Sea Star Seafoods	91	21.8	0.0	0.9	ONB		55|125 ml	5jhp
+0770981907109	Gingerbread Cookies by Two-Bite	412	5.9	67.6	14.7	ONB		34|3 cookie	58b0
+0777762004200	Indianlife, Dal Mix by Indianlife Food Corp.	357	17.9	46.4	10.7	ONB		28|28 g	5ltm
+0770118780049	Neapolitan Cake by Simply	342	4.0	31.6	21.0	ONB		76|0.2 cake	5ltr
+0770981008431	Two-bite, Orange Cranberry Scones by Two-Bite	375	6.2	51.6	17.2	ONB		64|3 scone	5mm7
+0770981063454	Scones by Two-Bite	406	4.7	57.8	17.2	ONB		64|3 scone	57su
+0776455301053	Chili Powder by Encore	0	0.0	0.0	0.0	ONB		0.9|0.25 tsp	5nf4
+0770981251417	Chocolate Chip Muffins by Two-Bite	408	4.1	53.1	20.4	ONB		49|2 muffin	1ypl
+0773200718081	Beet Quinoa With Feta by Summer Fresh	320	8.0	35.0	17.0	ONB		100|0.5 cup	5nyh
+0770981051956	Two-bite Cream Cheese Cupcakes by Two-Bite	427	2.7	50.7	22.7	ONB		75|3 cupcake	5okq
+0770981050782	Blue Velvet Cupcakes by Two-Bite	418	3.0	50.8	22.4	ONB		67|3 cupcake	5opi
+0776834600029	Chicken Broth by Fresh Finds	2	0.4	0.0	0.0	ONB		240|1 cup	1ogp
+0770981034294	Pink Hope Cupcakes, Original by Two-Bite	423	2.8	53.5	21.1	ONB		71|71 g	5pg3
+0770981561004	Chocolate Croissants, Chocolate by Two-Bite	357	4.8	47.6	16.7	ONB		42|2 croissant	5q2p
+0771751003304	Vegetable Medley Bouillon by Celifibr	100	9.0	16.0	4.0	ONB		5|0.5 cube	5q33
+0773200717381	Noodle by Summer Fresh	200	2.0	22.0	11.0	ONB		100|0.5 cup	5qjg
+0774458283789	Duck Foie Gras Mousse With Port Wine by Delpeyrat	453	7.5	1.9	47.2	ONB		53|0.25 cup	5rj9
+0777762004040	Indianlife, Hot Masala Peas by Indianlife Food Corp.	500	3.6	14.3	50.0	ONB		28|28 g	5rl3
+0776455940139	Portuguese Piri-piri Seasoning by Encore	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	5s9o
+0770981302195	Vanilla Frosted Soft Sugar Cookies, Vanilla, Frosted by Two-Bite	421	2.6	65.8	15.8	ONB		38|38 g	5t3m
+0770981030593	Red Velvet Cupcakes With Patriotic Frosting & Sprinkles by Two-Bite	440	2.7	56.0	22.7	ONB		75|3 cupcake	5tko
+0770981095875	Browines by Two-Bite	421	2.6	57.9	23.7	ONB		38|38 g	5tnl
+0770981099972	Pumpkin Tarts by Two-Bite	341	4.7	42.4	17.6	ONB		85|3 tart	2hp1
+0770981315003	Filled Gourmet Jumbo Cupcake by Two-Bite	447	3.5	50.6	24.7	ONB		85|0.5 cupcake	5fc4
+0779640637241	French Lentil Soup by Smart Soup	53	2.8	9.5	1.1	ONB		283|10 oz	5une
+0770118782050	Golden Harvest Carrot Cake by Simply	362	4.3	43.5	18.8	ONB		69|0.1 cake	5vq1
+0770981061474	Vanilla Bean Scones by Two-Bite	400	5.0	55.0	17.5	ONB		20|1 scone	1uvu
+0770981044194	Watermelon Cupcakes by Two-Bite	423	2.8	53.5	21.1	ONB		71|3 cupcake	5h06
+0770981063485	Two Bite Caramel Toffee by Two-Bite	410	4.9	54.1	18.0	ONB		61|3 scone	5wh9
+0779566110767	Organic Ravioli by Les Aliments O'sole Mio Inc.	191	8.7	32.2	2.6	ONB		115|1 cup	5wlo
+0770981810720	Granola Maple Crunch by Two-Bite	455	10.9	58.2	21.8	ONB		55|0.333 cup	5xid
+0772291021971	Moose Droppings Chocolate Covered Almonds by Gourmet Du Village	535	7.5	55.0	35.0	ONB		40|40 g	5xyc
+0777762004002	Indianlife, Chevdo by Indianlife Food Corp.	500	14.3	42.9	32.1	ONB		28|28 g	5y1g
+0770981050720	Red Velvet Cupcakes by Two-Bite	437	2.8	50.7	23.9	ONB		71|3 cupcake	23r6
+0776834900006	Chicken Broth, Chicken by Fresh Finds	2	0.0	0.4	0.0	ONB		245|1 cup	5yaq
+0770981013015	Peanut Butter & Chocolate Brownie Collection, Peanut Butter & Chocolate by Two-Bite	447	2.6	55.3	26.3	ONB		38|1 brownie	5ygf
+0770333526521	Organic Hummus by Fontaine Sante	200	6.7	23.3	11.7	ONB	food inc	30|2 tbsp	jpp
+0773948201005	Peanut Free Creamy Butter by Wowbutter	625	21.9	25.0	46.9	ONB	natural	32|2 tbsp	lcc
+0777762001285	Garlic Naan by Indianlife	300	8.0	48.0	8.0	ONB	food corp	50|0.5 gar. naan	lci
+0770981044033	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770100020016	Crispy Rice Treats by Clover Valley	409	4.5	77.3	6.8	ONB		22|1 bar	n8u
+0774034510483	Signature Multigrain Loaf by Bäckerhaus	286	10.7	46.4	6.2	ONB		56|	ncz
+0770118300087	Dreamin' of Chocolate Dark & White Chocolate Layer Cake by Simply	355	4.0	36.8	23.7	ONB		76|0.167 cake	nfm
+0770795514012	Dan-d-pak, Salted Cashews by Dan-D-Pak	600	20.0	26.7	46.7	ONB		30|0.25 cup	v9f
+0770981051987	Carrot Cake by Two-Bite	410	2.6	51.3	21.8	ONB		78|	vp9
+0772291008040	Apple Cider Mix by Gourmet Du Village	400	0.0	100.0	0.0	ONB		35|1.2 oz	vt2
+0777762001209	Indianfile, Coriander & Herbs Naan by Indianlife Food Corp.	260	7.0	46.0	5.0	ONB		100|	w13
+0770981042077	Pink Lemonade Cupcakes by Two-Bite	423	2.8	53.5	21.1	ONB		71|3 cupcake	wo2
+0779150000122	Boned Salted Pollock Bits by Sea Star Seafoods	91	21.8	0.0	0.9	ONB		55|	wwe
+0770981315072	Vanilla Cupcakes, Vanilla by Two-Bite	390	1.7	54.2	18.6	ONB		59|	xp7
+0770981310046	Lemon Ice Filled Gourmet Cupcakes, Lemon Ice by Two-Bite	398	2.4	49.4	21.7	ONB		83|1 cupcake	yrk
+0776455940115	Greek Steak Seasoning by Encore	0	0.0	0.0	0.0	ONB		0.4|0.25 tsp	zfk
+0779566120162	Alfredo Sauce by Les Aliments O'sole Mio Inc.	217	3.3	5.0	20.0	ONB		60|0.25 cup	zij
+0770118300094	White Chocolate Shortcake by Simply	283	3.3	35.9	14.1	ONB		92|0.167 cake	10cb
+0770981310459	Patriotic Red Velvet Filled With Real Cream Cheese Gourmet Cupcakes by Two-Bite	420	2.5	50.6	22.2	ONB		81|1 cake	11hv
+0770981031170	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981302096	Vanilla Frosted Soft Sugar Cookies, Vanilla by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	11t0
+0770981055244	Original Carrot Cake Cupcakes, Original by Two-Bite	413	2.7	48.0	22.7	ONB		75|3 cupcake	11te
+0770981099675	Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	1224
+0774826030106	Vanilla Cupcakes by Two-Bite	427	2.7	56.0	21.3	ONB		75|3 cupcake	124a
+0770981093284	Two-bite, Coconut Macaroons by Two-Bite	393	3.6	50.0	21.4	ONB		28|2 macaroon	12fr
+0770981540276	White Cupcake Cake by Two-Bite	450	1.7	50.0	26.7	ONB		60|1 cake	12ox
+0777890477730	Lox Cream Cheese, Lox Cream by Wegmans	286	10.7	3.6	28.6	ONB		28|	12w8
+0770981080130	Original Cinnamon Rolls, Original by Two-Bite	386	5.3	52.6	15.8	ONB		57|2 roll	13w2
+0770981061672	Artisan Cranberry Orange Scones, Cranberry Orange by Two-Bite	360	5.3	49.3	16.0	ONB		75|1 scone	14pv
+0770981075525	Gourmet Lemon Tart by Two-Bite	349	4.8	55.6	14.3	ONB		63|	14s8
+0770981540153	Cupcake Cake by Two-Bite	455	3.6	50.9	27.3	ONB		55|1 cake	156i
+0770981050737	Blackout Cupcakes by Two-Bite	414	2.9	51.4	21.4	ONB		70|3 cupcake	15bi
+0770981540085	White Cupcakes by Two-Bite	435	1.6	53.2	22.6	ONB		62|1 cake	15gn
+0770981810133	Fruit & Seed Bites by Two-Bite	429	7.1	59.5	14.3	ONB		42|2 piece	15m4
+0779150000030	Choice Boned Salted Atlantic Pollock by Sea Star Seafoods	107	25.0	0.0	0.9	ONB		56|2 oz	16sc
+0770981100838	Chocolate Marshmallow Jumbo Cupcake by Two-Bite	376	3.5	49.4	20.0	ONB		85|0.5 cupcake	17b1
+0770981561042	Glazed Croissants by Two-Bite	310	4.8	40.5	16.7	ONB		42|2 croissant	17mg
+0776455302104	Premium Cajun Seasoning by Encore	0	0.0	0.0	0.0	ONB		1|	17wt
+0776455940108	Greek Chicken Seasoning by Encore	0	0.0	0.0	0.0	ONB		1|0.25 tsp	17xb
+0774807699995	White Rose, American Cheese Singles by White Rose	316	15.8	10.5	26.3	ONB		19|1 slice	1895
+0770118780032	Tiramisu Cake by Simply	306	4.2	29.2	19.4	ONB		72|0.2 cake	18fh
+0770981320014	Two-bite New York Style Cheesecake Cupcakes by Two-Bite	357	5.7	31.4	24.3	ONB		70|2 cake	18xn
+0770981310824	Raspberry Chocolate Filled Gourmet Cupcakes, Raspberry Chocolate by Two-Bite	398	2.4	48.2	21.7	ONB		83|1 cupcake	19ee
+0777890376507	Diced Pears by Wegmans	44	0.0	11.5	0.0	ONB		113|4 oz	19k9
+0772291026464	Roasted Garlic Dip Mix, Garlic by Gourmet Du Village	357	14.3	71.4	0.0	ONB		1.4|0.5 tsp	1b10
+0770981063416	Original Pumpkin Scones by Two-Bite	369	4.6	50.8	16.9	ONB		65|3 scone	1bgo
+0770981055510	Pumpkin Spice Cupcakes, Pumpkin Spice by Two-Bite	394	2.8	49.3	21.1	ONB		71|3 cupcake	1btm
+0770981908083	Sugar Cookies by Two-Bite	444	3.7	63.0	18.5	ONB		27|1 cookie	1bvo
+0770981302102	Kimberley's Bakeshoppe Vanilla Frosted Soft Sugar Cookies by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	1bxy
+0770981098838	Two-bite Brownies by Two-Bite	440	2.0	60.0	24.0	ONB		50|2 brownie	1c52
+0778521100539	Twelve Gourmet Cinnamon Rolls by Cinnaroll	371	5.7	61.4	11.4	ONB		70|1 roll	1ca2
+0776834800009	Fresh Finds, Chicken Broth by Fresh Finds	2	0.4	0.4	0.0	ONB		240|1 cup	1cgi
+0770981540146	White Cupcakes by Two-Bite	435	1.6	53.2	22.6	ONB		62|1 cake	15gn
+0772291031512	Marinara Sauce by Gourmet Du Village	278	13.9	55.6	5.6	ONB		3.6|	1clf
+0770981031033	Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|	1ddi
+0770981080437	Cinnamon Rolls by Two-Bite	368	3.5	54.4	15.8	ONB		57|2 roll	1dj3
+0772451103066	Spread by Strauss Group	600	0.0	55.0	40.0	ONB		20|1 tbsp	1dv9
+0770981810089	Super Seed & Fruit Granola, Super Seed & Fruit by Two-Bite	436	7.3	43.6	23.6	ONB		55|0.333 cup	1e0a
+0772291019053	Martini Mix by Gourmet Du Village	233	3.3	50.0	5.0	ONB		30|4 tsp	1f3c
+0770981540245	White Cupcake Cake by Two-Bite	450	1.7	50.0	26.7	ONB		60|1 cake	12ox
+0770981310084	Vanilla Cupcakes, Vanilla by Two-Bite	390	1.7	54.2	18.6	ONB		59|	xp7
+0770981540030	Cupcake by Two-Bite	467	3.3	50.0	28.3	ONB		60|1 cake	1fzr
+0770981906126	Candy Chip Cookies by Two-Bite	438	3.1	65.6	15.6	ONB		32|3 cookie	1ged
+0777762002596	Indianlife, Tamarind Chutney, Medium by Indianlife Food Corp.	167	0.0	46.7	0.0	ONB		15|1 tbsp	1gje
+0770981630304	Original Fruit Trio Danish With a Rich Fruit Filling by Two-Bite	302	5.7	47.2	11.3	ONB		53|	1h3d
+0772291023388	Maple Pulled Pork Seasonings by Gourmet Du Village	200	6.0	20.0	8.0	ONB		5|1 tsp	1h4x
+0770981302232	Vanilla Frosted Soft Sugar Cookies, Vanilla by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	11t0
+0775026796113	Macaroons Candy, Coconut by Paradise	500	5.0	67.5	25.0	ONB		40|	1hcx
+0770981031187	Two-bite, Vanilla Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	1ht9
+0770981098791	Two-bite Brownies With Cream Cheese Frosting by Two-Bite	440	4.0	58.0	24.0	ONB		50|2 brownie	1hvr
+0770118781015	Shortcake by Simply	307	3.4	36.4	17.0	ONB		88|1 slice	1i2t
+0770981540061	White Cupcake by Two-Bite	441	1.5	52.9	23.5	ONB		68|1 cake	1is8
+0770981302171	Maple Frosted Soft Sugar Cookies, Maple by Two-Bite	395	2.6	65.8	15.8	ONB		38|1 cookie	1j27
+0770981044323	Game Day Cupcakes, Game Day by Two-Bite	437	2.8	53.5	23.9	ONB		71|	1jbv
+0770981072036	Gourmet Tart by Two-Bite	439	3.5	50.9	21.0	ONB		57|0.125 crostata	1jpt
+0770981099866	Brownies With Cream Cheese Frosting by Two-Bite	440	4.0	56.0	26.0	ONB		50|2 brownie	1jw1
+0770981051925	Gourmet Cupcakes Filled With Rich Chocolate Fudge by Two-Bite	414	2.9	52.9	22.9	ONB		70|3 cupcake	1kq5
+0770981051970	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981540054	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0770734822734	Blossoms Pie by Chudleigh's	281	2.6	38.6	12.3	ONB		114|4 oz	1lki
+0770981044507	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0774826030007	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981032153	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981051963	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981042152	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981310763	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0776834810008	Fresh Finds, Chicken Broth by Fresh Finds	2	0.4	0.4	0.0	ONB		240|1 cup	1cgi
+0770981098913	Two-bite Brownies by Two-Bite	440	2.0	60.0	24.0	ONB		50|2 brownie	1c52
+0770981081014	Cinnamon Rolls by Two-Bite	368	3.5	54.4	15.8	ONB		57|2 roll	1dj3
+0770981909004	Sugar Cookies by Two-Bite	444	3.7	63.0	18.5	ONB		27|1 cookie	1bvo
+0770981032078	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770118900027	Shortcake by Simply	307	3.4	36.4	17.0	ONB		88|1 slice	1i2t
+0770981080321	Cinnamon Rolls by Two-Bite	368	3.5	54.4	15.8	ONB		57|2 roll	1dj3
+0770981540184	Cupcake Cake by Two-Bite	455	3.6	50.9	27.3	ONB		55|1 cake	156i
+0770981310435	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981540023	Cupcake Cake by Two-Bite	455	3.6	50.9	27.3	ONB		55|1 cake	156i
+0770981008455	Two-bite, Coconut Macaroons by Two-Bite	393	3.6	50.0	21.4	ONB		28|2 macaroon	12fr
+0770981031200	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981302218	Kimberley's Bakeshoppe Vanilla Frosted Soft Sugar Cookies by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	1bxy
+0770981008400	Vanilla Cupcakes by Two-Bite	427	2.7	56.0	21.3	ONB		75|3 cupcake	124a
+0770981050805	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981031279	Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|	1ddi
+0770981030661	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981540344	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0770981031316	Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|	1ddi
+0770981310848	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981051994	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981031064	Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|	1ddi
+0770981098821	Two-bite Brownies by Two-Bite	440	2.0	60.0	24.0	ONB		50|2 brownie	1c52
+0770981053660	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981540160	Cupcake Cake by Two-Bite	455	3.6	50.9	27.3	ONB		55|1 cake	156i
+0774826040105	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981034409	Vanilla Cupcakes by Two-Bite	427	2.7	56.0	21.3	ONB		75|3 cupcake	124a
+0770981034393	Vanilla Cupcakes by Two-Bite	427	2.7	56.0	21.3	ONB		75|3 cupcake	124a
+0770981315058	Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|	1ddi
+0770981099934	Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	1224
+0770981097893	Sugar Cookies by Two-Bite	444	3.7	63.0	18.5	ONB		27|1 cookie	1bvo
+0770981908076	Sugar Cookies by Two-Bite	444	3.7	63.0	18.5	ONB		27|1 cookie	1bvo
+0770981302164	Kimberley's Bakeshoppe Vanilla Frosted Soft Sugar Cookies by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	1bxy
+0774826032032	Vanilla Cupcakes by Two-Bite	427	2.7	56.0	21.3	ONB		75|3 cupcake	124a
+0774826030502	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981310770	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981080543	Cinnamon Rolls by Two-Bite	368	3.5	54.4	15.8	ONB		57|2 roll	1dj3
+0770981908007	Sugar Cookies by Two-Bite	444	3.7	63.0	18.5	ONB		27|1 cookie	1bvo
+0770981310480	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981044705	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0770981302065	Vanilla Frosted Soft Sugar Cookies, Vanilla by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	11t0
+0770981907062	Sugar Cookies by Two-Bite	444	3.7	63.0	18.5	ONB		27|1 cookie	1bvo
+0770981051918	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981540092	Cupcake Cake by Two-Bite	455	3.6	50.9	27.3	ONB		55|1 cake	156i
+0770100080034	Crispy Rice Treats by Clover Valley	409	4.5	77.3	6.8	ONB		22|1 bar	n8u
+0770981540351	White Cupcake Cake by Two-Bite	450	1.7	50.0	26.7	ONB		60|1 cake	12ox
+0770981016689	Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	1224
+0770981095202	Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	1224
+0774826040600	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981034102	Vanilla Cupcakes by Two-Bite	427	2.7	56.0	21.3	ONB		75|3 cupcake	124a
+0770981540016	Cupcake by Two-Bite	467	3.3	50.0	28.3	ONB		60|1 cake	1fzr
+0770981041070	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0770981042169	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0770981041001	Vanilla Cupcakes by Two-Bite	427	2.7	56.0	21.3	ONB		75|3 cupcake	124a
+0770981008448	Two-bite Brownies by Two-Bite	440	2.0	60.0	24.0	ONB		50|2 brownie	1c52
+0770981042503	Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|	1ddi
+0770118900034	Shortcake by Simply	307	3.4	36.4	17.0	ONB		88|1 slice	1i2t
+0770981310664	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981302089	Vanilla Frosted Soft Sugar Cookies, Vanilla by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	11t0
+0770981310251	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981099941	Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	1224
+0770981044408	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0774826040402	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0770981031286	Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|	1ddi
+0770981091365	Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	1224
+0774826040006	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981302058	Vanilla Frosted Soft Sugar Cookies, Vanilla by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	11t0
+0770981302119	Vanilla Frosted Soft Sugar Cookies, Vanilla by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	11t0
+0770981031309	Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|	1ddi
+0770981051901	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981540290	White Cupcakes by Two-Bite	435	1.6	53.2	22.6	ONB		62|1 cake	15gn
+0770981044101	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0770981540047	White Cupcakes by Two-Bite	435	1.6	53.2	22.6	ONB		62|1 cake	15gn
+0770981099378	Brownies by Two-Bite	460	2.0	56.0	26.0	ONB		50|2 brownie	1224
+0770981034034	Vanilla Cupcakes by Two-Bite	427	2.7	56.0	21.3	ONB		75|3 cupcake	124a
+0770981042084	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981031323	Assorted Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|	1ddi
+0770981110288	Vanilla Cupcakes by Two-Bite	427	2.7	56.0	21.3	ONB		75|3 cupcake	124a
+0770981302201	Kimberley's Bakeshoppe Vanilla Frosted Soft Sugar Cookies by Two-Bite	421	2.6	65.8	15.8	ONB		38|1 cookie	1bxy
+0770981013435	Gourmet Cupcakes by Two-Bite	429	2.9	50.0	22.9	ONB		70|3 cupcake	1krn
+0770981310671	Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	n2p
+0770981311326	Chocolate Cupcakes by Two-Bite	444	3.2	55.6	23.8	ONB		63|1 cake	1kve
+0770981032160	Two-bite, Vanilla Cupcakes by Two-Bite	423	2.8	56.3	21.1	ONB		71|3 cupcake	1ht9
+0770981072012	Gourmet Tart by Two-Bite	439	3.5	50.9	21.0	ONB		57|0.125 crostata	1jpt

@@ -1,0 +1,6 @@
+0121043522004	Corn Tortillas by Los Angeles Tortilleria Bakery	250	7.1	50.0	1.8	ONB		56|2 tortilla	2z5d
+0124923705009	John Wm. Macy's, Dijon Swiss Cheese Sticks by John Wm. Macy's Cheesesticks	474	21.0	52.6	18.4	ONB		19|2 stick	5qoi
+0120500010177	Tacupeto, Fire Roasted Salsa by Tacupeto	17	0.0	3.3	0.0	ONB		30|2 tbsp	5y8z
+0123456789104	Quinoa Fluor by Uberti, Fleischer, Selbst gemacht	286	14.3	14.3	21.4	ONB		28|	naq
+0123456789012	Tomatensoße by Uberti, Fleischer, Selbst gemacht	258	9.1	47.0	3.8	ONB		66|	nen
+0124072000888	Grass Jelly Drink With Honey by Hong Van	43	0.0	10.7	0.0	ONB		240|8 oz	1fn5

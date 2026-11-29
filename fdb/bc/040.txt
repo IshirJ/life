@@ -1,0 +1,28 @@
+0400000292250	Orchard Blend by Wellsley Farms	433	10.0	53.3	23.3	ONB		30|0.25 cup	1nlz
+0400000306124	Farmer's Garden Mix by Wellsley Farms	79	3.5	8.8	3.1	ONB		114|4 oz	1ux5
+0400000304687	Rainbow Tortellini by Wellsley Farms	280	14.0	37.0	8.0	ONB		100|1 cup	1y4f
+0400009876918	Organic Rustic Italian Loaf by Earth's Pride	246	8.8	50.9	0.0	ONB		57|0.125 loaf	2aqd
+0400000268491	Gourmet Tortellini by Wellsley Farms	280	14.0	38.0	8.0	ONB		100|1 cup	2c23
+0400120189331	Coffee Creamer by Family Gourmet	417	0.0	91.7	8.3	ONB		12|12 g	2dho
+0409981666043	Assorted Chocolate Truffles by Lindt & Sprungli (Usa) Inc.	639	5.6	41.7	52.8	ONB		36|3 ball	2lx3
+0400000302935	Roasted Salted Halves & Pieces Cashews, Roasted Salted by Wellsley Farms	559	17.6	26.5	47.1	ONB		34|0.25 cup	2mam
+0400000305417	Organic Spaghetti by Wellsley Farms	375	12.5	78.6	1.8	ONB		56|2 oz	2p98
+0400000317199	Sharp Cheddar Shredded Premium Cheese, Sharp Cheddar by Wellsley Farms	393	25.0	3.6	32.1	ONB		28|0.25 cup	2qsr
+0400000292212	All Natural Black Forest Blend by Wellsley Farms	500	13.3	43.3	36.7	ONB		30|0.25 cup	2uqj
+0403231167021	Irish Cream by Winco Foods	500	0.0	75.0	20.8	ONB		12|4 tsp	3et4
+0400000309675	Whole Grain Quinoa by Wellsley Farms	378	11.1	68.9	4.4	ONB		45|0.25 cup	3j9c
+0400000203799	Organic Broccoli Florets by Wellsley Farms	24	3.5	4.7	0.0	ONB		85|0.666 cup	3k8k
+0405528092900	30% Vegetable Oil Spread by Englewood Cliffs	286	0.0	0.0	28.6	ONB		14|1 tbsp	4d26
+0400000316253	Extra Fine Green Beans by Wellsley Farms	29	1.2	5.9	0.0	ONB		85|0.5 cup	4clm
+0400000289656	Raisins by Wellsley Farms	350	2.5	80.0	0.0	ONB		40|0.25 cup	3byq
+0409981667040	Milk Chocolate Truffles by Lindt & Sprungli (Usa) Inc.	611	5.6	44.4	47.2	ONB		36|3 ball	4snj
+0400000238197	Organic Triple Berry Blend by Wellsley Farms	50	1.4	12.1	0.0	ONB		140|1 cup	54xb
+0400000305493	Organic Tropical Fruit Blend by Wellsley Farms	57	0.0	11.4	0.7	ONB		140|1 cup	2jhc
+0400000292441	Organic Roasted Red Potato & Vegetable Medley by Wellsley Farms	70	2.0	14.0	0.5	ONB		100|4 oz	5ecl
+0400009877908	Crusty Rolls by Earth's Pride	209	9.3	41.9	0.0	ONB		43|1.5 oz	5k5i
+0400000272726	Hickory Smoked Premium Bacon by Wellsley Farms	471	29.4	0.0	35.3	ONB		17|2 slice	601l
+0400000272894	Scottish Style Smoked Sliced Salmon by Wellsley Farms	193	21.0	0.0	12.3	ONB		57|2 oz	60k0
+0400000312132	Spanakopita by Wellsley Farms	280	6.7	28.0	16.0	ONB		75|4 piece	45tg
+0400090364295	Light Butter With Canola Oil by Land O' Lakes	357	0.0	0.0	35.7	ONB		14|1 tbsp	17uk
+0400000272849	Smoked Sockeye Salmon by Wellsley Farms	193	24.6	0.0	10.5	ONB		57|2 oz	1fxb
+0405516311877	Garlic & Herb Butter Spread by Land O'Lakes	500	0.0	7.1	57.1	ONB		14|1 tbsp	nq2

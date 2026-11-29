@@ -1,0 +1,13 @@
+0300258901341	Cafe Creamers by Equal	500	0.0	50.0	25.0	ONB		2|2 ml	23rx
+0300878349608	Choco Milk Powder Drink Mix by Choco Milk	400	4.0	88.0	2.0	ONB		25|2 tbsp	2ibr
+0300258901310	Cafe Creamers by Equal	500	0.0	50.0	25.0	ONB		2|2 ml	23rx
+0300450839190	Benecol, Light Spread by Mcneil Nutritionals	357	0.0	0.0	35.7	ONB		14|1 tbsp	47km
+0300258901327	Cafe Creamers by Equal	500	0.0	50.0	25.0	ONB		2|2 ml	23rx
+0300258901358	Cafe Creamers by Equal	500	0.0	50.0	25.0	ONB		2|2 ml	23rx
+0300258901334	Cafe Creamers Hazelnut by Equal	500	0.0	50.0	25.0	ONB		2|2 ml	5qa3
+0300258942672	Sweetener by Equal	0	0.0	0.0	0.0	ONB		0.5|	ui6
+0300878450496	Drink Mix by Choco Milk	400	4.0	88.0	2.0	ONB		25|2 tbsp	1190
+0300878692476	Toddler Nutritional by Choco Milk	444	16.7	55.6	16.7	ONB		36|0.333 cup	16qy
+0300258109501	Sweetener by Equal	0	0.0	0.0	0.0	ONB		0.5|	ui6
+0300450839183	Benecol, 55% Vegetable Oil Spread by Mcneil Nutritionals	500	0.0	0.0	57.1	ONB		14|	1l58
+0300878446246	Drink Mix by Choco Milk	400	4.0	88.0	2.0	ONB		25|2 tbsp	1190

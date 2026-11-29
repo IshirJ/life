@@ -1,0 +1,23 @@
+0229976003499	Sensible Foods, Crunch Dried Snacks, Sweet Corn by Blend Llc	333	11.1	77.8	5.6	ONB		18|0.65 oz	1nmo
+0226321904319	Vv Supremo, Queso Chihuahua, Mexican Quesadilla Melting Cheese by Vv Supremo	357	21.4	0.0	28.6	ONB		28|1 oz	1ybj
+0229971005290	Cape Cod Select, Cranberries Plus Apples by Cape Cod	53	0.0	12.8	0.0	ONB		133|1.33 cup	2gmn
+0225623012432	Sliced Honey Cured Boneless Ham by Smithfield	131	17.9	8.3	3.0	ONB		84|84 g	2hoo
+0229968004992	Haolam, Parmesan Grated Cheese by Brede	400	40.0	0.0	40.0	ONB		5|1 tbsp	38h0
+0224660000006	Premium Pasteurized Process Cheddar and Pepperoni Cheese Product, Cheddar Cheese & Pepperoni by Hormel	357	21.4	0.0	28.6	ONB		28|1 oz	3hqz
+0220715104811	Nature Raised Farms, Thin Sliced Boneless Skinless Chicken Breasts by Nature Raised Farms	98	24.1	0.0	0.9	ONB		112|4 oz	3kqb
+0220194600002	Sartori, Parmesan Sarvecchio Cheese by Sartori	364	32.1	3.6	25.0	ONB		28|1 oz	3n0x
+0227273111985	Hormel, St. Louis Style Pork Spare Ribs, Chipotle by Hormel	250	14.3	2.7	20.5	ONB		112|4 oz	3q3k
+0229968002196	Farmers, Prepared Horseradish by Brede	0	0.0	0.0	0.0	ONB		5|1 tsp	3rhv
+0229971013493	My Grandma's of New England, Cape Cod Cranberry Coffee Cake by Cape Cod	456	5.3	56.1	22.8	ONB		57|0.071 cake	3y16
+0221224010020	Green Pickled Jalapeno Peppers by Productos Carey	33	0.0	3.3	0.0	ONB		30|30 g	40ht
+0221067800000	Giant, Chicken Thighs by Ahold	214	16.1	0.0	17.0	ONB		112|4 oz	42j0
+0220017009685	Le Gruyere by Mifroma	429	28.6	0.0	32.1	ONB		28|1 oz	42x6
+0220570000006	Hardwood Smoked Off the Bone Premium Ham With Natural Juices by Hormel	125	19.6	1.8	3.6	ONB		56|2 oz	4g5g
+0220518710783	Italian Style Cheese by Cono Kaasmakers	321	32.1	0.0	21.4	ONB		28|1 oz	5253
+0225162000006	Hormel, Italian Style Roast Beef by Hormel	107	17.9	1.8	2.7	ONB		56|2 oz	5ecx
+0227870903297	Wisconsin Sharp Cheddar Cheese by Trader Joe's	429	25.0	3.6	35.7	ONB		28|1 oz	5m40
+0226001905193	Tonys, Smoked Salmon, Pepper by Tonys	214	23.2	1.8	12.5	ONB		56|56 g	5rxa
+0220098309759	Swiss Cheese by Dci Cheese Co.	393	32.1	0.0	28.6	ONB		28|1 oz	5y0b
+0221067900007	Ahold, Chicken Wings by Ahold	214	18.8	0.0	16.1	ONB		112|4 oz	vpd
+0220492712100	Premium Dutch Cheeese by Netherland Farms	393	25.0	0.0	35.7	ONB		28|1 oz	1c9d
+0226002303899	Tonys, Wild Smoked Salmon by Tonys	214	23.2	1.8	12.5	ONB		56|2 oz	1ir8

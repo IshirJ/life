@@ -5,7 +5,7 @@ const CDN=['https://images.unsplash.com/','https://cdn.jsdelivr.net/','https://f
 const CDN_MAX=80;
 /* install with FRESH copies (cache:'reload' skips the phone's HTTP cache, which could hold the previous version's page) */
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()))});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION&&k!=='life-cdn').map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION&&k!=='life-cdn'&&!k.startsWith('life-fdb')).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 /* cache app files under their address without ?v=… so old versions don't pile up */
 const bare=u=>{const x=new URL(u);x.search='';x.hash='';return x.href};
 async function trimCdn(){try{const c=await caches.open('life-cdn'),ks=await c.keys();for(const k of ks.slice(0,Math.max(0,ks.length-CDN_MAX)))await c.delete(k)}catch(e){}}
@@ -13,6 +13,11 @@ self.addEventListener('fetch',e=>{
   const req=e.request;if(req.method!=='GET')return;
   const url=new URL(req.url);
   const sameApp=url.origin===location.origin&&url.pathname.startsWith(new URL('./',self.registration.scope).pathname);
+  if(sameApp&&url.pathname.includes('/fdb/')){
+    /* the food database files never change within a release (a new release gets a new folder version in meta.json): cache first, kept across app updates */
+    e.respondWith(caches.open('life-fdb-2').then(c=>c.match(req,{ignoreSearch:true}).then(r=>r||fetch(req).then(n=>{if(n.ok){const x=n.clone();e.waitUntil(c.put(bare(req.url),x))}return n}))));
+    return;
+  }
   if(sameApp){
     /* app files: try the network first so updates arrive, fall back to the cache when offline */
     /* a navigation request can't be re-sent with options (that threw, so the page copy never refreshed): fetch its URL instead */

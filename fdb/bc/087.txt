@@ -1,0 +1,1657 @@
+0870625004932	Laromme, Chanukah Cookies by Laromme	424	3.0	48.5	24.2	ONB		33|33 g	1mfg
+0877245003406	Gummi Duck by Dutch Valley Food Distributors	350	5.0	77.5	0.0	ONB		40|40 g	1mly
+0876941005813	Apple Slices by Pampa	40	0.0	9.7	0.0	ONB		124|124 g	1mo5
+0879826003942	Shimmer Confetti by Chocomaker Inc.	333	0.0	100.0	0.0	ONB		3|3 g	1mp2
+0878397003009	Whipped Soy Topping by Tofutown North America	167	0.0	16.7	8.3	ONB		6|6 g	1mzt
+0879826002419	Choco Maker, Peppermint Crunch Dark Truffle Kit by Chocomaker Inc.	375	2.5	67.5	27.5	ONB		40|40 g	1n27
+0876941001921	Instant Bouillon Beef by Pampa	125	0.0	25.0	0.0	ONB		4|4 g	1nkh
+0876941007466	Herbal Tea by Pampa	0	0.0	0.0	0.0	ONB		1.3|1.3 g	1nnu
+0874896008286	Mini Sweet Pepper Seasoning by Pero Family Farms	214	0.0	71.4	0.0	ONB		1.4|1.4 g	1nq4
+0875208000660	Chili Pepper by Gourmet Garden	125	0.0	25.0	0.0	ONB		4|0.75 tsp	1nrc
+0879147009050	Alfredo Pasta Sauce by Kowalski's Markets	264	6.2	3.5	26.4	ONB		114|4 oz	1nze
+0876314000384	Olympos, Sweet Red Peppers by Encore! Specialty Foods Llc	18	0.0	3.6	0.0	ONB		56|56 g	1o1l
+0872824008209	Cheese Crispy Crust Pizza, Cheese by Mr. P's	232	8.4	31.0	8.4	ONB		142|142 g	1o75
+0879890002216	Protein Brownie by Crunchmaster	433	26.7	60.0	8.3	ONB		30|32 thin	1ob2
+0877448006792	Alfredo Sauce by Rana	267	3.3	5.0	25.0	ONB		60|0.25 cup	1oj1
+0879147009067	Soup, Chicken Wild Rice With Bacon by Kowalski's Markets	101	5.7	7.9	4.8	ONB		227|1 cup	1onw
+0874492005108	Double Chocolate Peanut Butter Cups by Theo	622	13.5	35.1	46.0	ONB		37|2 piece	1ot8
+0876247007351	Candifetti Marshmallow Treat Decorations by My Favorite Company	375	0.0	91.7	0.0	ONB		12|12 g	1ou9
+0879826001276	Bright Blue Candy Wafers by Chocomaker Inc.	550	2.5	67.5	30.0	ONB		40|40 g	1oug
+0877448000202	Chicken Marsala Linguine by Rana	156	5.7	15.6	7.3	ONB		192|1 cup	1oyp
+0879147004512	Stuffed Blue Cheese Olives by Kowalski's Markets	200	0.0	6.7	16.7	ONB		15|15 g	1ozw
+0876247001939	Gummy Teddy Bears by My Favorite Company	346	0.0	84.6	0.0	ONB		13|13 g	1p2j
+0872181005453	Demet's, Turtles, Chocolate Collection by Flipz	515	9.1	60.6	30.3	ONB		33|33 g	1p2p
+0870375005050	Detroit-style Deep Dish Pizza, Cheeseburger by Family Finest	264	12.1	26.4	12.9	ONB		140|140 g	1p7b
+0875754008653	Waffle by Bauducco	525	5.0	65.0	27.5	ONB		40|40 g	1pha
+0875754004211	Mini Cake by Bauducco	325	5.0	45.0	12.5	ONB		40|40 g	1pjp
+0874465004848	A Couple of Squares, Sugar Cookie by A Couple Of Squares	467	6.7	73.3	16.7	ONB		30|30 g	1poa
+0877971005231	Salt & Pepper Calamari by Northern Chef	294	9.4	15.3	22.4	ONB		85|85 g	1ppu
+0873983005047	Hi Chew Peg Bag by Morinaga	419	0.0	80.6	9.7	ONB		31|31 g	1pqs
+0877494003974	Pasta Sauce by 1932	64	0.8	6.4	4.0	ONB		125|125 g	1q3p
+0876941005721	Mandarin Oranges Whole Segments in Light Syrup by Pampa	50	0.7	12.1	0.0	ONB		140|140 g	1q8t
+0876045009991	Bbq by Guy Fieri	106	0.0	24.2	0.0	ONB		33|33 g	1qaf
+0879826001986	Chocomaker, Mint Drops Candy by Chocomaker Inc.	525	2.5	70.0	27.5	ONB		40|40 g	1qah
+0877693008053	Maple Go Nuts, Maple by Prana	567	16.7	33.3	46.7	ONB		30|0.25 cup	1qc3
+0870375001878	Pizzas by Family Finest	244	11.7	29.4	8.9	ONB		180|180 g	1qo5
+0874093000021	Fabi-saa, Chochos Lupini Beans by Fabi-Saa	54	1.8	14.3	0.0	ONB		56|56 g	1rkq
+0873603003231	Ester Durum Wheat Semolina Pasta With Dried Vegetable by Borgo De' Medici Srl	357	12.5	71.4	1.8	ONB		56|56 g	1rly
+0871459003108	Key Lime Crumble Duets Coconut Yogurt Alternative & Toppings by Daiya	147	3.5	19.6	7.0	ONB		143|1 container	1rzv
+0874492005412	Extra Dark Vanilla Cocoa Nib Dark Chocolate by Theo	643	10.7	35.7	50.0	ONB		28|28 g	1s3w
+0879890000038	Roasted Garlic Multi-seed Crackers With Sesame, Quinoa, Flax and Amaranth Seeds With a Savory Roasted Garlic Taste by Crunchmaster	467	10.0	66.7	16.7	ONB		30|14 cracker	1s4b
+0876941007671	So Natural, Apple Freeze Dried Slices by Pampa	300	0.0	75.0	0.0	ONB		20|20 g	1sce
+0876941005844	Herring Fillets in Mustard Sauce by Pampa	164	11.8	10.0	9.1	ONB		110|110 g	1t5w
+0879924000256	Pad Thai Stir-fry Sauce by Passage Foods	127	1.6	30.2	0.0	ONB		63|0.25 cup	1t64
+0871459003078	Greek Yogurt by Daiya	97	4.0	8.8	5.3	ONB		227|227 g	1t7j
+0870001000039	Artisana Organics, Raw Coconut Butter, Whole Coconut Puree, Coconut by Artisana	656	6.2	25.0	65.6	ONB		32|32 g	1tp5
+0873922711677	Knodel Bayrisch by Kartoffelland	286	3.6	75.0	0.0	ONB		28|28 g	1tqt
+0876941004809	Della Natura, Artichoke Tapenade by Pampa	133	3.3	10.0	10.0	ONB		30|30 g	1u38
+0877448007010	3 Color 5 Cheese Tortelloni by Rana	250	10.0	36.0	8.0	ONB		100|1 cup	1u6p
+0877448003463	Organic Grilled White Chicken & Cheese Ravioli by Rana	262	13.6	25.2	11.6	ONB		103|1 cup	1u7t
+0879826002389	Chocomaker, 3-d Reindeer Place Card Kit by Chocomaker Inc.	525	5.0	62.5	30.0	ONB		40|40 g	1udu
+0874465002516	Sugar Cookie by A Couple Of Squares	457	5.7	71.4	17.1	ONB		35|35 g	1uel
+0870625002655	Premium Onion Rolls by Laromme	391	9.4	60.9	10.9	ONB		64|64 g	1ugb
+0873934002057	Soy Sauce Original by Aloha	0	0.0	6.7	0.0	ONB		15|15 ml	1uid
+0877965002024	Tofu, Chinese-firm by Sun Luck	82	9.4	2.4	4.1	ONB		85|85 g	1ux0
+0876941008005	Chunk Light Tuna in Vegetable Oil by Pampa	125	21.4	1.8	2.7	ONB		56|56 g	1v05
+0876416091822	Momentum Brands, Mini Candy Canes, Cherry by Momentum Brands	375	0.0	100.0	0.0	ONB		16|16 g	1v1b
+0879890000342	Multi-grain, Crunchy, Baked Crackers With Whole Grains, Seeds and the Taste of Roasted Vegetables by Crunchmaster	400	6.7	80.0	10.0	ONB		30|15 cracker	1v2r
+0876416160795	Hand Decorated Lollipops by Momentum Brands	412	0.0	100.0	0.0	ONB		17|17 g	1vep
+0876941005950	Pepperoncini by Pampa	33	0.0	6.7	0.0	ONB		30|30 g	1vr9
+0879884000938	Blue Mountain Organics, Powerful Trail Mix, Berry by Blue Mountain Organics Llc	368	7.0	35.1	24.6	ONB		57|57 g	1w89
+0877965002109	Sun Luck, Hot Kim Chee, Chilli by Sun Luck	20	1.0	4.0	0.0	ONB		100|3.5 oz	1wf0
+0876314000452	Francesca Di Monte, Aged Balsamic Vinegar of Medena by Encore! Specialty Foods Llc	212	1.3	47.3	0.0	ONB		15|15 ml	1wnf
+0879147003331	Beef Patties by Kowalski's Markets	196	19.6	0.0	12.5	ONB		112|112 g	1ww2
+0877448006174	Roasted Tomato Mozzarella Tortelloni by Rana	232	9.8	32.1	8.0	ONB		112|1 cup	1xfl
+0876681007481	Artisan Pizza Crust by Stonefire	300	8.0	48.0	7.0	ONB		50|0.167 of	1xlg
+0876314002470	Carnaroli Rice by Encore! Specialty Foods Llc	353	5.9	80.4	0.0	ONB		51|51 g	1y04
+0877448000158	Lasagne Sheets by Rana	262	9.5	50.0	2.4	ONB		42|1 sheet	1y51
+0876416148106	Gummy Peach Rings by Momentum Brands	350	5.0	85.0	0.0	ONB		40|40 g	1y55
+0876247003322	Hollow Premium Milk Chocolate Egg by My Favorite Company	528	5.6	61.1	27.8	ONB		36|36 g	1y78
+0876059006689	Sea Scallops Halves by Blue Sea Products	88	16.8	2.6	0.9	ONB		113|4 oz	1ycn
+0872408004924	Turkey Meatballs by Mama	77	7.0	4.2	3.2	ONB		142|142 g	1yex
+0879147003478	Popcorn by Kowalski's Markets	541	10.8	35.1	40.5	ONB		37|37 g	1yox
+0879924000003	Butter Chicken Simmer Sauce by Passage Foods	127	3.2	19.0	5.6	ONB		63|63 g	1yqy
+0879890001691	Protein Brownie Thins by Crunchmaster	400	26.7	60.0	8.3	ONB		30|32 cracker	1yr1
+0872197634982	Iq Accessories Inc., Sprinkles by Iq Accessories	400	0.0	100.0	0.0	ONB		4|4 g	1yyb
+0875208000028	Dill Stir-in Paste by Gourmet Garden	250	0.0	25.0	12.5	ONB		4|0.75 tsp	1yzo
+0876416165523	Momentum Brands, Valentine's Marshmallow Kabob by Momentum Brands	367	3.3	86.7	0.0	ONB		60|60 g	1z0r
+0876045009984	Honey Orange Bbq by Guy Fieri	91	0.0	21.2	0.0	ONB		33|33 g	1z47
+0871459007083	Zesty Cheddar Style Deluxe Cheese Sauce by Daiya	209	1.5	13.4	16.4	ONB		67|14 cup	1zah
+0877971005118	Baby Scallops by Northern Chef	124	24.8	4.4	0.9	ONB		113|113 g	1zcw
+0879275000653	Blue Sky Treats, Matthew's Peanut Butter Bar, Peanut Butter by Blue Sky	444	5.6	83.3	8.3	ONB		18|18 g	1zo7
+0874492000165	Fig Fennel & Almond Dark Chocolate by Theo	491	7.0	45.6	38.6	ONB		57|57 g	200r
+0877971006153	Shrimp Wontons With Szechuan Sauce by Northern Chef	140	5.8	16.4	5.3	ONB		207|1 bowl	20j6
+0876045004590	Guy Fieri, Spicy Tomato Pasta Sauce by Guy Fieri	64	1.6	7.2	3.2	ONB		125|125 g	20jr
+0872181000946	Caramel Sea Salt Covered Pretzels by Flipz	464	7.1	67.9	21.4	ONB		28|28 g	20xl
+0872181006436	Caramel Nut Clusters by Flipz	485	6.1	60.6	24.2	ONB		33|33 g	212d
+0872181007266	Original Milk Chocolate With Creamy Caramel and Premium Pecans, Original Pecan by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	213l
+0872197636870	Fudge Brownie Mix by Iq Accessories	406	3.1	84.4	4.7	ONB		32|0.25 cup	214e
+0879147009920	Cashew Spread by Kowalski's Markets	321	7.1	17.9	25.0	ONB		28|28 g	21hg
+0876941005035	Cuts & Tips Packed From Fresh Asparagus by Pampa	12	1.6	1.6	0.0	ONB		125|125 g	21l9
+0877245006759	Mini Gummi Rings by Dutch Valley Food Distributors	333	5.1	74.4	0.0	ONB		39|39 g	21mn
+0876941007190	Herring Fillets in Mustard Sauce by Pampa	164	11.8	10.0	9.1	ONB		110|110 g	1t5w
+0873521002910	Organic Bar by Organic Food Bar Inc.	456	14.7	50.0	22.1	ONB		68|68 g	220e
+0877448001506	Giovanni Rana, Tortelloni Cheese "delicato", Mild and Creamy by Rana	290	10.0	39.0	10.0	ONB		100|100 g	222o
+0876144001117	Premium Wild Texas Shrimps by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|4 oz	2259
+0879147009432	Tri Potato Salad by Kowalski's Markets	179	0.0	17.9	10.7	ONB		28|28 g	22e0
+0875208001766	Lightly Dried Parsley by Gourmet Garden	0	0.0	0.0	0.0	ONB		0.5|0.5 g	22hi
+0879543003041	Cut Green Beans by First Harvest	12	0.0	2.5	0.0	ONB		120|0.5 cup	22jg
+0876274003418	Global Brands, Alphabet Cookies by Global	467	6.7	76.7	15.0	ONB		30|30 g	22li
+0877448003388	Portobello Mushroom Ravioli by Rana	224	10.3	29.0	8.4	ONB		107|107 g	22lx
+0879147003218	Horseradish Aioli by Kowalski's Markets	536	0.0	7.1	53.6	ONB		28|28 g	22ok
+0874492001933	Theo, 70% Dark Chococlate, Sea Salt by Theo	476	7.1	50.0	38.1	ONB		42|42 g	22ue
+0877099000149	Sunstart Quality Bakers, Ginger Golen Crunch Cookie by Sunstart Quality Bakers	512	6.0	54.2	24.1	ONB		16.6|1 cookie	22v2
+0879884002772	Blue Mountain Organics, Mulberries by Blue Mountain Organics Llc	329	10.7	78.6	3.6	ONB		28|28 g	22xg
+0879275000158	Blue Sky Treats, Butterscotch Buttons by Blue Sky	400	0.0	100.0	0.0	ONB		15|15 g	23bm
+0873603002388	White Truffle Sauce by Borgo De' Medici Srl	200	0.0	0.0	20.0	ONB		10|2 tsp	23gg
+0877245006070	Dutch Valley Food Distributors, Mini Dark Chocolate Buckeyes, Peanut Butter by Dutch Valley Food Distributors	550	7.5	57.5	32.5	ONB		40|40 g	23h5
+0876941004571	Pampa, Asparagus Spears by Pampa	12	1.6	1.6	0.0	ONB		125|125 g	23ic
+0876941007718	Clover Valley, Round Crackers, Garlic Butter by Pampa	480	8.0	64.0	20.0	ONB		25|25 g	23j7
+0878397004785	Lentil Curry, Creamy Lentil Spread by Tofutown North America	133	3.3	16.7	6.7	ONB		30|30 g	23jg
+0876059007211	Salmon Fillets by Blue Sea Products	88	16.8	0.0	2.2	ONB		113|113 g	23jy
+0876045003036	Mario Batali, Pasta Sauce, Marinara by Guy Fieri	56	1.6	4.8	3.2	ONB		125|125 g	23oz
+0876941006636	Minute Corn N the Cob by Pampa	93	3.3	18.0	1.3	ONB		150|150 g	23vj
+0873668000695	Four Berry Mix by Nature's Touch	50	0.7	12.1	0.4	ONB		140|1 cup	23wb
+0875754009926	Chocolate Chips Mini Panettone by Bauducco	412	8.8	47.5	21.2	ONB		80|1 cake	23xe
+0873204000943	Coco Aminos by Big Tree Farms	167	0.0	46.7	0.0	ONB		15|15 ml	2429
+0874492003579	Theo, Organic & Fair Trade, Dark Chocolate, Cranberry Orange by Theo	488	4.7	58.1	32.6	ONB		43|43 g	2441
+0876045446482	Sorbetto by Guy Fieri	119	1.7	25.4	2.1	ONB		118|118 ml	2467
+0879884001898	Blue Mountain Organics, Organic Cashew Creamery, Mint Cocoa Chip by Blue Mountain Organics Llc	240	4.0	23.0	16.0	ONB		100|100 g	24c4
+0879147004055	Jam by Kowalski's Markets	250	0.0	65.0	0.0	ONB		20|20 g	24d3
+0879890001332	Tuscan Peasant Crackers, Garlic & Italian Herb by Crunchmaster	400	6.7	83.3	6.7	ONB		30|13 cracker	24j9
+0876681004213	Naan Dippers Original Authentic Flatbreads by Stonefire	300	8.0	52.0	7.0	ONB		50|5 piece	24pc
+0877448002596	Chicken & Cheese Ravioli by Rana	274	13.2	28.3	8.5	ONB		106|106 g	24rl
+0872408001213	Orecchiette Pasta With Broccoli and Pork Meatballs by Mama	212	7.8	23.3	9.9	ONB		283|283 g	24x0
+0876063001779	Toasted Almond Real Plant-powered Protein Shake by Muscle Milk	45	5.6	5.3	0.0	ONB		355|12 fl oz	2542
+0876541000003	Extra Long Grain Rice by El Jarro	333	6.7	77.8	0.0	ONB		45|0.25 cup	2599
+0877245005189	Crunchy Nut Delight Snack Mix by Dutch Valley Food Distributors	533	13.3	46.7	33.3	ONB		30|30 g	25bf
+0879924002366	Chipotle Lime Simmer Sauce, Mild by Passage Foods	56	1.6	9.5	1.6	ONB		63|63 g	25e7
+0874896008293	Green Bean Seasoning by Pero Family Farms	300	0.0	100.0	0.0	ONB		1|1 g	25gi
+0879826007162	Flavored Decorating Sugar by Chocomaker Inc.	375	0.0	75.0	0.0	ONB		4|4 g	25ry
+0873668000688	Blueberries by Nature's Touch	50	0.7	12.1	0.7	ONB		140|1 cup	25ta
+0872824007073	Mr. P's, Pizza Bites, Cheese by Mr. P's	211	9.2	34.5	4.2	ONB		142|142 g	25wn
+0876247004022	The Yak Pack, Talking Key Chain Candy Caddy by My Favorite Company	375	0.0	87.5	0.0	ONB		8|8 g	25wr
+0879826001948	Purple Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	25yc
+0876941005493	Pampa, Herring Fillets in Paprika Sauce by Pampa	147	11.2	7.7	8.2	ONB		170|170 g	2636
+0876941008395	Boiled Oysters by Pampa	125	16.1	1.8	5.4	ONB		56|0.25 cup	26b1
+0879884001553	Blue Mountain Organics, Love Raw Foods, Almond Butter, Unsalted by Blue Mountain Organics Llc	562	21.9	18.8	50.0	ONB		32|32 g	26ba
+0876274001810	Global Brands, Snak Time Stack Pack Crackers, Cheddar Cheese by Global	462	7.7	61.5	23.1	ONB		26|26 g	26bc
+0875754006895	Vanilla Panetonne by Bauducco	398	6.0	49.4	19.3	ONB		83|0.167 cake	26cp
+0877693008527	Chia Balance Dark Chocolate Bark With Caramelized Coconut & Probiotic Chia, Chia Balance by Prana	475	10.0	52.5	35.0	ONB		40|40 g	26ei
+0876416167077	Momentum Brands, Milk Chocolate Bunnies by Momentum Brands	562	6.2	58.3	33.3	ONB		48|6 piece	26hn
+0872134000801	Plaza Mayor, Fig Cake With Almonds by Plaza Mayor	321	3.6	64.3	5.4	ONB		28|2 tbsp	26py
+0877464000125	Grilled Caramelized Onions by Castellino	122	2.5	15.0	7.5	ONB		40|40 g	26rt
+0879924002458	Mild Satay Chicken Stir-fry Sauce by Passage Foods	175	3.2	31.8	5.6	ONB		63|63 g	26va
+0877448003067	Organic Ravioli Pasta by Rana	208	8.3	33.3	4.2	ONB		120|120 g	26ys
+0872181007273	Caramel Nut Clusters Candy by Flipz	515	6.1	60.6	30.3	ONB		33|33 g	278q
+0876144004385	Wild Peeled Shrimp by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|113 g	279c
+0879147003683	Kowalski's Markets, Rolled Cookies, Butter Oat by Kowalski's Markets	469	6.2	65.6	21.9	ONB		32|32 g	27ar
+0876045004132	Original Salsa by Guy Fieri	54	0.0	7.1	1.8	ONB		28|2 tbsp	27cl
+0872181005644	Demets Turtles Brand Caramel Nut Clusters by Flipz	515	6.1	60.6	30.3	ONB		33|33 g	27kt
+0876274004019	Teddy Bear Cookies by Global	464	7.1	75.0	17.9	ONB		28|28 g	27l9
+0876063006200	Muscle Milk, Smoothie Yogurt Protein Shake, Strawberry Banana by Muscle Milk	55	5.3	6.1	0.9	ONB		473|16 fl oz	27pa
+0876941004137	Pampa, Peach Slices in Light Syrup by Pampa	50	0.7	12.1	0.0	ONB		140|140 g	27sz
+0879890002018	Multiseed Crackers by Crunchmaster	433	10.0	70.0	15.0	ONB		30|13 cracker	27uj
+0874465005203	A Couple of Squares, Ghostly Goodies Sugar Cookies by A Couple Of Squares	476	7.1	71.4	16.7	ONB		42|42 g	27uk
+0879147009678	Tzatziki Sauce by Kowalski's Markets	54	3.6	7.1	0.0	ONB		28|28 g	281p
+0872408004740	Turkey Meatballs by Mama	77	7.0	4.2	3.2	ONB		142|142 g	1yex
+0876941004144	Strawberry in Light Syrup by Pampa	64	0.7	15.0	0.0	ONB		140|140 g	283f
+0879890001974	Multi-seed Crackers, Roasted Garlic by Crunchmaster	433	10.0	73.3	13.3	ONB		30|14 cracker	28ac
+0871459000213	Provolone Style Slices by Daiya	273	22.7	22.7	22.7	ONB		22|1 slice	28bi
+0872181000243	Flipz, Birthday Cake by Flipz	464	3.6	71.4	21.4	ONB		28|28 g	28dp
+0877448004941	Organic Butternut Squash Ravioli by Rana	224	7.5	34.6	6.5	ONB		107|1 cup	28ij
+0877464000941	Castellino, Grilled Artichokes by Castellino	115	1.9	11.1	7.4	ONB		54|54 g	28na
+0879890001301	Protein Snack Crackers, Sea Salt by Crunchmaster	433	16.7	66.7	11.7	ONB		30|32 cracker	28o9
+0877464000071	Grilled Eggplants by Castellino	90	0.0	7.5	7.5	ONB		40|40 g	28pd
+0876416156866	Momentum Brands, Chocolate Truffles by Momentum Brands	567	5.0	58.3	35.0	ONB		60|60 g	295r
+0877448000196	Chicken Florentine Fettuccine by Rana	164	6.4	15.2	8.8	ONB		171|1 cup	299r
+0872629009449	Orange-a-go-go Gourmet Handcrafted Chocolate by Chuao Chocolatier	475	5.0	52.5	37.5	ONB		40|40 g	29ds
+0870375003001	Crispy Edge Pan Pizza by Family Finest	216	12.1	24.1	7.8	ONB		116|116 g	29fh
+0876247008068	Pirate Pooper by My Favorite Company	375	0.0	87.5	0.0	ONB		8|8 g	29i1
+0876416157054	Momentum Brands, Potato Crisps, Bbq by Momentum Brands	500	3.6	64.3	25.0	ONB		28|28 g	29kv
+0876941007176	Hot Dog Relish by Pampa	133	0.0	26.7	0.0	ONB		15|1 tbsp	29nl
+0876941007985	Sauerkraut by Pampa	33	3.3	3.3	0.0	ONB		30|30 g	2a0e
+0879147003492	Free Range Egg Salmon Salad by Kowalski's Markets	250	17.9	7.1	14.3	ONB		28|28 g	2a0q
+0876941000573	Pampa, Vanilla Frosting by Pampa	412	0.0	70.6	14.7	ONB		34|34 g	2acu
+0876941000580	Pampa, Soft and Creamy Cream Cheese Frosting, Cream Cheese by Pampa	412	0.0	70.6	14.7	ONB		34|34 g	2agk
+0879147002778	Salad Dressing by Kowalski's Markets	390	0.0	26.7	30.0	ONB		30|30 ml	2akf
+0870001000060	Organic Coconut Oil by Artisana	857	0.0	0.0	100.0	ONB		14|14 ml	2aql
+0877965000594	Chantaboon Rice Stick by Sun Luck	357	7.1	80.4	0.0	ONB		56|56 g	2ari
+0877448000226	Shrimp Scampi Fettuccine by Rana	111	5.3	14.6	4.1	ONB		171|1 cup	2az7
+0874492001995	Theo, Dark Chocolate, Congo Vanilla Nib by Theo	476	7.1	50.0	38.1	ONB		42|42 g	2b04
+0877448008772	Maine Lobster by Rana	243	9.7	34.0	8.7	ONB		103|1 cup	2b3m
+0876941006780	Mix Fruit in Light Syrup by Pampa	71	0.0	15.9	0.0	ONB		113|113 g	2b8m
+0873668000701	Sliced Strawberries, Cultivated Blueberries, Dark Sweet Cherries, Sour Cherries, Blackberries Antioxidant Fruit Blend by Nature's Touch	50	0.7	12.1	0.4	ONB		140|140 g	2bgt
+0872197634371	Light Green Sugar Sprinkles by Iq Accessories	400	0.0	100.0	0.0	ONB		4|4 g	2bhs
+0877693008473	Inca Trail Dark Chocolate Bark Cranberries, Nuts & Seeds, Inca Trail by Prana	550	7.5	42.5	45.0	ONB		40|4 piece	2big
+0876416149721	Momentum Brands, Milk Chocolate by Momentum Brands	562	6.2	58.3	33.3	ONB		48|48 g	2bo3
+0879147009036	Free Range Egg Salad by Kowalski's Markets	179	10.7	10.7	16.1	ONB		28|28 g	2bro
+0876941007367	Giardiniera Pickled Mix Vegetables by Pampa	16	0.0	0.0	0.0	ONB		32|32 g	2bxe
+0872181006115	Turtles the Original Caramel Nut Cluster by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	2c6r
+0877245517774	Patriotic Frosted Pretzels by Dutch Valley Food Distributors	525	2.5	65.0	30.0	ONB		40|40 g	2cgg
+0879890000496	Crunchmaster, Cheezy Crisps Crackers, Cheddar by Crunchmaster	400	6.7	76.7	10.0	ONB		30|60 cracker	2cir
+0873668003986	Lemon Slices With Peel by Nature's Touch	40	2.0	12.0	0.0	ONB		50|5 piece	2cjp
+0876247004527	Decorated Milk Chocolate Crown by My Favorite Company	525	5.0	62.5	30.0	ONB		40|40 g	2clj
+0874492005375	Hazelnut Crisp by Theo	607	7.1	46.4	42.9	ONB		28|0.333 bar	2cti
+0876063811705	Fast Twitch - Strawberry Watermelon by Muscle Milk	3	0.0	0.0	0.0	ONB		355|1 bottle	2d3g
+0878433003024	Mixed Vegetables by Richfield Farms	36	0.8	7.2	0.0	ONB		125|125 g	2d3h
+0879147003614	Kowalski's Markets, Santas Milk Chocolate by Kowalski's Markets	543	8.6	57.1	34.3	ONB		35|35 g	2d6v
+0875754000022	Wafer, Strawberry by Bauducco	533	3.3	66.7	26.7	ONB		30|30 g	2dkj
+0872058612067	Classics Cocoa Mix by Land Lakes	400	8.6	74.3	7.1	ONB		35|35 g	2dq9
+0879147004048	Black Raspberry Seedless Jam by Kowalski's Markets	250	0.0	65.0	0.0	ONB		20|1 tbsp	2e0f
+0873668003283	Individually Quick Frozen Organic Mangolicious Blend Mango Chunks, Sliced Bananas & Sliced Strawberries, Mangolicious Blend by Nature's Touch	64	0.7	15.7	0.0	ONB		140|1 cup	2e1c
+0877245503845	Dutch Valley Food Distributors, Snow Flurry Gummies by Dutch Valley Food Distributors	300	5.0	70.0	0.0	ONB		40|40 g	2e2j
+0876681000468	Stonefire, Tandoor Baked Naan by Stonefire	302	7.9	47.6	7.9	ONB		63|0.5 naan	2e4t
+0876045003272	Sorbetto by Guy Fieri	119	1.7	25.4	2.1	ONB		118|118 ml	2467
+0879826006219	Dipping Wafers by Chocomaker Inc.	600	6.7	53.3	40.0	ONB		15|15 g	2eem
+0877693008206	Organic Hula Dry Roasted Coconut Chips by Prana	567	6.7	46.7	43.3	ONB		30|30 g	2ej9
+0877448001513	Giovanni Rana, Ravioli, Cheese "delicato" by Rana	292	9.7	33.6	11.5	ONB		113|113 g	2ekw
+0876416196312	Momentum Brands, Chocolate Star and Ornaments by Momentum Brands	571	3.6	60.7	33.9	ONB		56|56 g	2ep1
+0879026031011	Bono Castelvetrano Sicilian Whole Green by Bano	200	0.0	13.3	13.3	ONB		15|3 piece	2eue
+0874492005894	Organic Milk & Cookies Chocolate by Theo	577	7.7	50.0	38.5	ONB		26|0.333 bar	2ewf
+0875045188569	Uncured Hickory Smoked Beef 'n Cheddar Sausage by Thousand Hills Cattle Company	286	16.7	1.2	22.6	ONB		84|84 g	2f1k
+0872181006313	Milk Chocolate Covered Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|28 g	2fmo
+0876063007559	Muscle Milk, Organic Non Dairy Protein Shake, Chocolate by Muscle Milk	48	5.6	3.7	1.1	ONB		355|12 fl oz	2fp2
+0872016001209	Fig Fruit Paste by Rutherford & Meyer	333	0.0	83.3	0.0	ONB		6|0.2 oz	2fqk
+0874492002282	Cocoa Nibs by Theo	536	10.7	28.6	53.6	ONB		28|0.25 cup	2fqv
+0876416148083	Momentum Brands, Fruitee Gummee Jelly Bean Candy by Momentum Brands	375	0.0	92.5	0.0	ONB		40|40 g	2gb7
+0876274001070	Global Brands, Learning Tree, Alphabet and Number Cookies by Global	467	6.7	76.7	15.0	ONB		30|30 g	2gbi
+0876681009034	Naan Crisps by Stonefire	400	6.7	60.0	16.7	ONB		30|10 cracker	2gcb
+0876416167442	Marshmallow Pop by Momentum Brands	333	1.7	83.3	0.0	ONB		60|60 g	2gpj
+0875208001247	Lightly Dried Parsley by Gourmet Garden	0	0.0	0.0	0.0	ONB		0.5|0.5 g	22hi
+0879924003189	Jamaican Jerk Cooking Sauce by Passage Foods	79	1.6	12.7	4.0	ONB		63|63 g	2gyl
+0872629003546	Cheeky Cheeky Churro by Chuao Chocolatier	550	7.5	60.0	30.0	ONB		40|1.4 oz	2h39
+0876941009644	Mini Chocolate Chip Cookies, Mini Chocolate Chip by Pampa	469	6.2	68.8	18.8	ONB		32|32 g	2h75
+0877448002749	Organic Peanut Squash Ravioli by Rana	206	7.5	32.7	3.7	ONB		107|107 g	2h8q
+0874492004392	Cinnamon Horchata 45% Milk Chocolate by Theo	566	7.5	50.9	37.7	ONB		53|53 g	2hal
+0877245503371	Easter Jelly Mix by Dutch Valley Food Distributors	342	0.0	86.8	0.0	ONB		38|38 g	2hte
+0879890002506	Avocado Toast Guacamole by Crunchmaster	433	6.7	76.7	10.0	ONB		30|12 cracker	2hua
+0874492000073	Bread & Chocolate by Theo	456	5.3	47.4	33.3	ONB		57|57 g	2hx1
+0879826004116	Pink Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	2i02
+0872181005309	Chocolate by Flipz	485	6.1	63.6	24.2	ONB		33|33 g	2i9p
+0876314001213	Los Villares, Sweet Pedra Ximenez Vinegar by Encore! Specialty Foods Llc	80	0.0	20.0	0.0	ONB		15|15 ml	2i9u
+0873668001159	Individually Quick Frozen Organic Very Berry Burst Strawberries, Cultivated Blueberries, Blackberries & Raspberries, Very Berry Burst by Nature's Touch	50	0.7	12.1	0.4	ONB		140|1 cup	2ifp
+0870001000664	Raw Walnut Butter by Artisana	625	15.6	18.8	56.2	ONB		32|32 g	2igo
+0878397004709	Creamy Sunflower Spread by Tofutown North America	347	6.7	10.0	33.3	ONB		30|30 g	2ik4
+0876274003890	Alphabet and Number Cookies by Global	471	5.9	76.5	14.7	ONB		34|34 g	2ixj
+0874093000267	Barley by Fabi-Saa	106	1.8	23.9	0.0	ONB		113|4 oz	2iy7
+0872629003829	Chocolate Bar, Salted Caramel Dreamin by Chuao Chocolatier	525	7.5	57.5	32.5	ONB		40|40 g	2j1b
+0877811000693	Marshmallow by Plush Puffs	318	0.0	81.8	0.0	ONB		22|22 g	2j4r
+0876891002481	Raw Shrimp by Atlas Bay	71	16.1	0.0	0.9	ONB		112|112 g	2jcx
+0876941001600	Clover Valley, 100% Extra Virgin Olive Oil by Pampa	800	0.0	0.0	93.3	ONB		15|15 ml	2jhz
+0874896007623	Snipped Yellow Beans by Pero Family Farms	29	2.4	7.1	0.0	ONB		85|85 g	2jno
+0876941002225	Lemon Juice by Pampa	0	0.0	0.0	0.0	ONB		5|5 ml	2jvv
+0876941007237	Saltine Crackers by Pampa	389	11.1	77.8	8.3	ONB		18|18 g	2jx5
+0877965002017	Tofu, Japanese-traditional by Sun Luck	71	8.2	1.2	3.5	ONB		85|85 g	2jyb
+0876274000851	Tea Bags With String & Tag by Global	0	0.0	0.0	0.0	ONB		1|1 g	2kku
+0878326000024	Mint & Chocolate Hot Cocoa Mix, Mint & Chocolate by Land O Lakes	400	8.6	74.3	7.1	ONB		35|1 packet	2krd
+0874492001056	Salted Caramel Vanilla Milk Chocolate by Theo	400	1.7	46.7	23.3	ONB		60|60 g	2kx5
+0876063007856	Café Mocha Plant Based Protein Shake by Muscle Milk	48	6.1	5.8	0.8	ONB		330|330 ml	2l1v
+0872197634395	Pastel Flower Shapes Sprinkles by Iq Accessories	400	2.5	90.0	5.0	ONB		4|4 g	2l5l
+0877448002817	Asparagus Ravioli by Rana	235	9.8	35.3	7.8	ONB		102|102 g	2lag
+0879826001566	Green Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	2lgm
+0872181003770	Demet's, Turtles, Caramel Nut Cluster Chocolate, Peanut by Flipz	485	9.1	60.6	27.3	ONB		33|33 g	2ljh
+0874492004538	Chocolate (dark) - Turmeric Spice by Theo	558	9.3	48.8	37.2	ONB		43|43 g	2lkb
+0872181005651	De Met's, Turtles Brand Caramel Nut Clusters, Original by Flipz	515	6.1	60.6	30.3	ONB		33|33 g	2lkk
+0872181006160	Demet's, Turtles, Caramel Nut Cluster by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	2lqo
+0872181007846	Flipz, Pretzels, Chocolate Mint by Flipz	464	3.6	75.0	21.4	ONB		28|28 g	2lwk
+0879147004109	Mild Salsa by Kowalski's Markets	54	0.0	7.1	3.6	ONB		28|2 tbsp	2lwo
+0876941004328	Garlic in Brune by Pampa	133	6.7	26.7	0.0	ONB		15|3 clove	2lz9
+0876314001954	Los Villares, Vinegar, Sweet Raspberry by Encore! Specialty Foods Llc	80	0.0	20.0	0.0	ONB		15|15 ml	2m2l
+0879890001110	Sweet Potato & Sunflower Crunchy Oven Baked Crackers by Crunchmaster	433	6.7	80.0	8.3	ONB		30|13 cracker	2m39
+0874465004176	A Couple of Squares, Sugar Cookie by A Couple Of Squares	467	6.7	73.3	16.7	ONB		30|30 g	1poa
+0879890000168	Snack Crackers by Crunchmaster	467	10.0	66.7	16.7	ONB		30|30 cracker	2m67
+0876045006457	Marinara by Guy Fieri	56	1.6	6.4	3.2	ONB		125|0.5 cup	2m8i
+0875754003382	Coconut Cookies by Bauducco	433	10.0	66.7	15.0	ONB		30|30 g	2mg7
+0876274002299	Crackers by Global	500	7.1	64.3	25.0	ONB		28|28 g	2mof
+0870001000022	Artisana Organics, Raw Cashew Nut Butter by Artisana	562	18.8	31.2	43.8	ONB		32|32 g	2mws
+0872824008834	Pepperoni Crispy Crust Pizza by Mr. P's	265	8.2	32.0	12.2	ONB		147|147 g	2mze
+0876063007894	Toasted Almond Plant-based Protein Shake, Toasted Almond by Muscle Milk	48	6.1	5.5	0.8	ONB		330|330 ml	2n0b
+0876941007206	Smoked Herring Fillets in Oil by Pampa	355	11.8	5.5	31.8	ONB		110|110 g	2n5v
+0878397004075	Smoked Veggie Frankfurters by Tofutown North America	255	27.3	9.1	12.7	ONB		55|1 sausage	2nbi
+0879147003355	Sea Salt Caramel Sauce by Kowalski's Markets	429	0.0	68.6	17.1	ONB		35|2 tbsp	2nh1
+0870375001236	Supreme Pizza by Family Finest	221	10.4	25.2	9.2	ONB		163|163 g	2nh6
+0879147003928	Kowalski's Markets, Foiled Rabbits Milk Chocolate by Kowalski's Markets	543	8.6	57.1	34.3	ONB		35|35 g	2nqv
+0879826012159	Halloween Mix by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|1 tsp	2o7w
+0872824008841	Crispy Crust Pizza Cheeseburger by Mr. P's	252	8.8	32.0	10.2	ONB		147|147 g	2oen
+0877708005886	Chocolate Bar by Mariebelle	505	5.0	60.0	35.0	ONB		40|40 g	2oh2
+0875754000152	Bauducco, Whole Wheat Toast by Bauducco	389	14.8	59.3	9.3	ONB		27|27 g	2ovg
+0876063007610	Organic Protein Shake by Muscle Milk	49	6.2	3.3	1.2	ONB		244|244 ml	2p4w
+0876247006224	Edible Decor by My Favorite Company	375	0.0	75.0	12.5	ONB		4|4 g	2p6p
+0877693008015	Organic Whole White Chia by Prana	450	16.7	43.3	30.0	ONB		30|3 tbsp	2pph
+0875839001180	Chocostyle, Choco Textese, Chocolate by Chocostyle	450	5.0	50.0	26.7	ONB		60|60 g	2ppr
+0876314000612	White Wine Vinegar by Encore! Specialty Foods Llc	0	0.0	0.0	0.0	ONB		15|1 tbsp	2pqm
+0870953001368	Salmon Asparagus Crostini by Vip Seafood	223	16.9	9.5	12.8	ONB		148|148 g	2pqs
+0873668001180	Individually Quick Frozen Organic Mango Chunks by Nature's Touch	57	0.7	15.0	0.4	ONB		140|140 g	2ptf
+0873668002439	Frozen Avocados by Nature's Touch	167	3.3	10.0	15.0	ONB		30|30 g	2pti
+0873204000097	Big Tree Farms, Raw Cacao Butter by Big Tree Farms	900	0.0	0.0	100.0	ONB		14|14 g	2q1v
+0874896008262	Mini Sweet Pepper Seasoning by Pero Family Farms	214	0.0	71.4	0.0	ONB		1.4|1.4 g	1nq4
+0873036000050	Marinara Sauce by Penne Lane Pasta Co	48	1.6	6.4	2.4	ONB		125|125 g	2q4b
+0879884000969	Raw & Organic, Autumn Blend Trail Mix by Blue Mountain Organics Llc	500	10.7	46.4	32.1	ONB		28|28 g	2q63
+0876045610524	Truffle Creama by Guy Fieri	177	3.2	4.8	14.5	ONB		62|62 g	2qb3
+0876045004033	Pacific Rim Asian Bbq & Work Sauce by Guy Fieri	143	0.0	35.7	0.0	ONB		28|28 g	2qmq
+0870625004949	Premium Challah Bread by Laromme	302	7.0	51.2	7.0	ONB		43|43 g	2qmy
+0876941006797	Diced Pear in Light Syrup by Pampa	62	0.0	15.0	0.0	ONB		113|113 g	2r02
+0877448003531	Cheese & Uncured Bacon, Ravioli by Rana	301	12.4	32.7	11.5	ONB		113|1 cup	2r05
+0876314002333	Tuscan Soup With Fresh Tomato & Spinach by Encore! Specialty Foods Llc	94	2.9	10.6	4.5	ONB		245|245 g	2r52
+0879826002242	Choco Maker, Dipping Candy Bar, Milk Chocolate by Chocomaker Inc.	525	5.0	62.5	30.0	ONB		40|40 g	2ra1
+0877371001260	Bistro Dark Chocolate Bar by Chocolat Moderne	317	4.3	21.7	26.1	ONB		23|23 g	2rfc
+0879147003935	Kowalski's Markets, Foiled Chicks by Kowalski's Markets	556	8.3	58.3	33.3	ONB		36|36 g	2rgb
+0879884002512	Blue Mountain Organics, Short Grain Brown Rice Flour by Blue Mountain Organics Llc	351	7.0	75.4	2.6	ONB		57|57 g	2rgk
+0879826003010	Choco Maker, Green Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	2rm8
+0873983005016	Morinaga, Hi-chew, Fruit Chews, Strawberry by Morinaga	425	2.5	82.5	8.8	ONB		40|40 g	2rvo
+0877448002992	Meat Sauce 'bolognese' by Rana	112	8.8	3.2	7.2	ONB		125|125 g	2s0r
+0878532000030	Gourmet Cooking by Cia Introductora De Buenos Aires S.A.	0	0.0	0.0	0.0	ONB		1.5|1.5 g	2s1b
+0876274003944	Traditional Butter Cookies by Global	500	6.7	66.7	23.3	ONB		30|30 g	2s3m
+0876941002409	Fruit & Grain Cereal Bars by Pampa	464	7.1	75.0	14.3	ONB		28|28 g	2s4d
+0879826001610	Choco Maker, Blue Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	2sgt
+0878397004013	Cowgirl Veggie Steak by Tofutown North America	267	29.5	10.5	13.3	ONB		105|105 g	2spi
+0874875005466	Sliced Carrots by Sprouts	25	0.8	5.0	0.0	ONB		120|120 g	2sru
+0872181006580	Pecans Chocolate Caramel Truffles by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	2sth
+0879924006241	Veg Curry Bowl by Passage Foods	157	3.6	24.6	4.3	ONB		280|280 g	2swy
+0876941007510	Sweet Banana Pepper Rings by Pampa	17	0.0	3.3	0.0	ONB		30|30 g	2t1x
+0876247001137	Monster Pooper With Candy Treats by My Favorite Company	400	0.0	100.0	0.0	ONB		5|7 piece	2t48
+0879826001870	Choco Maker, Candy Drop, Mint by Chocomaker Inc.	512	2.3	72.1	25.6	ONB		43|43 g	2t61
+0872181006054	Caramel Nut Clusters by Flipz	485	6.1	60.6	24.2	ONB		33|33 g	212d
+0875208001223	Basil Lightly Dried by Gourmet Garden	0	0.0	0.0	0.0	ONB		0.6|0.6 g	2tgv
+0876593002147	Green Mango With Hot Sauce by Nueva Cosecha	57	0.0	13.0	0.0	ONB		100|100 g	2u1w
+0877448004750	Fettuccine by Rana	305	11.6	54.7	2.6	ONB		95|95 g	2ulr
+0877448003579	Mozzarella Cheese by Rana	301	11.5	32.7	12.4	ONB		113|1 cup	2up2
+0872181007181	Pecan Chocolate Caramel by Flipz	515	6.1	60.6	30.3	ONB		33|33 g	2uqx
+0872181004418	Almond Pecan Crunch, Almond by Flipz	607	17.9	32.1	42.9	ONB		28|28 g	2uyx
+0873603007789	Organic Germ Wheat Semolina Pasta With Vegetables by Borgo De' Medici Srl	373	3.6	53.0	14.5	ONB		83|83 g	2v1o
+0872197632520	Pink Sugar by Iq Accessories	400	0.0	100.0	0.0	ONB		4|4 g	2v7m
+0876941005820	Herring Fillets in Paprika Sauce by Pampa	145	10.9	7.3	8.2	ONB		110|110 g	2vdr
+0870700000019	Ballymaloe, Sauce, Original by Ballymaloe	200	0.0	40.0	0.0	ONB		15|1 tbsp	2vl7
+0879890001318	Roasted Garlic Protein Snack Crackers by Crunchmaster	400	16.7	70.0	6.7	ONB		30|32 cracker	2vle
+0875083000106	Casale Toscano Risotto by Casale Toscano	333	6.7	75.6	0.0	ONB		45|45 g	2vmx
+0874492003784	45% Milk Chocolate, Lemon by Theo	581	7.0	48.8	39.5	ONB		43|43 g	2vuy
+0877464000231	Pitted Green Olives Stuffed With Lemon Cream by Castellino	167	0.0	6.7	20.0	ONB		15|2 olive	2vvg
+0876416157566	Tresor Dore, Seashells Chocolate, Fine Belgian by Momentum Brands	578	6.7	51.1	37.8	ONB		45|45 g	2vzq
+0873668001227	Individually Quick Frozen Strawberries, Cultivated Blueberries, Blackberries & Raspberries, Very Berry Burst by Nature's Touch	50	0.7	12.1	0.4	ONB		140|1 cup	2w5o
+0870375005074	Motor City Pizza co by Family Finest	281	12.6	25.2	14.1	ONB		135|0.167 pizza	2w5r
+0877448007218	Spinach and Ricotta Ravioli by Rana	214	8.7	32.0	5.8	ONB		103|1 cup	2wf1
+0877448004774	Pappardelle by Rana	271	10.6	50.6	2.4	ONB		85|1 cup	2whw
+0874093000090	Giant White Corn by Fabi-Saa	351	5.2	77.6	2.1	ONB		42.5|42.5 g	2wix
+0876045006662	Tuscan Wheat Semolina Pasta by Guy Fieri	357	10.7	75.0	1.8	ONB		56|0.5 cup	2wjm
+0876247009607	Treat Street, Minions Mini Bites Milk Chocolates by My Favorite Company	484	6.5	61.3	25.8	ONB		31|31 g	2wlf
+0870375001816	Pepperoni Pizzas by Family Finest	247	11.8	29.8	9.6	ONB		178|178 g	2wlx
+0877464000255	Pitted Green Olives Calabrese Style by Castellino	233	0.0	6.7	23.3	ONB		15|2 olive	2wnc
+0878849000228	Pineland Farms Creamery, Bacon Swiss Spreadable Cheese by Pineland Farms	321	14.3	10.7	21.4	ONB		28|28 g	2wvs
+0875754007090	Mini Toast by Bauducco	375	12.5	68.8	6.2	ONB		16|16 g	2wyu
+0879147004031	Jelly by Kowalski's Markets	250	0.0	65.0	0.0	ONB		20|20 g	2x1b
+0874492001704	Chocolate Organic Salted Almond Percentage Dark Chocolate Bar by Theo	607	10.7	46.4	42.9	ONB		28|28 g	2xip
+0877448004835	Maine Lobster & Cheese Ravioli, Maine Lobster & Cheese by Rana	260	11.0	35.0	10.0	ONB		100|1 cup	2xjf
+0876314002326	Minestrone Soup by Encore! Specialty Foods Llc	110	2.9	10.6	6.1	ONB		245|245 g	2xk9
+0875754003039	Sandwich Cookies by Bauducco	485	6.1	66.7	21.2	ONB		33|3 piece	2xl5
+0872181000083	Milk Chocolate Covered Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|28 g	2fmo
+0872410000150	Jessica's Brick Oven, Olive Focaccia by Jessica's Brick Oven	341	8.0	56.1	7.0	ONB		49.9|49.9 g	2xq3
+0877240755683	Candy by Dutch Valley Food Distributors	342	2.6	81.6	1.7	ONB		38|38 g	2xt0
+0870004026586	Klas Sarrjevo, Jaro Vaffle, Jaro Rum by Klas D.D. Sarajevo	462	5.3	50.0	27.6	ONB		38|38 g	2xwc
+0871459003139	Salted Caramel Crunch Duets by Daiya	159	4.1	20.0	7.6	ONB		145|1 container	2y3n
+0873668000824	Strawberry Blueberry Diced Strawberries, Cultivated Blueberries Blend by Nature's Touch	43	0.7	10.0	0.0	ONB		140|140 g	2y5r
+0874918000519	Pineapple Raisin Custard Bun by Sogo Bakery	415	9.9	58.4	10.6	ONB		142|142 g	2y64
+0875754004457	Low Fat Toast by Bauducco	300	10.0	56.7	5.0	ONB		30|4 piece	2yer
+0879826001979	Chocomaker, Mint Drops, Mint by Chocomaker Inc.	525	2.5	70.0	27.5	ONB		40|40 g	2yfl
+0872410001300	Tuscan White Bread by Jessica's Brick Oven	263	7.9	52.6	0.0	ONB		38|38 g	2yjh
+0872629003836	Sun Kissed Coconut Bar by Chuao Chocolatier	550	7.5	50.0	37.5	ONB		40|1.4 oz	2yl2
+0874465005463	A Couple of Squares, Love Sugar Cookie by A Couple Of Squares	467	6.7	73.3	16.7	ONB		30|30 g	2yva
+0872181004777	Demet's, Turtles, Nut Cluster, Sweetheart Mix Candy, Original Caramel, Pecan, White Raspberry by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	2z4q
+0877922399884	Luncheon Loaf by Ml	214	12.5	7.1	14.3	ONB		56|56 g	2z56
+0877448000219	Chicken Carbonara Fettuccine by Rana	158	6.4	14.6	8.2	ONB		171|1 cup	2zdb
+0879720000160	Aceto Balsamico Di Modena Wine by Alma's	107	0.0	20.0	0.0	ONB		15|1 tbsp	2zdn
+0872181006740	Milk Chocolate Covered Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|28 g	2fmo
+0877629003145	Apple, Pretzel, Cheese Snackers by Crunch Pak	185	6.7	21.5	7.4	ONB		135|1 tray	2zk4
+0879543000002	Peach Halves in Light Syrup by First Harvest	40	0.0	9.7	0.0	ONB		124|124 g	2zmd
+0879826001931	Pink Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	2zmi
+0877464000088	Marinated Artichokes by Castellino	92	2.5	15.0	5.0	ONB		40|40 g	2zuq
+0874492004910	Peanut Butter and Jelly Cups by Theo	553	10.5	50.0	34.2	ONB		38|2 piece	2zv8
+0871459003115	Chocolate Coconut Duets by Daiya	159	3.5	20.0	7.6	ONB		145|1 container	3023
+0872181007587	Demet's, Turtles, Caramel Nut Clusters, Dark Chocolate Almond, Caramel by Flipz	485	9.1	54.6	30.3	ONB		33|33 g	3050
+0872824009602	Pizzeria Style Crust Pizza by Mr. P's	243	8.1	27.9	11.8	ONB		136|136 g	30az
+0873204107505	Organic Amber Coconut Nectar by Big Tree Farms	250	0.0	66.7	0.0	ONB		24|1 tbsp	30gu
+0873983000110	Morinaga, Hi-chew, Fruit Chews, Cherry by Morinaga	420	2.0	82.0	9.0	ONB		50|50 g	30nl
+0873668003764	Individually Quick Frozen Avocado Chunks by Nature's Touch	160	2.0	8.0	14.0	ONB		50|5 piece	30oo
+0878849002383	Cheddar Cheese by Pineland Farms	393	25.0	0.0	32.1	ONB		28|28 g	30vc
+0872758000058	Miso Gourmet Paste by Kanesa Co.	200	5.0	35.0	2.5	ONB		20|2 tsp	30wc
+0870953001313	Lobster Mac & Cheese Balls by Vip Seafood	240	10.8	26.4	10.8	ONB		129|129 g	30zy
+0877448001537	Giovanni Rana, Cheese Forte Ravioli by Rana	264	10.4	32.1	10.4	ONB		106|106 g	314z
+0876045003029	Mario Batali, Alla Vodka Pasta Sauce by Guy Fieri	124	2.6	4.4	10.6	ONB		113|113 g	316l
+0876941004854	Green Asparagus Spears by Pampa	12	1.6	1.6	0.0	ONB		125|125 g	316n
+0877693008039	Organic Whole Black Chia by Prana	500	16.7	43.3	30.0	ONB		30|30 g	319y
+0871459000114	Monterey Jack Style by Daiya	286	3.6	25.0	21.4	ONB		28|1 oz	31bt
+0878397004082	Veggie Bratwurst by Tofutown North America	230	25.0	6.0	13.0	ONB		100|100 g	31h0
+0873668001296	Organic Mango Chunks by Nature's Touch	57	0.7	15.0	0.4	ONB		140|12 piece	31m7
+0876247005296	Edible Decor by My Favorite Company	375	0.0	75.0	12.5	ONB		4|4 g	2p6p
+0872181007785	Demet's, Turtles, Caramel Nut Cluster Chocolate Collection by Flipz	485	6.1	57.6	30.3	ONB		33|33 g	31r7
+0877448006167	Rana Organic Broccoli & Fontina Cheese Ravioli by Rana	243	8.7	31.1	10.7	ONB		103|1 cup	31uy
+0871459009469	Classic Vanilla Bean by Daiya	274	1.6	24.2	21.0	ONB		62|1 bar	31wg
+0876941006766	Tropical Fruit in Light Syrup by Pampa	71	0.9	15.9	0.0	ONB		113|113 g	31wu
+0878631002980	Pika-nikas by Rie-Lazo Botanero	368	0.0	84.2	0.0	ONB		9.5|9.5 g	31xp
+0875045132135	New York Strip Beef Steak by Thousand Hills Cattle Company	223	20.5	0.0	15.2	ONB		112|112 g	31zr
+0876941007282	Lightly Smoked Scallops in Oil by Pampa	452	16.7	4.8	40.5	ONB		42|42 g	320e
+0879826005663	Simply Melt for Dipping by Chocomaker Inc.	550	5.0	60.0	35.0	ONB		40|40 g	327d
+0872408009134	Mama Mancini's, Slow Cooked Italian Sauce and Beef Meatballs by Mama	99	6.3	4.2	6.3	ONB		142|142 g	32ag
+0876059003190	Blue Sea, Shrimp Skewers by Blue Sea Products	71	16.1	0.0	1.8	ONB		56|56 g	32jb
+0876247007207	Gummy Cupcake Decorations by My Favorite Company	386	0.0	85.7	0.0	ONB		7|7 g	32lz
+0877448003265	Chicken Mozzarella Tortelloni by Rana	280	13.0	36.0	8.0	ONB		100|1 cup	32nx
+0874896000730	Pero Family Farms, Sweet Kale by Pero Family Farms	41	2.4	8.2	0.0	ONB		85|85 g	32rm
+0877245506549	Gummy Carrots by Dutch Valley Food Distributors	357	4.8	81.0	0.0	ONB		42|42 g	330k
+0878397003757	Whippable Soy Topping by Tofutown North America	150	0.0	10.0	10.0	ONB		10|10 g	33ep
+0876941007039	Traditional Breadsticks by Pampa	400	10.0	73.3	5.0	ONB		30|30 g	33f5
+0874492002862	Dark Chocolate by Theo	476	4.8	52.4	35.7	ONB		42|42 g	33gi
+0878326000000	Butterscotch & Chocolate Hot Cocoa Mix, Butterscotch & Chocolate by Land O Lakes	400	8.6	74.3	7.1	ONB		35|1 packet	33hc
+0879147003768	Milk Chocolate by Kowalski's Markets	512	7.0	62.8	25.6	ONB		43|43 g	3454
+0872181005194	Demet's, Turtles, Pecan Caramel Clusters in Milk Chocolate, Original by Flipz	515	6.1	60.6	30.3	ONB		33|2 piece	347y
+0876274001872	Global Brands, the Original Cracker Tub, Ranch by Global	467	6.7	66.7	16.7	ONB		30|30 g	349i
+0870001003078	Cashew Milk Frozen Dessert by Artisana	248	6.2	26.6	14.2	ONB		113|113 g	34wb
+0873668000756	Mangoes, Strawberries, Peaches Medley, Mangoes, Strawberries, Peaches by Nature's Touch	50	0.7	11.4	0.0	ONB		140|140 g	34wp
+0876416160726	Momentum Brands, Heart Pop Rings by Momentum Brands	400	0.0	100.0	0.0	ONB		10|10 g	34ww
+0874093000427	Soya Flour by Fabi-Saa	565	9.9	50.7	25.4	ONB		71|71 g	352c
+0873983000059	Hi Chew Mango by Morinaga	420	2.0	84.0	10.0	ONB		50|50 g	35hw
+0879890001240	Crunch Master Oatmeal Minis by Crunchmaster	433	6.7	80.0	8.3	ONB		30|34 cracker	35n3
+0876063006507	Non Diary Low-fat Protein Shake by Muscle Milk	30	6.1	1.5	0.3	ONB		330|11 oz	35nk
+0876941004939	Squid Pieces in Ink Sauce by Pampa	268	14.3	3.6	21.4	ONB		56|56 g	35oh
+0875754000251	Panettone by Bauducco	373	6.0	50.6	15.7	ONB		83|0.111 cake	35v3
+0879826009401	White Candy Wafers, Vanilla by Chocomaker Inc.	550	2.5	67.5	30.0	ONB		40|40 g	35vt
+0875754002781	Selects Double Filled Wafer by Bauducco	531	6.2	62.5	28.1	ONB		32|32 g	3622
+0872016001001	Quince Fruit Paste by Rutherford & Meyer	250	0.0	83.3	0.0	ONB		6|0.2 oz	362h
+0876941001761	Manzanilla Olives by Pampa	167	0.0	0.0	16.7	ONB		15|5 olive	366t
+0879890001684	Protein Brownie Thins Homestyle Milk Chocolate by Crunchmaster	433	26.7	60.0	8.3	ONB		30|32 thin	3681
+0877464000118	Borettana Onions in Balsamic Vinegar by Castellino	50	2.5	10.0	0.0	ONB		40|40 g	36bj
+0876063007047	Cytosport, Monster Milk, Non Dairy Protein Shake, Cookies 'n Creme by Muscle Milk	52	9.6	2.2	0.7	ONB		500|17 oz	36d8
+0871783004093	Sdi Speciality Foods, Sweet Tamarind Dulce by S.D.I. Specialty Foods	71	0.0	14.3	0.0	ONB		14|14 g	372i
+0876941006896	Chocolate Frosting by Pampa	382	0.0	64.7	14.7	ONB		34|34 g	373n
+0879720000054	Bittersweet Seasoning by Alma's	273	0.0	63.3	0.0	ONB		15|15 ml	374w
+0875045185292	Braunschweiger Liver Sausage by Thousand Hills Cattle Company	286	14.3	3.6	21.4	ONB		28|28 g	3752
+0872824008803	Cheese Pizza by Mr. P's	245	8.8	33.3	8.8	ONB		147|147 g	37d8
+0870001001005	Venezuelan Chocolate by Artisana	560	8.0	48.0	40.0	ONB		50|50 g	37gy
+0879890001356	Tuscan Peasant Crackers by Crunchmaster	400	6.7	83.3	6.7	ONB		30|13 cracker	37hn
+0877245003208	Eggstraspecial Gummies by Dutch Valley Food Distributors	305	5.0	72.5	0.0	ONB		40|40 g	37nz
+0879890002605	Avocado Toast Salt & Pepper by Crunchmaster	433	6.7	80.0	8.3	ONB		30|12 cracker	37or
+0876045004149	Green & Mean Salsa by Guy Fieri	36	0.0	3.6	3.6	ONB		28|2 tbsp	37ta
+0876941002072	Kosher Baby Dills by Pampa	17	0.0	3.3	0.0	ONB		30|1 oz	37u5
+0874492005863	Peppermint Crunch 70% Dark Chocolate by Theo	577	7.7	50.0	38.5	ONB		26|0.333 bar	3822
+0876941009583	Diced Peaches & Pears in Light Syrup by Pampa	53	0.0	12.4	0.0	ONB		113|113 g	38e5
+0876063007900	Evolve Cafe Mocha Protein Shake by Muscle Milk	39	6.1	4.5	0.6	ONB		330|11 fl oz	38fd
+0877448007881	Fettuccine Beef Meatballs by Rana	154	6.3	16.0	7.4	ONB		175|1 cup	38rz
+0874918002445	Sogo Bakery, Coconut Macaroon by Sogo Bakery	438	6.2	43.8	31.2	ONB		16|16 g	38sx
+0879890001998	Multiseed Crackers by Crunchmaster	433	10.0	70.0	15.0	ONB		30|13 cracker	27uj
+0870001001029	Artisana Organics, Venezuelan Chocolate Cacao Criollo by Artisana	600	12.0	36.0	48.0	ONB		50|50 g	38vk
+0878589001691	Organic Hot Chocolate by Monbana Chocolaterie	340	10.0	80.0	5.0	ONB		20|20 g	38w2
+0874465005210	A Couple of Squares, Jack Snacks Spooktacular Sugar Cookies by A Couple Of Squares	476	7.1	71.4	16.7	ONB		42|42 g	3935
+0876941006933	Stuffed Olives by Pampa	167	0.0	0.0	16.7	ONB		15|5 olive	399a
+0870001000145	Walnut Butter by Artisana	626	16.6	20.0	59.9	ONB		30.1|30.1 g	399s
+0874492001483	Theo, Caramel Dark Chocolate, Salted Vanilla by Theo	383	1.7	46.7	23.3	ONB		60|60 g	39r6
+0879026031516	Bono Organic Sicilian Orange Organic Marmalade by Bano	188	0.0	43.8	0.0	ONB		16|1 tbsp	39rv
+0874896007111	French Beans by Pero Family Farms	29	2.4	7.1	0.1	ONB		85|3 oz	39uw
+0876314003491	Handmade Spanish Fig Cake With Almonds by Encore! Specialty Foods Llc	320	8.0	60.0	8.0	ONB		50|50 g	39yr
+0877448005047	Butternut Squash and Caramelized Onions Ravioli by Rana	214	7.8	35.0	5.8	ONB		103|103 g	39yx
+0877693008169	Organic Whole Kblack Proactiv Chia + Probiotics by Prana	500	16.7	43.3	30.0	ONB		30|30 g	3a3w
+0873668000848	Mango Medley Mangoes, Strawberries, Peaches by Nature's Touch	50	0.7	11.4	0.0	ONB		140|140 g	3a57
+0878631007022	Candy Lollipop by Rie-Lazo Botanero	400	0.0	93.3	0.0	ONB		15|15 g	3adq
+0876941003918	Diced Pimientos by Pampa	0	0.0	0.0	0.0	ONB		4|4 g	3amm
+0877464002655	Castellino, Mixed Grilled Vegetables by Castellino	80	1.7	8.5	5.1	ONB		59|59 g	3as9
+0876941009309	Kosher Dill Spears, Kosher Dill by Pampa	0	0.0	3.3	0.0	ONB		30|1 oz	3b1k
+0878433003291	Richfield Farms, Yellow Corn by Richfield Farms	106	2.1	21.3	1.1	ONB		94|94 g	3b6w
+0871459009742	Classic Vanilla Creme by Daiya	205	0.8	20.5	13.1	ONB		122|122 g	3b78
+0878326000093	Irish Creme & Chocolate Hot Cocoammix by Land O Lakes	400	8.6	77.1	8.6	ONB		35|35 g	3b7c
+0879147003850	Kowalski's Markets, Hearts Dark Chocolate by Kowalski's Markets	500	5.9	58.8	32.4	ONB		34|4 piece	3bbd
+0870375001649	Original Pepperoni Pizza by Family Finest	230	14.8	24.6	8.2	ONB		122|122 g	3bkt
+0873668000817	Strawberry Banana Sliced Strawberries, Sliced Bananas Mix by Nature's Touch	64	0.7	15.0	0.0	ONB		140|140 g	3bp0
+0877693008220	Dry Roasted Coconut Chips by Prana	533	3.3	50.0	40.0	ONB		30|30 g	3bua
+0879026031004	Castelvetrano Sicilian Pitted Green Olives by Bano	200	0.0	13.3	13.3	ONB		15|3 piece	3byv
+0875386000513	Coconut Hempmilk by Living Harvest Foods	21	0.8	0.4	1.7	ONB		236|236 ml	3c41
+0876012010418	Deavas, Dark Chocolate Belgian Thins by Isabelle	524	7.1	52.4	35.7	ONB		42|42 g	3c5i
+0876247003209	I Loooove Chocolate, Diva Solid Decorated Milk Chocolate by My Favorite Company	520	6.0	62.0	28.0	ONB		50|50 g	3c9y
+0876045610678	Zack Bruell Thai Curry Sauce by Guy Fieri	194	1.6	8.1	16.1	ONB		62|62 g	3ca3
+0873204000189	Big Tree Farms, Drinking Chocolate, Raw Cacao & Coconut Sugar by Big Tree Farms	450	8.3	66.7	16.7	ONB		24|3 tbsp	3cb1
+0879826005601	Milk Choco Block, Natural Vanilla by Chocomaker Inc.	550	5.0	57.5	35.0	ONB		40|40 g	3chy
+0879924005862	Butter Chicken Simmer Sauce by Passage Foods	127	3.2	19.0	5.6	ONB		63|63 g	1yqy
+0875754008394	Wafer Vanilla by Bauducco	500	5.9	67.6	23.5	ONB		34|4 cookie	3dax
+0874465005272	A Couple of Squares, Gingerbread Cookie by A Couple Of Squares	440	0.0	76.0	14.0	ONB		25|25 g	3dbe
+0879890001844	Tuscan Peasant Crackers, Garlic & Italian Herb by Crunchmaster	400	6.7	83.3	6.7	ONB		30|13 cracker	24j9
+0876045004002	Guy Fieri, Carolina#6 Barbeque Sauce & Marinade by Guy Fieri	54	0.0	10.7	0.0	ONB		28|2 tbsp	3dl4
+0872590000285	Sesame Snaps, Sesame Seed Bars by Sesame Snaps	514	11.4	51.4	28.6	ONB		35|35 g	3dpk
+0876247008099	Treat Street, Barnyard Pooper Candy Dispenser by My Favorite Company	375	0.0	87.5	0.0	ONB		8|8 g	3dpq
+0876045003111	Mario Batali, Farfalle Bronze Extruded Pasta by Guy Fieri	357	12.5	73.2	1.8	ONB		56|1 cup	3dwv
+0876593006978	Nueva Cosecha, Tomato Sauce by Nueva Cosecha	75	0.0	15.0	0.0	ONB		20|20 g	3dzn
+0875754000145	Bauducco, Original Toast, Original by Bauducco	389	11.1	70.4	9.3	ONB		27|27 g	3e2r
+0874492003647	Crunch Banana Milk Chocolate Bar by Theo	536	7.1	53.6	35.7	ONB		28|28 g	3e4i
+0871459000145	Smoked Gouda Style Block by Daiya	286	3.6	25.0	21.4	ONB		28|28 g	3ef5
+0877245003192	Jelly Eggs by Dutch Valley Food Distributors	356	0.0	86.7	0.0	ONB		45|45 g	3efn
+0874492005887	Organic Nutcracker Brittle by Theo	577	7.7	53.8	38.5	ONB		26|0.333 bar	3egt
+0876274005825	Detox Boost by Global	0	0.0	0.0	0.0	ONB		0.8|0.8 g	3ekc
+0876274004521	Birthday Teddy Bear Cookies by Global	464	7.1	75.0	16.1	ONB		28|28 g	3elx
+0877448004811	Tagliatelle Seasoned White Chicken & Mushroom Sauce by Rana	170	8.8	15.2	7.6	ONB		171|171 g	3etz
+0872408001114	Mac N' Mamas by Mama	170	7.1	24.7	5.0	ONB		283|283 g	3f1b
+0876247007290	Treat Street, Zombie Treat Decorations Hands Gummy, Fruit by My Favorite Company	346	0.0	84.6	0.0	ONB		13|13 g	3f3k
+0876274004217	Waffy Cubes by Global	533	6.7	63.3	26.7	ONB		30|30 g	3f91
+0875045182369	Ground Beef 92/8 by Thousand Hills Cattle Company	152	19.6	0.0	8.0	ONB		112|112 g	3fb8
+0878397004716	Horseradish Creamy Sunflower Spread by Tofutown North America	340	6.7	10.0	30.0	ONB		30|30 g	3flo
+0877448003593	Chicken & Roasted Garlic Ravioli by Rana	272	12.6	34.0	9.7	ONB		103|1 cup	3fqv
+0876247002509	The Perfect Man, Decorated Premium Milk Chocolate by My Favorite Company	526	5.3	60.5	29.0	ONB		38|38 g	3fr1
+0877693008022	Chia Black Ground by Prana	500	16.7	43.3	30.0	ONB		30|30 g	3fse
+0874896008064	Butternut Squash by Pero Family Farms	47	1.2	11.8	0.0	ONB		85|85 g	3fw9
+0876314002500	Riso Rizetta, Italian Rice Trio by Encore! Specialty Foods Llc	341	7.8	74.5	2.0	ONB		51|51 g	3g0y
+0876941007565	Original Apple Sauce by Pampa	72	0.0	16.8	0.0	ONB		125|125 g	3g10
+0876416160740	Momentum Brands, Gummy Bears Candy by Momentum Brands	350	5.0	82.5	0.0	ONB		40|40 g	3g2i
+0878425000000	Soul Vegan, R-vegan Tuan by Soul Vegan	63	7.1	7.1	3.5	ONB		113|113 g	3g7w
+0870001000923	Coconut Cacao Bliss by Artisana	625	6.2	34.4	53.1	ONB		32|32 g	3gjy
+0877448002480	Cheese & Pancetta Ravioli by Rana	311	11.6	27.2	15.5	ONB		103|103 g	3gnt
+0872227000107	Cheeky Chocolate by Zazubean	558	9.3	51.2	37.2	ONB		43|0.5 bar	3gpx
+0873204107413	Organic Coconut Sugar by Big Tree Farms	400	0.0	100.0	0.0	ONB		5|5 g	3gte
+0876891001422	Raw Shrimp by Atlas Bay	71	16.1	0.0	0.9	ONB		112|112 g	2jcx
+0872058614641	Cocoa Classics Salted Caramel & Chocolate Hot Cocoa Mix by Land Lakes	400	8.6	74.3	7.1	ONB		35|35 g	3gxr
+0877464002419	Grilled Champignons by Castellino	91	1.9	5.6	7.4	ONB		54|54 g	3h47
+0879890001264	Oatmeal Minis by Crunchmaster	400	6.7	73.3	8.3	ONB		30|34 cracker	3hrg
+0877693001719	Machu Pichu by Prana	433	16.7	46.7	26.7	ONB		30|0.25 cup	3hxk
+0874492001377	Milk Choc Sltd Almnd by Theo	548	9.5	47.6	38.1	ONB		42|42 g	3i7e
+0871459002002	Vegetable Crust Pizza by Daiya	291	3.1	44.1	11.8	ONB		127|127 g	3ic3
+0876247009546	Treat Street, Despicable Me Marshmallow Lollipop, Vanilla by My Favorite Company	350	0.0	90.0	0.0	ONB		40|40 g	3iii
+0874465006354	A Couple of Squares, Snowflake Cookies by A Couple Of Squares	442	4.7	76.7	14.0	ONB		43|43 g	3ing
+0876247007306	Gummy Treat Decorations by My Favorite Company	346	0.0	84.6	0.0	ONB		13|13 g	3iun
+0874465003285	A Couple of Squares, Sugar Cookie by A Couple Of Squares	467	6.7	73.3	16.7	ONB		30|30 g	1poa
+0870700000415	Gourmet Irish Ketchup With Stout by Ballymaloe	200	0.0	40.0	0.0	ONB		15|1 tbsp	3izn
+0876941007664	Freeze Dried Banana Slices by Pampa	400	5.0	90.0	0.0	ONB		20|20 g	3j56
+0877448003555	Spinach & Cheese Tortelloni by Rana	270	10.0	40.0	7.0	ONB		100|1 cup	3jbj
+0878941003066	Organic Vegan Whole Food Bar by Trace Minerals Research	448	17.2	44.8	22.4	ONB		58|58 g	3ji0
+0872629002051	All Natural Gourmet Drinking Chocolate by Chuao Chocolatier	467	10.0	56.7	30.0	ONB		30|30 g	3jpa
+0879147003485	Signature Spreads by Kowalski's Markets	286	14.3	10.7	21.4	ONB		28|28 g	3jpr
+0879890001202	Pumpkin Harvest Crackers by Crunchmaster	433	6.7	80.0	8.3	ONB		30|14 cracker	3jq4
+0877708005862	Caramelized Almond Chocolate Bark by Mariebelle	518	10.0	45.0	37.5	ONB		40|40 g	3jt4
+0872181006320	Flipz, Minis Pretzels, Pink Fudge by Flipz	500	7.1	71.4	21.4	ONB		14|14 g	3jtj
+0878397004730	Creamy Sunflower Spread by Tofutown North America	347	6.7	10.0	33.3	ONB		30|30 g	2ik4
+0874492004927	Organic 45% Milk Chocolate Coffee and Cream Cups by Theo	639	8.3	38.9	50.0	ONB		36|36 g	3jvb
+0876247007542	Gummy Butterflies Treat Decorations by My Favorite Company	346	0.0	84.6	0.0	ONB		13|13 g	3ka4
+0872629009579	Oh My S'mores Milk Chocolate Bar by Chuao Chocolatier	475	5.0	62.5	27.5	ONB		40|40 g	3kai
+0874896005667	Jalapeno Peppers by Pero Family Farms	36	0.0	7.1	0.0	ONB		28|28 g	3ku5
+0876063001052	Yogurt Protein Shake by Muscle Milk	55	6.1	5.5	0.9	ONB		330|1 carton	3l0z
+0879826003928	Blue Decorating Candies by Chocomaker Inc.	333	0.0	100.0	0.0	ONB		3|3 g	3l3r
+0876314003026	Crostini by Encore! Specialty Foods Llc	429	10.7	67.9	12.5	ONB		28|28 g	3l67
+0876247005258	Candy Dispenser by My Favorite Company	400	0.0	100.0	0.0	ONB		10|10 g	3ldh
+0877448001544	Ravioli Mushroom by Rana	262	8.4	34.6	8.4	ONB		107|107 g	3lqp
+0878631000894	Rie-lazo Botanero, Hot and Salted Fruit Strips by Rie-Lazo Botanero	343	0.0	82.9	0.0	ONB		35|35 g	3lv2
+0879275000004	Treats, Assorted Suckers by Blue Sky	391	0.0	95.6	0.0	ONB		23|23 g	3lv4
+0873934004228	Hawaiian Style Katsu Sauce by Aloha	114	2.9	31.4	0.0	ONB		35|35 g	3lyj
+0872629003775	Golden Goodness by Chuao Chocolatier	550	7.5	47.5	40.0	ONB		40|1.4 oz	3lz6
+0872408009141	Mama Mancini's, Italian Sauce & Turkey Meatballs by Mama	99	9.9	6.3	4.2	ONB		142|142 g	3m5k
+0879826015211	Sprinkles by Chocomaker Inc.	500	0.0	75.0	12.5	ONB		4|4 g	3m7k
+0871459000251	Smoked Gouda Style Slices by Daiya	273	0.0	18.2	22.7	ONB		22|1 slice	3mjn
+0870375301152	Break & Bake Scones by Family Finest	392	5.9	52.9	17.6	ONB		51|51 g	3ml8
+0879147003577	Salsa Verde by Kowalski's Markets	36	0.0	7.1	0.0	ONB		28|28 g	3mos
+0874492003920	Organic Fair Trade Dark Chocolate, Salted Almond Butter Cups by Theo	605	10.5	39.5	44.7	ONB		38|38 g	3mqq
+0876941005240	Sardines in Oil by Pampa	142	15.1	0.0	9.4	ONB		106|106 g	3mqz
+0873934010007	Shoyu Poke Sauce by Aloha	0	0.0	6.7	0.0	ONB		15|15 ml	3mzp
+0879147004093	Salsa, Hot by Kowalski's Markets	71	0.0	7.1	3.6	ONB		28|2 tbsp	3n2x
+0876941006148	Whole Grain Brown Rice by Pampa	378	17.8	80.0	4.4	ONB		45|45 g	3nfv
+0877448002473	Italian Sausage by Rana	270	13.0	30.0	12.0	ONB		100|100 g	3nif
+0872824009800	Thin Crust Cheese Pizza by Mr. P's	225	7.8	33.1	7.8	ONB		142|142 g	3nsl
+0876941007831	Pancake Syrup by Pampa	133	0.0	31.7	0.0	ONB		60|60 ml	3o55
+0876416189116	Momentum Brands, Gummy Fangs Candy by Momentum Brands	263	5.3	57.9	0.0	ONB		38|38 g	3o80
+0874492003210	Chocolate Organic Dark Chocolate Peanut Butter Cups by Theo	528	11.1	47.2	38.9	ONB		36|2 peanut	3obm
+0876274003302	Vanilla Wafers by Global	500	5.0	75.0	17.5	ONB		20|20 g	3og8
+0879924002496	Creamy Beef Stroganoff Simmer Sauce by Passage Foods	95	3.2	12.7	4.0	ONB		63|63 g	3ogl
+0876941005745	Light Dressing & Dip by Pampa	83	0.0	3.3	6.7	ONB		30|30 g	3ois
+0874492004408	Hazelnut Crunch by Theo	528	7.5	50.9	35.8	ONB		53|1 bar	3oiu
+0876941007305	Della Natura, White Quinoa by Pampa	349	14.0	62.8	4.7	ONB		43|43 g	3oq6
+0878326000079	Arctic White Hot Cocoa Mix, Arctic White by Land O Lakes	457	2.9	74.3	14.3	ONB		35|35 g	3orl
+0872629002211	Organic Dark Chocolate by Chuao Chocolatier	475	5.0	55.0	35.0	ONB		40|40 g	3os9
+0873603002319	Porcini Mushrooms Sauce by Borgo De' Medici Srl	417	1.7	0.0	43.3	ONB		60|60 g	3pcw
+0876314000865	Caperelle, Green Peppercorns in Brine by Encore! Specialty Foods Llc	100	0.0	20.0	0.0	ONB		15|15 g	3pgt
+0876941009743	Pineapple Chuncks by Pampa	50	0.0	12.1	0.0	ONB		140|0.25 cup	3pqq
+0877448006488	Chicken Fettuccine Alfredo Meal Kit by Rana	175	8.8	14.6	9.4	ONB		171|1 cup	3pr1
+0874896009146	Sweet Teriyaki Veggie Rice Kit by Pero Family Farms	41	2.4	8.2	0.0	ONB		85|85 g	3pwm
+0873957005035	Dubble Bubble Gum by Dubble Bubble	268	0.0	71.4	0.0	ONB		5.6|5.6 g	3q23
+0872181006610	Demet's, Turtles, Caramel Nut Clusters, Sea Salt Caramel, White Chocolate Raspberry by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	3q6a
+0872824010004	Thrr Meat Pizza by Mr. P's	250	7.8	31.4	10.3	ONB		204|204 g	3q6c
+0876416148052	Gummy Peach Slices by Momentum Brands	350	5.0	82.5	0.0	ONB		40|40 g	3qc7
+0874093002186	Fabi-saa, Mix Quinoa Grains by Fabi-Saa	120	4.3	21.1	2.2	ONB		185|1 cup	3qje
+0873036000067	White Wine Cream Sauce by Penne Lane Pasta Co	318	15.2	4.5	33.3	ONB		33|33 g	3qmz
+0875208001575	Lightly Dried Italian Herbs by Gourmet Garden	0	0.0	0.0	0.0	ONB		0.5|1 tsp	3qsn
+0875045181324	Beef Steak for Kabobs by Thousand Hills Cattle Company	223	20.5	0.0	15.2	ONB		112|112 g	3quq
+0870375005029	Four Cheese by Family Finest	265	12.2	27.9	11.6	ONB		147|0.2 pizza	3qwa
+0878326000116	Hazelnut & Chocolate Hot Cocoa Mix, Hazelnut & Chocolate by Land O Lakes	400	8.6	74.3	7.1	ONB		35|1 packet	3qzf
+0872629006271	Choc Bar Firecracker by Chuao Chocolatier	550	7.5	57.5	32.5	ONB		40|1.4 oz	3rf8
+0876045003203	Neopolitan Pizza Sauce by Guy Fieri	62	1.6	4.7	4.7	ONB		64|64 g	3rk7
+0874465006095	A Couple of Squares Inc., Sugar Cookies by A Couple Of Squares	472	5.6	72.2	16.7	ONB		36|36 g	3rp7
+0870375301169	Chocolate Cherry With Vanilla Flavored Icing Packet Scones by Family Finest	373	5.9	49.0	17.6	ONB		51|51 g	3rww
+0876045004538	Parmesan Garlic Wing Sauce by Guy Fieri	267	3.3	6.7	23.3	ONB		30|30 g	3s0v
+0871459000152	Mozzarella Style Deluxe Cheeze Sticks by Daiya	273	0.0	18.2	22.7	ONB		22|1 stick	3s9d
+0879275000929	Blue Sky Treats, Jude's Fruit Mix Taffy by Blue Sky	389	0.0	94.4	0.0	ONB		18|18 g	3sce
+0879890002155	Medditranian Herb by Crunchmaster	400	3.3	83.3	6.7	ONB		30|16 cracker	3seg
+0877448000189	Fettuccine Primavera Sauce With White Chicken by Rana	146	6.4	16.4	5.8	ONB		171|1 cup	3sgx
+0871459001708	Four Cheese Style Deluxe Cheezy Mac With Herbs by Daiya	290	4.0	50.0	8.0	ONB		100|0.333 container	3sh9
+0876274000868	Green Tea by Global	0	0.0	0.0	0.0	ONB		1|1 g	3shm
+0876941009477	Original Apple Sauce by Pampa	72	0.0	16.8	0.0	ONB		125|125 g	3g10
+0879884005841	Blue Mountain Organics, Raw Organic Cacao Butter by Blue Mountain Organics Llc	893	0.0	0.0	100.0	ONB		28|28 g	3sir
+0879147009104	French Onion Locally Made Soup by Kowalski's Markets	75	1.3	8.8	3.5	ONB		227|1 cup	3sjx
+0876941005417	Pineapple Chunks in Light Syrup by Pampa	57	0.0	13.9	0.0	ONB		122|122 g	3sl9
+0879147009043	Bolognese Pasta Sauce by Kowalski's Markets	132	6.2	5.3	7.9	ONB		114|4 oz	3sqh
+0876941009392	Original Pancake Syrup by Pampa	150	0.0	36.7	0.0	ONB		30|30 ml	3sra
+0876045004576	Guy Fieri, Pasta Sauce, Pepperoni Marinara by Guy Fieri	72	2.4	8.0	3.2	ONB		125|125 g	3ssb
+0874896000600	Organic Snipped Yellow Beans by Pero Family Farms	29	2.4	7.1	0.0	ONB		85|85 g	3syr
+0874093000205	Split and Peeled Fava Beans by Fabi-Saa	340	18.2	65.9	1.0	ONB		88|88 g	3szd
+0876416141473	Gummy Body Parts by Momentum Brands	356	6.7	82.2	0.0	ONB		45|45 g	3tbe
+0876045003975	Marsala Simmer & Serve Sauce by Guy Fieri	80	1.8	5.3	5.3	ONB		113|113 g	3tcm
+0870953001351	Lobster Spring Rolls by Vip Seafood	190	6.0	18.0	12.0	ONB		100|100 g	3tll
+0877448005542	Shrimp & Garlic Ravioli, Shrimp & Garlic by Rana	243	10.7	31.1	7.8	ONB		103|103 g	3tw0
+0876247006361	Solid Decorated Milk Chocolate by My Favorite Company	540	6.0	62.0	28.0	ONB		50|50 g	3tw3
+0876941009293	Bread & Butter Sweet Chips, Bread & Butter Sweet by Pampa	83	0.0	20.0	0.0	ONB		30|30 g	3uks
+0879924006616	Thai Red Curry With Jasmine Rice by Passage Foods	150	2.9	25.7	4.3	ONB		280|1 bowl	3ur0
+0877693008510	Matcha Magic Dark Chocolate Bark With Roasted Sesame, Crispy Rice & Matcha, Matcha Magic by Prana	475	7.5	55.0	32.5	ONB		40|4 piece	3ut8
+0876063006224	Blueberry Flavor Yogurt Protein Shake Smoothie by Muscle Milk	55	5.3	5.9	0.9	ONB		473|473 ml	3v0y
+0877971005330	Shrimp by Northern Chef	204	10.6	15.0	11.5	ONB		113|113 g	3v43
+0876045003005	Mario Batali, Pasta Sauce, Tomato Basil by Guy Fieri	40	0.8	3.2	3.2	ONB		125|125 g	3v96
+0873204107000	Organic Coconut Sugar by Big Tree Farms	400	0.0	100.0	0.0	ONB		5|5 g	3gte
+0872181007280	Demet's, Turtles, the Original Caramel Nut Cluster, Pecans-chocolate-caramel by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	3vg8
+0874093000281	Yucca Flour by Fabi-Saa	351	5.2	77.6	2.1	ONB		42.5|1.5 oz	3vkg
+0870004025633	Sarajevo, Shortbread Tea Biscuts by Klas D.D. Sarajevo	433	7.3	48.2	23.5	ONB		100|100 g	3vl1
+0876274003838	Mini Saltine Crackers by Global	433	10.0	73.3	13.3	ONB		30|31 cracker	3vou
+0879826002303	Choco Maker, Red Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	3vqf
+0874875007262	Black Beans by Sprouts	85	5.4	16.2	0.0	ONB		130|0.5 cup	3vsq
+0879890002513	Avocado Toast Chili Lime by Crunchmaster	433	6.7	76.7	8.3	ONB		30|12 cracker	3vt5
+0872363000139	Australian Macadamia Oil by Brookfarm	820	0.0	0.0	100.0	ONB		5|5 ml	3vuk
+0874492004200	70% Coffee Toffee Dark Chocolate Bar by Theo	571	7.1	50.0	35.7	ONB		28|0.333 bar	3vvd
+0877245002751	Dutch Valley Food Distributors, Cantaloupe Chunks by Dutch Valley Food Distributors	370	0.0	90.0	0.0	ONB		40|40 g	3vx4
+0877693008077	Samadhi Tamari Almonds by Prana	600	23.3	23.3	50.0	ONB		30|30 g	3vyh
+0876045000080	Garlic Parmesan Alfredo Sauce by Guy Fieri	161	4.8	3.2	14.5	ONB		62|0.25 cup	3w4p
+0878397004105	Veggie Snack Sausage by Tofutown North America	260	26.0	8.0	14.0	ONB		50|50 g	3w50
+0872181000380	Milk Chocolate Covered Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|28 g	2fmo
+0871459004006	Cream Cheeze Style Spread by Daiya	200	3.3	13.3	16.7	ONB		30|30 g	3wdb
+0875386000605	Tempt, Hemp Dairy-free Yogurt, Plain by Living Harvest Foods	87	6.7	9.3	2.7	ONB		150|150 g	3wfo
+0877448002541	Ravioli by Rana	271	9.3	35.5	8.4	ONB		107|107 g	3wr9
+0877448004804	Portobello Mushroom Sauce by Rana	133	6.7	6.7	11.7	ONB		60|60 g	3wyl
+0877448003586	Artichoke Hearts & Cheese Wrapped in Thin Pasta Ravioli, Artichoke by Rana	262	7.8	34.0	10.7	ONB		103|1 cup	3x89
+0879884001584	Blue Mountain Organics, Cappuccino Gourmet Coffee Frozen Dessert by Blue Mountain Organics Llc	220	4.0	23.0	14.0	ONB		100|100 g	3xbp
+0877448004767	Linguine by Rana	306	11.8	55.3	2.9	ONB		85|85 g	3xdc
+0876045611002	Aqua Pazzo by Guy Fieri	80	1.6	5.6	5.6	ONB		125|0.5 cup	3xer
+0870700000026	Ballymaloe, Red Pepper & Jalapeno Sauce by Ballymaloe	107	0.0	26.7	0.0	ONB		15|1 tbsp	3xog
+0877693008480	No Mylk'n Hazelnuts & Crispy Rice Creamy Chocolate Bark Snack, No Mylk'n by Prana	525	5.0	57.5	35.0	ONB		40|4 piece	3xpw
+0879147003553	Kowalski's Markets, Tripple Mix Popcorn, Caramel Corn, Cheese, Salted by Kowalski's Markets	485	3.0	60.6	27.3	ONB		33|33 g	3xyv
+0877448004781	Green & Yellow Pasta, Tagliatelle by Rana	295	11.6	54.7	2.6	ONB		95|95 g	3y1m
+0876045003159	Mario Batali, Bronze Extruded Pasta, Fettuccine Pasta by Guy Fieri	357	12.5	73.2	1.8	ONB		56|56 g	3y2y
+0875386000506	Coconut Hempmilk, Creamy Non - Dairy Beverage by Living Harvest Foods	29	0.8	2.9	1.7	ONB		240|240 ml	3y3n
+0872824009596	Pepperoni and Cooked Pork Topping Combination Pizza by Mr. P's	254	8.5	29.2	12.3	ONB		130|130 g	3y8d
+0872363000153	Brookfarm, Macadamia Oil by Brookfarm	820	0.0	0.0	100.0	ONB		5|5 ml	3ycc
+0876314000476	Francesca Di Monte, Bianco Dolce Sweet White Wine Vinegar by Encore! Specialty Foods Llc	67	0.7	12.0	0.0	ONB		15|15 ml	3yfe
+0873668002415	Three Berry Mix by Nature's Touch	57	0.7	14.3	0.4	ONB		140|140 g	3ypj
+0877693001733	Classic Sesame Squares by Prana	533	13.3	46.7	36.7	ONB		30|5 piece	3z8p
+0876416157047	Momentum Brands, Potato Chips, Hot, Spicy by Momentum Brands	500	3.6	64.3	25.0	ONB		28|28 g	3zap
+0876045003173	Mario Batali, Spaghettini Traditional Italian Pasta by Guy Fieri	357	12.5	73.2	1.8	ONB		56|2 oz	3zcj
+0876063002844	Pro Series Non Dairy Protein Shake by Muscle Milk	53	9.7	2.4	0.7	ONB		414|1 bottle	3zf9
+0879890002568	Multi Seed Rosmary & Olive Oil by Crunchmaster	433	10.0	73.3	13.3	ONB		30|14 cracker	3zn9
+0876941007916	Asparagus Spears by Pampa	12	1.6	1.6	0.0	ONB		125|125 g	4022
+0875754003351	Bauducco, Breakfast Cookie, Milk & Cereals by Bauducco	424	9.1	63.6	13.6	ONB		33|33 g	4058
+0873934002231	Aloha Teriyaki Sauce Hawaiian Style by Aloha	133	0.0	26.7	0.0	ONB		15|15 ml	4071
+0871459001715	Meatless Bac'n  & Cheddar Style Deluxe Cheezy Mac by Daiya	291	4.8	49.5	8.7	ONB		103|0.333 container	4085
+0879543002549	Pineapple Slices by First Harvest	57	0.0	14.3	0.0	ONB		140|0.667 cup	40jb
+0872629009739	Chuao Chocolatier, Strawberry Waffle Wild by Chuao Chocolatier	525	7.5	57.5	30.0	ONB		40|40 g	40jh
+0879147004116	Salsa by Kowalski's Markets	71	0.0	10.7	3.6	ONB		28|2 tbsp	40m0
+0872410303152	Jessica's Brick Oven, Cinnamon Raisin Brioche by Jessica's Brick Oven	328	5.5	54.6	8.2	ONB		36.6|1.29 oz	40m1
+0870375001700	Artisan Flatbread Pizza by Family Finest	225	10.8	26.1	9.0	ONB		111|111 g	40nr
+0877971002971	Wild Caught Clam Meat by Northern Chef	153	25.9	4.7	1.8	ONB		85|85 g	40qg
+0877448006143	Rana Organic Asparagus & Mozzarella Ravioli by Rana	250	8.0	32.0	11.0	ONB		100|1 cup	40w7
+0876059007167	Tilapia Fillets by Blue Sea Products	88	17.7	0.0	1.8	ONB		113|113 g	40wk
+0872181006597	Demet's, Turtles, Caramel Nut Clusters, Original by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	40xc
+0876416160771	Momentum Brands, Heart Spotted Jelly Beans by Momentum Brands	375	0.0	92.5	0.0	ONB		40|40 g	415e
+0876941005486	Herring Fillets in Mustard Sauce by Pampa	164	11.8	10.0	9.1	ONB		110|110 g	1t5w
+0875754003108	Visconti, Wafer, Chocolate by Bauducco	533	3.3	63.3	30.0	ONB		30|30 g	4186
+0875208000165	Oregano Stir-in Paste, Oregano by Gourmet Garden	250	0.0	25.0	12.5	ONB		4|4 g	41ae
+0876941007275	Smoked Clams in Oil by Pampa	262	14.3	7.1	21.4	ONB		42|42 g	41dh
+0872629009920	Crispy Honey Gingerbread Bits Wrapped in Milk Chocolate by Chuao Chocolatier	500	7.5	57.5	32.5	ONB		40|40 g	41gs
+0877693008084	Extaze Sea Salted Cashews, Extaze by Prana	567	16.7	33.3	43.3	ONB		30|30 g	41h0
+0876941008029	Steam Cooked Diced Minute Potato by Pampa	80	1.6	17.6	0.0	ONB		125|125 g	41l2
+0872629003744	Chuao Sprinkle Dreams by Chuao Chocolatier	525	7.5	55.0	35.0	ONB		40|1.4 oz	41lq
+0877448001698	Bolognese With a Hearty Blend of Beef and Tomatoes, Beef and Tomatoes by Rana	112	8.8	3.2	7.2	ONB		125|125 g	41qt
+0876941007350	Sweetened Condensed Milk by Pampa	433	10.0	73.3	10.0	ONB		30|2 tbsp	41r1
+0873668000831	Mangoes by Nature's Touch	57	0.7	15.0	0.4	ONB		140|140 g	41z7
+0877693008008	Organic Chia White Ground by Prana	450	16.7	43.3	30.0	ONB		30|3 tbsp	422o
+0877971004623	Wild Baja Shrimp Ring by Northern Chef	97	16.8	4.4	0.9	ONB		113|113 g	4268
+0876941000733	Fruity Wheels by Pampa	400	6.7	83.3	3.3	ONB		30|1 cup	4280
+0877448002114	Tortellini Pesto Cheese by Rana	293	11.0	40.2	9.8	ONB		82|82 g	42ce
+0879826002402	Chocomaker, Bark Kit, Peppermint by Chocomaker Inc.	450	2.5	72.5	25.0	ONB		40|40 g	42dd
+0879026000321	Sicilian Extra Virgin Olive Buono by Bano	800	0.0	0.0	93.3	ONB		15|1 tbsp	42ef
+0879275000172	Blue Sky Treats, Candy Corn by Blue Sky	366	0.0	90.2	0.0	ONB		41|41 g	42fi
+0877245503999	Monkey Munch by Dutch Valley Food Distributors	500	7.5	65.0	22.5	ONB		40|40 g	42fy
+0877245517729	Easter Frosted Pretzels by Dutch Valley Food Distributors	525	2.5	65.0	30.0	ONB		40|40 g	42ij
+0877702000061	Ceres, 100% Juice, Pomegranate, Lime by Ceres Fruit Juices (Pty) Ltd.	50	0.0	12.5	0.0	ONB		240|8 oz	42nn
+0874492003609	Forbidden Rice, Dark Chocolate by Theo	465	7.0	53.5	32.6	ONB		43|43 g	42zp
+0879890001813	Oven Baked Rice Crackers by Crunchmaster	433	6.7	83.3	5.0	ONB		30|16 cracker	432z
+0872181007655	Demet's, Turtles, Caramel Nut Cluster, Original by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	43ag
+0876045002800	Organic Marinara Pasta Sauce by Guy Fieri	48	0.8	4.8	3.2	ONB		125|125 g	43ao
+0875386000957	Sweet & Spicy Chili Lime " Hempfu" by Living Harvest Foods	150	13.3	4.4	10.6	ONB		113|113 g	43bu
+0876941009286	Extra Long Asparagus Spears by Pampa	15	1.7	2.1	0.0	ONB		240|240 g	43d9
+0878631755015	Conibon Fantasia Marshmallow and Wafer With Multicolor Candy Covered Pieces by Rie-Lazo Botanero	333	2.6	76.9	2.6	ONB		39|39 g	43f9
+0870001000947	Artisana Organics, Spread, Sunflower, Cacao by Artisana	556	12.5	37.5	40.6	ONB		32|32 g	43h7
+0872181005965	Sea Salt Caramel by Flipz	485	6.1	57.6	27.3	ONB		33|33 g	43l4
+0875754005867	Toast Bites •garlic & Parsley• by Bauducco	467	13.3	66.7	13.3	ONB		15|6 piece	43ob
+0871459001623	Mushroom & Roasted Garlic Gluten-free Pizza, Mushroom & Roasted Garlic by Daiya	240	3.3	37.2	9.1	ONB		121|121 g	43p9
+0877922389991	Ml, Luncheon Meat by Ml	214	17.9	3.6	14.3	ONB		56|56 g	43rz
+0877693008114	Annapurna Almond-goji-cranberry Trail Mix by Prana	467	13.3	46.7	30.0	ONB		30|30 g	43tp
+0875754007106	Panettone Bites by Bauducco	439	6.5	54.2	21.5	ONB		107|1 package	449c
+0876247007450	Gummy Daisies by My Favorite Company	346	0.0	84.6	0.0	ONB		13|13 g	44an
+0876941005875	Tropical Fruit Salad in Light Syrup by Pampa	71	0.0	17.1	0.0	ONB		140|140 g	44e0
+0874492001353	Theo, Coffee Caramel Milk Chocolate by Theo	400	1.7	50.0	23.3	ONB		60|60 g	44fx
+0872181001455	Turtle Bites by Flipz	542	6.2	58.3	31.2	ONB		48|4 piece	44jk
+0876274002930	Ginger Snap Cookies by Global	464	7.1	71.4	17.9	ONB		28|28 g	44m2
+0879826003447	Dark Belgian Chocolate Dessert Cups by Chocomaker Inc.	525	5.0	50.0	42.5	ONB		40|40 g	44nz
+0873036000197	Pink Vodka Sauce by Penne Lane Pasta Co	72	1.6	6.4	4.8	ONB		125|125 g	44qf
+0872181006467	Turtles Candy by Flipz	515	6.1	60.6	30.3	ONB		33|33 g	453t
+0877448008635	Ravioli Italian Sausage by Rana	270	12.0	28.0	12.0	ONB		100|1 cup	457f
+0879147003706	Kowalski's Markets, Almond Rolled Oat Cookies by Kowalski's Markets	469	6.2	62.5	21.9	ONB		32|32 g	458l
+0879826002556	Dipping Candy, Vanilla by Chocomaker Inc.	600	5.0	55.0	40.0	ONB		40|40 g	45a8
+0876274005801	Herbal Helpers by Global	0	0.0	0.0	0.0	ONB		0.8|0.8 g	45kf
+0876941005479	Herring Fillets in Oil Lightly Smoked by Pampa	353	11.8	5.9	31.8	ONB		170|170 g	45lt
+0872824008889	Supreme Crispy Crust Pizza by Mr. P's	238	6.8	32.0	8.8	ONB		147|147 g	45rz
+0876416189086	Momentum Brands, Filled Marshmallows Eyeballs Candy by Momentum Brands	367	0.0	80.0	0.0	ONB		30|30 g	45w3
+0872181000489	Flipz, Birthday Cake Covered Pretzels by Flipz	464	3.6	71.4	21.4	ONB		28|1 oz	466p
+0879890000472	Crunchmaster, Popped Edamame Chips, Sea Salt by Crunchmaster	433	10.0	73.3	11.7	ONB		30|18 chip	46b8
+0872408009165	Turkey Meatballs by Mama	77	7.0	4.2	3.2	ONB		142|142 g	1yex
+0870001000381	Organic Raw Almond Nut Butter by Artisana	566	20.0	20.0	49.9	ONB		30.1|1 packet	46iu
+0871459009537	Espresso Coffee Coconut Non-dairy Frozen Dessert Bars by Daiya	279	1.5	25.0	20.6	ONB		68|68 g	46jb
+0876941004755	Red Piquillo Pepper by Pampa	50	0.0	12.0	0.0	ONB		50|50 g	46lk
+0875386000322	Hempmilk by Living Harvest Foods	50	0.8	4.6	2.9	ONB		240|240 ml	46lv
+0877099000118	Sunstart Quality Bakers, Raspberry Golden Crunch Cookie by Sunstart Quality Bakers	524	6.0	54.2	30.1	ONB		16.6|1 cookie	46vd
+0879147009845	Kowalski's Markets, Yellow Tortilla Chips by Kowalski's Markets	467	6.7	70.0	20.0	ONB		30|30 g	470x
+0876681014229	Stonefire Naan Rounds Caramelized Onion by Stonefire	300	8.3	51.7	6.7	ONB		60|2 naan	47b3
+0879843000283	Havarti With Caraway by St. Clemens Food Products	393	25.0	0.0	35.7	ONB		28|28 g	47j2
+0872181007778	Demet's, Turtles, Happy Holidays Turtles, Pecans, Chocolate, Caramel by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	47oe
+0876941006759	Diced Peach in Strawberry Gel by Pampa	74	0.8	21.3	0.0	ONB		122|122 g	47sh
+0879147003904	Kowalski's Markets, Foiled Eggs Dark Chocolate by Kowalski's Markets	514	5.7	60.0	34.3	ONB		35|35 g	47vq
+0879890002322	Bistro Crisps Vegan Cheddar by Crunchmaster	400	3.3	76.7	10.0	ONB		30|63 crisp	481m
+0877245009217	Asst. Party Mints by Dutch Valley Food Distributors	333	0.0	83.3	0.0	ONB		18|18 g	481u
+0874896001157	Organic Green Bean Almondine Kit by Pero Family Farms	71	2.4	9.4	3.5	ONB		85|0.75 cup	482a
+0874918000311	Red Bean Pineapple Bun by Sogo Bakery	368	10.5	57.9	8.8	ONB		57|57 g	485f
+0871459003184	Parmesan Style Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	48c5
+0872181006733	Flipz, Minis Milk Chocolate Covered Pretzels by Flipz	500	7.1	71.4	17.9	ONB		14|14 g	48e1
+0873934002040	Aloha Shoyu Soy Sauce by Aloha	0	0.0	6.7	0.0	ONB		15|15 ml	48ga
+0876045004583	Guy Fieri, Green Pepper Pepperoni Pasta Sauce by Guy Fieri	80	2.4	8.8	3.6	ONB		125|125 g	48jz
+0879826009456	Shimmer Candy Cut Outs by Chocomaker Inc.	333	0.0	66.7	0.0	ONB		3|3 g	48n6
+0876045004118	Burn Baby Burn Salsa by Guy Fieri	36	0.0	7.1	0.0	ONB		28|28 g	48vx
+0875045183731	Chipotle Smoked Uncured Beef Sticks by Thousand Hills Cattle Company	250	16.7	4.2	18.8	ONB		24|24 g	48ym
+0870375001861	Cheese Pizzas Kit by Family Finest	240	11.1	30.4	8.2	ONB		171|171 g	48zq
+0877448006495	Signature Meal Kit by Rana	164	7.6	14.6	8.2	ONB		171|1 cup	494h
+0879147004017	Jam by Kowalski's Markets	250	0.0	65.0	0.0	ONB		20|20 g	24d3
+0877693008091	Nirvana Sea Salted Almonds, Nirvana by Prana	600	23.3	23.3	50.0	ONB		30|0.25 cup	49je
+0872197632544	Pink Bunnies With White & Purple Sprinkles by Iq Accessories	475	0.0	75.0	25.0	ONB		4|4 g	4a3k
+0873036000227	Three Cheese Stuffed Shells by Penne Lane Pasta Co	143	8.9	8.9	8.3	ONB		157|157 g	4a8c
+0878397004112	Veggie Snack Sausage by Tofutown North America	260	26.0	8.0	14.0	ONB		50|50 g	3w50
+0874465005326	A Couple of Squares, Sugar Cookie by A Couple Of Squares	467	6.7	73.3	16.7	ONB		30|30 g	1poa
+0876045004057	Sriracha Barbeque Sauce by Guy Fieri	125	0.0	28.1	0.0	ONB		32|2 tbsp	4aaf
+0877448004880	Sausage & Cheese Tortelloni, Sausage & Cheese by Rana	290	12.0	38.0	11.0	ONB		100|100 g	4ai0
+0875045183656	Uncured Hickory Smoked Wild Rice Sausage by Thousand Hills Cattle Company	238	14.3	3.6	19.0	ONB		84|84 g	4amx
+0876941009552	Luncheon Meat Made With Pork by Pampa	304	14.3	1.8	28.6	ONB		56|56 g	4az5
+0879924000034	Tikka Masala Simmer Sauce, Mild by Passage Foods	79	1.6	11.1	4.0	ONB		63|63 g	4azf
+0870001006024	Berry Antioxidant Nut Butter by Artisana	486	14.1	35.2	35.2	ONB		14.2|14.2 g	4bh9
+0873668002224	Individually Quick Frozen Organic Dark Sweet Cherries by Nature's Touch	64	0.7	15.7	0.0	ONB		140|20 piece	4biu
+0871459003047	Greek Yogurt by Daiya	97	4.0	8.8	5.3	ONB		227|227 g	1t7j
+0879826003881	Pink Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	2i02
+0874093002193	Fabi-saa Cocoa by Fabi-Saa	496	15.7	44.3	31.1	ONB		28|28 g	4caw
+0877693008176	Ground Black Proactivchia + Probiotics by Prana	500	16.7	43.3	30.0	ONB		30|30 g	4cg5
+0876314000261	Cornichons Tiny Gherkin Pickles by Encore! Specialty Foods Llc	0	0.0	0.0	0.0	ONB		30|30 g	4chk
+0879826007773	Shimmer Sugar Shapes by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|1 tsp	4cid
+0876247007436	Candifetti Marshmallow Treat Decorations by My Favorite Company	375	0.0	91.7	0.0	ONB		12|12 g	1ou9
+0877448002640	Butternut Squash Ravioli by Rana	215	7.5	33.6	6.5	ONB		107|1 cup	4cmn
+0870001003085	Cashew Milk Frozen Dessert by Artisana	248	6.2	26.6	14.2	ONB		113|113 g	34wb
+0876416148113	Fruitee Gummee, Gummy Zombies by Momentum Brands	350	7.5	80.0	0.0	ONB		40|40 g	4cq8
+0873204106065	Instant Coconut Water Hydration Non-gmo Electrolyte Drink Mix by Big Tree Farms	364	0.0	90.9	0.0	ONB		22|22 g	4cvc
+0873668001340	Blueberry Fusion Dark Sweet Cherries, Cultivated Blueberries, Mangoes, Blackcurrant, Blueberry Fusion by Nature's Touch	64	0.7	15.7	0.0	ONB		140|140 g	4czm
+0876247007269	Gummy Treat Decorations by My Favorite Company	346	0.0	84.6	0.0	ONB		13|13 g	3iun
+0876941008012	Sliced Mushrooms by Pampa	22	1.8	3.5	0.0	ONB		113|1 can	4d4j
+0879890002230	Grain Free Baked Gluten Free Crackers by Crunchmaster	400	3.3	90.0	6.7	ONB		30|17 cracker	4d8i
+0879826001580	Choco Maker, Pink Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	4dos
+0871459001425	Margherita Gluten-free Pizza by Daiya	260	3.2	38.3	10.4	ONB		154|154 g	4dpx
+0876045006648	Penne Tuscan Wheat by Guy Fieri	357	10.7	75.0	1.8	ONB		56|0.667 cup	4dz9
+0876941007992	Chunk Light Tuna Salad by Pampa	155	19.0	2.8	7.8	ONB		142|142 g	4e6b
+0873668001951	Blueberry Fusion Dark Sweet Cherries, Cultivated Blueberries, Mangoes, Blackcurrant by Nature's Touch	57	0.7	14.3	0.4	ONB		140|1 cup	4e6d
+0877448007324	Butternut Squash Ravioli by Rana	215	7.5	33.6	6.5	ONB		107|1 cup	4cmn
+0871459001371	Key Lime Cheezecake, Key Lime by Daiya	361	2.3	36.1	24.1	ONB		133|1 slice	4ehe
+0876063008914	Berry Medley by Muscle Milk	45	6.1	5.8	0.5	ONB		330|11 fl oz	4ei2
+0876274001940	Cheddar Cheese Crackers by Global	464	7.1	64.3	21.4	ONB		28|28 g	4ei5
+0877448006921	3 Cheese Ravioli by Rana	252	10.7	27.2	11.6	ONB		103|1 cup	4ejx
+0873668002248	Individually Quick Frozen Organic Power Fruit Blend Dark Sweet Cherries, Blueberries, Blackberries, Power Fruit Blend by Nature's Touch	57	0.7	14.3	0.0	ONB		140|140 g	4ek4
+0872824009862	Three Cheese Crispy Pizza Crust, Three Cheese by Mr. P's	259	9.5	32.6	10.2	ONB		147|147 g	4ekx
+0876063007825	Plant Based Protein Shake by Muscle Milk	42	6.1	4.5	0.5	ONB		330|1 carton	4elt
+0873668001869	Mangoes by Nature's Touch	57	0.7	15.0	0.4	ONB		140|140 g	41z7
+0876045004552	Old Skool Cocktail Sauce by Guy Fieri	83	1.7	23.3	0.0	ONB		60|60 g	4eu0
+0872629009630	Gourmet Handcrafted Chocolate, Sweet & Salty by Chuao Chocolatier	525	7.5	52.5	37.5	ONB		40|40 g	4ezm
+0875386000308	Hempmilk by Living Harvest Foods	50	0.8	4.6	2.9	ONB		240|240 ml	46lv
+0879826001474	Marbled Chocolate Curls by Chocomaker Inc.	500	0.0	50.0	37.5	ONB		4|4 g	4f7d
+0875045183755	Beef Sticks by Thousand Hills Cattle Company	250	16.7	4.2	18.8	ONB		24|24 g	4f8q
+0872181005880	Turtles Truffles by Flipz	485	6.1	51.5	30.3	ONB		33|33 g	4fba
+0876063002837	Muscle Milk, Non Dairy Protein Shake, Crushing Cookies 'n Creme by Muscle Milk	48	9.7	2.2	0.6	ONB		414|14 oz	4fc2
+0876941005448	Mushrooms by Pampa	15	1.5	1.5	0.0	ONB		130|130 g	4fma
+0873934004181	Teriyaki Glaze by Aloha	167	0.0	40.0	0.0	ONB		15|1 tbsp	4fmr
+0879890000335	Multi-grain Crunchy by Crunchmaster	400	6.7	76.7	10.0	ONB		30|15 cracker	4fo6
+0879826001603	Choco Maker, Orange Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	4fwg
+0876941006476	Pitted Prunes Dried Plums by Pampa	225	2.5	55.0	0.0	ONB		40|40 g	4g0m
+0874465004855	A Couple of Squares, Pink Cupcake Sugar Cookie by A Couple Of Squares	467	6.7	73.3	16.7	ONB		30|30 g	4gc4
+0877448002688	Fontina Cheese & Truffle Ravioli, Fontina Cheese & Truffle by Rana	291	9.7	30.1	12.6	ONB		103|1 cup	4gl5
+0876045003951	Cacciatore Simmer & Serve Sauce by Guy Fieri	53	0.9	5.3	3.1	ONB		113|113 g	4gtl
+0877448003548	5 Cheese Ricotta, Mozzarella, Romano, Mascarpone and Fontina Cheeses - Mild Flavor Tortellini, Ricotta, Mozzarella, Romano, Mascarpone and Fontina Cheeses - Mild by Rana	274	10.5	39.0	8.4	ONB		95|1 cup	4h4q
+0877448002107	Rana, Tortelloni Chicken Mozzarella by Rana	280	15.0	32.0	9.0	ONB		100|100 g	4h6s
+0878326002028	Mint & Chocolate Hot Cocoa Mix by Land O Lakes	400	8.6	74.3	8.6	ONB		35|35 g	4h82
+0877245506563	Gummi Rainforest Frogs by Dutch Valley Food Distributors	300	5.0	72.5	0.0	ONB		40|40 g	4he5
+0872410000877	Asiago Focaccia by Jessica's Brick Oven	261	8.0	42.1	7.0	ONB		49.9|49.9 g	4ho6
+0877448000455	Parmesam Cheese by Rana	393	32.1	3.6	28.6	ONB		28|1 oz	4hux
+0876274003777	Shortbread Cookies by Global	526	5.3	64.9	26.3	ONB		57|57 g	4i04
+0879890002551	Avocado Toast: Ultimate Everything Crunchy, Baked Rice Crackers by Crunchmaster	433	6.7	76.7	10.0	ONB		30|30 g	4ibi
+0870625002723	Premium Onion Rolls by Laromme	391	9.4	60.9	10.9	ONB		64|64 g	1ugb
+0876314000605	Tarragon White Wine Vinegar by Encore! Specialty Foods Llc	0	0.0	0.0	0.0	ONB		15|1 tbsp	4if6
+0875386000315	Hempmilk by Living Harvest Foods	50	0.8	4.6	2.9	ONB		240|240 ml	46lv
+0870375001717	Artisan Flatbread Pizza by Family Finest	225	10.8	26.1	9.0	ONB		111|111 g	40nr
+0878397004761	Creamy Sunflower Spread by Tofutown North America	347	6.7	10.0	33.3	ONB		30|30 g	2ik4
+0875754003092	Visconti, Wafer, Strawberry by Bauducco	500	3.3	66.7	23.3	ONB		30|30 g	4ij5
+0873668002231	Individually Quick Frozen Organic Power Fruit Blend Dark Sweet Cherries, Blueberries, Blackberries, Power Fruit Blend by Nature's Touch	57	0.7	14.3	0.0	ONB		140|140 g	4ek4
+0871459009520	Salted Caramel Swirl Bars by Daiya	294	1.5	27.9	20.6	ONB		68|68 g	4iwi
+0875343000105	Honey Almond Whipped Cream Cheese Spread by Darn Good	350	5.0	30.0	25.0	ONB		20|20 g	4ixq
+0872181006429	Turtles Candy by Flipz	515	6.1	60.6	30.3	ONB		33|33 g	453t
+0876416149844	Momentum Brands, Peppermint Tree Candy Ornaments, Peppermint Flavor by Momentum Brands	400	0.0	100.0	0.0	ONB		15|15 g	4iyz
+0872824008247	Sausage & Pepperoni Crispy Crust Combination Pizza, Combination Sausage & Pepperoni by Mr. P's	239	7.0	30.3	9.9	ONB		142|0.5 pizza	4izd
+0877636610503	La Flor, Mojo Criollo Marinade by La Flor	33	0.0	8.3	0.0	ONB		30|30 ml	4j0l
+0877448001520	Giovanni Tortellini Cheese Delicato Pasta, Mild and Creamy by Rana	293	9.8	40.2	8.5	ONB		82|82 g	4j0m
+0877448005580	Sausage & Peppers Ravioli by Rana	252	11.6	28.2	10.7	ONB		103|103 g	4j83
+0872181007419	Original Pecan Milk Chocolate With Creamy Caramel and Premium Pecans Cluster, Original Pecan by Flipz	515	6.1	57.6	30.3	ONB		33|2 piece	4jar
+0876941009576	Diced Pears in Light Syrup by Pampa	62	0.0	15.0	0.0	ONB		113|113 g	4jjg
+0874492005634	Organic Milk & Cookies Chocolate Bar by Theo	571	7.1	50.0	39.3	ONB		28|0.333 bar	4jom
+0872181000304	Chocolate Covered Mini Pretzels by Flipz	464	7.1	71.4	17.9	ONB		56|56 g	4jsc
+0876045610500	Simple Marinara Pasta Sauce by Guy Fieri	64	0.8	3.2	5.6	ONB		125|125 g	4jtx
+0873036001231	Roasted Garlic Marinara, Roasted Garlic by Penne Lane Pasta Co	48	1.6	6.4	2.4	ONB		125|125 g	4jy4
+0879826004031	Chocomaker by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	4jzr
+0879890000045	Crunchy, Baked Crackers by Crunchmaster	467	10.0	70.0	16.7	ONB		30|14 cracker	4k92
+0873668001876	Wild Blueberries by Nature's Touch	57	0.0	13.6	0.0	ONB		140|140 g	4kes
+0876941007688	Freeze Dried Fruit Peach Slices by Pampa	350	5.0	90.0	0.0	ONB		20|20 g	4kgj
+0870375002066	Supreme Calzone by Family Finest	239	12.4	23.9	11.5	ONB		113|113 g	4khi
+0871459009032	Hon'y Mustard Dressing, Hon'y by Daiya	400	0.0	13.3	36.7	ONB		30|30 g	4km8
+0873934002132	Soy Sauce by Aloha	0	0.0	6.7	0.0	ONB		15|15 ml	4ko2
+0876314001947	Los Villares, Vinegar, Valencia Orange by Encore! Specialty Foods Llc	80	0.0	20.0	0.0	ONB		15|15 ml	4kzu
+0874896008460	Broccoli & Carrots by Pero Family Farms	29	2.4	5.9	0.0	ONB		85|85 g	4l69
+0873204000950	Organic Coco Aminos Tangy Bbq by Big Tree Farms	167	0.0	46.7	0.0	ONB		15|1 tbsp	4lgc
+0872016001049	Apricot Fruit Paste by Rutherford & Meyer	333	0.0	83.3	0.0	ONB		6|0.2 oz	4lj4
+0879890000465	Multi-grain Crisps by Crunchmaster	400	6.7	80.0	10.0	ONB		30|28 crisp	4lkt
+0879147001344	Double Olive Spread by Kowalski's Markets	214	7.1	3.6	17.9	ONB		28|28 g	4ll2
+0876941007497	Potato Gnocchi by Pampa	161	3.6	32.1	1.8	ONB		56|56 g	4lsb
+0878849001430	Swiss Spreadable Cheese by Pineland Farms	393	17.9	17.9	25.0	ONB		28|28 g	4luu
+0873668003771	Individually Quick Frozen Mango Chunks-2-go! by Nature's Touch	60	1.0	15.0	0.0	ONB		100|1 bag	4lx7
+0874492003548	Classic Coconut Bites With Dark Chocolate by Theo	528	2.8	50.0	36.1	ONB		36|2 piece	4ly4
+0876063005661	100 Calories Protein Nutrition Shake by Muscle Milk	41	6.2	2.0	1.0	ONB		244|244 ml	4ly5
+0874896007883	Mini Sweet Peppers With Snipped Green Beans by Pero Family Farms	35	1.2	7.1	0.0	ONB		85|85 g	4m3k
+0872408004641	Mama Mancini's, Slow Cooked Italian Sauce and Beef Meatballs by Mama	99	6.3	4.2	6.3	ONB		142|142 g	32ag
+0878397004792	Onion Butter by Tofutown North America	780	6.7	13.3	80.0	ONB		15|15 g	4m64
+0879884002956	Blue Mountain Organics, Buckwheat Flour by Blue Mountain Organics Llc	351	12.3	70.2	3.5	ONB		57|2 oz	4m99
+0871459000121	Medium Cheddar Style Farmhouse Block by Daiya	286	3.6	25.0	21.4	ONB		28|1 oz	4mac
+0870375005005	Pepperoni by Family Finest	277	12.2	27.7	12.8	ONB		148|148 g	4mg1
+0879147003911	Kowalski's Markets, Crispy Chocolate by Kowalski's Markets	500	8.3	61.1	27.8	ONB		36|36 g	4mln
+0877448003623	Italian Sausage Ravioli by Rana	260	12.0	30.0	11.0	ONB		100|1 cup	4mlz
+0879826012012	Rock Candy Mix Shimmered Decorating Candies, Rock Candy Mix by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	4mvj
+0876247009027	Treat Street, Marshmallow Treat Decoration, Vanilla by My Favorite Company	350	0.0	90.0	0.0	ONB		40|40 g	4n56
+0879826011992	Pumpkins Shimmered Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	4n70
+0873934000107	Aloha Gold Premium Soy Sauce by Aloha	67	6.7	13.3	0.0	ONB		15|1 tbsp	4n9d
+0877464000057	Grilled Artichokes by Castellino	108	2.5	12.5	7.5	ONB		40|40 g	4nc9
+0876941004564	Maraschino Cherries With Stems by Pampa	125	0.0	25.0	0.0	ONB		4|4 g	4ndd
+0879890001325	Protein Snack Crackers by Crunchmaster	433	16.7	66.7	10.0	ONB		30|32 cracker	4ndp
+0871459000244	Mozzarella Style Slices by Daiya	273	0.0	22.7	22.7	ONB		22|1 slice	4ngn
+0870001006031	Blue Algae Nut Butter by Artisana	493	21.1	28.2	35.2	ONB		14.2|14.2 g	4nkt
+0879890001387	Multi-grain Applewood Smoked Bbq Crackers by Crunchmaster	400	6.7	80.0	10.0	ONB		30|15 cracker	4nl6
+0877448004705	Classic Cheese Mini Tortellini by Rana	280	10.8	40.9	7.5	ONB		93|93 g	4o0q
+0876063811927	Gatorade Fast Twitch Glacier Freeze Energy Drink by Muscle Milk	1	0.0	0.0	0.0	ONB		355|1 bottle	4o7g
+0879924000010	Korma Simmer Sauce by Passage Foods	95	1.6	11.1	5.6	ONB		63|63 g	4o81
+0876941007046	Pampa, Breadsticks, Sesame by Pampa	433	3.3	66.7	11.7	ONB		30|30 g	4o88
+0876416165516	Momentum Brands, Valentine's Marshmallow Bouquet by Momentum Brands	367	3.3	86.7	0.0	ONB		60|60 g	4oit
+0876941002973	Pampa, Onion Recipe, Soup & Dip Mix by Pampa	286	0.0	71.4	0.0	ONB		7|7 g	4okb
+0871459009582	Salted Caramel Swirl Dessert Bars by Daiya	290	1.6	27.4	21.0	ONB		62|1 bar	4os4
+0876063007023	Cytosport, Monster Milk, Non Dairy Protein Shake, Chocolate by Muscle Milk	52	9.6	2.4	0.7	ONB		500|17 fl oz	4ouy
+0876274004224	Butter Cookies by Global	500	9.2	68.4	23.7	ONB		38|4 cookie	4pri
+0872824009817	Thin Crust Pepperoni Pizza by Mr. P's	239	7.0	31.0	9.9	ONB		142|142 g	4pvo
+0871459003085	Plain Greek Yogurt Alternative by Daiya	87	4.0	8.0	5.3	ONB		150|1 container	4pye
+0877448001568	Rana, Spinaci E Ricotta Ravioli Pasta by Rana	266	11.0	34.9	9.2	ONB		109|109 g	4q5f
+0876247005586	Edible Decor by My Favorite Company	375	0.0	75.0	12.5	ONB		4|4 g	2p6p
+0872181006399	Demet's, Turtles, Dark Almond Caramel Nut Clusters by Flipz	485	9.1	54.6	30.3	ONB		33|33 g	4q71
+0876045004026	Kansas City Barbeque Sauce by Guy Fieri	161	0.0	35.7	0.0	ONB		28|2 tbsp	4qc1
+0871459009704	Triple Fudge Chunk by Daiya	228	1.6	25.2	13.8	ONB		123|123 g	4qe7
+0877464000101	Grilled Red & Yellow Peppers by Castellino	108	0.0	5.0	10.0	ONB		40|40 g	4qi8
+0876045004019	Guy Fieri, Root Beer Barbeque Sauce, Sweet & Tangy by Guy Fieri	143	0.0	35.7	0.0	ONB		28|2 tbsp	4qkf
+0879543000194	First Harvest, Pineapple Crushed in Natural Juice by First Harvest	50	0.0	12.9	0.0	ONB		140|140 g	4qts
+0872227000343	Buff Strong Dark Chocolate by Zazubean	628	9.3	27.9	55.8	ONB		43|0.5 bar	4qyx
+0877693008619	Whole Black Chia by Prana	500	16.7	43.3	30.0	ONB		30|3 tbsp	4r08
+0873668003061	Organic Very Berry Burst by Nature's Touch	50	0.7	12.1	0.4	ONB		140|1 cup	4ras
+0874492000806	Theo, Milk Chocolate by Theo	548	7.1	50.0	38.1	ONB		42|42 g	4rdv
+0872181006269	Original Caramel Nut Cluster by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	4riu
+0872629009708	Chuao Chocolatier, Cereal Smooch Bar, Cinnamon by Chuao Chocolatier	525	7.5	57.5	32.5	ONB		40|40 g	4riw
+0871459009513	Chocolate Fudge Crunch by Daiya	279	2.9	30.9	17.6	ONB		68|68 g	4rnr
+0876274001261	Milk Chocolate With Almonds by Global	525	5.0	57.5	30.0	ONB		40|40 g	4rus
+0872197633923	Iq Accessories, Sprinkles by Iq Accessories	375	0.0	90.0	0.0	ONB		4|4 g	4s51
+0875754002897	Panettone Specialty Cake by Bauducco	325	6.0	48.2	12.0	ONB		83|83 g	4s7o
+0879826012425	Unicorn Mix Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|1 tsp	4sah
+0879890002148	Romano, Asiago & Cheddar by Crunchmaster	400	3.3	86.7	6.7	ONB		30|16 cracker	4smo
+0879890001349	Tuscan Peasant Crackers, Rosemary by Crunchmaster	400	6.7	83.3	6.7	ONB		30|13 cracker	4t02
+0876063007849	Toasted Almond Plant-based Protein Shake, Toasted Almond by Muscle Milk	48	6.1	5.5	0.8	ONB		330|330 ml	2n0b
+0877448001674	Marinara Sauce by Rana	56	1.6	6.4	3.2	ONB		125|125 g	4t6n
+0875900000876	Casa Luker Cacao, 37% Cacao Milk Chocolate by Casa Luker Cacao	550	5.0	60.0	32.5	ONB		40|8 piece	4t7x
+0876012010920	Belgian 76% Dark Chocolate With a Rich Dark Ganache by Isabelle	524	7.1	45.2	35.7	ONB		42|42 g	4t9x
+0876063002141	Genuine Non Dairy Protein Shake, Chocolate Caramel Kick by Muscle Milk	41	6.0	2.7	1.2	ONB		414|14 oz	4tbs
+0879890002346	Bistro Crisps by Crunchmaster	400	3.3	76.7	10.0	ONB		30|63 crisp	4tex
+0879890001370	Multiseed Crackers by Crunchmaster	433	10.0	70.0	15.0	ONB		30|13 cracker	27uj
+0876941005233	Sardines in Mustard by Pampa	123	16.0	2.8	5.7	ONB		106|106 g	4tmp
+0874896000723	Pero Family Farms, Organic Vegetable Slaw by Pero Family Farms	29	1.2	5.9	0.0	ONB		85|85 g	4to5
+0876274002824	The Original Cracker Tub by Global	467	6.7	66.7	16.7	ONB		30|30 g	4top
+0877464000262	Pitted Green Olives Stuffed With Black Olive Cream by Castellino	167	0.0	6.7	16.7	ONB		15|2 olive	4tpo
+0876247003025	Decorated Premium Milk Chocolate by My Favorite Company	525	5.0	62.5	27.5	ONB		40|0.5 lollipop	4tsi
+0877629003121	Ultimate Spider-man Snackers by Crunch Pak	126	5.2	11.8	6.7	ONB		135|1 tray	4tua
+0876045003043	Mario Batali, Pasta Sauce, Cherry Tomato Marinara by Guy Fieri	53	1.8	4.4	3.5	ONB		113|113 g	4two
+0871459003221	Pepperjack Style Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	4txp
+0876063003162	Pro Series Mega Protein Shake Intense Vanilla by Muscle Milk	52	9.7	2.4	0.6	ONB		330|11 fl oz	4u12
+0879826004093	Shimmies White Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	4u57
+0876247008150	Treat Street, Lucky O'pooper, Candy Dispenser by My Favorite Company	375	0.0	87.5	0.0	ONB		8|8 g	4u66
+0874465005142	A Couple of Squares Inc., Sugar Cookie by A Couple Of Squares	433	6.7	56.7	20.0	ONB		30|30 g	4ua9
+0871459001388	Chocolate Cheezecake, Chocolate by Daiya	361	3.0	39.8	21.8	ONB		133|1 slice	4udv
+0878397004020	Veggie Gyros by Tofutown North America	286	30.0	8.6	14.3	ONB		70|70 g	4ue4
+0879026031523	Sicilian Lemon Organic Marmalade, Sicilian Lemon by Bano	219	0.0	56.2	0.0	ONB		16|16 g	4uew
+0877245006223	Red Chocolate Cherries by Dutch Valley Food Distributors	475	5.0	65.0	25.0	ONB		40|7 piece	4ul3
+0879924002434	Teriyaki Chicken Stir-fry Sauce by Passage Foods	159	1.6	31.8	1.6	ONB		63|0.25 cup	4umj
+0875754005904	Wafer Peanut Butter by Bauducco	533	10.0	56.7	30.0	ONB		30|30 g	4uu1
+0879826001689	Bright Green Candy Wafers by Chocomaker Inc.	550	2.5	67.5	30.0	ONB		40|40 g	4v2h
+0870001001760	Raw Walnut Butter by Artisana	625	15.6	18.8	56.2	ONB		32|32 g	2igo
+0877448004644	Organic Asparagus & Roasted Garlic Ravioli by Rana	252	10.7	30.1	10.7	ONB		103|103 g	4v60
+0877971004784	Black Tiger Shrimp by Northern Chef	106	20.0	1.2	1.8	ONB		85|85 g	4vdn
+0872181006641	Milk Chocolate Eggs by Flipz	500	5.9	55.9	29.4	ONB		34|34 g	4vds
+0877963009575	Sunbiotics, Organic Original Almonds Gourmet Probiotic Snacks by Sunbiotics	575	21.4	25.0	46.4	ONB		28|28 g	4vs9
+0876941009590	Fruit Cocktail in Light Syrup by Pampa	64	0.0	15.7	0.0	ONB		140|140 g	4vsu
+0877245000221	Patriotic Frosted Pretzels by Dutch Valley Food Distributors	525	2.5	65.0	30.0	ONB		40|40 g	2cgg
+0879890001363	Artisan Cheesy Garlic Bread Multi-seed Crackers With Sesame, Quinoa, Flax and Amaranth Seeds With a Cheesy Taste and a Hint of Garlic by Crunchmaster	467	10.0	63.3	16.7	ONB		30|13 cracker	4w2x
+0873934002033	Soy Sauce Large by Aloha	0	0.0	6.7	0.0	ONB		15|15 ml	4w32
+0872629009517	Chocolate by Chuao Chocolatier	525	5.0	57.5	35.0	ONB		40|40 g	4w7m
+0874492004347	Coconut Turmeric Chocolate Clusters by Theo	575	7.5	52.5	37.5	ONB		40|40 g	4w8c
+0872824009572	Pizza by Mr. P's	250	9.2	32.5	9.2	ONB		120|120 g	4was
+0879826008114	Candy Wafers, Milk by Chocomaker Inc.	550	5.0	57.5	35.0	ONB		40|40 g	4wim
+0873521002514	Active Greens Bar by Organic Food Bar Inc.	441	16.2	50.0	19.1	ONB		68|68 g	4wjk
+0876416201993	Momentum Brands, Lollipop, Marshmallow by Momentum Brands	320	4.0	80.0	0.0	ONB		25|25 g	4wmj
+0873668001531	Organic Corn by Nature's Touch	94	3.5	21.2	0.8	ONB		85|85 g	4wmr
+0875754000053	Cookie by Bauducco	531	3.1	53.1	34.4	ONB		32|32 g	4wmv
+0879924001345	Honey, Soy & Garlic Stir-fry Sauce, Mild by Passage Foods	95	1.6	25.4	0.0	ONB		63|63 g	4wpl
+0876314001831	Olive Dijon Mustard by Encore! Specialty Foods Llc	164	0.0	0.0	20.0	ONB		5|5 g	4wr6
+0876059007204	Tilapia Fillets by Blue Sea Products	88	17.7	0.0	1.8	ONB		113|113 g	40wk
+0879147003645	Kowaiski's Markets, Crispy Milk Chocolate by Kowalski's Markets	500	7.9	60.5	29.0	ONB		38|38 g	4x90
+0876247009256	My Favorite Company, Despicable Me Collectible Tin With Milk Chocolate Minions by My Favorite Company	500	3.6	64.3	28.6	ONB		28|28 g	4xc1
+0877464000248	Pitted Green Olives With Mint and Lemon by Castellino	167	0.0	6.7	20.0	ONB		15|2 olive	4xfh
+0879890002131	Grain-free Lightly Salted Crackers by Crunchmaster	400	3.3	90.0	6.7	ONB		30|18 cracker	4xv0
+0872181000724	Flipz, White Fudge Covered Mini Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|28 g	4y79
+0874875008009	Almondmilk (original) by Sprouts	25	0.4	3.3	1.0	ONB		240|1 cup	4ykl
+0876941009323	Kosher Whole Dills by Pampa	0	0.0	3.6	0.0	ONB		28|1 oz	4ylx
+0871459001999	Meatless Meat Lover's Gluten Free Pizza by Daiya	250	5.9	35.3	10.3	ONB		136|136 g	4yq6
+0872824009824	Thin Crust Combination Pizza by Mr. P's	232	7.0	31.0	9.2	ONB		142|142 g	4yqt
+0879826001962	Chocomaker, Mint Drops by Chocomaker Inc.	525	2.5	70.0	27.5	ONB		40|40 g	4yrm
+0879826005656	Milk R Natural Simply Melt Chocolate by Chocomaker Inc.	550	5.0	57.5	35.0	ONB		40|40 g	4yvb
+0876891001309	Raw Shrimp by Atlas Bay	71	16.1	0.0	0.9	ONB		112|112 g	2jcx
+0877448002411	Asparagus & Parmigiano Reggiano Ravioli by Rana	224	10.3	31.8	10.3	ONB		107|107 g	4z4p
+0877448002275	Ravioli by Rana	271	9.3	35.5	8.4	ONB		107|107 g	3wr9
+0878425007351	Soul Vegan, Kale Greens by Soul Vegan	62	8.3	7.3	3.1	ONB		96|96 g	4z9l
+0877965001034	Mandarin, Gyoza Wraps by Sun Luck	281	6.2	59.4	0.0	ONB		32|32 g	4ze4
+0877448002459	Cheese Ravioli by Rana	327	10.3	27.1	17.8	ONB		107|107 g	4zem
+0876063006361	Non Dairy Mocha Latte Zero Sugar by Muscle Milk	42	6.1	2.7	1.2	ONB		330|11 oz	4zpb
+0874918003718	Taro Bread by Sogo Bakery	328	9.4	51.6	10.9	ONB		64|64 g	4zpk
+0876063001762	Classic Chocolate Plant-based Protein Shake, Classic Chocolate by Muscle Milk	45	5.6	5.3	0.7	ONB		355|355 ml	4zsh
+0874093000137	Fabi-saa, Yellow Popcorn by Fabi-Saa	333	12.1	78.8	3.0	ONB		33|0.25 cup	4zwm
+0876012008859	Dark Chocolate Enrobed Mangoes by Isabelle	422	2.2	80.0	13.3	ONB		45|45 g	4zz4
+0874875040139	Whole Milk by Sprouts	67	3.3	5.0	3.3	ONB		240|240 mlt	5027
+0877971006375	Boom Boom Shrimp With Sweet Thai Chili Sauce, Boom Boom Shrimp With Sweet Thai Chili by Northern Chef	186	10.6	22.1	7.1	ONB		113|113 g	50a5
+0874492003562	Theo, Milk Chocolate Bar, Coconut Mint by Theo	556	5.6	50.0	36.1	ONB		36|36 g	50b9
+0876247003339	Bobble-head Pen With Candy by My Favorite Company	350	0.0	90.0	0.0	ONB		20|20 g	50mq
+0875386000407	Unsweetened Original Hemp Milk by Living Harvest Foods	33	0.8	0.4	3.3	ONB		240|240 ml	50o3
+0872181005613	Demet's, Turtles, Caramel Nut Clusters by Flipz	500	7.1	57.1	28.6	ONB		28|28 g	50rg
+0876416141503	Momentum Brands, Mini Gummy Body Parts by Momentum Brands	371	5.7	82.9	0.0	ONB		35|35 g	50zk
+0875208001254	Chili Pepper by Gourmet Garden	125	0.0	25.0	0.0	ONB		4|0.75 tsp	1nrc
+0874465005265	A Couple of Squares, Gingerbread Cookie by A Couple Of Squares	440	0.0	76.0	14.0	ONB		25|25 g	3dbe
+0876941001945	Instant Seasoning Cubes, Chicken by Pampa	125	0.0	25.0	0.0	ONB		4|4 g	51b4
+0876941003154	Mackerel in Brine by Pampa	161	23.2	0.0	7.1	ONB		56|56 g	51bu
+0876274004125	Chocolate Chip Cookies by Global	480	4.0	68.0	24.0	ONB		25|25 g	51im
+0872629006134	Honeycomb Dark Chocolate Bar, Honeycomb by Chuao Chocolatier	475	5.0	57.5	32.5	ONB		40|40 g	51jw
+0879826001924	Green Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	2lgm
+0877448003678	Chunks of Shrimp & Maine Lobster and a Blend of Cheeses Wrapped in Thin Pasta Ravioli, Shrimp & Lobster by Rana	272	10.7	33.0	9.7	ONB		103|1 cup	51ki
+0873983000035	Hi Chew by Morinaga	420	2.0	84.0	10.0	ONB		50|50 g	51kz
+0876681000437	Chocolate Chip Mini Muffins by Stonefire	400	5.0	51.7	21.7	ONB		60|60 g	51r7
+0875045188613	Original Beef Breakfast Link by Thousand Hills Cattle Company	286	14.3	0.0	28.6	ONB		21|21 g	51to
+0876681009652	Naan Crisps by Stonefire	400	6.7	60.0	16.7	ONB		30|10 cracker	2gcb
+0877448000165	5 Cheese Lasagna by Rana	170	8.0	14.0	9.0	ONB		200|1 cup	51ux
+0876274001858	Global, Snack Time, Stack Pack Salted Crackers by Global	500	7.1	64.3	25.0	ONB		28|8 cracker	51z6
+0877448004521	Organic 3 Cheese Mini Ravioli, 3 Cheese by Rana	257	12.4	29.2	9.7	ONB		113|1 cup	51zw
+0879890001431	Original Multi-seed, Original by Crunchmaster	400	6.7	83.3	6.7	ONB		30|13 cracker	527q
+0877811000778	Hand - Crafted Plush Puffs Marshmallows by Plush Puffs	318	0.0	81.8	0.0	ONB		22|22 g	528z
+0877448002435	Ravioli by Rana	271	9.3	35.5	8.4	ONB		107|107 g	3wr9
+0876681009638	Naan Crisps by Stonefire	400	6.7	60.0	16.7	ONB		30|10 cracker	2gcb
+0874896001164	Organic Balsamic Broccoli Kit by Pero Family Farms	94	3.5	11.8	5.3	ONB		85|85 g	52g1
+0877448004699	Mini Tortellini Classic Cheese by Rana	280	10.8	40.9	7.5	ONB		93|1 cup	52li
+0877245009705	Licorice Allsorts by Dutch Valley Food Distributors	375	2.5	75.0	5.0	ONB		40|40 g	52sn
+0872181007839	Flipz, White Fudge Coated Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|28 g	52ts
+0874492000158	Milk Chocolate, Hazelnut Crunch by Theo	579	8.8	40.4	47.4	ONB		57|57 g	52wq
+0876045006655	Whole Wheqt Pasta by Guy Fieri	357	10.7	75.0	1.8	ONB		56|0.75 cup	530a
+0870375005104	Ulitmate Meat by Family Finest	293	14.3	25.0	15.7	ONB		140|140 g	531f
+0876681000529	Artisan Thin Crust Pizza Authentic Flatbreads by Stonefire	300	8.0	48.0	7.0	ONB		50|0.25 of	5338
+0875045189528	Beef Hot Dogs by Thousand Hills Cattle Company	255	14.9	0.0	21.3	ONB		47|47 g	535d
+0871459000169	Cheddar Style Cheeze Sticks by Daiya	273	0.0	18.2	22.7	ONB		22|1 stick	53bq
+0879890001707	Protein Brownie Thins by Crunchmaster	400	26.7	60.0	8.3	ONB		30|32 cracker	1yr1
+0879924000249	Thai Basil & Sweet Chili Stir-fry Sauce by Passage Foods	127	1.6	30.2	0.0	ONB		63|0.25 cup	53gg
+0876063006415	Muscle Milk, Non Dairy Protein Shake, Mocha Latte by Muscle Milk	42	6.1	2.7	1.2	ONB		330|1 carton	53jd
+0879147003454	Creamy Peanut Butter by Kowalski's Markets	750	28.6	17.9	53.6	ONB		28|28 g	541t
+0873668000671	Strawberries by Nature's Touch	36	0.7	9.3	0.0	ONB		140|1 cup	543s
+0876941006810	Mini Crackers by Pampa	467	6.7	66.7	20.0	ONB		30|30 g	54b2
+0871459000046	Classic Blend Shreds by Daiya	333	3.3	23.3	23.3	ONB		30|0.25 cup	54bs
+0879890001639	Tuscan Peasant Crackers by Crunchmaster	400	6.7	83.3	6.7	ONB		30|13 cracker	37hn
+0877811000686	Chocolate Chipetta by Plush Puffs	364	4.5	81.8	9.1	ONB		22|22 g	54ia
+0876941007442	Herbal Chamomile Tea by Pampa	0	0.0	0.0	0.0	ONB		1.3|1.3 g	54k6
+0877448000288	Fettuccine Mushroom Sauce With Italian Sausage by Rana	187	5.8	15.8	11.1	ONB		171|1 cup	54p3
+0876941006513	Sweetened Condensed Milk by Pampa	433	10.0	73.3	10.0	ONB		30|2 tbsp	41r1
+0876941009613	Mandarin Oranges in Light Syrup, Mandarin Oranges by Pampa	53	0.0	13.3	0.0	ONB		113|113 g	54y6
+0876063000178	Non Dairy Low-fat Protein Shake, Vanilla Creme by Muscle Milk	30	5.6	1.4	0.3	ONB		500|17 fl oz	556g
+0872181006290	Demet's, Turtles, Turtles Sweetheart Mix Caramel Nut Clusters, Original Pecan, White Raspberry by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	559o
+0874492000059	Theo, Coconut Curry Milk Chocolate by Theo	561	7.0	47.4	42.1	ONB		57|57 g	55cz
+0876416189062	Momentum Brands, Skulls & Bones Candy by Momentum Brands	375	0.0	87.5	0.0	ONB		16|16 g	55lz
+0874492000684	Organic Mint 70% Dark Chocolate by Theo	500	7.1	47.6	38.1	ONB		42|42 g	55p8
+0873668001128	Organic Wild Blueberries by Nature's Touch	57	0.0	13.6	0.0	ONB		140|1 cup	55zy
+0876247007405	Marshmallow Treat Cookies & Cupcakes Decoration by My Favorite Company	292	0.0	91.7	0.0	ONB		12|12 g	561a
+0879147008992	Tropical Cole Slaw by Kowalski's Markets	160	1.0	15.0	10.0	ONB		100|100 g	561d
+0876063811972	Fast Twitch by Muscle Milk	1	0.0	0.0	0.0	ONB		355|1 bottle	564u
+0876274001834	Select Saltine Crackers by Global	433	10.0	66.7	15.0	ONB		30|30 g	567z
+0877708005725	Chocolate Bar by Mariebelle	505	5.0	60.0	35.0	ONB		40|40 g	2oh2
+0877245503906	Dutch Valley Food, Sanded Tree & Snowmen by Dutch Valley Food Distributors	305	5.0	75.0	0.0	ONB		40|40 g	56ea
+0872824008865	Combination Sausage and Pepperoni Crispy Crust Pizza, Sausage and Pepperoni by Mr. P's	252	7.5	32.0	10.2	ONB		147|1 pizza	56hu
+0872408000957	Italian Style Sauce & Jumbo Beef Meatballs by Mama	141	8.2	2.9	11.2	ONB		170|6 oz	56jr
+0879890002339	Bistro Crisps by Crunchmaster	400	3.3	76.7	10.0	ONB		30|63 crisp	4tex
+0877448006150	Baby Spinach & Roasted Garlic Tortelloni by Rana	241	8.9	33.0	8.0	ONB		112|1 cup	56lc
+0877448000257	Potato Gnocchi by Rana	148	3.7	32.7	0.3	ONB		162|162 g	56tn
+0877448002572	Ravioli by Rana	271	9.3	35.5	8.4	ONB		107|107 g	3wr9
+0875754002330	Pandoro Light and Moist Specialty Cake by Bauducco	410	9.6	50.6	18.1	ONB		83|0.167 cake	57br
+0872629002440	Mintfully Brownie by Chuao Chocolatier	550	7.5	57.5	32.5	ONB		40|40 g	57j3
+0872181005583	The Original Caramel Nut Cluster Minis by Flipz	500	4.8	57.1	31.0	ONB		42|42 g	57lc
+0871459009599	Espresso Coffee Dessert Bars by Daiya	274	1.6	24.2	21.0	ONB		62|1 bar	57m8
+0875252001729	Espresso Chocolate Chip Premium All Natural Ice Cream by Homestead Creamery	279	3.9	26.9	18.3	ONB		104|0.5 cup	57o0
+0872197634388	Iq Accessories Inc., Pink, Purple & White Sprinkles by Iq Accessories	500	0.0	75.0	25.0	ONB		4|4 g	57pq
+0876247005340	Solid Decorated Milk Chocolate by My Favorite Company	540	6.0	62.0	28.0	ONB		50|50 g	3tw3
+0876045004101	Salsa by Guy Fieri	89	3.6	17.9	1.8	ONB		28|2 tbsp	5801
+0876941005660	Clover Valley, Green Tea by Pampa	0	0.0	0.0	0.0	ONB		2|2 g	583d
+0876941005226	Sardines in Louisiana Hot Sauce by Pampa	113	17.9	2.8	2.8	ONB		106|106 g	5860
+0879826004048	Shimmies Orange Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	588n
+0877448003630	Roasted Tomato & Mozzarella Tortelloni Pasta by Rana	232	9.8	33.9	7.1	ONB		112|1 cup	58b1
+0877245517910	Dutch Valley Food, Snowflake Pretzels by Dutch Valley Food Distributors	500	5.0	67.5	25.0	ONB		40|40 g	58db
+0875252001323	Homestead Creamery, Premium Ice Cream by Homestead Creamery	298	3.9	23.1	21.2	ONB		104|104 g	58fm
+0874492003524	Dark Chocolate for Baking by Theo	500	7.1	35.7	42.9	ONB		14|14 g	58oz
+0876681006880	Mini Naan Original by Stonefire	300	10.0	48.0	7.0	ONB		50|1 naan	58q6
+0876063007030	Cytosport, Monster Milk, Non Dairy Protein Shake, Banana by Muscle Milk	52	9.6	2.2	0.7	ONB		500|17 oz	58s1
+0872197634999	Iq Accessories, Inc., Rainbow Sprinkels by Iq Accessories	500	0.0	75.0	25.0	ONB		4|4 g	58th
+0876045009977	Hickory Bacon Bbq by Guy Fieri	91	0.0	21.2	0.0	ONB		33|33 g	58vy
+0876247007368	Gummy Treat Decorations by My Favorite Company	346	0.0	84.6	0.0	ONB		13|13 g	3iun
+0879826004055	Yellow Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	5942
+0874896008057	Fresh French Beans by Pero Family Farms	29	2.4	7.1	0.0	ONB		85|85 g	59jf
+0876045004521	Habanero Mustard Wine Sauce by Guy Fieri	67	0.0	10.0	3.3	ONB		30|30 g	59jx
+0873036000036	Porcini Mushroom Ravioli by Penne Lane Pasta Co	151	8.5	20.8	4.7	ONB		106|106 g	59qt
+0874465006026	A Couple of Squares Inc., Sugar Cookies by A Couple Of Squares	472	5.6	72.2	16.7	ONB		36|36 g	3rp7
+0879843000221	Original Danish Havarti by St. Clemens Food Products	393	25.0	0.0	35.7	ONB		28|1 oz	59x5
+0879826002297	Choco Maker, Belgian Chocolate Large Dessert Cups by Chocomaker Inc.	525	5.0	50.0	42.5	ONB		40|40 g	5a3v
+0879826001894	Chocomaker, Candy Drops, Mint by Chocomaker Inc.	512	2.3	72.1	25.6	ONB		43|43 g	5a4g
+0878425000093	Unreal Chicken Salad by Soul Vegan	182	0.0	5.4	13.5	ONB		74|74 g	5a7p
+0872181005293	Demet's, Cashew Caramel Clusters Covered in Milk Chocolate by Flipz	515	6.1	60.6	27.3	ONB		33|33 g	5aa3
+0872181007938	Double Chocolate by Flipz	515	6.1	57.6	33.3	ONB		33|2 piece	5acl
+0874492000929	Theo, Chili Dark Chocolate by Theo	500	7.1	47.6	38.1	ONB		42|42 g	5ao7
+0876045003012	Arrabbiata Pasta Sauce by Guy Fieri	48	0.8	3.2	3.2	ONB		125|125 g	5aow
+0874875000010	Veggie Chips by Sprouts	500	3.6	57.1	28.6	ONB		28|28 g	5ap3
+0878397004723	Eggplant Creamy Sunflower Spread by Tofutown North America	353	6.7	10.0	33.3	ONB		30|30 g	5apv
+0876247009232	Treat Street, Hollow Milk Chocolate by My Favorite Company	514	5.7	62.9	28.6	ONB		35|35 g	5atd
+0876144002268	Premium Wild Texas Shrimp by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|4 oz	5bbj
+0876941007183	Kosher Baby Dills by Pampa	17	0.0	3.3	0.0	ONB		30|1 oz	37u5
+0876941006872	Buttermilk Ranch Dressing by Pampa	133	0.0	6.7	13.3	ONB		30|2 tbsp	5bcd
+0872197633930	Iq Accessories, Sprinkles by Iq Accessories	375	0.0	90.0	0.0	ONB		4|4 g	4s51
+0879826005038	Build-a-bar Kit by Chocomaker Inc.	500	2.5	67.5	25.0	ONB		40|40 g	5bf2
+0876416148076	Gummy Berries by Momentum Brands	359	5.1	82.0	0.0	ONB		39|39 g	5bh0
+0876941001099	Herring Fillets in Hot Tomato Sauce by Pampa	153	13.5	5.9	8.2	ONB		170|170 g	5bt1
+0877448004842	Butternut Squash Ravioli, Butternut Squash by Rana	223	7.8	35.9	5.8	ONB		103|103 g	5bxt
+0877099000101	Sunstart Quality Bakers, Supreme Golden Crunch by Sunstart Quality Bakers	512	6.0	54.2	30.1	ONB		16.6|1 cookie	5c04
+0876941005592	Whole Baby Corn by Pampa	36	0.0	7.1	0.0	ONB		28|28 g	5c18
+0876941004410	Mackerel in Brine by Pampa	161	23.2	0.0	7.1	ONB		56|56 g	51bu
+0879147003775	Kowalski's Markets, Dark Chocolate Almond Sea Salt by Kowalski's Markets	512	7.0	46.5	41.9	ONB		43|43 g	5ci2
+0872181007853	Flipz, Pretzels, Candy Cane, Peppermint by Flipz	464	7.1	71.4	17.9	ONB		28|28 g	5ckf
+0879720000078	Gourmet Cream Whith White Vinegar by Alma's	200	0.0	46.7	0.0	ONB		15|15 ml	5cpj
+0876314002951	Rustic Oven-baked Italian Crackers by Encore! Specialty Foods Llc	429	10.7	67.9	12.5	ONB		28|28 g	5cq3
+0879924000904	Spiced Lemon Chicken Simmer Sauce by Passage Foods	111	1.6	14.3	5.6	ONB		63|63 g	5cvp
+0877245514933	Mini Red Fish by Dutch Valley Food Distributors	350	0.0	87.5	0.0	ONB		40|40 g	5cvq
+0873668002422	Wild Blueberries by Nature's Touch	57	0.0	13.6	0.0	ONB		140|140 g	4kes
+0874896008279	Mini Sweet Pepper Seasoning by Pero Family Farms	214	0.0	71.4	0.0	ONB		1.4|1.4 g	1nq4
+0871459002026	Mediterranean Vegetable Crust Pizza by Daiya	277	2.9	41.6	11.0	ONB		137|137 g	5dfk
+0870375005036	Motor City Pizza co by Family Finest	281	12.6	25.2	14.1	ONB		135|0.167 pizza	2w5r
+0876941009781	Oats and Honey Chewy Granola Bars by Pampa	381	9.5	71.4	9.5	ONB		21|1 bar	5dnm
+0876063001786	Mellow Mocha Flavored by Muscle Milk	45	5.6	5.6	0.7	ONB		355|355 ml	5e8d
+0873668002262	Organic Wild Blueberries by Nature's Touch	57	0.0	13.6	0.0	ONB		140|1 cup	55zy
+0872197636887	Pancake Set by Iq Accessories	351	10.5	70.2	4.4	ONB		57|57 g	5ehz
+0876247007320	Gummy Treat Decorations by My Favorite Company	346	0.0	84.6	0.0	ONB		13|13 g	3iun
+0877245003109	Dear Hearts Candy by Dutch Valley Food Distributors	375	0.0	100.0	0.0	ONB		16|16 g	5ejt
+0876416141534	Momentum Brands, Halloween Candy Bracelets & Watches by Momentum Brands	375	0.0	91.7	0.0	ONB		12|12 g	5ew9
+0870001000084	Raw Chocolate Coconut Butter by Artisana	525	5.9	23.7	47.5	ONB		33.7|33.7 g	5f0z
+0878326000048	Land O Lakes, Cocoa Classics Hot Cocoa Mix, Raspberry & Chocolate by Land O Lakes	400	8.6	74.3	7.1	ONB		35|1 packet	5fm0
+0876063811965	Fast Twitch by Muscle Milk	1	0.0	0.0	0.0	ONB		355|1 bottle	564u
+0876045006129	Butternut Squash Pasta Sauce by Guy Fieri	80	0.8	12.0	3.2	ONB		125|125 g	5fwb
+0875386000414	Hempmilk by Living Harvest Foods	50	0.8	4.6	2.9	ONB		240|240 ml	46lv
+0874492005368	Raspberry Cocoa Nib by Theo	571	7.1	53.6	39.3	ONB		28|28 g	5ga8
+0875045183526	Uncredited Hickory Smoked Beef Hot Dogs by Thousand Hills Cattle Company	246	17.5	1.8	17.5	ONB		57|57 g	5gb3
+0873668002644	Pineapples, Mangos, Butternut Squash Chunks, Lemon Pulp Fruit & Veggie Blend, Pineapples, Mangos, Butternut Squash Chunks, Lemon Pulp by Nature's Touch	50	0.7	13.6	0.0	ONB		140|1 cup	5goq
+0876247003803	Zany Windups Keychain With Candy Caddy by My Favorite Company	375	0.0	87.5	0.0	ONB		8|8 g	5gq5
+0873934000084	Premium Soy Sauce by Aloha	67	6.7	13.3	0.0	ONB		15|1 tbsp	5gwk
+0875208001230	Cilantro Lightly Dried by Gourmet Garden	0	0.0	0.0	0.0	ONB		0.5|0.5 g	5gxk
+0872824009589	Pizza by Mr. P's	250	9.2	32.5	9.2	ONB		120|120 g	4was
+0879826007803	Turquoise Medium Hearts Shimmer Sugar Shapes by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	5h26
+0872181004067	Dark Chocolate Covered Pretzels by Flipz	500	7.1	71.4	21.4	ONB		28|28 g	5h36
+0879147003461	Yellow Cheddar Popcorn by Kowalski's Markets	541	10.8	35.1	40.5	ONB		37|37 g	5h80
+0870953001382	Lobster Crowns by Vip Seafood	320	9.3	31.3	17.3	ONB		150|150 g	5h8f
+0879026031509	Organic Marmalade, Sicilian Blood Orange by Bano	188	0.0	43.8	0.0	ONB		16|1 tbsp	5hfy
+0876045004569	Guy Fieri, Pasta Sauce by Guy Fieri	40	1.6	7.2	1.2	ONB		125|125 g	5hhk
+0876063007603	Organic Protein Shake by Muscle Milk	49	6.2	3.3	1.2	ONB		244|244 ml	2p4w
+0872181000069	Flip Milk Chocolate Pretzels Peg Bag by Flipz	500	7.1	75.0	17.9	ONB		28|28 g	5hmt
+0877448002961	Shrimp & Garlic Ravioli by Rana	233	12.6	32.0	6.8	ONB		103|103 g	5hnr
+0872016001032	Pear Fruit Paste by Rutherford & Meyer	283	0.0	83.3	0.0	ONB		6|6 g	5huh
+0876941005547	Grilled & Marinated Asparagus Spears by Pampa	48	0.8	6.4	1.6	ONB		125|0.5 cup	5i6o
+0871459001357	Cheezy Mac by Daiya	290	4.0	49.0	9.0	ONB		100|0.333 container	5ig6
+0874492003234	Theo, Milk Chocolate, Congo Coffee & Cream by Theo	524	9.5	52.4	35.7	ONB		42|42 g	5il4
+0876941008081	100% Pure Pumpkin by Pampa	45	2.5	8.2	0.4	ONB		122|122 g	5im3
+0878397004037	Veggie Chickin Nuggets by Tofutown North America	267	22.7	13.3	13.3	ONB		75|75 g	5ink
+0878208004522	Ambassador Organics, Organic Vanilla Bean Cocoa by Ambassador Organics	400	0.0	60.0	13.0	ONB		5|1 tbsp	5int
+0873603002371	Black Truffle Sauce by Borgo De' Medici Srl	367	3.3	1.7	36.7	ONB		60|60 g	5j0t
+0879826001573	Chocomaker, Yellow Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	5j1t
+0876416148090	Gummy Worms Candy by Momentum Brands	350	5.0	80.0	0.0	ONB		40|40 g	5jb8
+0870001003054	Organic Frozen Dessert by Artisana	239	6.2	27.4	13.3	ONB		113|0.5 cup	5jg5
+0877494004100	Arrabbiata Pasta Sauce by 1932	48	0.8	6.4	1.6	ONB		125|125 g	5jou
+0876314002968	Rosemary Crostini by Encore! Specialty Foods Llc	429	10.7	67.9	12.5	ONB		28|28 g	5js4
+0876314001824	Greek Beets by Encore! Specialty Foods Llc	18	0.0	3.6	0.0	ONB		56|56 g	5jvr
+0876941008982	Saltine Crackers Pampa by Pampa	467	10.0	73.3	13.3	ONB		30|30 g	5k3a
+0878849000099	Cheddar Cheese by Pineland Farms	393	25.0	0.0	32.1	ONB		28|28 g	30vc
+0878326000178	Flavored Drink Mix by Land O Lakes	381	0.0	95.2	0.0	ONB		21|21 g	5kcn
+0873934002248	Teriyaki Sauce by Aloha	133	0.0	26.7	0.0	ONB		15|15 ml	5kjx
+0871459003269	Cheddar & Mozza Style Blend Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	5km2
+0879826001269	Bright Pink Candy Wafers by Chocomaker Inc.	550	2.5	67.5	30.0	ONB		40|40 g	5kn9
+0873603005075	Soft Baked Biscotti by Borgo De' Medici Srl	367	13.3	43.3	15.0	ONB		30|30 g	5kni
+0874896001003	Organic Plant Protein Southwest Salad by Pero Family Farms	144	4.8	13.0	8.9	ONB		146|146 g	5kq5
+0876247001052	Wacky Eye Pen With Candy by My Favorite Company	350	0.0	90.0	0.0	ONB		20|20 g	5kto
+0877448002619	Mozzarella Cheese Ravioli by Rana	301	11.5	32.7	12.4	ONB		113|1 cup	5kuy
+0876247005333	Gummy Candy by My Favorite Company	333	0.0	83.3	0.0	ONB		6|6 g	5kwb
+0876012008378	Isabelle, Assorted Cookies by Isabelle	429	3.6	53.6	21.4	ONB		28|28 g	5ky4
+0876941004335	Garlic With Spices by Pampa	133	6.7	26.7	0.0	ONB		15|15 g	5l5c
+0874492005948	Organic Pacific Northwest Coffee & Cream Milk Chocolate Bar by Theo	571	7.1	46.4	42.9	ONB		28|0.333 bar	5lfr
+0872408004535	Mama Mancini’s Italian Style Sauce and Beef Meatballs by Mama	141	8.4	2.8	11.3	ONB		142|5 oz	5lgs
+0877965002031	Tofu, Kinugoshi-soft by Sun Luck	59	5.9	2.4	2.9	ONB		85|85 g	5li3
+0876063000116	Vanilla Creme Original Non Dairy Protein Shake, Vanilla Creme by Muscle Milk	64	6.8	2.6	3.0	ONB		500|17 oz	5loh
+0879147009630	Beef Chili With Beans by Kowalski's Markets	123	7.5	10.6	5.7	ONB		227|1 cup	5lr9
+0874492001865	Pcc Farmland Trust, Theo Dark Chocolate Bar, Cherry & Chili by Theo	476	7.1	52.4	35.7	ONB		42|42 g	5luy
+0874492001025	Theo, Ghost Chili Caramel Dark Chocolate by Theo	383	1.7	46.7	23.3	ONB		60|60 g	5ly8
+0876416159898	Momentum Brands, Valentine's Chocolate Heart by Momentum Brands	554	5.4	58.9	32.1	ONB		56|56 g	5m34
+0871459002057	Flatbread by Daiya	211	3.1	34.8	6.8	ONB		161|0.5 flatbread	5m5z
+0875754008400	Wafer, Strawberry by Bauducco	533	3.3	66.7	26.7	ONB		30|30 g	2dkj
+0876681008488	Whole Foods Market, Mini Carrot Muffins by Stonefire	348	4.3	43.5	17.4	ONB		46|2 muffin	5meg
+0873521002811	Organic Food Bar, Active Greens Chocolate Bar by Organic Food Bar Inc.	456	16.2	48.5	22.1	ONB		68|68 g	5mem
+0877464000040	Grilled Olives by Castellino	193	0.0	6.7	20.0	ONB		15|15 g	5mk2
+0876681006163	Organic Naan Original by Stonefire	302	7.9	46.0	9.5	ONB		63|0.5 naan	5mqa
+0876941005424	Mama Mary's, Sliced Ripe Olives by Pampa	188	0.0	6.2	15.6	ONB		16|16 g	5mxo
+0879826004086	Purple Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	5n04
+0874492004378	Theo Bread & 70% Dark Chocolate by Theo	472	7.5	49.1	35.8	ONB		53|53 g	5n09
+0879147003539	Uncured Bacon by Kowalski's Markets	600	13.3	0.0	60.0	ONB		15|15 g	5n1f
+0877448002565	Ravioli Italian Sausage by Rana	270	12.0	28.0	12.0	ONB		100|1 cup	457f
+0879147009821	Signature Spreads Salsa Di Parmigiano by Kowalski's Markets	607	21.4	3.6	57.1	ONB		28|28 g	5n95
+0876941009637	Pecan Chocolate Chip Mini Cookies, Pecan Chocolate Chip by Pampa	500	6.2	65.6	21.9	ONB		32|32 g	5ndx
+0876063007672	Muscle Milk, Organic Non Dairy Protein Shake, Vanilla by Muscle Milk	48	6.1	3.3	1.2	ONB		330|1 carton	5nfu
+0877448002633	Family Size Ravioli by Rana	265	7.8	34.3	10.8	ONB		102|102 g	5njz
+0879890002452	Mini Crisps by Crunchmaster	433	6.7	80.0	8.3	ONB		30|34 crisp	5nl1
+0879924002465	Vietnamese Lemongrass Chicken Stir-fry Sauce by Passage Foods	63	0.0	14.3	0.0	ONB		63|63 g	5nrg
+0876941003987	Evaporated Milk by Pampa	133	6.7	10.0	6.7	ONB		30|30 ml	5o4h
+0874896009412	Asparagus by Pero Family Farms	18	2.4	3.5	0.0	ONB		85|0.75 cup	5o7o
+0876941009620	Mackerel by Pampa	118	14.1	0.0	5.9	ONB		85|0.333 cup	5o8n
+0873668001401	Organic Kale by Nature's Touch	29	2.4	4.7	0.0	ONB		85|85 g	5oa9
+0876045002817	Organic Pasta Sauce by Guy Fieri	32	1.6	4.0	0.8	ONB		125|125 g	5ob2
+0871459009476	Classic Vanilla Bean Dessert Bar by Daiya	274	3.2	30.6	16.1	ONB		62|1 bar	5oc4
+0879826008695	Dark Chocolate Vermicelli by Chocomaker Inc.	500	0.0	75.0	25.0	ONB		4|4 g	5oci
+0876416201948	Momentum Brands, Flavored Bears, Chocolate by Momentum Brands	562	4.2	60.4	35.4	ONB		48|48 g	5ohb
+0876012010173	Sweet Eleganee, Caramelino Cookies, Salted Caramel & Milk Chocolate by Isabelle	542	4.2	58.3	33.3	ONB		24|24 g	5oqs
+0879884000532	Blue Mountain Organics, Love Bites, Tropical by Blue Mountain Organics Llc	400	7.1	50.0	21.4	ONB		28|28 g	5otm
+0874918000441	Taro Bun by Sogo Bakery	298	7.0	45.6	10.5	ONB		57|57 g	5oyw
+0876941006773	Mandarin Oranges in Orange Gel by Pampa	74	1.6	18.8	0.0	ONB		122|122 g	5oz6
+0877464002129	Castellino, Grilled Onions by Castellino	95	1.6	12.7	4.8	ONB		63|5 onion	5p1y
+0872824007707	Pizza by Mr. P's	250	9.2	32.5	9.2	ONB		120|120 g	4was
+0875754003399	Bauducco, Wafer, Chocolate by Bauducco	536	3.6	64.3	28.6	ONB		28|28 g	5p34
+0876063006378	Cafe Latte Coffee House by Muscle Milk	39	6.1	1.8	1.2	ONB		330|11 oz	5p36
+0876314000568	Grande Champagne Wine Vinegar by Encore! Specialty Foods Llc	0	0.0	0.0	0.0	ONB		15|1 tbsp	5p43
+0876416189147	Momentum Brands, Spooky Chocolatey Treats by Momentum Brands	550	7.5	57.5	32.5	ONB		40|40 g	5p5o
+0874896005735	Bell Peppers by Pero Family Farms	18	1.2	4.7	0.0	ONB		85|85 g	5pa8
+0875754008387	Wafer by Bauducco	529	5.9	64.7	26.5	ONB		34|4 cookie	5phm
+0871459000039	Pepperjack Style Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	4txp
+0877965001027	Mandarin, Gyoza Wraps by Sun Luck	281	6.2	59.4	0.0	ONB		32|32 g	4ze4
+0877448003647	Portobello Mushrooms & Creamy Cheeses Wrapped in Thin Pasta Ravioli, Mushroom by Rana	224	8.4	34.6	5.6	ONB		107|1 cup	5qa8
+0876274003623	Snak Time Stack Pack Crackers by Global	500	7.1	64.3	25.0	ONB		28|8 cracker	5qd5
+0877448003074	Organic Spinach & Cheese Ravioli by Rana	243	10.3	30.8	9.3	ONB		107|1 cup	5qhv
+0872181005941	Nut Cluster, Original by Flipz	515	6.1	57.6	30.3	ONB		33|33 g	5qlv
+0876941005714	Seafood Cocktail in Brine by Pampa	80	12.5	1.8	1.8	ONB		56|56 g	5qnu
+0877448002923	Ravioli by Rana	271	9.3	35.5	8.4	ONB		107|107 g	3wr9
+0874492004767	Organic Peppermint Cocoa Cups by Theo	611	8.3	41.7	47.2	ONB		36|36 g	5r23
+0877971005637	Panko Calamari by Northern Chef	254	9.2	23.2	14.1	ONB		142|142 g	5r35
+0876247002639	Backpack Clip, Candy Caddy by My Favorite Company	375	0.0	87.5	0.0	ONB		8|8 g	5r52
+0879026000154	Sicilian Certified Pdo Val Di Mazara Extra Virgin Olive Oil by Bano	800	0.0	0.0	93.3	ONB		15|1 tbsp	5r8c
+0872197634623	Iq Accessories Inc., Sprinkles by Iq Accessories	400	0.0	100.0	0.0	ONB		4|4 g	1yyb
+0872824008827	Three Meat Crispy Crust Pizza, Three Meat by Mr. P's	252	7.5	32.0	10.2	ONB		147|147 g	5rx3
+0876416159904	Momentum Brands, Valentine's Chocolate Hearts by Momentum Brands	547	6.2	57.8	32.8	ONB		64|64 g	5rxv
+0872824008858	Hamburger Crispy Crust Pizza, Hamburger by Mr. P's	245	7.5	32.0	9.5	ONB		147|147 g	5s5i
+0872197641454	Iq Accessories, Sprinkles Pastel Flowers by Iq Accessories	400	2.5	90.0	5.0	ONB		4|4 g	5s6b
+0871215000051	Vita Reale, Italian Sundried Tomato by Vita Reale	200	6.7	20.0	10.0	ONB		30|30 g	5s7r
+0876416130750	Momentum Brands, Candy by Momentum Brands	333	0.0	100.0	0.0	ONB		12|12 g	5sbf
+0876314000391	Olympos, Fire Roasted Sweet Yellow Peppers by Encore! Specialty Foods Llc	18	0.0	3.6	0.0	ONB		56|56 g	5sd6
+0876045004606	Steak Sauce 1824 by Guy Fieri	88	0.0	17.6	0.0	ONB		17|17 g	5sgq
+0872629009609	Pretzel Toffee Twirl Chocolate Bar by Chuao Chocolatier	475	5.0	57.5	32.5	ONB		40|40 g	5sj2
+0875045183816	100% Grass Fed Beef - Original Jerky by Thousand Hills Cattle Company	214	39.3	3.6	3.6	ONB		28|28 g	5sje
+0872181005521	Demet's, Turtles, Minis Unwrapped Clusters, Dark-almond by Flipz	464	7.1	53.6	28.6	ONB		28|28 g	5sk3
+0873668003849	Wild Blueberries by Nature's Touch	57	0.0	13.6	0.0	ONB		140|140 g	4kes
+0876247009249	Stuart, Premium Milk Chocolate Lollipop by My Favorite Company	536	3.6	60.7	28.6	ONB		28|28 g	5t0t
+0872181007723	Demet's, Turtles, Very Merry Mix Caramel Nut Cluster, Peanut, Hazelnut by Flipz	485	6.1	60.6	27.3	ONB		33|33 g	5t7i
+0876045610517	Sausage Ragu Pasta Sauce by Guy Fieri	64	1.6	3.2	4.8	ONB		125|125 g	5tc8
+0879890000793	Crunchmaster, Multi-grain Oven Baked Crackers by Crunchmaster	467	10.0	66.7	16.7	ONB		30|14 cracker	5tjz
+0870375001854	Pepperoni Pizza Kit by Family Finest	244	11.7	29.4	8.9	ONB		180|180 g	5tkz
+0876045004514	Korean Bbq Wing Sauce by Guy Fieri	150	3.3	20.0	6.7	ONB		30|30 g	5tm7
+0874492004750	Organic Peppermint Cocoa Cup by Theo	611	5.6	44.4	50.0	ONB		18|18 g	5tqv
+0876610004444	Blueberry Mini Muffins by Fgf Brands	367	5.0	50.0	16.7	ONB		60|60 g	5ttt
+0876593007005	Nueva Cosecha, Tomato Paste by Nueva Cosecha	125	5.0	25.0	0.0	ONB		20|20 g	5u41
+0873668001333	Pineapples, Mangoes, Papaya, Raspberries Tropical Blend, Tropical Blend by Nature's Touch	57	0.7	13.6	0.0	ONB		140|140 g	5u7v
+0872181003763	Demet's, Turtles, the Original Caramel Nut Cluster by Flipz	486	8.6	58.6	25.7	ONB		70|70 g	5ubq
+0876012009603	Loc Maria, Crepes Belgian Chocolate Biscuits by Isabelle	500	6.7	66.7	20.0	ONB		30|30 g	5ud3
+0871661002982	The Truffleist, Truffle Oil by Crs Distributors Inc.	857	0.0	0.0	100.0	ONB		14|14 g	5udd
+0876274001889	Saltine Crackers by Global	433	10.0	66.7	15.0	ONB		30|10 cracker	5uh1
+0876247003728	Premium Decorated Lollilop by My Favorite Company	514	5.7	62.9	28.6	ONB		35|35 g	5uox
+0878397004044	Kebap Style Veggie Turkish Roast by Tofutown North America	300	22.9	10.0	18.6	ONB		70|70 g	5usd
+0876681008471	Whole Foods Market, Mini Blueberry Muffins by Stonefire	370	4.3	45.6	19.6	ONB		46|2 muffin	5v9k
+0875754008295	by Bauducco	536	3.6	67.9	28.6	ONB		28|4 cookie	5vev
+0870001000954	Hazelnut Cacao Spread by Artisana	597	12.5	34.4	50.0	ONB		32|32 g	5vgy
+0876681001892	Stonefire, Tandoor Baked Mini Naan by Stonefire	289	8.9	46.7	7.8	ONB		45|1 naan	5vnu
+0872824007714	Pepperoni Pizza by Mr. P's	267	9.2	30.8	12.5	ONB		120|120 g	5vqs
+0875252000760	Milk by Homestead Creamery	92	3.3	11.7	3.8	ONB		240|240 ml	5vs1
+0874875007170	Organic Baby Spinach by Sprouts	28	2.8	3.5	0.3	ONB		142|1 container	5vsf
+0875754004440	Bauducco Toast Whole Wheat by Bauducco	300	10.0	53.3	6.7	ONB		30|30 g	5vxq
+0872181005477	Demet's, Turtles, Dark Chocolate, Dark-almond by Flipz	485	9.1	54.6	30.3	ONB		33|33 g	5w4e
+0876941006728	Sliced Peaches in Light Syrup by Pampa	62	0.9	15.0	0.0	ONB		113|113 g	5w66
+0879826016164	Mixed Mini Chips by Chocomaker Inc.	533	0.0	66.7	26.7	ONB		15|15 g	5web
+0879884002437	Blue Mountain Organics, Raw & Organic Black Sesame Seeds by Blue Mountain Organics Llc	579	17.9	25.0	50.0	ONB		28|28 g	5weq
+0879826001221	Candy Wafers by Chocomaker Inc.	525	5.0	62.5	30.0	ONB		40|40 g	5wmw
+0876274003548	Global Brands, Wild Crazy, Fruit Snacks by Global	343	5.7	80.0	0.0	ONB		17.5|17.5 g	5wsg
+0877240755416	Tasty Twirls by Dutch Valley Food Distributors	342	2.6	81.6	1.7	ONB		38|38 g	5wtw
+0876941009538	Crispy Pastry Cookies, Original by Pampa	464	7.1	67.9	17.9	ONB		28|28 g	5wvw
+0877971006986	Coconut Shrimp With Sweet Thai Chili Sauce by Northern Chef	204	10.6	13.3	9.7	ONB		113|113 g	5x76
+0873668001432	Organic Peas by Nature's Touch	71	4.7	14.1	0.0	ONB		85|85 g	5x7n
+0876941005608	Honey Blend by Pampa	286	0.0	81.0	0.0	ONB		21|21 g	5xb0
+0871459009049	Creamy Italian Dressing by Daiya	367	0.0	6.7	40.0	ONB		30|2 tbsp	5xfj
+0874896005728	Hot Habanero Peppers by Pero Family Farms	38	0.0	7.7	0.0	ONB		13|13 g	5xi1
+0878326000130	Mott's, Original Cider, Apple by Land O Lakes	381	0.0	95.2	0.0	ONB		21|21 g	5xjl
+0870375005111	5 Cheese Bread by Family Finest	283	13.2	32.1	11.3	ONB		53|53 g	5xr0
+0873934002187	Barbecue Sauce by Aloha	100	0.0	26.7	0.0	ONB		15|15 ml	5xt4
+0878326000055	French Vanilla & Chocolate Hot Cocoa Mix by Land O Lakes	400	8.6	74.3	7.1	ONB		35|1 packet	5xud
+0875252009824	Chocolate Milk by Homestead Creamery	76	3.4	11.2	2.1	ONB		473|1 bottle	5xvh
+0879275000318	Blue Sky Treats, Cinnamon Imperials Candy by Blue Sky	400	0.0	93.3	0.0	ONB		15|15 g	5xys
+0870375301077	Break & Bake Scones by Family Finest	392	5.9	52.9	17.6	ONB		51|51 g	3ml8
+0877448006945	Spinach and Ricotta Ravioli by Rana	214	8.7	32.0	5.8	ONB		103|1 cup	2wf1
+0879826001597	Chocomaker, Purple Candy Shred by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|4 g	5y9x
+0873204106089	Instant Coconut Water Hydration by Big Tree Farms	364	0.0	90.9	0.0	ONB		22|22 g	5yeg
+0874492003517	Pure 70% Dark Chocolate by Theo	500	7.1	50.0	42.9	ONB		14|14 g	5yh2
+0870001000053	Organic Raw Coconut Butter by Artisana	581	6.2	21.9	56.2	ONB		32|2 tbsp	5z4x
+0876941007640	Freeze Dried Strawberries by Pampa	300	0.0	75.0	0.0	ONB		20|1 bag	5z5j
+0875208001346	Chives Lightly Dried by Gourmet Garden	0	0.0	0.0	0.0	ONB		0.5|0.5 tsp	5z6l
+0871459001524	Dairy-Free Fire-Roasted Vegetable Frozen Pizza by Daiya	244	3.2	37.4	8.9	ONB		123|1 slice	5zeg
+0876941006308	Chunk Light Tuna by Pampa	111	25.9	0.0	0.9	ONB		108|3.81 oz	5zve
+0879890000014	Multiseed Crackers by Crunchmaster	433	10.0	70.0	15.0	ONB		30|13 cracker	27uj
+0872181000144	Milk Chocolate Covered Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|28 g	2fmo
+0871459001074	Plain Cream Cheeze Style Spread by Daiya	267	0.0	13.3	23.3	ONB		30|2 tbsp	60dv
+0871459007038	Alfredo Style Deluxe Cheeze Sauce by Daiya	209	1.5	13.4	16.4	ONB		67|0.25 cup	60ue
+0877448006808	Portobello Mushroom Sauce by Rana	133	6.7	6.7	11.7	ONB		60|60 g	3wyl
+0876681009645	Authentic Flatbreads Naan Crisps by Stonefire	429	10.7	64.3	16.1	ONB		28|1 oz	60x8
+0876941008739	Luncheon Meat by Pampa	304	14.3	1.8	28.6	ONB		56|2 oz	61ik
+0876063005692	Muscle Milk Zero Protein Shake by Muscle Milk	30	6.1	2.1	0.3	ONB		330|1 carton	61in
+0877971006511	Shrimp Wonton Soup with Bok Choy by Northern Chef	35	2.2	6.2	0.4	ONB		227|1 bowl	61n5
+0876681009058	Spicy Chili Naan Crisps by Stonefire	419	6.5	64.5	14.5	ONB		31|31 g	61tu
+0871459000220	Cheddar Style Slices by Daiya	273	0.0	18.2	22.7	ONB		20|1 slice	61wa
+0871459003191	Mexican 4 Cheeze Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	61xn
+0870001002590	Raw Tahini Sesame Seed Butter by Artisana	594	25.0	9.4	53.1	ONB		32|2 tbsp	61yt
+0876941004274	Mushrooms by Pampa	15	1.5	1.5	0.0	ONB		130|130 g	4fma
+0877448004798	Rana Skillet Gnocchi by Rana	154	4.3	34.0	0.3	ONB		162|1 cup	61zt
+0870001000046	Raw Tahini Sesame Seed Butter by Artisana	594	25.0	9.4	53.1	ONB		32|2 tbsp	61yt
+0871459001098	Chive & Onion Cream Cheeze Style Spread by Daiya	200	0.0	13.3	16.7	ONB		30|2 tbsp	62cw
+0876681007511	Naan Roasted Garlic Authentic Flatbreads by Stonefire	302	9.5	46.0	7.9	ONB		63|0.5 naan	62e5
+0877448003692	Butternut Squash Ravioli by Rana	215	7.5	33.6	6.5	ONB		107|1 cup	4cmn
+0874492001360	Coconut 70% Dark Chocolate Theo by Theo	500	7.1	47.6	40.5	ONB		42|0.5 bar	62h0
+0879890001950	Original Multi-Seed Crackers by Crunchmaster	467	10.0	66.7	16.7	ONB	crunchy baked	30|14 cracker	jd7
+0874492001544	85% Dark Chocolate Bar by Theo	643	10.7	39.3	46.4	ONB		28|0.33 bar	jjj
+0875045182383	Grass Fed Ground Beef 80/20 by Thousand Hills	250	17.0	0.0	19.6	ONB	cattle company	112|4 oz	jpm
+0879890002407	5-Seed Rice Crackers by Crunchmaster	433	10.0	73.3	11.7	ONB	sesame flax quinoa amaranth chia multi grain	30|14 cracker	k2y
+0871459009001	Dairy-Free Homestyle Ranch Dressing by Daiya	400	0.0	13.3	43.3	ONB	foods salad	30|2 tbsp	kft
+0876063811989	Tropical Mango Zero Sugar Energy Drink by Muscle Milk	1	0.0	0.0	0.0	ONB		355|1 bottle	kh1
+0879890002421	Salt & Pepper Avocado Toast Rice Crackers by Crunchmaster	433	6.7	80.0	8.3	ONB	crunchy baked	30|	kho
+0874492003258	Sea Salt Dark Chocolate by Theo	571	7.1	50.0	39.3	ONB	organic fair trade	28|0.333 bar	kl1
+0876045004040	Bourbon Brown Sugar BBQ Sauce by Guy Fieri	143	0.0	32.1	0.0	ONB	sweet sticky barbeque	28|2 tbsp	knn
+0876063002011	Chocolate Non Dairy Protein Shake by Muscle Milk	41	6.0	2.7	1.2	ONB		414|1 bottle	l7s
+0875208000639	Basil Stir-In Paste by Gourmet Garden	167	0.0	33.3	10.8	ONB		6|1 tsp	lp8
+0876063007832	Plant Chocolate Protein Shake by Muscle Milk	45	6.1	5.5	0.8	ONB	powered classic	330|11 oz	lqq
+0875208000677	Lemongrass Stir-In Paste by Gourmet Garden	375	0.0	25.0	25.0	ONB		4|0.75 tsp	lsg
+0870001002576	Raw Cashew Butter by Artisana	562	18.8	31.2	43.8	ONB		32|2 tbsp	luv
+0876681000222	Mini Naan by Stonefire	300	10.0	46.0	10.0	ONB		50|1 naan	lv9
+0876063002813	Vanilla Protein Shake by Muscle Milk	51	9.7	2.4	0.6	ONB	pro advanced nutrition	414|1 bottle	lyi
+0874492000790	Pure 70% Dark Chocolate Theo by Theo	500	7.1	47.6	38.1	ONB		42|0.5 bar	lyy
+0871459001821	Supreme Gluten-Free Pizza by Daiya	225	4.3	32.6	8.0	ONB		138|0.25 slice	lz1
+0870001002583	Raw Coconut Butter by Artisana	688	6.2	25.0	62.5	ONB		16|1 tbsp	m00
+0873204000905	Organic Golden Coconut Sugar by Big Tree Farms	375	0.0	100.0	0.0	ONB		4|1 tsp	m3z
+0876063007870	Plant-Based Protein Shake, Creamy Vanilla by Muscle Milk	42	6.1	4.5	0.5	ONB		330|	mas
+0876941004052	Strawberry Fruit Spread by Pampa	250	0.0	65.0	0.0	ONB		20|1 tbsp	mch
+0873983005054	Tropical Mix Fruit Chews Candy by Morinaga	419	0.0	83.9	9.7	ONB		31|6 piece	mj2
+0870001002569	Raw Almond Butter by Artisana	594	21.9	21.9	50.0	ONB		32|2 tbsp	mjv
+0871459003207	Mozzarella Style Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	mqm
+0876681004541	Naan Dippers by Stonefire	300	8.0	52.0	7.0	ONB		50|5 piece	mt4
+0876681013628	Mini Naan by Stonefire	300	10.0	46.0	10.0	ONB		50|1 naan	lv9
+0876681008006	Original Naan Rounds Naans by Stonefire	283	8.3	53.3	5.8	ONB		60|	mzg
+0876941006193	Chunk Light Tuna in Water by Pampa	89	21.4	1.8	0.0	ONB		56|2 oz	mzv
+0871459009025	Blue Cheeze Dressing by Daiya	400	0.0	10.0	43.3	ONB		30|	nav
+0872629009005	Potato Chip All Natural by Chuao Chocolatier	525	7.5	55.0	35.0	ONB		40|	nbn
+0871459001340	Alfredo Style Deluxe Cheezy Mac by Daiya	300	5.0	49.0	9.0	ONB		100|1 package	nup
+0876941003796	100% Lemon Juice from Concentrate by Pampa	0	0.0	0.0	0.0	ONB		5|1 tsp	nxs
+0876681000703	Mini Naan by Stonefire	300	10.0	46.0	10.0	ONB		50|1 naan	lv9
+0872181005187	Original Pecan Bite Size Turtles by Flipz	528	5.6	58.3	30.6	ONB		36|3 piece	o3f
+0871459001364	New York Cheezecake by Daiya	361	2.3	35.3	23.3	ONB		100|1 slice	o59
+0871459000237	American Style Slices by Daiya	273	0.0	18.2	22.7	ONB		22|1 slice	o6c
+0877448002626	Spinach & Ricotta Ravioli by Rana	243	9.7	32.0	7.8	ONB		103|1 cup	o89
+0876681009027	Sea Salt Naan Crisps Flavor Flame Baked In Made by Stonefire	433	6.7	60.0	16.7	ONB		30|10 cracker	o9v
+0875208000684	Ginger Paste by Gourmet Garden	200	0.0	40.0	0.0	ONB		5|1 tsp	oav
+0876063811910	Cool Blue Energy Drink by Muscle Milk	1	0.0	0.0	0.0	ONB		355|1 bottle	obd
+0876274004002	Chocolate Chip Teddy Bear Cookies by Global	467	6.7	73.3	16.7	ONB		30|14 cookie	ocj
+0871459001333	Deluxe Cheddar Style Cheezy Mac by Daiya	300	5.0	48.0	9.0	ONB		100|1 package	ola
+0872181000540	White Fudge Pretzels by Flipz	500	7.1	75.0	17.9	ONB		28|1 oz	omq
+0875754006994	Vanilla Mini Panettone by Bauducco	430	7.0	51.0	22.0	ONB		100|1 cake	opl
+0878326000031	Caramel & Chocolate Hot Cocoa Mix by Land O Lakes	400	8.6	74.3	7.1	ONB		35|1 packet	osq
+0873204308018	Coco Aminos Seasoning Sauce by Big Tree Farms	167	0.0	46.7	0.0	ONB		5|1 tsp	p3u
+0875754000039	Vanilla Wafer by Bauducco	467	3.3	60.0	23.3	ONB		32|4 piece	pdw
+0872181000885	White Fudge Covered Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|1 oz	pf4
+0871459003214	Cheddar Style Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	pmu
+0877448003685	Spinach & Ricotta Ravioli by Rana	243	9.7	32.0	7.8	ONB		103|1 cup	o89
+0879924000263	Red Thai Curry Simmer Sauce by Passage Foods	159	1.6	17.5	9.5	ONB		63|0.25 cup	pt2
+0876063007887	Double Chocolate Protein Shake by Muscle Milk	42	6.1	4.8	0.6	ONB		330|	pux
+0878326000086	Cinnamon & Chocolate Cocoa Mix by Land O Lakes	400	8.6	74.3	8.6	ONB		35|	pye
+0871459001326	Cheeze Lover's Gluten-Free Pizza by Daiya	270	3.4	40.5	10.1	ONB		148|0.33 slice	qhz
+0876274003999	The Original Teddy Bear Cookies by Global	464	7.1	75.0	17.9	ONB		28|1 cookie	qm0
+0877448006907	Maine Lobster Ravioli by Rana	243	9.7	33.0	8.7	ONB		103|1 cup	qmw
+0876063003100	Knockout Chocolate Non Dairy Protein Shake by Muscle Milk	48	9.7	2.1	0.6	ONB		330|11 oz	qq1
+0876274000011	Blend of Corn Syrup & Pure Honey by Global	286	0.0	81.0	0.0	ONB		21|1 tbsp	qqz
+0876063003117	Intense Vanilla Non Dairy Protein Shake by Muscle Milk	48	9.7	1.8	0.6	ONB		330|11 oz	qrh
+0871459000138	Jalapeno Havarti Style Block by Daiya	286	3.6	25.0	21.4	ONB		28|1 piece	qsj
+0873204001551	Brown Coconut Sugar by Big Tree Farms	375	0.0	100.0	0.0	ONB		4|1 tsp	quh
+0873983000028	Strawberry Hi Chew Chewy Fruit Candy by Morinaga	420	2.0	84.0	10.0	ONB		50|1 pack	qxl
+0873204107246	Organic Brown Coconut Sugar by Big Tree Farms	380	0.0	100.0	0.0	ONB		5|1 tsp	qxp
+0873204000028	Organic Teriyaki Marinade & Sauce by Big Tree Farms	200	0.0	46.7	0.0	ONB		15|1 tbsp	r0p
+0874492000691	Dark Chocolate Orange Theo by Theo	500	7.1	47.6	38.1	ONB		42|0.5 bar	r2n
+0874896005582	Mini Sweet Peppers by Pero Family Farms	41	1.2	9.4	0.0	ONB		85|3 pepper	r53
+0877448003661	Prosciutto & Cheese Signature Tortelloni by Rana	268	13.4	28.6	11.6	ONB		112|1 cup	r71
+0879890002025	Sea Salt Multi-Grain Crunchy Baked Crackers by Crunchmaster	400	6.7	80.0	10.0	ONB		30|15 cracker	r7k
+0877971002438	Boom Boom Shrimp by Northern Chef	195	14.2	13.3	9.7	ONB		113|4 oz	rd4
+0876681006927	Pizza Crust by Stonefire	310	8.6	51.7	7.8	ONB		58|	re9
+0871459002033	Mushroom, Caramelized Onion & Fig Flatbread by Daiya	217	2.6	35.6	7.8	ONB		115|13 flatbread	req
+0874896000464	Mini Sweet Peppers by Pero Family Farms	41	1.2	9.4	0.0	ONB		85|3 pepper	r53
+0876681007528	Naan Whole Grain Authentic Flatbreads by Stonefire	302	7.9	46.0	7.9	ONB		83|0.5 naan	rjk
+0878326000017	Chocolate Supreme Cocoa Mix by Land O Lakes	400	8.6	74.3	7.1	ONB		35|1 envelope	rlx
+0876045006440	Fresh Cream Alfredo Sauce by Guy Fieri	161	4.8	3.2	14.5	ONB		62|0.25 cup	rm5
+0877448003609	Cheese Lovers Tortelloni by Rana	270	11.0	36.0	10.0	ONB		100|1 cup	roz
+0874896008224	Mini Sweet Pepper Rings by Pero Family Farms	41	1.2	9.4	0.0	ONB		85|3 oz	rtw
+0873983000011	Grape Hi Chew Fruit Chews Candy by Morinaga	420	2.0	84.0	10.0	ONB		50|1 pack	rxw
+0876681003520	Artisan Flatbread by Stonefire	300	8.0	48.0	7.0	ONB		50|0.25 flatbread	rzs
+0876063002097	Strawberries 'n Creme Non Dairy Protein Shake by Muscle Milk	48	7.6	2.4	1.4	ONB		330|11 oz	obm
+0876941000344	Creamy Peanut Butter by Pampa	650	25.0	18.8	53.1	ONB		32|2 tbsp	s7f
+0876681007504	Naan Original All Natural by Stonefire	286	9.5	47.6	7.1	ONB		63|0.5 naan	sdt
+0871459009018	Creamy Caesar Dressing by Daiya	400	0.0	13.3	43.3	ONB		30|2 tbsp	sex
+0871459001982	Pepperoni Style Gluten-Free Pizza by Daiya	261	3.2	38.8	10.8	ONB		157|1 slice	sji
+0876063005791	Non Dairy Protein Shake, Chocolate by Muscle Milk	30	6.1	2.1	0.3	ONB		330|1 carton	skl
+0877448002916	Mushroom Ravioli by Rana	224	8.4	34.6	5.6	ONB		107|1 cup	smd
+0877448003562	Chicken Mozzarella Signature Tortelloni by Rana	268	14.3	29.5	8.9	ONB		112|1 cup	sot
+0879924005886	Tikka Masala Simmer Sauce by Passage Foods	85	2.1	8.5	3.7	ONB		93.8|1 cup	t0j
+0877448003616	4 Cheese Ravioli by Rana	272	9.7	33.0	10.7	ONB		103|1 cup	tbk
+0873204000967	Organic Coco Aminos by Big Tree Farms	200	0.0	40.0	0.0	ONB		5|1 tsp	tl0
+0871459000015	Mozzarella Style Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	mqm
+0876063002028	Vanilla Creme Non Dairy Protein Shake by Muscle Milk	48	7.6	2.1	1.4	ONB		330|11 oz	nkm
+0878326000109	Mocha & Chocolate Hot Cocoa Mix by Land O Lakes	400	11.4	71.4	8.6	ONB		35|7 oz	u67
+0871459003160	Italian 4 Cheeze Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	uc3
+0876274001841	Original Cracker Tub, Salted by Global	467	6.7	70.0	16.7	ONB		30|48 cracker	ugd
+0876144001414	Wild Texas Shrimp by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|4 oz	uhv
+0879147003393	Minnesota Wild Rice by Kowalski's Markets	378	13.3	77.8	1.1	ONB		45|	ui2
+0870001001012	Artisana Organics, Venezuelan Chocolate Criollo by Artisana	580	10.0	42.0	44.0	ONB		50|	umd
+0871783003119	Sweet Tamarind With Chile by S.D.I. Specialty Foods	71	0.0	14.3	0.0	ONB		14|	uzb
+0878425000017	Soul Vegan, Lasagna by Soul Vegan	207	10.0	15.0	12.1	ONB		140|	uzd
+0872016001025	Rutherford and Meyer Fruit Paste Plum by Rutherford & Meyer	333	0.0	83.3	0.0	ONB		6|0.2 oz	v85
+0870375001250	Take N' Bake Pizza by Family Finest	209	10.4	26.1	7.5	ONB		134|	vam
+0874896009139	Green Bean Almondine Kit by Pero Family Farms	71	2.4	9.4	2.9	ONB		85|	vfu
+0875754000015	Cookie Wafer Choc by Bauducco	533	6.7	70.0	23.3	ONB		30|4 cookie	vg0
+0878631009767	Milk Candy Jamoncillo by Rie-Lazo Botanero	424	3.3	84.4	6.7	ONB		90|	vhj
+0875208001551	Lightly Dried Basil by Gourmet Garden	0	0.0	0.0	0.0	ONB		0.6|1 tsp	w0w
+0874492003814	Chocolate Salted Toffee Dark Chocolate Bar Organic by Theo	488	4.7	55.8	32.6	ONB		43|	w63
+0876247009287	Treat Street, Despicable Me Marshmallow Lollipops, Vanilla by My Favorite Company	350	0.0	90.0	0.0	ONB		40|	wch
+0876941001372	Minced Garlic by Pampa	100	0.0	20.0	0.0	ONB		5|	wlu
+0879026000017	Italian Extra Virgin Olive Oil by Bano	800	0.0	0.0	93.3	ONB		15|1 tbsp	wnt
+0874896007531	Fajita Mix by Pero Family Farms	29	1.2	5.9	0.0	ONB		85|	wpp
+0876063001755	Ideal Vanilla Real Plant-powered Protein Shake by Muscle Milk	45	5.6	5.1	0.7	ONB		355|	wty
+0871459000206	Swiss Style Slices by Daiya	273	0.0	22.7	22.7	ONB		22|1 slice	wup
+0874492002268	Theo, Drinking Chocolate, Chipotle Spice by Theo	452	3.2	71.0	22.6	ONB		31|	x4f
+0876314001848	Herbal Dijon Mustard by Encore! Specialty Foods Llc	200	0.0	20.0	10.0	ONB		5|	xal
+0875754003375	Bauducco, Wafer, Selects Dark Chocolate by Bauducco	518	7.1	57.1	28.6	ONB		28|	xbw
+0872181005514	Caramel Nut Cluster by Flipz	485	6.1	57.6	27.3	ONB		33|	xfi
+0877448002985	Alfredo Sauce With Parmigiano Reggiano by Rana	300	5.0	5.0	26.7	ONB		60|	xoa
+0876059001066	Raw Shrimp by Blue Sea Products	71	15.9	0.0	0.9	ONB		113|	xsn
+0871459003016	Greek Yogurt Alternative by Daiya	107	4.0	13.3	4.7	ONB		150|1 container	y6s
+0875754005874	Toast Bites Olive Oil by Bauducco	467	13.3	66.7	20.0	ONB		15|	yay
+0879826004062	Shimmies Green Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|	yco
+0876941006940	Mild Banana Peppers by Pampa	18	0.0	0.0	0.0	ONB		28|	yhy
+0873204107864	Organic Blonde Coconut Nectar by Big Tree Farms	292	0.0	75.0	0.0	ONB		24|1 tbsp	yp6
+0879826009036	Shimmies Decorating Candfies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|	yx2
+0876681000956	Naan Crisp by Stonefire	433	6.7	60.0	16.7	ONB		30|10 cracker	z6i
+0877448004859	Classic Cheese Ravioli, Classic Cheese by Rana	262	10.7	32.0	10.7	ONB		103|	zjy
+0870700000392	Gourmet Irish Ketchup by Ballymaloe	200	0.0	40.0	0.0	ONB		15|1 tbsp	zxn
+0879890000113	Multi-grain Crackers by Crunchmaster	400	6.7	80.0	10.0	ONB		30|16 cracker	zyp
+0876941006711	Pineapple Tidbits in Light Syrup by Pampa	62	0.9	15.9	0.0	ONB		113|	1003
+0879147009838	Kowalski's Markets, White Tortilla Chips by Kowalski's Markets	500	6.7	66.7	20.0	ONB		30|	106c
+0876416157061	Momentum Brands, Original Potato Crisps by Momentum Brands	500	3.6	60.7	25.0	ONB		28|	107e
+0876941004113	Fruit Cocktail by Pampa	71	0.0	17.9	0.0	ONB		140|	109l
+0872824008216	Pepperoni Crispy Crust Pizza, Pepperoni by Mr. P's	246	7.8	29.6	10.6	ONB		142|	10el
+0877448008666	Five Cheese Lasagna by Rana	175	8.0	13.0	10.0	ONB		200|1 cup	10kj
+0876247007399	Marshmallow Treat Decoration by My Favorite Company	375	0.0	91.7	0.0	ONB		12|	10ly
+0879826004109	Multicolored Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|	10p4
+0876274001353	Milk Chocolate With Peanuts by Global	525	7.5	52.5	32.5	ONB		40|	10xz
+0872181007914	The Original Caramel Nut Clusters by Flipz	515	6.1	57.6	30.3	ONB		33|	10y6
+0872197634593	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0877245006476	Candy Blox by Dutch Valley Food Distributors	357	0.0	92.9	0.0	ONB		14|	1151
+0872824009831	Thin Crust Supreme Pizza by Mr. P's	228	6.9	31.0	9.0	ONB		145|	11g4
+0875892000175	Yellow Corn Tortillas by Landes Foods	213	4.3	44.7	3.2	ONB		47|	11i2
+0875754003986	Butter Cookie by Bauducco	500	6.7	66.7	26.7	ONB		30|	11os
+0879924000027	Passage of India, Rogan Josh Simmer Sauce by Passage Foods	160	1.6	11.2	11.2	ONB		62.5|	11qq
+0877922001121	Pork Luncheon Meat by Ml	339	14.3	1.8	30.4	ONB		56|	11ut
+0874093002179	Fabi-saa, Black Quinoa Grains by Fabi-Saa	378	13.3	64.4	6.7	ONB		100|	11xq
+0871706000027	Whole Foods Market, Vanilla Marshmallows by Whole Foods Market	294	2.9	73.5	0.0	ONB		34|2 marshmallow	124s
+0872629009074	All Natural Milk Chocolate Bar by Chuao Chocolatier	525	7.5	55.0	35.0	ONB		40|	129x
+0879924002700	Korean Bbq Beef Stir-fry Sauce by Passage Foods	111	3.2	23.8	5.2	ONB		63|	12br
+0876941000597	Pampa, Frosting, Chocolate by Pampa	382	0.0	64.7	14.7	ONB		34|	12j5
+0876247009416	Treat Street, Egg Hunt With Chocolate by My Favorite Company	500	0.0	50.0	25.0	ONB		4|	12lg
+0876012004998	Fruit-flavored Mochi Assortment by Isabelle	300	0.0	68.6	2.9	ONB		35|1 piece	12lj
+0877971007341	Coconut Shrimp by Northern Chef	301	10.6	21.2	19.5	ONB		113|4 oz	12ly
+0872181003756	Demet's, Turtles, Unwrapped Mini Clusters, Peanut- Chocolate- Caramel by Flipz	500	7.1	60.7	25.0	ONB		28|	12mr
+0876314002340	Tomato & Basil Soup With Fresh Calabrian Basil by Encore! Specialty Foods Llc	61	1.6	9.8	1.8	ONB		245|	12oe
+0878326002059	Hot Cocoa Mix by Land O Lakes	400	8.6	74.3	8.6	ONB		35|	12q4
+0871459007021	Cheddar Style Deluxe Cheeze Sauce by Daiya	224	1.5	13.4	17.9	ONB		67|	12qv
+0871459009506	Classic Vanilla Bean Coconut Non-dairy Frozen Dessert by Daiya	279	1.5	23.5	22.1	ONB		68|	12xd
+0870375005012	Supreme Detroit-style Deep Dish Pizza by Family Finest	252	10.9	23.8	13.6	ONB		147|0.167 pizza	135t
+0878589001707	Hot Choco Late by Monbana Chocolaterie	335	10.0	80.0	5.0	ONB		20|	135u
+0877971006382	Buffalo Shrimp by Northern Chef	159	13.3	9.7	4.0	ONB		113|	13a6
+0876045006402	Italian Tomatoes & Slivers of Fresh Garlic by Guy Fieri	56	0.8	5.6	3.6	ONB		125|0.5 cup	13at
+0872181003800	Demet's, Turtles, Double Chocolate by Flipz	515	6.1	57.6	33.3	ONB		33|2 piece	13iy
+0879026000307	Sicilian Extra Virgin Olive Oil by Bano	800	0.0	0.0	93.3	ONB		15|1 tbsp	13rm
+0876681006965	Naan Dippers Everything by Stonefire	320	8.0	50.0	9.0	ONB		50|5 piece	13sq
+0879147001139	Coleslaw Dressing by Kowalski's Markets	500	0.0	46.4	32.1	ONB		28|	13xd
+0876274001896	Global Brands, Soup & Oyster Crackers, Soup & Oyster Crackers by Global	433	10.0	70.0	13.3	ONB		30|	14f0
+0874492002275	Rich Dark Drinking Chocolate by Theo	452	3.2	67.7	25.8	ONB		31|	14ll
+0871889000340	Vincotto by Gianni Calogiuri Original by Az. Agricola Calogiuri For Vincotto S.C.L.	390	0.0	86.7	0.0	ONB		15|	14yz
+0879147004123	Pineapple Chipotle Salsa by Kowalski's Markets	71	0.0	10.7	3.6	ONB		28|2 tbsp	15f1
+0875045182376	Grass Fed Beef by Thousand Hills Cattle Company	205	18.8	0.0	13.4	ONB		112|4 oz	15po
+0874492004385	Root Beer Barrel by Theo	547	5.7	56.6	34.0	ONB		53|	15sk
+0876063006231	Muscle Milk, Yogurt Protein Shake Smoothie, Peach by Muscle Milk	55	5.3	5.9	0.9	ONB		473|16 fl oz	15wp
+0872181007822	Flipz Milk Chocolate Snowflakes by Flipz	464	7.1	67.9	17.9	ONB		28|	15ww
+0872197635972	Peanut Butter Cookies by Iq Accessories	441	5.9	70.6	13.2	ONB		34|	1612
+0876941006735	Pieces & Stems Mushrooms by Pampa	22	1.8	3.5	0.0	ONB		113|1 can	1637
+0879147003447	All Natural, Peanut Butter by Kowalski's Markets	750	28.6	17.9	53.6	ONB		28|	163q
+0876063005685	Vanilla Protein by Muscle Milk	30	6.1	1.8	0.3	ONB		330|1 carton	169b
+0877245504187	Yogurt Pretzels by Dutch Valley Food Distributors	475	5.0	70.0	20.0	ONB		40|	16aj
+0879924005084	Pad Thai Noodle Kit by Passage Foods	169	5.0	31.9	2.2	ONB		160|	16gh
+0876941007893	Fruit Cocktail in Light Syrup, Fruit Cocktail by Pampa	64	0.0	15.7	0.0	ONB		140|	16iu
+0879924006258	Chashew Korma by Passage Foods	125	2.5	21.4	3.2	ONB		280|1 bowl	16ls
+0876247001915	Treat Street, Candifetti, Milk Chocolate Roses Treat Decorations by My Favorite Company	500	8.3	58.3	29.2	ONB		12|	16oy
+0876045006464	Tomato Basil by Guy Fieri	56	1.6	6.4	3.2	ONB		125|0.5 cup	16w7
+0879147003713	Granny Smith Caramel Apple by Kowalski's Markets	122	1.0	24.9	2.4	ONB		205|	16yb
+0872181005804	Original Pecans, Chocolate, Caramel by Flipz	515	6.1	57.6	30.3	ONB		33|	16yq
+0876045610661	Zack Bruell Pepper Sauce by Guy Fieri	194	1.6	8.1	16.1	ONB		62|	176l
+0872181005040	The Original Caramel Nut Cluster by Flipz	507	6.0	58.2	29.8	ONB		67|	179x
+0876941005431	Mama Mary's, Red & Green Pepper Strips by Pampa	0	0.0	0.0	0.0	ONB		4|	17c7
+0877448001629	Basil Pesto by Rana	517	8.3	3.3	51.7	ONB		60|0.25 cup	17cb
+0876681000451	Mini Muffins by Stonefire	317	5.0	41.7	15.0	ONB		60|	17e1
+0879147003744	Kowalski's Markets, Premium Dark Chocolate by Kowalski's Markets	535	7.0	46.5	46.5	ONB		43|	17if
+0876681006712	Mini Naan Garlic by Stonefire	300	10.0	50.0	7.0	ONB		50|1 naan	17qu
+0876941004465	Mandarin Oranges, in Light Syrup by Pampa	64	0.7	15.7	0.0	ONB		140|	17u4
+0876247004602	Bobblehead With Candy by My Favorite Company	368	0.0	91.2	0.0	ONB		57|	17vs
+0870001000565	Raw Pecan Butter by Artisana	656	12.5	18.8	62.5	ONB		32|	1889
+0872181005460	Demet's, Turtles, Nut Clusters, Almonds, Dark Chocolate, Caramel by Flipz	485	9.1	54.6	30.3	ONB		33|	18av
+0872181001318	Turtles by Flipz	515	6.1	57.6	30.3	ONB		33|	18bf
+0876144002374	Texas Raised Shrimp by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|4 oz	18cn
+0879826015235	Sprinkles Orange Jimmies by Chocomaker Inc.	500	0.0	75.0	25.0	ONB		4|	18f6
+0878433009620	Peanut Butter by Richfield Farms	562	21.9	28.1	46.9	ONB		32|	18kz
+0871459001401	Pumpkin Spice Cheezecake by Daiya	353	3.0	37.6	21.8	ONB		133|	18pk
+0873668001944	Tropical Blend Pineapples, Mangos, Papayas, Raspberries by Nature's Touch	50	0.7	12.9	0.0	ONB		140|1 cup	18tc
+0877971002957	Clam Meat by Northern Chef	153	25.9	4.7	1.8	ONB		85|	191w
+0874019000463	Syrup by Lou & Niky's	367	0.0	90.0	0.0	ONB		30|	195u
+0871459001395	Strawberry Cheezecake, Strawberry by Daiya	361	2.3	36.1	23.3	ONB		133|1 slice	19cw
+0872629002044	Gourmet Handcrafted Chocolate by Chuao Chocolatier	525	7.5	55.0	32.5	ONB		40|1.4 oz	19iy
+0877693008459	Algarve Almonds & Sea Salt Dark Chocolate Bark Snack, Algarve by Prana	575	7.5	37.5	50.0	ONB		40|4 piece	19pt
+0876681000444	Mini Muffins by Stonefire	317	5.0	41.7	15.0	ONB		60|	17e1
+0872629003843	Chocolate Bar by Chuao Chocolatier	550	7.5	55.0	35.0	ONB		40|	1a8z
+0875754009315	Sugar Free Chocolate Wafer by Bauducco	500	3.6	57.1	28.6	ONB		28|4 cookie	1aj8
+0877693008534	Maca Power Dark Chocolate Bark With Corn Flakes, Almonds & Maca, Maca Power by Prana	450	10.0	55.0	30.0	ONB		40|	1apc
+0872629003812	Pool Party Pretzel, California Collective by Chuao Chocolatier	525	7.5	57.5	32.5	ONB		40|	1av0
+0877971006900	Panko Butterfly Shrimp by Northern Chef	318	9.4	23.5	20.0	ONB		85|	1b01
+0873036000791	Lowfat Cheese Ravioli by Penne Lane Pasta Co	113	9.4	20.8	0.9	ONB		106|	1b06
+0876941002546	Pampa, Boiled Oysters by Pampa	125	16.1	1.8	5.4	ONB		56|	1b7s
+0875406000158	Trias, Galletas Cookies by Trias	464	7.1	67.9	17.9	ONB		28|	1bnn
+0871459001081	Strawberry Cream Cheeze Style Spread by Daiya	233	0.0	20.0	16.7	ONB		30|2 tbsp	1bp5
+0877448002930	Pesto Cheese Tortellini by Rana	305	11.0	39.0	9.8	ONB		82|	1bqb
+0877464000033	Artichokes Pate by Castellino	163	3.3	10.0	13.3	ONB		30|	1bs4
+0877464000064	Marinated Mixed Mushrooms by Castellino	92	2.5	5.0	7.5	ONB		40|	1bxl
+0876045615017	Superiore Cognac Sauce by Guy Fieri	142	1.8	5.3	13.3	ONB		113|	1c6l
+0870625002716	Premium Egg Challah Rolls by Laromme	355	8.1	58.1	9.7	ONB		62|	1cjh
+0877693008046	Amandine Maple Almonds, Amandine by Prana	567	16.7	36.7	43.3	ONB		30|	1co9
+0876314001220	Los Villares, Sweet Moscatel Vinegar by Encore! Specialty Foods Llc	80	0.0	20.0	0.0	ONB		15|	1cs3
+0870953001375	Lobster Quinoa Bites by Vip Seafood	247	8.2	38.8	7.1	ONB		85|	1cuq
+0878397004747	Red Pepper Creamy Sunflower Spread by Tofutown North America	360	6.7	6.7	33.3	ONB		30|	1cvg
+0875754003924	Chocottone by Bauducco	410	8.0	47.0	21.0	ONB		100|1 cake	1cw2
+0876063005951	Chocolate Non Dairy Protein Shake by Muscle Milk	41	6.0	2.7	1.2	ONB		414|1 bottle	l7s
+0871459001920	Spinach & Mushroom Gluten-free Pizza, Spinach & Mushroom by Daiya	252	4.4	34.1	11.1	ONB		135|	1dci
+0876247002813	Treat Street, Zombie Hand Gummy Lollipop by My Favorite Company	350	0.0	90.0	0.0	ONB		20|	1dfa
+0872181004319	Truenorth, Almond Pecan Cashew Clusters by Flipz	607	17.9	32.1	42.9	ONB		28|	1dia
+0874492002855	Raspberry 70% Dark Chocolate by Theo	500	7.1	50.0	38.1	ONB		42|	1dop
+0879147008169	Mexican Layered Salad by Kowalski's Markets	167	3.3	13.3	11.7	ONB		60|	1dwt
+0879147009357	Chimichurri by Kowalski's Markets	125	0.0	7.1	12.5	ONB		28|	1dxi
+0879826002594	Choco Maker, Candy Wafers by Chocomaker Inc.	550	2.5	65.0	30.0	ONB		40|	1e45
+0876941009514	Strawberry Preserves by Pampa	300	0.0	70.0	0.0	ONB		20|	1ea8
+0876247003711	Zany Windups Candy by My Favorite Company	375	0.0	87.5	0.0	ONB		8|	1ed6
+0877448007508	Meat Lasagna by Rana	165	10.0	13.5	7.5	ONB		200|1 cup	1edb
+0879147003751	Kowalski's Markets, Dark Chocolate Bar With Sea Salt by Kowalski's Markets	512	4.7	48.8	41.9	ONB		43|	1epc
+0873668001135	Organic Whole Strawberries by Nature's Touch	36	0.7	9.3	0.0	ONB		140|	1ezz
+0879826002204	Flavored Choco Bites With a Peanut Butter Center by Chocomaker Inc.	550	7.5	55.0	35.0	ONB		40|	1f74
+0872181005590	Brand Caramel Nut Clusters by Flipz	500	5.7	58.6	28.6	ONB		70|	1f8b
+0870001000077	Raw Cashew by Artisana	566	16.6	30.0	43.3	ONB		30.1|1 packet	1fby
+0879890001912	Salted Caramel Protein Brownie Thins by Crunchmaster	433	26.7	60.0	8.3	ONB		30|32 thin	1fhd
+0876045006631	Tuscan Wheet Linguini by Guy Fieri	357	10.7	75.0	1.8	ONB		56|0.125 pack	1g1e
+0876941006889	Zesty Italian Dressing by Pampa	100	0.0	3.3	10.0	ONB		30|	1g4a
+0879275000349	Blue Sky Treats, Creamy Caramels by Blue Sky	402	4.5	77.5	8.5	ONB		40|	1g86
+0874492003777	Theo, Drinking Dark Chocolate by Theo	516	6.5	54.8	35.5	ONB		31|	1gco
+0874492003791	Theo, Dark Chocolate by Theo	558	7.0	48.8	34.9	ONB		43|	1gcu
+0879026000123	Olive Oil by Bano	800	0.0	0.0	93.3	ONB		15|	1gi1
+0874492004477	Milk Chocolate Eggnog by Theo	558	9.3	48.8	37.2	ONB		43|0.5 bar	1gim
+0871459011004	Plant Based Cream Cheese Roasted Garlic & Herbs by Daiya	200	0.0	13.3	16.7	ONB		30|2 tbsp	1gjy
+0877448008833	Gnocci Skillet Kit by Rana	155	3.4	21.8	6.3	ONB		206|	1gnx
+0879890002582	Multi-seed Original by Crunchmaster	433	10.0	73.3	13.3	ONB		30|14 cracker	1grh
+0879826000897	Belgian Chocolate Dessert Cups by Chocomaker Inc.	525	5.0	50.0	42.5	ONB		40|	1gz2
+0876891002009	Cooked Peeled & Deveined Shrimp by Atlas Bay	95	21.4	0.0	1.2	ONB		84|	1h0e
+0876063007580	Muscle Milk, Non Dairy Protein Shake by Muscle Milk	48	5.6	3.9	1.1	ONB		355|12 fl oz	1h0q
+0876063001229	Muscle Milk by Muscle Milk	48	7.6	2.1	1.4	ONB		330|1 carton	11qj
+0879826003904	Shimmer Confetti, Yellow Decorating Candies by Chocomaker Inc.	333	0.0	100.0	0.0	ONB		3|	1h1z
+0871459003054	Greek Yogurt Alternative by Daiya	107	4.0	13.3	4.7	ONB		150|1 container	y6s
+0876247003360	Premium Decorated Dark Chocolate by My Favorite Company	520	4.0	54.0	32.0	ONB		50|	1h9s
+0873204000172	Raw Cocoa Powder by Big Tree Farms	525	25.0	50.0	25.0	ONB		4|	1hd4
+0872629002204	Organic Dark Chocolate Bar by Chuao Chocolatier	525	7.5	47.5	42.5	ONB		40|	1hvy
+0874896007081	Snipped Green Beans by Pero Family Farms	29	1.2	5.9	0.0	ONB		85|3 oz	1hzt
+0879147004130	Blackbean & Corn Salsa by Kowalski's Markets	71	3.6	10.7	3.6	ONB		28|2 tbsp	1i6v
+0874093000083	Fabi-saa, White Hominy Corn by Fabi-Saa	260	8.0	78.0	0.0	ONB		50|	1i8l
+0875045183540	Smoked Uncured Beef Franks by Thousand Hills Cattle Company	242	17.6	1.1	18.7	ONB		91|	1i9c
+0879843000108	Crumbles Danish Blue Cheese, Crumbles by St. Clemens Food Products	393	21.4	3.6	28.6	ONB		28|2 tbsp	1ibl
+0877448001902	Basil Pesto With 100% Italian Genovese Basil by Rana	500	8.3	11.7	45.0	ONB		60|0.25 cup	1ifg
+0879826003515	Choco Maker, Shred White Decorating Candies by Chocomaker Inc.	375	0.0	100.0	0.0	ONB		4|	1iv1
+0879700011766	Fruit Preserves by Hyson	256	0.0	62.5	0.0	ONB		16|	1j3k
+0876416140261	Easter Sour Marshmallow by Momentum Brands	333	0.0	83.3	0.0	ONB		24|	1jaf
+0876941006926	Salad Olives by Pampa	167	0.0	6.7	16.7	ONB		15|	1jdd
+0875754004181	Maria Cookies by Bauducco	438	6.2	81.2	7.8	ONB		32|	1jip
+0875754003122	Bauducco, Creamy Cookie, Chocolate by Bauducco	533	6.7	56.7	28.3	ONB		30|	1jme
+0874492003678	Chocolate Covered Peppermint Marshmallows by Theo	357	3.6	58.9	16.1	ONB		56|	1k1j
+0879275000257	Chick-o-stick, Candy by Blue Sky	444	5.6	77.8	11.1	ONB		18|	1k3r
+0872629009852	Caramel Apple Crush by Chuao Chocolatier	500	5.0	52.5	32.5	ONB		40|	1kit
+0877448002602	Cheese Delicato Tortelloni by Rana	290	12.0	38.0	10.0	ONB		100|	1kp1
+0872181006344	Flipz, Chocolate Covered Pretzels, Strawberry by Flipz	500	7.1	67.9	21.4	ONB		28|	1kqb
+0876247003353	Premium Decorated Milk Chocolate by My Favorite Company	520	6.0	62.0	28.0	ONB		50|	1kt8
+0879147002938	Sausage & Pepperoni Pizza by Kowalski's Markets	238	15.4	15.4	12.3	ONB		130|	1ktj
+0877693008466	Caramelized Nuts With Sea Salt Carazel Dark Chocolate Bark Snack, Caramelized Nuts With Sea Salt by Prana	575	5.0	42.5	47.5	ONB		40|4 piece	1le2
+0874465006330	A Couple of Squares Inc, Gingerbread Cookie by A Couple Of Squares	442	4.7	76.7	14.0	ONB		43|	1lfs
+0874492003227	Milk Chocolate Cups by Theo	556	13.9	44.4	30.6	ONB		36|2 peanut	1lhy
+0874492003821	Black Rice Quinoa Crunch Dark Chocolate by Theo	488	9.3	41.9	41.9	ONB		43|	1ljw
+0879147007094	Poultry Gravy by Kowalski's Markets	88	3.5	7.0	5.7	ONB		227|	1lkm
+0877448007294	Gnocchi Skillet Kit by Rana	158	3.3	21.7	5.8	ONB		120|	1lrx
+0871459003122	Plain Coconut Yogurt Alternative & Toppings Duets by Daiya	125	4.2	14.6	6.2	ONB		144|1 container	1ls7
+0872181007426	Original Pecan Caramel, Milk Chocolate by Flipz	515	6.1	57.6	30.3	ONB		33|	1lsw
+0875754006901	Choco Biscuit by Bauducco	500	5.6	66.7	22.2	ONB		18|1 package	1lsy
+0874896008361	Pero Family Farms, Snow Peas by Pero Family Farms	41	2.4	7.1	0.0	ONB		85|	1lui
+0878589001714	Hot Choco Late by Monbana Chocolaterie	335	10.0	80.0	5.0	ONB		20|	135u
+0875754005911	Choco Biscuit by Bauducco	500	5.6	66.7	22.2	ONB		18|1 package	1lsy
+0877448001643	Alfredo Sauce With Parmigiano Reggiano by Rana	300	5.0	5.0	26.7	ONB		60|	xoa
+0874896000372	Snipped Green Beans by Pero Family Farms	29	1.2	5.9	0.0	ONB		85|3 oz	1hzt
+0875754007113	Choco Biscuit by Bauducco	500	5.6	66.7	22.2	ONB		18|1 package	1lsy
+0872181001370	Turtles by Flipz	515	6.1	57.6	30.3	ONB		33|	18bf
+0876144002206	Wild Texas Shrimp by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|4 oz	uhv
+0872197634364	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0876063007641	Muscle Milk, Non Dairy Protein Shake by Muscle Milk	48	5.6	3.9	1.1	ONB		355|12 fl oz	1h0q
+0872197632308	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872181007686	Original Pecans, Chocolate, Caramel by Flipz	515	6.1	57.6	30.3	ONB		33|	16yq
+0875045002384	Grass Fed Beef by Thousand Hills Cattle Company	205	18.8	0.0	13.4	ONB		112|4 oz	15po
+0872197633213	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0876247007252	Marshmallow Treat Decoration by My Favorite Company	375	0.0	91.7	0.0	ONB		12|	10ly
+0878326002035	Caramel & Chocolate Hot Cocoa Mix by Land O Lakes	400	8.6	74.3	7.1	ONB		35|1 packet	osq
+0872197633954	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872629002228	Gourmet Handcrafted Chocolate by Chuao Chocolatier	525	7.5	55.0	32.5	ONB		40|1.4 oz	19iy
+0877448008680	Maine Lobster Ravioli by Rana	243	9.7	33.0	8.7	ONB		103|1 cup	qmw
+0871459003061	Greek Yogurt Alternative by Daiya	107	4.0	13.3	4.7	ONB		150|1 container	y6s
+0870001001753	Raw Pecan Butter by Artisana	656	12.5	18.8	62.5	ONB		32|	1889
+0874896008316	Mini Sweet Pepper Rings by Pero Family Farms	41	1.2	9.4	0.0	ONB		85|3 oz	rtw
+0872197632537	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872181003886	Demet's, Turtles, Double Chocolate by Flipz	515	6.1	57.6	33.3	ONB		33|2 piece	13iy
+0876063006422	Non-dairy Protein Shake by Muscle Milk	52	7.6	2.7	1.4	ONB		330|11 fl oz	1is0
+0872181007921	Caramel Nut Cluster by Flipz	485	6.1	57.6	27.3	ONB		33|	xfi
+0872181007891	The Original Caramel Nut Cluster by Flipz	507	6.0	58.2	29.8	ONB		67|	179x
+0872181004678	The Original Caramel Nut Cluster by Flipz	507	6.0	58.2	29.8	ONB		67|	179x
+0876941009262	Mandarin Oranges, in Light Syrup by Pampa	64	0.7	15.7	0.0	ONB		140|	17u4
+0877971005958	Boom Boom Shrimp by Northern Chef	195	14.2	13.3	9.7	ONB		113|4 oz	rd4
+0876941006803	Pineapple Tidbits in Light Syrup by Pampa	62	0.9	15.9	0.0	ONB		113|	1003
+0872197640631	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872197633237	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0876063006408	Non-dairy Protein Shake by Muscle Milk	52	7.6	2.7	1.4	ONB		330|11 fl oz	1is0
+0872197632292	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872181000564	White Fudge Covered Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|1 oz	pf4
+0872197633961	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0876144002787	Wild Texas Shrimp by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|4 oz	uhv
+0873668001210	Organic Whole Strawberries by Nature's Touch	36	0.7	9.3	0.0	ONB		140|	1ezz
+0876063005968	Vanilla Creme Non Dairy Protein Shake by Muscle Milk	48	7.6	2.1	1.4	ONB		330|11 oz	nkm
+0871459003030	Greek Yogurt Alternative by Daiya	107	4.0	13.3	4.7	ONB		150|1 container	y6s
+0876941005189	Minced Garlic by Pampa	100	0.0	20.0	0.0	ONB		5|	wlu
+0877448002428	Maine Lobster Ravioli by Rana	243	9.7	33.0	8.7	ONB		103|1 cup	qmw
+0876063001007	Muscle Milk by Muscle Milk	48	7.6	2.1	1.4	ONB		330|1 carton	11qj
+0872181000649	White Fudge Covered Pretzels by Flipz	464	7.1	71.4	17.9	ONB		28|1 oz	pf4
+0874896008323	Mini Sweet Pepper Rings by Pero Family Farms	41	1.2	9.4	0.0	ONB		85|3 oz	rtw
+0876063003155	Muscle Milk by Muscle Milk	48	7.6	2.1	1.4	ONB		330|1 carton	11qj
+0876045006419	Tomato Basil by Guy Fieri	56	1.6	6.4	3.2	ONB		125|0.5 cup	16w7
+0876144002466	Texas Raised Shrimp by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|4 oz	18cn
+0877448002954	Basil Pesto by Rana	517	8.3	3.3	51.7	ONB		60|0.25 cup	17cb
+0876144002275	Wild Texas Shrimp by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|4 oz	uhv
+0874896005513	Mini Sweet Peppers by Pero Family Farms	41	1.2	9.4	0.0	ONB		85|3 pepper	r53
+0871783004109	Sweet Tamarind With Chile by S.D.I. Specialty Foods	71	0.0	14.3	0.0	ONB		14|	uzb
+0877971006979	Boom Boom Shrimp by Northern Chef	195	14.2	13.3	9.7	ONB		113|4 oz	rd4
+0876144002237	Wild Texas Shrimp by Philly Seafood Company	106	20.4	0.9	1.8	ONB		113|4 oz	uhv
+0877971005453	Buffalo Shrimp by Northern Chef	159	13.3	9.7	4.0	ONB		113|	13a6
+0874019000456	Syrup by Lou & Niky's	367	0.0	90.0	0.0	ONB		30|	195u
+0874492003616	Theo, Dark Chocolate by Theo	558	7.0	48.8	34.9	ONB		43|	1gcu
+0872197632551	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872181006108	Turtles by Flipz	515	6.1	57.6	30.3	ONB		33|	18bf
+0871459003023	Greek Yogurt Alternative by Daiya	107	4.0	13.3	4.7	ONB		150|1 container	y6s
+0876941006698	Mandarin Oranges, in Light Syrup by Pampa	64	0.7	15.7	0.0	ONB		140|	17u4
+0872197633947	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872197640259	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872197633220	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872197634968	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0876681011068	Mini Naan by Stonefire	300	10.0	46.0	10.0	ONB		50|1 naan	lv9
+0872197632261	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872181005019	The Original Caramel Nut Cluster by Flipz	507	6.0	58.2	29.8	ONB		67|	179x
+0870700000439	Gourmet Irish Ketchup by Ballymaloe	200	0.0	40.0	0.0	ONB		15|1 tbsp	zxn
+0872181001349	Turtles by Flipz	515	6.1	57.6	30.3	ONB		33|	18bf
+0876045615048	Tomato Basil by Guy Fieri	56	1.6	6.4	3.2	ONB		125|0.5 cup	16w7
+0876063005784	Vanilla Creme Non Dairy Protein Shake by Muscle Milk	48	7.6	2.1	1.4	ONB		330|11 oz	nkm
+0879147003409	Minnesota Wild Rice by Kowalski's Markets	378	13.3	77.8	1.1	ONB		45|	ui2
+0874896007500	Snipped Green Beans by Pero Family Farms	29	1.2	5.9	0.0	ONB		85|3 oz	1hzt
+0876681007993	Mini Muffins by Stonefire	317	5.0	41.7	15.0	ONB		60|	17e1
+0876063002035	Non Dairy Protein Shake, Banana Creme by Muscle Milk	48	7.6	2.4	1.4	ONB		330|11 fl oz	1lut
+0876063006521	Muscle Milk by Muscle Milk	48	7.6	2.1	1.4	ONB		330|1 carton	11qj
+0879890001127	Multi-grain Crackers by Crunchmaster	400	6.7	80.0	10.0	ONB		30|16 cracker	zyp
+0876059006481	Raw Shrimp by Blue Sea Products	71	15.9	0.0	0.9	ONB		113|	xsn
+0877448002466	Mushroom Ravioli by Rana	224	8.4	34.6	5.6	ONB		107|1 cup	smd
+0872197632285	Sprinkles by Iq Accessories	360	0.0	92.0	0.0	ONB		5|	113l
+0872629006141	Gourmet Handcrafted Chocolate by Chuao Chocolatier	525	7.5	55.0	32.5	ONB		40|1.4 oz	19iy
+0877448007515	Meat Lasagna by Rana	165	10.0	13.5	7.5	ONB		200|1 cup	1edb
+0871459000022	Cheddar Style Shreds by Daiya	267	0.0	26.7	16.7	ONB		30|0.25 cup	pmu

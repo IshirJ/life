@@ -1,0 +1,38 @@
+0501088211840	Nutresa, Nucita Cono, Wafer Cone Filled With Creamy Candy, Chocolate, Vanilla and Strawberry by Nutresa	489	0.0	65.2	21.7	ONB		36.8|4 piece	1w7u
+0502226813964	Lucas, Mini Candy Strips, Sandia Watermelon by Lucas	250	0.0	57.1	0.0	ONB		14|1 package	1y43
+0503012175242	Marietta, Mini Orejas - Butterfly Crisp Style Cookies by Marietta	433	6.7	73.3	13.3	ONB		30|5 cookie	225w
+0502217903742	Gn + Vita, Alcachofa, Antioxidants Green Tea Red Tea White Tea by Gn + Vita	0	0.0	0.0	0.0	ONB		3|1 tea	22i8
+0502261230238	Puro Gusto Cafe, Instant Cappuccino Coffee by Puro Gusto Cafe	404	3.6	78.2	8.6	ONB		28|0.98 oz	2rfd
+0501011167664	Sabritas, Potato Chips, Marinated by Sabritas	558	7.1	53.0	35.3	ONB		28.3|1 oz	2rvz
+0501940463004	Bovetti, Milk Chocolate, Gingerbread by Bovetti Chocolats	556	4.0	59.6	33.2	ONB		25|2 square	2t38
+0503012175204	Marietta, Zoo Friends Shorbread Cookies, Vanilla by Marietta	433	6.7	70.0	13.3	ONB		30|15 cookie	3549
+0501056910157	Bubbaloo Extreme, Lollipop, Strawberry by Bubbaloo Extreme	313	0.0	81.3	0.0	ONB		16.6|1 portion	3bca
+0501940287006	Bovetti Chocolatier, Dark Chocolate With Violet Flowers by Bovetti Chocolats	516	7.6	38.0	37.2	ONB		25|25 g	3dl8
+0503012175846	Marietta, Chocolate Candy Cookies by Marietta	433	3.3	66.7	16.7	ONB		30|5 cookie	3jrm
+0501011151083	Spicy Lemon Flavor Wheat Snacks, Spicy Lemon by Sabritas	389	7.1	49.5	21.2	ONB		28.3|1 oz	3ktd
+0503012175211	Marietta, Chocolate Chip Cookies by Marietta	433	3.3	66.7	16.7	ONB		30|5 cookie	3l6s
+0503019404758	De Picao, Pulpa-deli Sweet Chamoy by Picao Alimentos S.A.	86	0.0	21.4	0.0	ONB		14|0.5 oz	3n9v
+0505392500232	Tom Yum Soup by Maesri	23	0.0	3.8	0.8	ONB		133|133 ml	3nq9
+0503012175860	Marietta, Chocolate Candy Galletas by Marietta	433	3.3	66.7	16.7	ONB		30|5 cookie	3qwc
+0503012383098	Frutos De Vida, Orange, Celery & Nopal Fruit & Veg Juice Blend by Marietta	38	0.4	9.2	0.0	ONB		240|8 oz	3tkp
+0503022051017	Tecnosweet, Spoonita Flavored Candy, Tamarind by Tecnosweet	350	0.0	90.0	0.0	ONB		20|0.7 oz	3xwi
+0501034810806	Chiko, Assorted Eclairs & Toffees by Chiko	444	2.8	75.0	13.9	ONB		36|4 piece	3yg1
+0503014598087	Uncommon Coffee Roasters, Milk Candy by Uncommon Coffee Roasters	357	2.6	78.9	3.5	ONB		28|1 oz	4e8x
+0501940331006	Bovetti, Dark Chocolate With Orange Peel by Bovetti Chocolats	508	7.6	36.8	36.8	ONB		25|2 square	4h0t
+0503012175853	Marietta, Almond Crescents Cookies by Marietta	500	6.7	73.3	20.0	ONB		30|3 cookie	4rh6
+0501940720008	Bovetti Chocolatier, Almonds Coated With Dark Chocolate by Bovetti Chocolats	564	12.0	24.0	45.2	ONB		25|25 g	4s1t
+0503011466617	Surileta, Soft Candy, Tamarind by Grupo Chaboy S.A.	380	0.0	90.0	0.0	ONB		15|0.52 oz	4wmb
+0503009252734	Yohari, Traditional Mexican Candies by Productos Techani S.A. De C.V.	545	6.1	39.4	39.4	ONB		33|33 g	5aaq
+0503012175464	Marietta, Animal Shape Shortbread Cookies by Marietta	433	6.7	70.0	13.3	ONB		30|15 cookie	5am7
+0501568602182	Pepe Charro, Snacks of Corn, Chile-lemon by Productos Pepito	455	9.1	63.6	22.7	ONB		11|11 g	5hv6
+0501304400522	La Estrella, Quince Fruit Paste by La Estrella Dulces Regionales	275	0.0	65.0	0.0	ONB		40|40 g	5m5u
+0506139703220	Mifrut, Lemonade Concentrate, Fruit by Mifrut	230	1.7	43.3	0.0	ONB		30|240 ml	5ruz
+0501011131122	Sabritas, Frit-os, Corn Snack, Salt & Lemon by Sabritas	498	7.1	45.9	31.8	ONB		28.3|1 oz	5spq
+0503012175235	Marietta, Cookies, Chocolate Chip by Marietta	467	6.7	70.0	16.7	ONB		30|6 cookie	5vun
+0503006700016	La Luz, Multigrain Corn Chips by La Luz	523	10.0	56.7	26.7	ONB		30|3 piece	5wrl
+0501940462007	Bovetti, Milk Chocolate Christmas Ball by Bovetti Chocolats	556	4.0	59.6	33.2	ONB		25|2 square	5y7x
+0501011165714	Spicy Cheese Jumbo Colmillos Fangs, Spicy Cheese by Sabritas	541	7.1	56.5	31.8	ONB		28.3|1 oz	11ex
+0501225100624	Moctezuma, Bittersweet Chocolate by Moctezuma	500	5.0	70.0	25.0	ONB		20|0.5 piece	14ed
+0506139703268	Mifrut, Passion Fruit Juice by Mifrut	230	0.0	63.3	1.0	ONB		30|	1a69
+0506139703244	Mifrut, Pineapple Concentrate, Pineaaple by Mifrut	230	0.0	76.7	1.0	ONB		30|	1dzw
+0501634613272	Thorntons, Milk Chocolate, Salted Pistachio by Thorntons	543	7.9	55.0	32.0	ONB		100|	1ear

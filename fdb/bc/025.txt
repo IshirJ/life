@@ -1,0 +1,24 @@
+0258502305561	Lemon Garlic Pork Loin Filet, Lemon Garlic by Hormel	116	17.9	1.8	4.5	ONB		112|4 oz	1mzd
+0256859405187	Jarlsberg, Lite Reduced Fat Swiss Cheese by Jarlsberg	250	32.1	0.0	12.5	ONB		28|1 oz	2bf0
+0258800000007	Ahold, World Menu, Italian Shredded Cheese by Ahold	400	40.0	0.0	30.0	ONB		5|1 tbsp	2bwq
+0258503505717	Teriyaki Pork Tenderloin, Teriyaki by Hormel	116	17.9	3.6	3.6	ONB		112|4 oz	2kiq
+0258505805570	Original Pork Tenderloin, Original by Hormel	107	17.9	0.0	3.6	ONB		112|4 oz	2l05
+0253462107194	Excalibur, English Cheddar by Excalibur	393	21.4	0.0	32.1	ONB		28|1 oz	2qbt
+0255713008083	Aloe Vera Juice Drink by Viloe	28	0.0	6.8	0.0	ONB		500|500 mlt	2yp7
+0256874107035	Provolone by Rio Briati	357	25.0	3.6	28.6	ONB		28|1 oz	3269
+0256070507561	Rembrandt, Aged Black Gouda by Rembrandt	429	28.6	0.0	35.7	ONB		28|1 oz	36uf
+0258504206989	Hormel, Always Tender, Barbecue Seasoned Pork Roast by Hormel	196	16.1	1.8	14.3	ONB		112|4 oz	3hro
+0258507106712	Hormel, Always Tender, Pork Roast, Onion Garlic by Hormel	152	16.1	0.9	8.9	ONB		112|112 g	3iu5
+0258501406344	Hormel, Pork Loin Filet, Original by Hormel	116	18.8	0.0	4.5	ONB		112|4 oz	3o7z
+0250475011043	Extra Lean Turkey Breast With Broth by Jennie-O	89	19.6	0.0	0.9	ONB		56|2 oz	3s7s
+0256657808098	A Semi-soft Washed Rind Cheese by Saint Paulin	293	21.4	0.0	21.4	ONB		28|1 oz	3z17
+0258508106209	Apple Bourbon Pork Tenderloin, Apple Bourbon by Hormel	116	17.9	3.6	3.6	ONB		112|112 g	2f6z
+0250428528396	Mini Candy Canes by Santa's Treats	412	0.0	100.0	0.0	ONB		17|4 cane	4f8a
+0256809608576	Cheese From Britain, Golden Cheshire Cheese by Cheese From Britain	393	21.4	3.6	32.1	ONB		28|1 oz	4o8v
+0251577709159	Beef Cubed Steak by Kroger	196	20.5	0.0	11.6	ONB		112|4 oz	50aw
+0258506205225	Roast Flavor Pork Roast, Roast by Hormel	143	16.1	0.9	8.0	ONB		112|112 g	5517
+0253001010435	Kasih, Premium Quality Halva Extra With Pistachios by Kasih Factories Group For Foodstuff	536	21.4	46.4	28.6	ONB		28|1 oz	5cqi
+0258500606585	Hormel, Always Tender, Pork Loin Filet, Mesquite Barbecue by Hormel	107	18.8	0.0	3.6	ONB		112|4 oz	5xjh
+0253955004382	Smoked Pork Neck Bones by Kroger	318	18.8	0.0	27.1	ONB		85|3 oz	y2t
+0254345000007	Wise Organic Pastures, Whole Chicken by Wise	214	18.8	0.0	15.2	ONB		112|4 oz	11ph
+0257402106599	Tillamook, Sharp Cheddar Cheese by Tillamook	393	25.0	0.0	32.1	ONB		28|1 oz	1exd

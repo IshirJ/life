@@ -111,3 +111,13 @@ Added 2026-10-21. Individual ingredients so a build-your-own order (e.g. a Qdoba
 - **Official chain data (`RC`):** Buffalo Wild Wings nutrition guide valid 08-18-2026 to 11-17-2026 (per wing = 6-count with sauce ÷ 6); Moe's Southwest Grill 2026 nutrition chart (components only — build a bowl from ingredient rows).
 - **Aggregator data (`RC`, less certain):** Cook Out, Bojangles, Zaxby's, Hardee's (FatSecret, cross-checked with fastfoodnutrition.org where possible); Raising Cane's, Firehouse Subs, Sheetz (fastfoodnutrition.org, 2021–2025; Sheetz partly FatSecret); Mellow Mushroom, Insomnia Cookies, Texas Roadhouse (MyFoodDiary). Most of these chains publish no weights, so rows marked "(weight est.)" are estimates — the per-serving calories match the source, the per-100 g values depend on the estimated weight.
 - All retrieved 2026-10-27. Rows whose calories were more than 25% off 4·P + 4·C + 9·F were dropped, except one official VT item.
+
+## Nov 28 2026: database v2 (283,454 foods)
+
+- `foods.txt` keeps every row above, in the same order, and adds a 9th column: a base-36 id that points into `fdb/d/`.
+- `fdb/b0.txt` … `fdb/b8.txt`: 207,765 more OpenNutrition 2025.1 branded products (same 9-column format, source `ONB`). The app streams these in after the logger opens, so one search covers 283,454 foods.
+- `fdb/d/<n>.txt` (142 shards of 2,000 ids): `id<TAB>38 nutrients per 100 g (comma separated, empty = unknown)<TAB>grams|label;grams|label` (household portions). Nutrient order is in `fdb/meta.json` → `mic`. 72,863 core foods have detail rows.
+  Sources: USDA FoodData Central nutrient numbers (291 fiber, 269 sugars, 539 added sugar, 606/605/645/646 fats, 601 cholesterol, minerals 301–317, vitamins 320–435, 421 choline, 262 caffeine, 221 alcohol, 255 water; omega-3 = 619+851+629+621+631, omega-6 = 618+675+620) and the matching OpenNutrition fields. Portions from USDA `foodPortions` and OpenNutrition serving data.
+- `fdb/bc/<first 3 digits>.txt` (95 files): offline barcode index, 306,819 barcodes → full food line. Open Food Facts online is still the fallback for anything not in it.
+- Licences unchanged: USDA public domain; OpenNutrition and Open Food Facts derived rows ODbL 1.0. The OpenNutrition link stays on every screen that shows its data (logger and nutrient sheet).
+- Built by `fooddb/build2.py` (not in the repo). Plausibility checks: kcal ≤ 950/100 g, macro sum ≤ 105 g, Atwater energy within 30 kcal or ratio 0.7–1.3.

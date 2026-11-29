@@ -1,0 +1,682 @@
+0664541000037	Seven Grain by Old Mill Bread Co.	240	10.0	52.0	2.0	ONB		50|50 g	1mgq
+0666058001057	Potato Gnocchi by Emilia	142	2.5	33.3	0.0	ONB		120|120 g	1mut
+0669887531009	Ranch Sunflower Seeds by Suntree	574	19.2	23.4	51.1	ONB		47|1 package	1mw6
+0669556020056	All Natural Miso Soup by Hissho Sushi	200	10.0	30.0	5.0	ONB		10|10 g	1n6r
+0665596454639	Cane Sugar by Immaculate	375	0.0	100.0	0.0	ONB		4|4 g	1nf0
+0661524001043	Chai Latte by Pacific	429	4.8	81.0	7.1	ONB		21|21 g	1nlt
+0660646000316	Chipotle & Lime Honey Smoked Salmon by Honey smoked fish co	268	21.4	1.8	19.6	ONB		56|2 oz	1nsj
+0664315555121	Legendary Fruits Organic Nectarine Conserve by Frog Hollow Farm	125	5.0	30.0	0.0	ONB		20|20 g	1o6g
+0669035995202	Glenrock, Cooked Ham by Ingles	107	16.1	1.8	1.8	ONB		56|56 g	1oeg
+0663593498694	Blueberry Soda by Gathering Of Developers Lp	42	0.0	11.0	0.0	ONB		355|355 ml	1og6
+0664667184833	Wendel's Truefoods, Cookies, Chocolate Chip by Wendel's True Foods	367	3.3	46.7	20.0	ONB		30|30 g	1ogz
+0667450000037	Traditional Mandarin and Seville Orange Jigger by Fentimans	47	0.4	11.3	0.0	ONB		275|275 ml	1pvn
+0664054005765	Yogurt Smoothie by Penn Cheese Corporation	104	3.3	15.1	3.3	ONB		212|212 g	1q34
+0660217819088	Wai Lona, Air Popped Chips, Luau Bbq Sweet & Tangy! by Wai Lana Productions	429	0.0	82.1	8.9	ONB		28|28 g	1qaz
+0661475505010	100% Organic Bolognese Sauce by Bioitalia	58	1.7	3.3	2.5	ONB		120|0.5 cup	1qjq
+0667978013403	Turkey Gravy by Whole Foods Market	82	1.6	6.6	5.7	ONB		61|0.25 cup	1qlm
+0666058001064	Emilia, Spinach Gnocchi by Emilia	133	3.3	29.2	0.4	ONB		120|120 g	1rbx
+0664150060125	Classic Caeser Dressing by Metropolitan Market	533	3.3	3.3	60.0	ONB		30|30 g	1rjz
+0667660003736	Roasted Rice Powder by Jhl	143	0.0	42.9	0.0	ONB		7|7 g	1rrl
+0666785203502	Milk Chocolate With Hazelnuts by Bb Chocolate Grup	604	8.3	39.6	43.8	ONB		48|48 g	1rs5
+0665072011578	Swai Nuggets by Panamei Seafood	62	13.3	0.0	1.8	ONB		113|113 g	1sl4
+0669887510950	Chocolate & Nut Trail Mix by Suntree	467	13.3	53.3	23.3	ONB		30|30 g	1swg
+0669887514880	Chipotle Sunflower Kernels by Suntree	567	20.0	26.7	46.7	ONB		30|0.25 cup	1td9
+0664383032036	Risotto Bites by By The Bite	176	8.2	18.8	7.1	ONB		85|85 g	1u12
+0664164101531	Ozery Bakery, Whole Wheat Thin Sandwich Buns by Ozery Bakery	250	10.0	50.0	1.2	ONB		40|1 bun	1u1f
+0666288500016	Jim's Own, Bar-b-que Sauce Mustard by Jim's Own	167	0.0	40.0	0.0	ONB		30|30 ml	1ujx
+0660726503300	Strawberries N Creme Protein Powder by Evolve	400	45.7	30.0	12.9	ONB		70|70 g	1ume
+0666227700118	Paprika Chipotle Swordfish by Victoria	357	14.3	57.1	7.1	ONB		7|7 g	1uwr
+0663209132011	Cheese Pizza by Denver	162	9.2	20.4	5.0	ONB		260|0.33 pizza	1vdx
+0660550122791	Bronze Nut Artisan Pasta by Plentiful Pantry	356	12.3	71.9	1.8	ONB		57|57 g	1vf8
+0663593498687	Orange Soda by Gathering Of Developers Lp	48	0.0	12.4	0.0	ONB		355|355 ml	1wa4
+0664372600062	Wholesoy & Co, Soy Yogurt, Lemon by Tan Industries	94	3.5	17.1	2.1	ONB		170|170 g	1wc5
+0667494131131	Apricot-honey Spread by B & R Farms	286	0.0	81.0	0.0	ONB		21|21 g	1wnp
+0665291007802	Red Pepper & Feta Gourmet Spread by Mt Vikos	143	3.6	7.1	10.7	ONB		28|28 g	1xak
+0667660001381	Jhl, Ground Chili Garlic Oil by Jhl	467	6.7	20.0	40.0	ONB		15|15 g	1xpu
+0669149105504	Alkalized Water by Affinitylifestyles.Com	0	0.0	0.0	0.0	ONB		240|240 ml	1xte
+0667450000372	Pink Ginger by Fentimans	36	0.0	8.7	0.0	ONB		275|1 bottle	1xw4
+0664164130142	Super Seed Crunch by Ozery Bakery	536	21.4	32.1	39.3	ONB		28|0.333 cup	1y1c
+0669887530545	Tapatío by Suntree	571	21.4	21.4	50.0	ONB		28|1 oz	1y6f
+0667450000099	Fentimans, Cherrytree Cola, Cherrytree by Fentimans	47	0.0	11.6	0.0	ONB		275|275 ml	1y89
+0662118524412	Organic Kettle Corn, Sweet & Salty by Kettlepop	500	3.3	66.7	26.7	ONB		30|30 g	1yut
+0663209132028	Vegetable Pizza by Denver	170	9.1	23.9	4.3	ONB		230|230 g	1zb7
+0669377539577	Chicken Sausage by Casual Gourmet	121	14.3	2.2	6.6	ONB		91|91 g	1zrd
+0664857135393	Alejandro, Pasteurized Cheese Snack, Jalapeno Cheddar Cheese by Winona Foods	300	6.7	13.3	26.7	ONB		30|30 g	1zxh
+0667450000013	Traditional Ginger Beer by Fentimans	47	0.0	11.3	0.0	ONB		275|275 ml	1zxu
+0666254001011	Polish Dill Pickles by Agrosik	18	0.0	3.6	0.0	ONB		28|28 g	2067
+0669212176028	Japanese Cucumbers by Coast Produce Company	11	1.1	2.1	0.0	ONB		93|93 g	20dm
+0669731240019	Daddy Ray's, Low Fat Fig Bars by J&J Snack Foods Corp	367	3.3	76.7	5.0	ONB		30|30 g	20m2
+0661799092708	Dee Dee's Gourmet, Cheese Straws Jalapeno by Honey World Inc.	429	17.9	28.6	28.6	ONB		28|28 g	2179
+0664372600024	Soy Yogurt by Tan Industries	94	3.5	15.9	2.1	ONB		170|170 g	21ls
+0669731100221	Apple Bars, Apple by J&J Snack Foods Corp	350	5.0	70.0	5.0	ONB		20|20 g	21lv
+0669114852044	Breaded All White Chicken Pattie by First Fresh	158	18.3	8.3	5.0	ONB		120|120 g	21p4
+0664850300729	El Burro Chicken Chipotle Burrito by Culinaire	224	12.4	22.4	9.4	ONB		170|170 g	21sf
+0665591893105	Smokey Mountain Sauce by Blues Hog	222	0.0	55.6	0.0	ONB		36|36 g	220w
+0660726516164	Muscle Milk, Lean Muscle Protein Powder, Vanilla Creme by Evolve	436	45.4	27.3	16.4	ONB		55|55 g	22au
+0664150290454	Virginia Peanuts by Metropolitan Market	571	25.0	21.4	46.4	ONB		28|2 tbsp	22q6
+0660726003091	Ideal Vanilla Plant-based Protein Powder, Ideal Vanilla by Evolve	356	44.4	37.8	6.7	ONB		45|45 g	22vd
+0669887508865	All Natural Vanilla, Cranberry, Pomegranate, Almond by Suntree	464	3.6	71.4	21.4	ONB		28|28 g	233s
+0664857113209	Havarti Cheese Tiles by Winona Foods	429	21.4	0.0	35.7	ONB		28|7 cube	23vm
+0666058001088	Cheese Gnocchi by Emilia	167	5.0	34.2	0.8	ONB		120|120 g	23z6
+0665918800052	Palanqueta by Nafta Distributors	526	14.0	42.1	38.6	ONB		57|57 g	243r
+0660726503409	Banana Creme Genuine Protein Powder, Banana Creme by Evolve	400	45.7	30.0	12.9	ONB		70|70 g	24cx
+0664164101562	Brioche Bites by Ozery Bakery	278	7.4	51.8	3.7	ONB		54|2 bun	24oo
+0665291007208	Roasted Eggplant Spread by Mt Vikos	150	0.0	10.0	13.3	ONB		30|2 tbsp	24sh
+0660973260131	Candy Dispenser With Candy Rolls by Au'some	389	0.0	88.9	0.0	ONB		9|9 g	2512
+0663836001193	Dried Sliced Licorice by K.L.V.	83	0.0	16.7	0.0	ONB		6|1 tbsp	25k9
+0664150290416	Virginia Peanuts, Lightly Salted by Metropolitan Market	567	26.7	20.0	46.7	ONB		30|2 tbsp	269j
+0667978010150	Creamy Vegan Mac by Whole Foods Market	118	2.5	16.7	4.9	ONB		245|1 cup	26ed
+0666140102730	Enjoy Chocolate, Blackberry Brandy Cordials by Enjou Chocolat Of Morristown	450	2.5	77.5	20.0	ONB		40|40 g	26p8
+0660726526262	Peanut Butter & Jelly Flavored Plant-based Protein Bar, Peanut Butter & Jelly by Evolve	404	19.2	50.0	17.3	ONB		52|52 g	275r
+0663593498885	Soda by Gathering Of Developers Lp	48	0.0	12.4	0.0	ONB		355|355 ml	27ck
+0661799269094	Coconut Oil by Honey World Inc.	867	0.0	0.0	93.3	ONB		15|15 ml	27sv
+0661444000058	Peanut Brittle by Las Trojes	544	17.5	36.8	40.4	ONB		57|57 g	28d5
+0660751000393	Maine Pure Maple Syrup by Strawberry Hill Farms	333	0.0	88.3	0.0	ONB		60|4 tbsp	28iv
+0661475004582	100% Organic Black-eyed Peas by Bioitalia	115	7.7	17.7	1.1	ONB		130|130 g	28w4
+0666140100019	Enjoy Chocolate, Connoisseur Collection by Enjou Chocolat Of Morristown	463	4.9	61.0	22.0	ONB		41|41 g	28x1
+0667978654286	Organic Carrot Coconut Ginger Soup by Whole Foods Market	45	0.4	4.9	2.9	ONB		245|245 g	2910
+0660726525340	Protein Bar, Cookies 'n Cream by Evolve	360	30.0	46.0	10.0	ONB		50|1 bar	295g
+0660726525401	Protein Bar, Mint Cookie Crunch by Evolve	367	30.6	42.9	12.2	ONB		49|1 bar	299p
+0660861001143	Captain Rodney's, Pepper Glaze, Grilling and Dipping Sauce, Tequila Lime by Captain Rodney's	133	0.0	33.3	0.0	ONB		30|2 tbsp	29pu
+0669731169112	Homekist, Fig Bars by J&J Snack Foods Corp	357	3.6	67.9	5.4	ONB		28|28 g	2adl
+0661799421270	Caramel Cookie Sandwiches by Honey World Inc.	471	5.9	44.1	32.4	ONB		34|1 oz	2amv
+0660726525364	Birthday Cake Flavored Protein Bar, Birthday Cake by Evolve	380	30.0	44.0	12.0	ONB		50|50 g	2baj
+0664150290300	Metropolitan Market, Toasted Pecan Caramel by Metropolitan Market	574	5.2	62.7	36.6	ONB		38.3|38.3 g	2bei
+0669556062964	Sushi by Hissho Sushi	112	2.9	17.4	4.0	ONB		276|1 pkg	2bib
+0669809201423	Fruity Gummy Bears by Smartsweets	233	6.7	73.3	0.0	ONB		30|15 piece	2bon
+0667978135044	Turkey Chili With Beans by Whole Foods Market	78	7.5	8.6	1.6	ONB		255|255 g	2c13
+0661799036948	Mexican Salsa by Honey World Inc.	36	0.0	7.1	0.0	ONB		28|28 g	2c2d
+0660726503584	Coffee House by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	2cqp
+0660217819385	Purple Sweet Potato Chips Flavor Rosemary Herb Wai Lana by Wai Lana Productions	500	3.6	71.4	21.4	ONB		28|1 oz	2czj
+0666254001561	Agrosik, Sour Cherry Jam, Cherry by Agrosik	300	0.0	70.0	0.0	ONB		20|1 tbsp	2d8d
+0667450001188	Rose Lemonade by Fentimans	40	0.0	9.1	0.0	ONB		275|275 ml	2dw2
+0663836010836	K.l.y., Dried Bay Leaves by K.L.V.	100	0.0	20.0	0.0	ONB		5|5 g	2edo
+0664150290096	Metropolitan Market, Rustic Diced Tomatoes by Metropolitan Market	24	0.8	4.8	0.0	ONB		125|0.5 cup	2efz
+0663209020585	Bbq Chicken Salad Sandwich by Denver	248	9.4	24.4	11.5	ONB		234|234 g	2em2
+0660726526279	Trail Mix Seeds, Nuts & Berries Plant-based Protein Bar, Trail Mix Seeds, Nuts & Berries by Evolve	436	18.2	45.4	21.8	ONB		55|55 g	2ex5
+0664857126803	100% Canola Oil by Winona Foods	0	0.0	0.0	0.0	ONB		0.2|0.25 g	2ftm
+0669212176066	Okra by Coast Produce Company	30	2.4	7.2	0.0	ONB		83|83 g	2grm
+0661799114721	Traditional German Hard Candy, Lemon Candy by Honey World Inc.	400	0.0	100.0	0.0	ONB		14|14 g	2h2n
+0660861003529	Hot Sauce by Captain Rodney's	0	0.0	6.7	0.0	ONB		15|1 tbsp	2h9z
+0661799641401	Vedic Mix, Cinnamon Chai by Honey World Inc.	432	9.1	68.2	13.6	ONB		22|1 cup	2hd3
+0664857140168	Mild White Cheddar Cheese by Winona Foods	412	23.5	2.9	32.4	ONB		34|34 g	2hgv
+0660726506103	Muscle Milk, Genuine High Protein Bar, Vanilla Toffee Crunch by Evolve	425	34.2	39.7	15.1	ONB		73|73 g	2hix
+0666016111002	Oskri, Crunch Snack, Almond Honey by Oskri Coop Group	520	16.0	28.0	44.0	ONB		25|25 g	2hqu
+0663836011383	K.l.v., Dried Thyme Leaves by K.L.V.	83	0.0	16.7	0.0	ONB		6|1 tbsp	2hxv
+0666288105129	Jim's Own, Bar-b-que Sauce, Mild by Jim's Own	167	0.0	40.0	0.0	ONB		30|30 ml	2hyx
+0669731100245	Strawberry Bars, Strawberry by J&J Snack Foods Corp	350	5.0	70.0	5.0	ONB		20|20 g	2iid
+0665072630007	Maduros by Panamei Seafood	188	1.2	40.0	2.4	ONB		85|85 g	2iiq
+0663593498656	Custom Soda Labels, Happy St. Patrick Day Soda, Kiwi Strawberry by Gathering Of Developers Lp	48	0.0	12.4	0.0	ONB		355|355 ml	2ilf
+0669114856257	Chicken Party Wings by First Fresh	195	15.9	0.0	14.2	ONB		113|113 g	2jw0
+0660217819477	Mixed Roots Chips by Wai Lana Productions	500	3.6	67.9	25.0	ONB		28|1 oz	2jx7
+0665649620820	Salmon by C.Wirthy & Co	193	17.1	3.6	11.4	ONB		140|140 g	2jxy
+0665591893167	Smokey Mountain Sauce by Blues Hog	222	0.0	55.6	0.0	ONB		36|36 g	220w
+0664541000082	Cinnamon Swirl Bread Loaf by Old Mill Bread Co.	261	12.2	58.5	0.0	ONB		41|41 g	2kgb
+0665291006508	Cyprus Halloumi Artisan Crafted Cheese by Mt Vikos	304	21.4	0.0	25.0	ONB		28|1 slice	2kr9
+0666254003473	Agrosik, Konserwowe Baby Dill Pickles by Agrosik	33	0.0	6.7	0.0	ONB		30|30 g	2kvj
+0669731210449	Strawberry Bars Xd by J&J Snack Foods Corp	364	3.0	69.7	6.1	ONB		33|33 g	2lc4
+0666140100361	Jelly Bean Carrot Candy by Enjou Chocolat Of Morristown	350	0.0	90.0	0.0	ONB		40|40 g	2lcl
+0669731100238	Blueberry Bars, Blueberry by J&J Snack Foods Corp	350	5.0	70.0	5.0	ONB		20|20 g	2m0x
+0660726526088	Almond Cherry Flavored Plant-based Protein Bar, Almond Cherry by Evolve	400	18.2	49.1	18.2	ONB		55|55 g	2m1j
+0669035800025	Golden Roasted Turkey Breast by Ingles	89	19.6	3.6	0.9	ONB		56|56 g	2mc0
+0669212174710	Chinese Long Beans by Coast Produce Company	345	23.8	61.9	1.2	ONB		84|84 g	2nh2
+0660726595206	Low-fat Protein Powder, Chocolate by Evolve	333	50.0	30.0	6.7	ONB		30|2 scoop	2njf
+0661440001110	Powdered Pure Cane Sugar by Zulka	400	0.0	100.0	0.0	ONB		4|4 g	2ns9
+0660726526255	Peanut Butter by Evolve	442	19.2	46.2	23.1	ONB		52|52 g	2nxt
+0665591893136	Champions' Blend by Blues Hog	222	0.0	61.1	0.0	ONB		36|36 g	2ofv
+0666227700019	Texas Chili by Victoria	286	0.0	57.1	0.0	ONB		3.5|3.5 g	2ohq
+0667978541814	Ground Beef Chili With Beans by Whole Foods Market	117	9.2	7.4	5.7	ONB		283|283 g	2onc
+0664054005727	Yogurt Smoothie by Penn Cheese Corporation	104	3.3	15.1	3.3	ONB		212|212 g	1q34
+0660062131915	Southern Style Biscuits by Mary Hill	323	8.1	40.3	14.5	ONB		62|1 biscuit	2p9n
+0665591000275	Bold Beefy Seasoning by Blues Hog	200	0.0	40.0	0.0	ONB		2.5|0.5 tbsp	2po3
+0660217819460	Yello Sweet Potatoe Chips by Wai Lana Productions	500	3.6	60.7	28.6	ONB		28|28 g	2pzl
+0665649620837	Butter Herb Hand-seasoned Atlantic Salmon Fillets by C.Wirthy & Co	214	17.9	0.7	15.0	ONB		140|1 fillet	2qxt
+0667450000020	Victorian Lemonade by Fentimans	47	0.0	11.3	0.0	ONB		275|275 ml	2rqw
+0660217817848	Wai Lana, Chips, Barbeque by Wai Lana Productions	457	2.1	67.9	19.6	ONB		28|1 oz	2s53
+0665649620721	Tilapia Panko Crusted White Flaky Fillets by C.Wirthy & Co	224	11.8	17.6	11.8	ONB		85|85 g	2sap
+0665072642772	Mambo by Panamei Seafood	259	8.2	24.7	14.1	ONB		85|1 turnover	2sih
+0662166668014	60% Cocoa Dark Chocolate & Coconut Chococrunch Bites by Patience Fruit & Co	467	6.7	56.7	36.7	ONB		30|30 g	2siw
+0665072630250	Whole Blueberries by Panamei Seafood	50	0.7	12.1	0.7	ONB		140|140 g	2t4y
+0663603400365	Yoguri, Yogidip, Yogurt Dip, Jalapeno by Fuji Food Products Inc.	172	3.5	3.5	17.2	ONB		29|29 g	2tln
+0664054001132	White Colby by Penn Cheese Corporation	393	25.0	3.6	32.1	ONB		28|28 g	2tvu
+0661475170041	Bioitalia, Pesto Sauce, Tomato by Bioitalia	167	1.7	3.3	15.0	ONB		60|60 g	2uc7
+0662010100509	Rise Organic Bakery, Organic Bread, Hello Honey by Rise Organic Bakery	238	11.9	50.0	2.4	ONB		42|1 slice	2uem
+0660726846261	Muscle Milk 100% Whey by Evolve	361	75.0	8.3	4.2	ONB		36|1 scoop	2usd
+0669035800100	Premium Selected Ham by Ingles	107	17.9	5.4	1.8	ONB		56|56 g	2uyd
+0669556020278	Hissho, Soy Sauce by Hissho Sushi	67	6.7	13.3	0.0	ONB		15|15 ml	2vhu
+0664857135997	Winona Pure, Coconut Oil by Winona Foods	0	0.0	0.0	0.0	ONB		0.2|0.25 g	2vnb
+0661799075879	Sunchang Doenjang Soybean Paste by Honey World Inc.	167	13.3	20.0	3.3	ONB		30|30 g	2vpx
+0663209113430	Pico De Gallo by Denver	26	1.7	5.2	0.0	ONB		58|58 g	2vt3
+0666785692405	Corazon Del Sel, Quince Paste by Bb Chocolate Grup	243	3.6	60.7	0.0	ONB		28|28 g	2w2v
+0664150290232	Metropolitan Market, Rustic Diced Tomatoes by Metropolitan Market	24	0.8	4.8	0.0	ONB		125|0.5 cup	2efz
+0667450001164	Fentman Curiosity Cola 4pk by Fentimans	33	0.0	7.6	0.0	ONB		275|1 bottle	2wpx
+0667978757925	Broccoli Cheddar Soup by Whole Foods Market	131	4.5	6.1	9.8	ONB		245|245 g	2wso
+0662166211081	Fruit Dor, Organic Dried Whole Cranberries, Original by Patience Fruit & Co	350	0.0	87.5	1.2	ONB		40|40 g	2xni
+0665591893051	Bbq Sauce by Blues Hog	250	0.0	63.9	0.0	ONB		36|36 g	2xx3
+0662425089109	Simply Lemon Avocado Frozen Dessert, Simply Lemon by Cado	227	1.3	24.0	16.0	ONB		75|75 g	2yep
+0660973141423	Super Mario 3-dees Gummies by Au'some	342	5.3	73.7	1.3	ONB		38|38 g	2ynv
+0661799043564	Buckwheat Pudding by Honey World Inc.	106	0.9	17.7	4.0	ONB		113|113 g	2yut
+0667978757741	Whole Foods Market, Mom's Chicken Soup by Whole Foods Market	41	6.5	2.0	0.8	ONB		245|245 g	2yyw
+0669887516716	Enchanced Protein Dark Chicolate Almonds by Suntree	467	23.3	30.0	46.7	ONB		30|15 piece	2z1a
+0660217817831	Potato Chips by Wai Lana Productions	450	1.8	67.9	17.9	ONB		28|28 g	2z23
+0662425026821	Coconut Butter Raw Organic by Cado	643	7.1	25.0	64.3	ONB		28|2 tbsp	2zf7
+0660726526064	Peanut Butter & Jelly Flavored Plant-based Protein Bar, Peanut Butter & Jelly by Evolve	404	19.2	50.0	17.3	ONB		52|52 g	275r
+0663836000806	K.l.v., Dried Coriander by K.L.V.	83	0.0	16.7	0.0	ONB		6|1 tbsp	30ai
+0667978102374	Organic Turkey Gravy by Whole Foods Market	95	1.6	7.9	5.6	ONB		63|63 g	30ce
+0667978749388	Chicken Noodle Soup by Whole Foods Market	61	5.3	5.7	1.6	ONB		245|245 g	2etu
+0665291009653	Mt Vikos, Fig & Hazelnut Spread by Mt Vikos	213	6.7	53.3	6.7	ONB		15|15 g	31ty
+0664150290294	Metropolitan Market, Milk Chocolate Smoked Salt Caramel by Metropolitan Market	574	7.8	52.2	39.2	ONB		38.3|38.3 g	32ph
+0664372600079	Wholesoy & Co., Soy Yoghurt, Cherry by Tan Industries	100	3.5	18.2	2.1	ONB		170|170 g	32pi
+0664054001149	Yellow Colby Cheese by Penn Cheese Corporation	393	25.0	3.6	32.1	ONB		28|28 g	32wz
+0666785202239	Dark Chocolate With Marcona Almonds by Bb Chocolate Grup	613	10.7	45.3	42.7	ONB		37.5|3 square	33mm
+0667978759585	Aromatic Butternut Squash Soup by Whole Foods Market	100	0.8	10.8	6.4	ONB		250|250 g	33u8
+0660973114243	Sout Gummies by Au'some	342	5.3	73.7	1.3	ONB		38|38 g	3435
+0664164101852	Snacking Round Muesli Buns by Ozery Bakery	269	7.7	50.0	5.8	ONB		26|1 pita	34da
+0661475004797	100% Organic Navy Beans by Bioitalia	100	7.7	14.6	0.8	ONB		130|0.5 cup	34s5
+0664164130111	Super Seed Crunch Keto Snack by Ozery Bakery	567	23.3	30.0	43.3	ONB		30|0.333 cup	3517
+0669212174727	Shishito Peppers by Coast Produce Company	27	2.4	4.7	0.0	ONB		85|85 g	362k
+0663209132004	Pizza by Denver	258	12.7	20.4	14.2	ONB		260|0.33 pizza	363q
+0661444000010	Las Trojes, Milk Caramel by Las Trojes	386	5.3	84.2	5.3	ONB		57|57 g	368i
+0661475004605	100% Organic Butter Beans by Bioitalia	138	7.7	25.4	0.8	ONB		130|0.5 cup	36fi
+0666140101184	Chocolate by Enjou Chocolat Of Morristown	550	7.5	57.5	32.5	ONB		40|40 g	36rz
+0660726525180	Protein Bar, Double Rocky Road by Evolve	388	30.6	44.9	12.2	ONB		49|1 bar	37ce
+0660973170492	3-dees Fruit Snacks by Au'some	350	0.0	85.0	0.0	ONB		20|20 g	37eu
+0665072020211	Tostones Hawaianos by Panamei Seafood	183	1.7	33.3	5.0	ONB		120|2 piece	37fo
+0661799075848	Chung Jung One, Hongcho, Drink Mix, Blueberry by Honey World Inc.	150	0.0	36.7	0.0	ONB		60|60 ml	37k4
+0664150290317	Metropolitan Market, Lemon Truffle by Metropolitan Market	496	2.6	49.6	31.3	ONB		38.3|38.3 g	37l6
+0661440000014	Zulka, Morena, Pure Cane Sugar by Zulka	375	0.0	100.0	0.0	ONB		8|8 g	37pk
+0664372600086	Soy Yogurt by Tan Industries	94	3.5	15.9	2.1	ONB		170|170 g	21ls
+0663603140605	Broccoli Fusion by Fuji Food Products Inc.	300	4.0	19.0	24.0	ONB		100|100 g	38k9
+0669212174666	Chinese Broccoli by Coast Produce Company	41	2.4	8.2	0.0	ONB		85|85 g	38pr
+0669461453772	Prosciutto Di Parma by Bridgewell Resources Llc	200	26.7	0.0	11.7	ONB		30|2 slice	39ju
+0669887505239	Suntree, Roasted & Salted Cashews by Suntree	571	17.9	28.6	46.4	ONB		28|28 g	39pd
+0667978741931	Black Bean Soup by Whole Foods Market	82	4.5	13.5	1.4	ONB		245|245 g	39v5
+0669035800018	Smoked Turkey Breast by Ingles	89	19.6	1.8	0.9	ONB		56|56 g	39zv
+0661799727914	Fresh Salsa by Honey World Inc.	18	0.0	3.6	0.0	ONB		28|28 g	3a6w
+0666254001073	Agrosik, Sauerkraut by Agrosik	18	1.8	2.6	0.0	ONB		114|114 g	3al6
+0661090298502	Galler, Dark Chocolate, Mint Lime by Galler Chocolatier S.A.	550	7.5	35.0	42.5	ONB		40|40 g	3ayf
+0660726526286	Evolve Almond Cherry by Evolve	400	18.2	49.1	18.2	ONB		55|55 g	3azq
+0664164101555	Brioche Thin Buns by Ozery Bakery	270	7.9	52.4	3.2	ONB		63|1 bun	3b0v
+0669887515320	Salt & Pepper Whole Cashews by Suntree	579	19.3	31.6	40.4	ONB		57|0.5 cup	3b42
+0666140101214	Enjoy Chocolat, Chocolate by Enjou Chocolat Of Morristown	550	7.5	57.5	32.5	ONB		40|40 g	3b91
+0664150292335	Small Batch Popcorn Kettle Corn by Metropolitan Market	429	7.1	75.0	16.1	ONB		28|1 cup	3bal
+0667796571215	Organic Red Potatoes by Organically Grown	74	2.0	17.6	0.0	ONB		148|148 g	3bfo
+0661910213104	Cinnamon Roasted Cashews by Almond Brothers Llc	447	10.0	56.7	23.3	ONB		30|30 g	3c1g
+0665591893099	Smokey Mountain Sauce by Blues Hog	222	0.0	55.6	0.0	ONB		36|36 g	220w
+0664150292564	Small Batch Popcorn Jalapeno Cheddar by Metropolitan Market	536	10.7	50.0	35.7	ONB		28|28 g	3c7v
+0664372600055	Soy Yogurt by Tan Industries	94	3.5	15.9	2.1	ONB		170|170 g	21ls
+0660094010400	Pork Sausage Patties by Quick'N Eat!	420	12.0	0.0	40.0	ONB		50|1 patty	3d4i
+0667978654484	Organic Split Pea and Kale Soup by Whole Foods Market	61	4.1	10.2	0.6	ONB		245|245 g	3dov
+0667978757826	The Soup Project, Vegetarian Bisque, Tomato, Feta, Tomato, Feta by Whole Foods Market	73	1.6	6.1	4.9	ONB		245|245 g	3drl
+0661444000171	Las Trojes, Pepitoria Mix Seed Brittle by Las Trojes	526	14.0	42.1	38.6	ONB		57|57 g	3dv0
+0663836000684	K.l.v., Dried Curry Powder by K.L.V.	83	0.0	16.7	0.0	ONB		6|1 tbsp	3e6l
+0662425030774	by Cado	12	0.0	2.9	0.0	ONB		240|240 ml	3f15
+0664857144975	Queso by Winona Foods	300	3.3	13.3	23.3	ONB		30|2 tbsp	3f45
+0660001014057	Uncured Apple Wood Smoked Bacon by DaBecca	600	33.3	6.7	46.7	ONB		15|15 g	3fc0
+0660646000361	Mango Habanero Honey Smoked Salmon by Honey smoked fish co	268	21.4	1.8	19.6	ONB		56|2 oz	3fh9
+0666785203519	Blanxart, Dark Chocolate With Almond by Bb Chocolate Grup	604	10.4	43.8	41.7	ONB		48|48 g	3fle
+0660973111259	Au'some, Party Bag Pirate Candy by Au'some	375	0.0	91.7	0.0	ONB		12|12 g	3go9
+0667494970730	Apricot Red Pepper Topping by B & R Farms	150	0.0	35.0	0.0	ONB		20|20 g	3h2c
+0664667185335	Wendel's True Foods, Ginger Cookies by Wendel's True Foods	419	3.2	58.1	19.4	ONB		31|31 g	3h6m
+0661475114434	Lentils by Bioitalia	86	7.4	12.7	0.8	ONB		130|0.5 cup	3hge
+0666288500092	Jim's Own, Bar-b-que Sauce, Smokey, Smokey by Jim's Own	167	0.0	43.3	0.0	ONB		30|30 ml	3hov
+0665291008083	Traditional Sheep & Goat's Milk Cheese by Mt Vikos	267	16.7	0.0	23.3	ONB		30|1 package	3hpv
+0669114856042	Chicken Party Wings by First Fresh	195	15.9	0.0	14.2	ONB		113|113 g	2jw0
+0665479080603	Kombucha Wonder Drink, Sparkling Fermented Tea, Cherry Cassis, Cherry Cassis by Kombucha Wonder Drink Llc	20	0.0	5.3	0.0	ONB		207|207 ml	3i8g
+0664164101739	One Bun Wheat, Thin Sandwich Buns by Ozery Bakery	267	10.0	53.3	1.7	ONB		60|1 bun	3iq8
+0667859020049	Spaghetti Squash by L & M Family Farms	27	0.7	6.5	0.4	ONB		155|155 g	3irg
+0662425035953	Lapsang Chai Virgin Chocolate by Cado	520	8.0	52.0	32.0	ONB		25|25 g	3j1r
+0664850300712	Beef Enchilada Burrito by Culinaire	300	8.8	47.6	8.2	ONB		170|170 g	3jbn
+0663836001308	K.l.v., Star Aniseed Powder by K.L.V.	83	0.0	16.7	0.0	ONB		6|1 tbsp	3jt6
+0669731013583	Strawberry Cereal Bar by J&J Snack Foods Corp	357	3.6	71.4	7.1	ONB		28|28 g	3k07
+0666254001554	Raspberry Jam by Agrosik	300	0.0	70.0	0.0	ONB		20|20 g	3kyz
+0660217817329	Lime Chili Cassava Chips by Wai Lana Productions	464	0.0	67.9	21.4	ONB		28|28 g	3lg6
+0667978027288	Thai Chicken Soup With Red Curry by Whole Foods Market	80	4.4	9.2	2.8	ONB		250|250 g	3mqb
+0661799439510	Original Rosso, Red Italian Dressing by Honey World Inc.	300	3.3	6.7	30.0	ONB		30|2 tbsp	3mrx
+0663209140658	Chile Salsa by Denver	50	3.3	10.0	0.0	ONB		30|30 g	3n6l
+0669887514842	Roasted & Salted Sunflower Seeds by Suntree	467	20.0	16.7	33.3	ONB		30|0.25 cup	3nni
+0662425035946	Maple and Nibs Chocolate Bar by Cado	532	8.0	44.0	36.0	ONB		25|0.5 bar	3nyh
+0660094010370	Pork Sausage Patties by Quick'N Eat!	420	12.0	0.0	40.0	ONB		50|1 patty	3d4i
+0666140101207	Aspirin Chocolate by Enjou Chocolat Of Morristown	550	7.5	57.5	32.5	ONB		40|40 g	3o4j
+0661910213654	Almond Brothers, Cayenne Pepper Almonds by Almond Brothers Llc	467	13.3	46.7	26.7	ONB		30|30 g	3obz
+0660217819453	Cassava Sweet & Spicy by Wai Lana Productions	464	0.0	67.9	21.4	ONB		28|28 g	3oev
+0661799114714	Ginger & Orange Candy by Honey World Inc.	393	0.0	100.0	0.0	ONB		14|14 g	3oi4
+0660726525173	Protein Bars, Birthday Cake by Evolve	380	30.0	44.0	12.0	ONB		50|1 bar	3ouv
+0664150250199	Milano Salame and Fontina by Metropolitan Market	357	23.2	1.8	30.4	ONB		56|2 oz	3p9z
+0669809201485	Cola Gummies by Smartsweets	267	0.0	80.0	0.0	ONB		30|30 g	3pwk
+0661475004568	100% Organic Adzuki Beans by Bioitalia	131	6.9	22.3	1.5	ONB		130|130 g	3q3o
+0666058001101	Emilia, Potato Mini Gnocchi by Emilia	158	3.3	35.0	0.4	ONB		120|120 g	3qag
+0669761077067	Rice Bran Cooking & Salad Oil by California Rice Oil Company	900	0.0	0.0	100.0	ONB		14|1 tbsp	3qly
+0669556020261	Soy Sauce by Hissho Sushi	67	13.3	0.0	0.0	ONB		15|15 ml	3qo9
+0665479071502	Kombucha Wonder Drink, Sparkling Fermented Tea, Green Tea & Lemon by Kombucha Wonder Drink Llc	24	0.0	6.4	0.0	ONB		250|250 ml	3rmg
+0667978010167	Potato Leek Soup, Potato by Whole Foods Market	82	1.2	9.0	4.9	ONB		245|1 cup	3rni
+0662010100400	Rise Organic Bakery, Organic Bread - 100% Complete Wheat by Rise Organic Bakery	262	11.9	52.4	2.4	ONB		42|1 slice	3rr0
+0660861001129	Captain Rodneys Glaze Pepper Sweet Spicy by Captain Rodney's	133	0.0	30.0	0.0	ONB		30|2 tbsp	3s3h
+0665596486357	Cookie Dough by Immaculate	455	6.1	54.6	24.2	ONB		33|1 cookie	3s7c
+0665072010946	Chicken Breasst by Panamei Seafood	107	17.9	1.8	1.8	ONB		56|56 g	3seq
+0665649620585	Atlantic Salmon by C.Wirthy & Co	159	20.6	0.0	8.2	ONB		170|170 g	3sti
+0666016310719	Oskri, Mixed Nuts & Fruit by Oskri Coop Group	536	14.3	32.1	42.9	ONB		28|28 g	3t1t
+0661389690192	Fire Roasted Green Chile Peppers by Select New Mexico	29	0.0	7.1	0.0	ONB		28|28 g	3tbv
+0667450000075	Fentimans, Traditional Tonic Water by Fentimans	27	0.0	10.6	0.0	ONB		275|275 ml	3try
+0665072630151	100% Natural Fruit Pulp for Juice & Smoothie by Panamei Seafood	136	3.6	30.4	0.0	ONB		56|2 oz	3tyv
+0669035999088	Ham by Ingles	107	16.1	1.8	1.8	ONB		56|56 g	3ue6
+0662425071685	Allegro Coffee by Cado	500	8.0	48.0	32.0	ONB		25|25 g	3uvt
+0669035800094	Virginia Brand Cooked Ham by Ingles	89	16.1	3.6	1.8	ONB		56|56 g	3vgf
+0669114000131	Chicken Party Wing by First Fresh	211	16.7	0.0	14.9	ONB		114|114 g	3vug
+0661799269087	Nuco, Liquid Premium Coconut Oil, Garlic by Honey World Inc.	867	0.0	0.0	93.3	ONB		15|15 ml	3wqc
+0660726534212	Pro Series Protein Powder, Knockout Chocolate by Evolve	396	60.4	22.6	6.6	ONB		53|53 g	3wqd
+0661389690215	Roasted Hot Green Chile Peppers by Select New Mexico	29	0.0	7.1	0.0	ONB		28|28 g	3x7g
+0669556062063	Crunchy Krab Sushi Burrito by Hissho Sushi	165	3.7	21.6	7.0	ONB		430|1 pkg	3x8y
+0662425071722	Dark Chocolate Bananas Foster by Cado	520	8.0	48.0	32.0	ONB		25|25 g	3y54
+0666222091686	Power Pak Fit & Lean Pudding by Mhp	78	11.7	3.9	1.9	ONB		128|128 g	3y5w
+0669461453949	Prosciutto by Bridgewell Resources Llc	250	30.0	0.0	20.0	ONB		20|2 slice	3yn3
+0661444000065	Sesame Seeds Brittle by Las Trojes	474	0.0	40.4	36.8	ONB		57|57 g	3z44
+0660646000309	Barbecue Honey Smoked Salmon by Honey smoked fish co	268	21.4	5.4	17.9	ONB		56|2 oz	3zfl
+0660217817305	Veggie Chips Herb & Garlic by Wai Lana Productions	464	0.0	67.9	21.4	ONB		28|1 oz	3zol
+0660973183539	Fruit Snacks by Au'some	333	0.0	85.7	0.0	ONB		21|21 g	404l
+0660726504208	Cookies ‘n Crème Protein Powder by Evolve	414	45.7	31.4	12.9	ONB		70|2 scoop	408h
+0660751000010	Strawberry Hill Farms, Maine Pure Maple Syrup by Strawberry Hill Farms	333	0.0	88.3	0.0	ONB		60|60 ml	409s
+0667978576274	Homestyle Chicken Noodle Soup by Whole Foods Market	46	4.6	3.9	1.6	ONB		283|283 g	40al
+0663593498731	Custom Soda Labels, Hoppy Easter Soda, Pineapple, Pineapple by Gathering Of Developers Lp	48	0.0	13.0	0.0	ONB		355|355 ml	40et
+0669556040191	Chef Special Salmon by Hissho Sushi	121	9.9	13.8	3.2	ONB		405|1 pkg	40ku
+0665479080207	Kombucha, Essence of Lemon by Kombucha Wonder Drink Llc	24	0.0	6.3	0.0	ONB		207|207 ml	40v9
+0667978951026	Penne With Meatballs by Whole Foods Market	131	5.7	11.0	7.8	ONB		283|283 g	410p
+0665288000267	Cranberry Sauce With Port by Tracklements	250	0.0	60.0	0.0	ONB		10|1 tbsp	4260
+0661061000394	Artisan Mini-red Potatoes by Wada Farms	74	2.0	17.6	0.0	ONB		148|148 g	42nx
+0662166668021	Milk Chocolate & Chia Chococrunch Bites by Patience Fruit & Co	533	6.7	56.7	30.0	ONB		30|30 g	42qy
+0661799114707	Cappuccino Candy by Honey World Inc.	414	0.0	92.9	7.1	ONB		14|4 piece	42ze
+0663836010478	K.l.y., Dried Garlic Powder by K.L.V.	83	0.0	16.7	0.0	ONB		6|1 tbsp	435q
+0667450000082	Fentimans, Traditional, Rose Lemonade by Fentimans	47	0.0	11.6	0.0	ONB		275|9.3 oz	437r
+0669035202003	Honey Ham by Ingles	105	15.8	5.3	2.6	ONB		57|2 oz	43ng
+0664150290089	Metropolitan Market, Purely Crushed Tomatoes by Metropolitan Market	28	1.6	5.6	0.0	ONB		125|125 g	43wt
+0667494970716	Apricot Chili Preserves by B & R Farms	150	0.0	40.0	0.0	ONB		20|20 g	44cx
+0662425086535	Green Tea Crunch by Cado	532	8.0	52.0	32.0	ONB		25|25 g	44id
+0665072010854	Vegetable Spread by Panamei Seafood	357	0.0	0.0	42.9	ONB		14|14 g	4500
+0667803001056	Pg Tips, Black Pyramid Tea Bags by Colman's	0	0.0	0.0	0.0	ONB		3|3 g	453o
+0664850300637	Burrito by Culinaire	188	4.7	21.2	9.4	ONB		170|170 g	45a5
+0664667126031	Wendel's True Foods, Carrot Cake by Wendel's True Foods	370	3.7	48.2	18.5	ONB		54|54 g	4601
+0666708000409	Salsa by Timoteo	23	0.0	6.5	0.0	ONB		31|2 tbsp	4610
+0663603140599	Chinese Style Salad Kit by Fuji Food Products Inc.	317	12.7	23.8	19.0	ONB		63|63 g	46xv
+0660550091820	Lemon Chicken & Rice Soup by Plentiful Pantry	407	14.8	55.6	13.0	ONB		27|27 g	47sx
+0667978594216	Authentic New England Clam Chowder by Whole Foods Market	95	2.5	7.1	6.4	ONB		283|283 g	481k
+0665291001152	Beech Tree Barrel Aged Feta Sheep & Goat's Milk Cheese, Barrel Aged by Mt Vikos	286	14.3	0.0	25.0	ONB		28|1 oz	4895
+0666785203205	Milk Chocolate by Bb Chocolate Grup	587	5.3	50.7	37.3	ONB		37.5|3 square	48x8
+0661506300140	Sliced Smoked Sausage Hickory Smoked by River Parish Foods	232	14.3	0.0	17.9	ONB		56|56 g	48xg
+0663209140641	Green Chili Sauce With Pork by Denver	70	4.3	5.2	3.5	ONB		115|115 g	490k
+0669809201928	Peach Rings by Smartsweets	260	0.0	80.0	0.0	ONB		50|1 bag	49ca
+0660973161568	Au'some, Super Mario 3d Fruit Gummies, Strawberry, Cherry, Raspberry by Au'some	368	0.0	89.5	0.0	ONB		38|38 g	49l8
+0666522900084	Preserve by Chivers	250	0.0	60.0	0.0	ONB		20|20 g	4a3t
+0660726525357	Peanut Butter Cookie Flavored Protein Bar, Peanut Butter Cookie by Evolve	380	30.0	44.0	12.0	ONB		50|1 bar	4aav
+0666785203212	Dark Chocolate by Bb Chocolate Grup	560	2.7	50.7	37.3	ONB		37.5|3 square	4acq
+0667978010136	Cauliflower Mac & Cheese by Whole Foods Market	135	5.3	13.1	6.9	ONB		245|1 cup	4aqp
+0662425030750	Shaktea Kombucha, Kombucha, Tart Cherry by Cado	16	0.0	3.8	0.0	ONB		240|240 ml	4arr
+0662425030705	Shaktea Kombucha, Kombucha, Grape Escape by Cado	16	0.0	3.8	0.0	ONB		240|240 ml	4av3
+0667978745786	Three Bean Chili by Whole Foods Market	73	3.7	13.5	1.0	ONB		245|245 g	4avz
+0662425035922	Coconut Milk Chocolate Bar by Cado	560	8.0	44.0	40.0	ONB		25|0.5 bar	4b5e
+0661799075886	Ssamjang Seasoned Soybean Paste by Honey World Inc.	200	10.0	35.0	2.5	ONB		20|20 g	4b6r
+0666140102563	Enjou Chocolae, Dark Chocolate Almonds by Enjou Chocolat Of Morristown	550	10.0	50.0	37.5	ONB		40|40 g	4b98
+0660726860793	100% Whey Unflavored Protien Powder by Evolve	368	65.8	21.0	5.3	ONB		38|0.5 cup	4bbo
+0665072010250	Swai Fillets by Panamei Seafood	62	13.3	0.0	1.8	ONB		113|113 g	4bcd
+0665072630120	Fruit Pulp for Juice & Smoothie by Panamei Seafood	57	1.8	12.5	0.0	ONB		56|56 g	4bdj
+0661475114441	100% Organic Borlotti Beans by Bioitalia	115	5.4	21.5	0.8	ONB		130|0.5 cup	4bfu
+0669887512824	Banana Creme Coated & Wafer Crusted Snacks by Suntree	500	6.7	56.7	30.0	ONB		30|30 g	4brs
+0660726003510	Mixed Berry Plant-based Protein & Greens Fruit & Vegetable Powder Drink Mix, Mixed Berry by Evolve	378	44.4	35.6	6.7	ONB		45|45 g	4czi
+0660275202617	Organic Ground Chicken by Freebird	143	18.8	0.0	7.1	ONB		112|112 g	4czj
+0660726004005	Genuine Whey Protein Powder by Evolve	396	66.1	17.6	7.7	ONB		45.4|45.4 g	4dbp
+0667450000044	Dandelion & Burdock, Fermented Botonical Dandelion & Burdock Drink With Ginger Extract by Fentimans	47	0.4	11.3	0.0	ONB		275|275 ml	4dde
+0664857135126	Cheddar Cheese Sharp Snack, Cheddar Cheese by Winona Foods	300	6.7	13.3	30.0	ONB		30|30 g	4dhe
+0664372600048	Wholesoy & Co., Soy Yoghurt, Raspberry by Tan Industries	100	3.5	18.8	2.1	ONB		170|170 g	4e9g
+0669887530538	Salsa Picante Peanuts by Suntree	571	28.6	17.9	50.0	ONB		28|1 oz	4emu
+0669387006489	Guava Paste by Dulzura Borincana	310	0.0	77.5	0.0	ONB		40|40 g	4ess
+0669887512831	Snickerdoodle Almond Snacks by Suntree	536	3.6	60.7	32.1	ONB		28|28 g	4fdf
+0667494970709	Apricot Preserves by B & R Farms	150	0.0	40.0	0.0	ONB		20|20 g	4ffw
+0664150290027	Mm, Olive Oil by Metropolitan Market	800	0.0	0.0	93.3	ONB		15|1 tbsp	4fpr
+0667978994603	Lobster Bisque by Whole Foods Market	122	2.9	6.9	9.4	ONB		245|245 g	4fum
+0660726525197	Protein Bar, Peanut Butter Cookie by Evolve	380	30.0	44.0	12.0	ONB		50|1 bar	4grn
+0665918620148	Jelly Stick Assorted by Nafta Distributors	175	0.0	35.0	0.0	ONB		20|1 piece	4gt0
+0667978518298	Chicken Bone Broth by Whole Foods Market	4	1.2	0.0	0.0	ONB		240|240 g	4h77
+0669731320018	Fig Bars by J&J Snack Foods Corp	350	5.0	75.0	5.0	ONB		20|0.71 oz	4hhm
+0660062131908	Biscuits by Mary Hill	290	6.5	35.5	14.5	ONB		62|62 g	4hvm
+0661799970525	Sunchang Gochujang Red Pepper Paste by Honey World Inc.	200	5.0	45.0	0.0	ONB		20|20 g	4iiz
+0663836001162	K L Y, Dried Cinnamon Stick by K.L.V.	83	0.0	16.7	0.0	ONB		6|1 tbsp	4iva
+0669461453291	Principe, Prosciutto Di San Daniele by Bridgewell Resources Llc	250	30.0	0.0	15.0	ONB		20|20 g	4jlw
+0667450001140	Fentimans, Dandelion & Burdock Drink With Ginger Extract by Fentimans	47	0.4	11.3	0.0	ONB		275|275 ml	4jqu
+0667978749203	Shrimp & Sausage Gumbo Soup by Whole Foods Market	61	3.3	6.9	2.0	ONB		245|245 g	4jyw
+0662166666447	Organic Whole Blueberries by Patience Fruit & Co	357	0.0	85.7	0.0	ONB		28|28 g	4k8b
+0665479062302	Raw Fermented Tea by Kombucha Wonder Drink Llc	4	0.0	0.6	0.0	ONB		325|325 g	4kb8
+0669212186058	Sweet Bells by Coast Produce Company	31	0.7	6.0	0.4	ONB		149|149 g	4kqw
+0665072012117	Uncooked Shrimp by Panamei Seafood	106	20.4	0.0	1.8	ONB		113|113 g	4kr5
+0665596446252	Rolls by Immaculate	286	3.6	46.4	8.9	ONB		28|28 g	4kw1
+0667450001195	Fentimans, Cherry Tree Cola, Botanically Brewed, Fermented Botanical Cherry Drink With Ginger and Herbal Extracts by Fentimans	33	0.0	7.6	0.0	ONB		275|1 bottle	4l1a
+0667660004085	German Herb (thai) & Co., Sliming Herbal Tea by Jhl	0	0.0	0.7	0.0	ONB		150|150 ml	4l2l
+0660217819347	Turmeric Cheese Chips by Wai Lana Productions	500	3.6	71.4	21.4	ONB		28|28 g	4lbr
+0660550122081	Zpasta, Rainbow Angel Hair by Plentiful Pantry	360	12.3	71.9	1.8	ONB		57|57 g	4lcn
+0666140101283	Enjoy Chocolate, Small Chocolate Cake by Enjou Chocolat Of Morristown	500	7.5	65.0	25.0	ONB		40|40 g	4lim
+0665288000229	Mint Jelly by Tracklements	250	0.0	60.0	0.0	ONB		10|10 g	4m24
+0669731210210	Soft & Chewy Fig Bars by J&J Snack Foods Corp	406	6.2	68.8	10.9	ONB		32|32 g	4mgi
+0663593498892	Soda by Gathering Of Developers Lp	48	0.0	12.4	0.0	ONB		355|355 ml	27ck
+0669035800032	Premium Selected Oven Roasted Beef by Ingles	179	28.6	0.0	5.4	ONB		56|56 g	4nrh
+0663593498724	Custom Soda Labels, Root Beer by Gathering Of Developers Lp	51	0.0	12.4	0.0	ONB		355|355 ml	4nwf
+0669887514897	Italian Herb Pepitas by Suntree	533	26.7	16.7	40.0	ONB		30|0.25 cup	4nxa
+0664164104174	Cinnamon Raisin Morning Rounds by Ozery Bakery	267	6.7	55.0	1.7	ONB		60|60 g	4nxz
+0665649620691	Blackened Salmon Fillets by C.Wirthy & Co	193	17.9	1.4	12.1	ONB		140|1 fillet	4o2f
+0660217817374	Cassava Chips by Wai Lana Productions	464	0.0	67.9	21.4	ONB		28|28 g	4o67
+0660726003503	Strawberry Banana Plant-based Protein & Greens Fruit & Vegetable Powder Drink Mix, Strawberry Banana by Evolve	378	44.4	37.8	6.7	ONB		45|45 g	4oez
+0660275062341	Popcorn Chicken by Freebird	190	21.4	15.5	5.4	ONB		84|84 g	4oxp
+0664164104198	Ozery Bakery Blueberry Morning Rounds by Ozery Bakery	267	8.3	53.3	1.7	ONB		60|1 bun	4oy5
+0665918620117	Assorted Fruit Jelly by Nafta Distributors	88	0.0	22.5	0.0	ONB		40|1 piece	4pwd
+0665591893037	Original Bbq Sauce by Blues Hog	250	0.0	63.9	0.0	ONB		36|36 g	4q64
+0660726525166	Protein Bar, Cookies 'n Cream by Evolve	360	30.0	46.0	10.0	ONB		50|1 bar	295g
+0665072630335	Gourmet Fruit Blend by Panamei Seafood	50	0.7	10.7	0.0	ONB		140|140 g	4qr1
+0665596453496	Brown Sugar by Immaculate	375	0.0	100.0	0.0	ONB		4|4 g	4qrf
+0667978010129	Classic Mac & Cheese by Whole Foods Market	196	6.1	15.9	11.8	ONB		245|1 cup	4r0i
+0661910202801	Almond Brothers, Cinnamon Roasted Almonds by Almond Brothers Llc	457	10.0	50.0	26.7	ONB		30|30 g	4rae
+0660275061504	Gluten-free Seasoned Grilled Chicken Breast Strips by Freebird	141	24.7	2.4	2.4	ONB		85|85 g	4rgx
+0666785203496	Dark Chocolate by Bb Chocolate Grup	560	2.7	50.7	37.3	ONB		37.5|3 square	4acq
+0665918800038	Palanqueta Peanut Brittle by Nafta Distributors	544	17.5	36.8	40.4	ONB		57|57 g	4rtj
+0669114852051	White Chicken Sausage for Frying by First Fresh	152	19.0	0.0	8.9	ONB		79|1 sausage	4rx0
+0667978102381	Mushroom Gravy by Whole Foods Market	75	1.7	8.3	3.3	ONB		60|60 g	4s1q
+0669809201454	Smart Sweets Peach Rings by Smartsweets	267	0.0	80.0	0.0	ONB		30|6 piece	4s6s
+0665479062203	Raw Fermented Tea by Kombucha Wonder Drink Llc	4	0.0	0.6	0.0	ONB		325|325 g	4kb8
+0662166211074	Fruit D'or, Organic Dried Whole Cranberries by Patience Fruit & Co	350	0.0	87.5	1.2	ONB		40|40 g	4s8u
+0663836000424	K.l.y. Trading Co, Dried Peanuts by K.L.V.	600	26.7	16.7	50.0	ONB		30|0.25 cup	4seq
+0669212176387	Bitter Melon by Coast Produce Company	21	0.0	4.3	0.0	ONB		47|47 g	4sje
+0664164101975	Apple Cinnamon Snacking Rounds by Ozery Bakery	240	8.0	52.0	0.0	ONB		25|25 g	4sny
+0667803000905	Pg Tips, Pyramid Tea Bags, Black Tea by Colman's	0	0.0	0.0	0.0	ONB		3|3 g	4ttg
+0662425035939	Raaka, Chocolate Bar, Yacon by Cado	584	8.0	36.0	44.0	ONB		25|25 g	4u4t
+0666016310702	Oskri, Gluten Free Raisins, Dark Chocolate by Oskri Coop Group	321	3.6	75.0	7.1	ONB		28|28 g	4vp2
+0660726404706	Tangy Orange Advanced Hydration Drink Mix With Electrolytes and Caffeine, Tangy Orange by Evolve	360	0.0	92.0	0.0	ONB		25|25 g	4vsi
+0660726503478	Genius Muscle Milk by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	4vyt
+0666785698728	Sherry Vinegar Reserva by Bb Chocolate Grup	5	0.0	0.7	0.0	ONB		15|15 ml	4vzk
+0667978757994	Whole Foods Market, Lentil Soup by Whole Foods Market	114	4.9	13.9	4.5	ONB		245|245 g	4w4o
+0667494010016	Apricot Chutney by B & R Farms	184	0.0	42.1	0.0	ONB		19|19 g	4w95
+0664850300682	Pork With Barbecue Sauce Burrito by Culinaire	265	11.2	38.2	7.7	ONB		170|1 burrito	4wjy
+0669212185099	Heirloom Rainbow Carrots by Coast Produce Company	35	1.0	8.0	0.0	ONB		100|3.5 oz	4wy8
+0660726003084	Classic Chocolate Plant-based Protein Powder, Classic Chocolate by Evolve	356	44.4	35.6	6.7	ONB		45|45 g	4x52
+0665918971134	Palanqueta Mixta, Mixed Brittle by Nafta Distributors	544	17.5	36.8	40.4	ONB		57|57 g	4xu1
+0664054001200	Monterey Jack by Penn Cheese Corporation	393	25.0	3.6	32.1	ONB		28|28 g	4y1v
+0660726525418	Protein Bar, Lemon Bliss by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	4y6j
+0660726525142	Everyday Performance Protein Bar by Evolve	371	32.3	43.6	9.7	ONB		62|1 bar	4yc5
+0663836001087	K.l.y. Trading Co, Dried Roses by K.L.V.	0	0.0	0.0	0.0	ONB		10|0.167 cup	4ykv
+0662010100103	Rise Organic Bakery, Glorious Grains by Rise Organic Bakery	244	11.1	48.9	3.3	ONB		45|1 slice	4yli
+0660726760710	Muscle Milk 100% Whey by Evolve	361	75.0	8.3	4.2	ONB		36|1 scoop	2usd
+0661799759311	Bell Camp, Sorrel Alazan by Honey World Inc.	357	0.0	82.1	0.0	ONB		28|7 tsp	4ytq
+0660751000409	Strawberry Hill Farms, Maine Pure Maple Syrup by Strawberry Hill Farms	333	0.0	88.3	0.0	ONB		60|60 ml	409s
+0669887514873	Ranch Sunflower Kernels by Suntree	567	20.0	23.3	46.7	ONB		30|0.25 cup	4zzj
+0665072005911	Tamales Cubanos by Panamei Seafood	141	7.1	9.9	9.2	ONB		142|142 g	501j
+0665591893143	Bbq Sauce by Blues Hog	250	0.0	63.9	0.0	ONB		36|36 g	2xx3
+0665730000562	Three Works, Apple Chips, Cherry Love by Three Works	400	4.0	92.0	0.0	ONB		25|25 g	50mj
+0667978749739	New England Clam Chowder by Whole Foods Market	135	4.5	8.6	9.4	ONB		245|245 g	50x6
+0660629100163	Rallini, White Wine Extra Virgin Olive Oil by Aroma Antico Inc.	321	7.1	46.4	14.3	ONB		28|28 g	51mr
+0663593498861	Orange Soda by Gathering Of Developers Lp	48	0.0	12.4	0.0	ONB		355|355 ml	1wa4
+0669556020032	Hissho Sushi, Nori Japanese Seaweed by Hissho Sushi	400	40.0	40.0	0.0	ONB		2.5|2.5 g	52hs
+0665072000718	Cooked Shrimp by Panamei Seafood	106	21.2	0.0	1.2	ONB		85|85 g	52y0
+0661910212947	Cinnamon Roasted Pecans by Almond Brothers Llc	520	3.3	46.7	36.7	ONB		30|30 g	5320
+0669731100214	Fig Bars, Fig by J&J Snack Foods Corp	350	5.0	70.0	5.0	ONB		20|20 g	532n
+0663603400501	Salsa by Fuji Food Products Inc.	33	0.0	6.7	0.0	ONB		30|30 g	5337
+0669212176004	Coast Asia, Shanghai Bok Choy by Coast Produce Company	14	1.4	2.9	0.0	ONB		70|70 g	53in
+0665072008653	Breaded Butterfly Shrimp by Panamei Seafood	177	9.7	19.5	7.1	ONB		113|113 g	53lc
+0664164101838	Snacking Rounds, Fruit & Grain Snacks by Ozery Bakery	269	7.7	53.8	0.0	ONB		26|1 pita	549g
+0665649620714	Panko Crusted White Flaky Fillets by C.Wirthy & Co	235	15.3	14.1	14.1	ONB		85|85 g	54fv
+0660726526057	Evolve Plant Based Protein Bar by Evolve	442	19.2	46.2	23.1	ONB		52|52 g	54ix
+0660726503164	Vanilla Creme Genuine Protein Powder, Vanilla Creme by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	54qn
+0665072640686	Scallops Vieiras by Panamei Seafood	31	5.3	0.9	0.0	ONB		113|0.33 cup	54sg
+0660726403501	Tropical Fruit Advanced Hydration Drink Mix With Electrolytes, Tropical Fruit by Evolve	360	0.0	92.0	0.0	ONB		25|25 g	550c
+0669556020063	Japanese Bbq Sauce, Sushi Sauce by Hissho Sushi	222	5.6	50.0	0.0	ONB		18|18 g	550e
+0665072006925	Chicken Turnovers by Panamei Seafood	269	10.2	28.7	13.0	ONB		108|108 g	5567
+0665596446245	Rolls With Icing by Immaculate	343	3.0	54.6	12.1	ONB		99|99 g	55o8
+0666222093765	Fit & Lean Protein Pudding by Mhp	78	11.7	3.9	1.9	ONB		128|128 g	55xp
+0667450075028	Traditional Rose Lemonade by Fentimans	52	0.0	11.9	0.0	ONB		100|100 ml	55z6
+0665479071700	Kombucha Wonder Drink, Cherry Cassis Sprakling Fermented Tea by Kombucha Wonder Drink Llc	24	0.0	5.2	0.0	ONB		250|250 ml	564c
+0666016310733	Oskri, Cranberries Dark Chocolate by Oskri Coop Group	143	0.0	21.4	7.1	ONB		28|28 g	5650
+0669212175991	Coast Asia, Chinese Eggplant by Coast Produce Company	24	1.2	6.0	0.0	ONB		84|84 g	5695
+0665596119637	Pumpkin Spice Cinnamon Rolls by Immaculate	333	5.0	53.5	11.1	ONB		99|1 roll	56kn
+0669149105528	Alkalized Water by Affinitylifestyles.Com	0	0.0	0.0	0.0	ONB		240|240 ml	1xte
+0665479080306	Sparkling Fermented Tea by Kombucha Wonder Drink Llc	24	0.0	6.3	0.0	ONB		207|207 ml	571e
+0664150290409	Metropolitan Market, Milk Chocolate Caramel by Metropolitan Market	522	2.6	80.9	20.9	ONB		38.3|38.3 g	57bd
+0664054005703	Yogurt Smoothie by Penn Cheese Corporation	104	3.3	15.1	3.3	ONB		212|212 g	1q34
+0664150290126	Metropolitan Market, Tomato Sauce by Metropolitan Market	36	1.6	7.2	0.0	ONB		125|125 g	5828
+0661910208032	Almond Brothers, Cinnamon Roasted Almonds by Almond Brothers Llc	457	10.0	50.0	26.7	ONB		30|30 g	4rae
+0667978718926	Vegetarian Split Pea Soup by Whole Foods Market	69	4.5	12.2	0.4	ONB		245|245 g	58jg
+0662425035823	Raaka Bourbon Cask Aged Organic Dark Chocolate Bar Cacao by Cado	540	12.0	40.0	40.0	ONB		25|25 g	58vw
+0660973170508	by Au'some	350	0.0	85.0	0.0	ONB		20|20 g	58zz
+0660550122074	Bronze Cut Artisan Pasta by Plentiful Pantry	360	12.3	71.9	1.8	ONB		57|57 g	59v9
+0660861001150	Captain Rodney's, Grilling & Dipping Sauce, Pepper Glaze, Mango by Captain Rodney's	133	0.0	30.0	0.0	ONB		30|2 tbsp	5aa5
+0669149105603	Real Alkalized Water, Drinking Water by Affinitylifestyles.Com	0	0.0	0.0	0.0	ONB		240|240 ml	5abo
+0664150290485	Go Nutty!, Cashews by Metropolitan Market	607	17.9	32.1	50.0	ONB		28|28 g	5adj
+0660217819071	Wai Lana, Air Popped Chips by Wai Lana Productions	446	0.0	85.7	10.7	ONB		28|28 g	5aqv
+0660726760703	Whey Protein by Evolve	382	73.5	8.8	5.9	ONB		34|34 g	5ay9
+0660726200018	Muscle Milk, Protein Crunch Bar, Chocolate, Peanut Butter by Evolve	434	36.1	37.4	15.7	ONB		83|1 bar	5b5l
+0663209113300	Iowa Pea Salad by Denver	165	5.9	11.8	10.6	ONB		85|85 g	5bd0
+0662166665112	Classic Dried Cranberries Sweetened With Apple Juice by Patience Fruit & Co	325	2.5	80.0	0.0	ONB		40|0.25 cup	5bmz
+0667978654194	Tomato Garden Vegetable Soup by Whole Foods Market	33	0.8	4.5	1.6	ONB		245|245 g	5cbd
+0660751000485	Maine Pure Maple Syrup by Strawberry Hill Farms	333	0.0	88.3	0.0	ONB		60|4 tbsp	28iv
+0666016312553	Almond Dark Chocolate by Oskri Coop Group	544	4.0	40.0	44.0	ONB		25|25 g	5d4b
+0661799092760	Cheese Straws Pimento by Honey World Inc.	429	17.9	28.6	28.6	ONB		28|28 g	5d6i
+0666140101955	Enjoy Chocolate, Day of the Dead 3 Pack Chocolate by Enjou Chocolat Of Morristown	550	7.5	57.5	32.5	ONB		40|40 g	5de8
+0660275202624	Organic Ground Chicken Breast by Freebird	107	23.2	0.0	1.3	ONB		112|112 g	5din
+0666421970355	Kashmir Valley, Red Split Lentil by Kashmir Valley	333	23.8	57.1	1.2	ONB		42|42 g	5dnb
+0663593498878	Grape Soda by Gathering Of Developers Lp	48	0.0	12.4	0.0	ONB		355|12 oz	5dzt
+0660275062334	Chicken Tenders by Freebird	167	17.9	16.7	3.0	ONB		84|84 g	5ewl
+0665072011639	Tequenos by Panamei Seafood	357	12.5	33.9	19.6	ONB		56|56 g	5fkd
+0663836011369	K.l.v., Dried Rosemary Leaves by K.L.V.	83	0.0	16.7	0.0	ONB		6|1 tbsp	5fzi
+0661799479455	Skinny Batches, Skinny Doodles by Honey World Inc.	433	3.3	60.0	20.0	ONB		30|30 g	5g7y
+0661799847223	Honey Bees Candy by Honey World Inc.	357	0.0	92.9	0.0	ONB		14|14 g	5gc8
+0669461453284	Prosciutto Di San Daniele by Bridgewell Resources Llc	250	28.6	0.0	14.3	ONB		28|28 g	5hip
+0664150290553	Arrabbiata Pasta Sauce by Metropolitan Market	48	0.8	6.4	1.6	ONB		125|0.5 cup	5i6f
+0662425030743	Shaktea, Ginger Blues Kombucha by Cado	12	0.0	2.9	0.0	ONB		240|240 ml	5i9j
+0664164101845	Snacking Rounds, Fruit & Grain Snacks by Ozery Bakery	269	7.7	53.8	0.0	ONB		26|1 pita	549g
+0661524001050	Mix Chai Latte Vanilla by Pacific	429	4.8	76.2	7.1	ONB		21|21 g	5iqu
+0665291007505	Artichoke Gourmet Spreads by Mt Vikos	214	0.0	3.6	21.4	ONB		28|2 tbsp	5iub
+0663209020615	Sandwich Bun by Denver	235	12.7	24.0	10.4	ONB		221|221 g	5ivi
+0661475114458	100% Organic Cannellini Beans by Bioitalia	95	7.5	15.2	0.7	ONB		130|0.5 cup	5ixa
+0667978133033	Hungarian Mushroom Soup by Whole Foods Market	92	2.1	6.2	6.2	ONB		240|1 cup	5j97
+0661090298489	Galler Chocolatier, White Chocolate, Raspberry-yogurt by Galler Chocolatier S.A.	600	7.5	50.0	37.5	ONB		40|40 g	5j9l
+0665291003019	Kasseri Mild Sheep & Goat's Milk Cheese by Mt Vikos	357	25.0	0.0	28.6	ONB		28|1 oz	5jas
+0660550122104	Zpasta, Artisan Pasta, Garlic & Basil Spaghetti by Plentiful Pantry	360	12.3	71.9	1.8	ONB		57|57 g	5jja
+0660726503904	Peanut Butter Chocolate Genuine Protein Powder, Peanut Butter Chocolate by Evolve	400	45.7	30.0	12.9	ONB		70|70 g	5jkf
+0663936772214	Lamontagne, Caramel Milk Chocolate by Lamontagne Chocolate Inc.	442	4.7	67.4	20.9	ONB		43|43 g	5k15
+0665291009554	Mt Vikos, Glazed & Roasted Figs by Mt Vikos	193	0.0	50.0	0.0	ONB		28|28 g	5k8j
+0664150290133	Garden Marinara Sauce by Metropolitan Market	48	0.8	6.4	2.4	ONB		125|0.5 cup	5ksx
+0663603400372	Yogidip Greek Yogurt Dip by Fuji Food Products Inc.	138	3.5	6.9	12.1	ONB		29|2 tbsp	5ktf
+0669212185310	Sunchokes by Coast Produce Company	73	2.0	17.3	0.0	ONB		150|150 g	5l6e
+0665649620707	Teriyaki Salmon, Pre-seasoned Atlantic Salmon Fillets by C.Wirthy & Co	200	17.1	5.7	11.4	ONB		140|140 g	5m6g
+0661799193115	Black Medicine, Iced Latte by Honey World Inc.	50	2.5	4.2	2.1	ONB		240|240 ml	5mlk
+0662425035861	Raaka, Madagascar Virgin Chocolate Bar by Cado	512	12.0	48.0	32.0	ONB		25|25 g	5mmp
+0661061000387	Artisan Mini Gold Potatoes by Wada Farms	74	2.0	17.6	0.0	ONB		148|148 g	5mn7
+0665596464331	Cornbread Mix by Immaculate	378	5.4	83.8	0.0	ONB		37|0.333 cup	5my7
+0667494970723	California Dried Apricots by B & R Farms	150	0.0	40.0	0.0	ONB		40|40 g	5nl9
+0661799193108	Black Medicine, Iced Coffee by Honey World Inc.	0	0.0	0.0	0.0	ONB		330|11 oz	5npb
+0666288205126	Jim's Own, Bar-b-que Sauce, Hot by Jim's Own	167	0.0	40.0	0.0	ONB		30|30 ml	5nvv
+0664150290430	Metropolitan Market, Virginia Peanuts, Sea Salt + Pepper by Metropolitan Market	579	25.0	21.4	46.4	ONB		28|2 tbsp	5nxg
+0664150290010	Aceto Baldamico Di Modema by Metropolitan Market	320	0.0	66.7	0.0	ONB		15|1 tbsp	5ofr
+0660973183898	Organic Fruit Snack by Au'some	304	0.0	78.3	0.0	ONB		23|23 g	5oxi
+0666227700088	Victoria Taylor's, Cracked Black Pepper Steak by Victoria	333	11.1	66.7	0.0	ONB		9|9 g	5ozy
+0661475004858	100% Organic Mixed Beans by Bioitalia	131	6.9	22.3	1.5	ONB		130|0.5 cup	5pcu
+0669887515313	Good & Smart Roasted & Salted Shelled Pistachios by Suntree	567	20.0	30.0	46.7	ONB		30|0.25 cup	5pek
+0667978757574	Whole Foods Market, Chicken & Dumpling Soup by Whole Foods Market	98	6.1	8.2	4.9	ONB		245|1 cup	5pg7
+0666140102013	Enjoy Chocolate, Chocolate, Sea Salt Caramels by Enjou Chocolat Of Morristown	441	2.9	58.8	20.6	ONB		34|34 g	5pgw
+0664857137892	Pasteurized Cheese Shanck by Winona Foods	300	3.3	13.3	23.3	ONB		30|30 g	5pma
+0664164101968	Cranberry Orange Snacking Rounds by Ozery Bakery	280	8.0	52.0	0.0	ONB		25|1 bun	5pqa
+0664150290478	Metropolitan Market, Go Nutty!, Almonds by Metropolitan Market	643	21.4	17.9	53.6	ONB		28|1 oz	5pqe
+0669114852020	Stufed Cutlet by First Fresh	187	18.0	8.7	8.7	ONB		150|150 g	5prb
+0663209110750	Pesto Pasta Salad by Denver	200	4.0	17.0	13.0	ONB		100|100 g	5pyg
+0666140102501	Enjoy Chocolate, Handbag and Shoe Shaped Chocolate by Enjou Chocolat Of Morristown	550	7.5	57.5	32.5	ONB		40|40 g	5q65
+0664372600215	Soy Yogurt by Tan Industries	94	3.5	15.9	2.1	ONB		170|170 g	21ls
+0665591893068	Mustard by Blues Hog	167	2.8	38.9	1.4	ONB		36|36 g	5qiz
+0669387005383	Guava Paste by Dulzura Borincana	310	0.0	77.5	0.0	ONB		40|40 g	4ess
+0669556020216	Hissho, Sweet Chili Dipping Sauce by Hissho Sushi	200	0.0	51.4	0.0	ONB		35|35 g	5rml
+0667450001126	Victorian Lemonade by Fentimans	47	0.0	11.3	0.0	ONB		275|275 ml	2rqw
+0669212179845	Coast Produce, Mini Sweet Peppers by Coast Produce Company	27	1.1	6.5	0.3	ONB		186|186 g	5shu
+0661799727945	Very Verde Fresh Salsa With Avocado by Honey World Inc.	107	3.6	17.9	1.8	ONB		28|28 g	5skp
+0666227700132	Victoria Taylor's Seasonings, Victoria Taylor's Seasonings Zesty Lemon White Fish by Victoria	300	0.0	60.0	0.0	ONB		5|5 g	5so6
+0666288500207	Jim's Own, All Purpose Rub, Smokey, Smokey by Jim's Own	0	0.0	0.0	0.0	ONB		0.6|0.6 g	5t1x
+0669809201652	Jolly Gems by Smartsweets	400	0.0	93.3	0.0	ONB		15|15 g	5ttn
+0660275063805	Chicken Burgers by Freebird	124	20.4	0.0	4.4	ONB		113|113 g	5ty2
+0660726403105	Cool Citrus Advanced Hydration Drink Mix With Electrolytes, Cool Citrus by Evolve	360	0.0	92.0	0.0	ONB		25|1 scoop	5u5v
+0660550001126	Pasta Partners, Gourmet Pasta Sauce Blend, Marinara by Plentiful Pantry	314	4.3	71.4	0.0	ONB		7|0.2 package	5ufl
+0667859026034	Baby Red & Gold Potato Medley by L & M Family Farms	74	2.0	17.6	0.0	ONB		148|148 g	5vqe
+0660217819095	Wai Lana, Cassava Pops - Air Popped Chips, Volcano - Lava Hot & Spicy by Wai Lana Productions	393	0.0	78.6	8.9	ONB		28|28 g	5w16
+0669377889078	Chicken Meatballs by Casual Gourmet	203	14.1	7.8	12.5	ONB		64|64 g	5w51
+0667796002504	Organically Brussels Sprouts by Organically Grown	41	3.5	9.4	0.0	ONB		85|85 g	5wcz
+0667660003309	Tamarind Candy, Chili by Jhl	328	2.3	78.0	0.8	ONB		100|100 g	5wd5
+0661799551212	Kevin's Fresh, Cranberry Vinaigrette by Honey World Inc.	233	0.0	10.0	23.3	ONB		30|30 g	5wlk
+0665591893174	Champions' Blend Barbecue Sauce by Blues Hog	222	0.0	61.1	0.0	ONB		36|36 g	5wsb
+0669556020285	Hissho, Seasoned Rice Vinegar by Hissho Sushi	133	0.0	33.3	0.0	ONB		15|15 ml	5wxv
+0660726820018	Maltodextrin Powder Unflavored by Evolve	375	0.0	94.6	0.0	ONB		56|4 scoop	5xk4
+0663593498809	Custom Soda Labels, Pop Soda, Black Cherry by Gathering Of Developers Lp	51	0.0	12.4	0.0	ONB		355|355 ml	5xml
+0661524001067	Pacific Chai, Spice Chai Latte by Pacific	429	4.8	76.2	7.1	ONB		21|21 g	5xxi
+0669212174697	Japanese Eggplant by Coast Produce Company	24	1.2	6.0	0.0	ONB		84|84 g	5yje
+0661475004575	100% Organic Black Beans by Bioitalia	115	7.7	17.7	1.1	ONB		130|0.5 cup	5zxe
+0662166663118	Organic Whole Fruit Blend Dried Cranberries, Wild Blueberries, Goldenberries & Tart Cherries by Patience Fruit & Co	325	2.5	80.0	0.0	ONB		40|0.25 cup	60t0
+0662166666553	Organic Dried Whole Wild Blueberries by Patience Fruit & Co	350	2.5	85.0	0.0	ONB		40|0.25 cup	60x4
+0662166662111	Organic Dried Cranberries by Patience Fruit & Co	325	0.0	80.0	0.0	ONB		40|0.25 cup	61h8
+0662425080816	Mint Chocolate Chip Avocado Frozen Dessert by Cado	227	1.3	24.0	16.0	ONB		75|0.5 cup	61ja
+0660726534113	Intense Vanilla Protein Powder by Evolve	396	60.4	22.6	6.6	ONB		53|2 scoops	jwb
+0661440000212	Coarse Ground Black Pepper by Zulka	375	0.0	100.0	0.0	ONB		8|2 tsps	khm
+0664164101418	Multigrain Sandwich Buns by Ozery Bakery	253	9.3	48.0	2.7	ONB	one bun	75|1 bun	lbg
+0661440001011	Pure Cane Sugar by Zulka	375	0.0	100.0	0.0	ONB		8|2 tsp	lls
+0662425030767	Deep Dark Chocolate Avocado Frozen Dessert by Cado	227	1.3	24.0	16.0	ONB		75|0.5 cup	mm7
+0660726503270	Chocolate Protein Powder, Chocolate by Evolve	400	45.7	28.6	12.9	ONB		70|2 scoop	mqc
+0665872210041	Golden Boy Brand, Fish Sauce by Golden Boy	56	11.1	5.6	0.0	ONB		18|	n2e
+0665649015503	Teriyaki Salmon by C.Wirthy & Co	214	19.3	5.7	12.9	ONB		140|1 fillet	n4d
+0665591000176	Blues Hog Original Barbecue Sauce by Blues Hog	278	0.0	63.9	2.8	ONB		36|2 tbsp	n6u
+0665291001015	Sheep & Goat's Milk Cheese by Mt Vikos	286	14.3	0.0	25.0	ONB		28|1 oz	n85
+0661042001143	Smoked Pork Sausage by Country Pleasin'	339	14.3	1.8	28.6	ONB		56|	n93
+0664164104112	Buns by Ozery Bakery	267	8.3	53.3	1.7	ONB		60|1 bun	nd6
+0669809201461	Sourmelon Bites by Smartsweets	267	0.0	80.0	0.0	ONB		30|12 piece	nzw
+0667803001957	Yeast Extract by Colman's	250	50.0	0.0	0.0	ONB		4|0.5 tsp	oip
+0660726003039	Plant-Based Protein Powder by Evolve	333	41.7	43.8	4.2	ONB		45|2 scoop	om1
+0667803000059	Colman's Original English Mustard by Colman's	200	10.0	16.0	12.0	ONB		5|1 tsp	p87
+0667803000950	Black Pyramid Tea Bags by Colman's	0	0.0	0.0	0.0	ONB		3|1 bag	s65
+0662166661237	Organic Cranberries by Patience Fruit & Co	325	0.0	82.5	0.0	ONB		40|0.25 cup	s8m
+0661475114427	100% Organic Chick Peas by Bioitalia	136	8.0	21.9	2.0	ONB		130|0.5 cup	tae
+0661440001479	Cane Star by Zulka	375	0.0	100.0	0.0	ONB		8|2 tsp	tck
+0660726595107	Vanilla Creme Low-fat Protein Powder, Vanilla Creme by Evolve	333	50.0	30.0	6.7	ONB		30|2 scoop	uz4
+0660726503362	Muscle Milk by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	v2u
+0667978757710	Whole Foods Market, Chicken & Rice Soup by Whole Foods Market	49	5.7	4.9	0.8	ONB		245|	v3p
+0660726525395	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0665479080405	Kombucha, Essence of Peach by Kombucha Wonder Drink Llc	24	0.0	6.3	0.0	ONB		207|	vk3
+0669212184887	Salsa Verde Mix by Coast Produce Company	32	0.0	5.9	1.9	ONB		34|1.2 oz	vpv
+0663936773099	Coconut Almonds by Lamontagne Chocolate Inc.	550	7.5	52.5	37.5	ONB		40|	wew
+0661799439503	Italian Dressing by Honey World Inc.	300	3.3	6.7	30.0	ONB		30|	wzo
+0662425011728	Raaka, Virgin Chocolate Bar, Vanilla Rooibos by Cado	572	12.0	52.0	36.0	ONB		25|	x6k
+0665918971141	Alfajor Coconut Candy by Nafta Distributors	433	3.3	70.0	16.7	ONB		30|1.06 oz	xgb
+0661475004452	100% Organic Pinto Beans by Bioitalia	123	6.2	21.5	1.1	ONB		130|0.5 cup	xy5
+0661799092753	Dee Dee's Gourmet, Classic Southern Recipe Cheese Straws, Pimento by Honey World Inc.	429	17.9	28.6	28.6	ONB		28|	yk2
+0660726525159	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0669387006939	Coconut Chips by Dulzura Borincana	667	6.7	23.3	63.3	ONB		30|1 oz	z4b
+0665291006539	Organic Authentic Greek Sheep & Goat's Milk Feta Cheese by Mt Vikos	286	17.9	0.0	25.0	ONB		28|	z6p
+0662166661114	Organic Whole & Soft Sweetened Dried Cranberries by Patience Fruit & Co	325	0.0	82.5	0.0	ONB		40|0.333 cup	zbu
+0660629100262	Rallini, White Wine, Fennel Seed by Aroma Antico Inc.	321	7.1	46.4	14.3	ONB		28|	zjf
+0664150270036	Northwest Berry Blend by Metropolitan Market	57	1.4	13.6	0.7	ONB		140|1 cup	zmj
+0664857113216	Sharp Cheddar Cheese by Winona Foods	393	25.0	3.6	32.1	ONB		28|7 cube	1041
+0664857136178	Mild Cheddar Cheese by Winona Foods	412	23.5	2.9	32.4	ONB		34|	10g0
+0660726846278	Muscle Milk by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	v2u
+0664667126536	Wendel's True Foods, Brownie, Chocolate by Wendel's True Foods	426	5.6	51.8	24.1	ONB		54|	1175
+0667862002049	Thai Tea by Golden Diamond International	67	0.8	13.8	1.0	ONB		240|	11r1
+0661440001318	Balance Sugar & Stevia by Zulka	400	0.0	100.0	0.0	ONB		1.2|	11sf
+0665288000250	Horseradish & Cream Sauce by Tracklements	300	0.0	20.0	30.0	ONB		5|	11vu
+0669035800056	Pastrami by Ingles	161	28.6	0.0	5.4	ONB		56|	12jv
+0669114960725	Italian Style Chicken Sausage by First Fresh	152	20.2	1.3	6.3	ONB		79|	12vs
+0661676120050	100% Pure Ground Sesame Paste by Sesame King	500	12.5	43.8	34.4	ONB		32|	132g
+0666254001134	Beets With Horseradish by Agrosik	50	3.3	10.0	0.0	ONB		30|	1346
+0666522900015	Jam by Chivers	267	0.0	66.7	0.0	ONB		15|	136v
+0663936773129	Pistachos Milk Chocolate by Lamontagne Chocolate Inc.	525	10.0	55.0	32.5	ONB		40|27 piece	13po
+0669809201430	Smart Sweets Sweet Fish by Smartsweets	267	0.0	80.0	0.0	ONB		30|6 piece	13r0
+0663593498953	Root Beer by Gathering Of Developers Lp	51	0.0	12.4	0.0	ONB		355|	13xb
+0662010100202	Rise Organic Bakery, 21 Glorious Grains Organic Bread by Rise Organic Bakery	250	10.7	50.0	3.6	ONB		28|1 slice	1454
+0663603151014	Organic Edamame by Fuji Food Products Inc.	122	12.2	15.6	1.7	ONB		90|	149v
+0664372600017	Organic Soy Yougurt by Tan Industries	88	4.7	11.2	2.6	ONB		170|	14h8
+0660726503379	Protein Powder by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	14pf
+0660646001139	Honey Smoked Salmon by Honey smoked fish co	250	21.4	0.0	19.6	ONB		56|	14u7
+0660726500163	Vanilla Creme by Evolve	395	19.8	67.9	5.6	ONB		81|	15mf
+0665231862164	Black Cumin Seed by Ahn International Inc.	500	20.0	40.0	40.0	ONB		5|	15ml
+0662166668038	60% Cocoa Dark Chocolate & Chai Spices Chococrunch Bites by Patience Fruit & Co	467	6.7	60.0	30.0	ONB		30|	15xz
+0660726503553	Muscle Millk Coffee House by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	162h
+0665072001661	Panamei Seafood, Shrimp by Panamei Seafood	106	20.4	0.0	1.8	ONB		113|	178o
+0663936772238	Almonds by Lamontagne Chocolate Inc.	509	8.8	59.6	29.8	ONB		57|	17cj
+0669035800070	Premium Selected Hard Salami by Ingles	429	17.9	3.6	39.3	ONB		28|	17gx
+0660646000491	Honey Smoked Salmon Spread & Dip by Honey smoked fish co	235	14.7	5.9	17.6	ONB		34|2 tb	1891
+0666140102556	Enjoy Chocolate, Peanut Butter Meltaways by Enjou Chocolat Of Morristown	562	9.4	50.0	37.5	ONB		32|	18ld
+0660646000415	Honey Smoked Salmon by Honey smoked fish co	250	21.4	0.0	19.6	ONB		56|	14u7
+0660726516294	Lean Muscle Protein Powder, Chocolate by Evolve	436	45.4	27.3	16.4	ONB		55|	18t2
+0664383032104	Chicken Pot Pie Bites by By The Bite	286	7.7	23.1	17.6	ONB		91|	19av
+0664315555558	Organic Peach Conserve by Frog Hollow Farm	100	5.0	30.0	0.0	ONB		20|	19jk
+0664150290447	Virginia Peanuts, Butter Toffee by Metropolitan Market	536	14.3	64.3	25.0	ONB		28|1 oz	19qt
+0661799325691	Liquid Premium Coconut Oil by Honey World Inc.	867	0.0	0.0	93.3	ONB		15|	1b4l
+0664054002047	Cold Pack Cheese Spread by Penn Cheese Corporation	393	25.0	3.6	32.1	ONB		28|	1bcg
+0662425021512	Pink Sea Salt Bar by Cado	516	8.0	48.0	32.0	ONB		25|	1bj4
+0665291007109	Kalamata Olive Spread by Mt Vikos	250	0.0	3.3	26.7	ONB		30|2 tbsp	1bnc
+0664054001170	Baby Swiss by Penn Cheese Corporation	357	28.6	0.0	28.6	ONB		28|	1bx2
+0660726500422	High Protein Gainer Powder Drink Mix by Evolve	395	19.8	66.7	5.6	ONB		81|	1ccq
+0664056003530	Beef Jerky by Perfect Bite Bbq	321	39.3	28.6	5.4	ONB		28|	1cof
+0667450000563	Tonic Water by Fentimans	30	0.0	6.5	0.0	ONB		200|1 bottle	1d2x
+0664857137489	Jalapeno Cheddar Cheese Flavored, Pasteurized Cheese Snack by Winona Foods	279	4.7	14.0	23.3	ONB		43|	1dks
+0660726525326	Protein Bar, Chocolate Peanut Butter by Evolve	391	31.2	42.2	14.1	ONB		64|1 bar	1dv7
+0662425030736	Soda Alternative by Cado	12	0.0	2.9	0.0	ONB		240|	1e8n
+0665730000517	Apple Chips by Three Works	400	4.0	92.0	0.0	ONB		25|	1eeh
+0664541000013	Bread by Old Mill Bread Co.	248	10.0	54.0	1.0	ONB		50|	1ef9
+0660726526071	Trail Mix Protein Bar by Evolve	418	18.2	45.4	21.8	ONB		55|1 bar	1eil
+0665072640532	Cooked Mussel Meat by Panamei Seafood	94	15.3	5.9	1.2	ONB		85|3 oz	1f0d
+0662425071692	Cabernet Sauvignon, Unroasted Dark Chocolate by Cado	536	8.0	48.0	32.0	ONB		25|0.5 bar	1far
+0660726003022	Evolve Plant Based Protien Powder by Evolve	333	41.7	43.8	5.2	ONB		48|2 scoop	1fcc
+0661042411256	Smoked Sausage by Country Pleasin'	357	12.5	0.0	32.1	ONB		56|	1ffv
+0664541000099	Spelt by Old Mill Bread Co.	248	10.0	54.0	1.0	ONB		50|	1fho
+0662425030712	Shaktea Kombucha, Kombucha, Mango Tango by Cado	16	0.0	3.8	0.0	ONB		240|	1fqy
+0660726525036	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0669731013552	Cereal Bar by J&J Snack Foods Corp	357	3.6	71.4	7.1	ONB		28|	1gd2
+0665479071403	Kombucha Wonder Drink, Sparkling Fermented Tea, Asian Pear & Ginger by Kombucha Wonder Drink Llc	24	0.0	6.4	0.0	ONB		250|	1gf3
+0665072640587	Jamaican Style Patties by Panamei Seafood	298	11.3	33.9	12.1	ONB		124|1 patty	1ggs
+0669887512855	Black Forest Trail Mix by Suntree	536	10.7	42.9	39.3	ONB		28|	1gqu
+0666970101347	Scone Mix by Iveta Gourmet Inc.	333	6.7	76.7	0.0	ONB		30|0.125 pkg	1gt1
+0661506600219	Smoked Boudin by River Parish Foods	161	8.9	10.7	8.9	ONB		56|	1hw3
+0665072008639	Bacalao Salted Pollock Fillets by Panamei Seafood	106	24.7	0.0	1.2	ONB		85|	1hwk
+0660726506202	Muscle Milk, High Protein Bar, Chocolate Peanut Caramel by Evolve	438	34.2	41.1	15.1	ONB		73|	1i1x
+0660646000293	Orginal Flavor Honey Smoked Salmon by Honey smoked fish co	250	21.4	0.0	19.6	ONB		56|2 oz	1i5i
+0661799043557	Shiny Spoons, Buckwheat Pudding, Blueberry, Jasmine by Honey World Inc.	97	0.0	20.4	2.2	ONB		113|	1i9v
+0661475114410	100% Organic Red Kidney Beans by Bioitalia	100	8.5	15.2	0.8	ONB		130|0.5 cup	1iio
+0665479071601	Kombucha Wonder Drink, Traditional Sparkling Fermented Tea by Kombucha Wonder Drink Llc	24	0.0	6.4	0.0	ONB		250|	1itd
+0663593498946	Custom Soda Labels, Soda, Black Cherry by Gathering Of Developers Lp	51	0.0	12.4	0.0	ONB		355|	1j14
+0664857128654	Theater Style Popcorn Seasoning Spray by Winona Foods	0	0.0	0.0	0.0	ONB		0.2|0.2 second	1jei
+0669035303083	Black Forest Dinner Ham by Ingles	107	16.1	5.4	2.7	ONB		56|	1jst
+0660550022299	Whole Wheat Classic Linguini Pasta by Plentiful Pantry	351	15.8	68.4	1.8	ONB		57|2 oz	1jza
+0661799264396	Organic Flax Hemp Milk by Honey World Inc.	23	0.8	2.5	1.2	ONB		240|8 oz	1jzg
+0664857137502	Medium Salsa by Winona Foods	23	0.0	7.0	0.0	ONB		43|	1kdl
+0665649015480	Blackened Salmon by C.Wirthy & Co	207	20.0	2.1	12.9	ONB		140|1 fillet	1ky2
+0665591893150	Tennessee Red Sauce by Blues Hog	117	0.0	30.0	0.0	ONB		30|	1l4r
+0667978754115	Soup, Carrot Ginger by Whole Foods Market	20	0.4	4.1	0.4	ONB		245|1 cup	1lcw
+0662118134413	Organic Sea Salt Popcorn Crunchy and Salty by Kettlepop	533	6.7	56.7	30.0	ONB		30|	1lqn
+0660726003015	Plant-Based Protein Powder by Evolve	333	41.7	43.8	4.2	ONB		45|2 scoop	om1
+0660726503102	Protein Powder by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	14pf
+0666970101187	Scone Mix by Iveta Gourmet Inc.	333	6.7	76.7	0.0	ONB		30|0.125 pkg	1gt1
+0660726504260	Muscle Milk by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	v2u
+0669809200419	Sourmelon Bites by Smartsweets	267	0.0	80.0	0.0	ONB		30|12 piece	nzw
+0665730000524	Apple Chips by Three Works	400	4.0	92.0	0.0	ONB		25|	1eeh
+0660726003008	Plant-Based Protein Powder by Evolve	333	41.7	43.8	4.2	ONB		45|2 scoop	om1
+0660726525302	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0660726504703	Muscle Milk by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	v2u
+0660726525104	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0660726525555	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0666522900008	Jam by Chivers	267	0.0	66.7	0.0	ONB		15|	136v
+0665591893075	Tennessee Red Sauce by Blues Hog	117	0.0	30.0	0.0	ONB		30|	1l4r
+0660726525111	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0664056003516	Beef Jerky by Perfect Bite Bbq	321	39.3	28.6	5.4	ONB		28|	1cof
+0660726525098	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0660726504505	Muscle Milk by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	v2u
+0660726503461	Muscle Milk by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	v2u
+0660646000354	Honey Smoked Salmon by Honey smoked fish co	250	21.4	0.0	19.6	ONB		56|	14u7
+0660726525135	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0661676150019	100% Pure Ground Sesame Paste by Sesame King	500	12.5	43.8	34.4	ONB		32|	132g
+0664054002078	Cold Pack Cheese Spread by Penn Cheese Corporation	393	25.0	3.6	32.1	ONB		28|	1bcg
+0660726525029	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0667450001171	Tonic Water by Fentimans	30	0.0	6.5	0.0	ONB		200|1 bottle	1d2x
+0661799264372	Organic Flax Hemp Milk by Honey World Inc.	23	0.8	2.5	1.2	ONB		240|8 oz	1jzg
+0660726003077	Plant-Based Protein Powder by Evolve	333	41.7	43.8	4.2	ONB		45|2 scoop	om1
+0665591893082	Tennessee Red Sauce by Blues Hog	117	0.0	30.0	0.0	ONB		30|	1l4r
+0660726593202	Protein Powder by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	14pf
+0664056003509	Beef Jerky by Perfect Bite Bbq	321	39.3	28.6	5.4	ONB		28|	1cof
+0660726525128	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0660726525333	Protein Bar by Evolve	380	30.0	46.0	10.0	ONB		50|1 bar	ve6
+0660726003060	Protein Powder by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	14pf
+0660726508206	Muscle Milk by Evolve	400	45.7	30.0	12.9	ONB		70|2 scoop	v2u

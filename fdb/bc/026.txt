@@ -1,0 +1,12 @@
+0260859407737	Leg Quarters Chicken by Foster Farms	188	17.9	0.0	12.5	ONB		112|4 oz	1qi9
+0264218703492	Stoneridge, Cheese Cellar, Havarti Cheese by Stoneridge	429	21.4	3.6	35.7	ONB		28|1 oz	2smr
+0264198703109	Stoneridge, Cheese Cellar, Muenster Cheese With Jalapeno Peppers by Stoneridge	357	21.4	3.6	28.6	ONB		28|1 oz	31hp
+0260566002744	Queso Quesadilla Cheese by La Chona	357	21.4	0.0	28.6	ONB		28|1 oz	344m
+0264186703494	Stoneridge, Cheese Cellar, Dill Havarti Cheese by Stoneridge	429	21.4	3.6	35.7	ONB		28|1 oz	3b41
+0265142105482	Swiss Cheese by Star	393	21.4	3.6	28.6	ONB		28|1 oz	3mnn
+0266055602372	Fud, Fresco Natural Mexican Style Crumbling Cheese by Fud	286	21.4	3.6	21.4	ONB		28|1 oz	43xi
+0264115703106	Stoneridge, Cheese Cellar, Muenster Cheese by Stoneridge	357	21.4	3.6	28.6	ONB		28|1 oz	4hrg
+0260951608629	Foster Farms, Half Breasts Chicken With Ribs by Foster Farms	170	20.5	0.0	8.9	ONB		112|4 oz	568p
+0264125703103	Stoneridge, Cheese Cellar, Buffalo Wing Monterey Jack Cheese by Stoneridge	357	25.0	0.0	28.6	ONB		28|1 oz	ywd
+0264228703499	Stoneridge, Cheese Cellar, Green Olive Havarti Cheese by Stoneridge	429	21.4	3.6	35.7	ONB		28|1 oz	13eb
+0264160703496	Stoneridge, Cheese Cellar, Bacon Muenster Cheese by Stoneridge	357	21.4	3.6	28.6	ONB		28|1 oz	1cbv

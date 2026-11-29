@@ -1,0 +1,706 @@
+0187759000410	Native, Organic Juice Drink, Guava by Native	33	0.0	8.8	0.2	ONB		240|240 ml	1mf8
+0181945000130	Macrobar, Sweet Revival, Sesame Butter + Dates by Go Macro	404	7.0	57.9	15.8	ONB		57|57 g	1mv1
+0186337000736	Watermelon Vinaigrette by Cookwell & Company	150	0.0	36.7	0.0	ONB		30|2 tbsp	1nhv
+0185255000057	Crispy Frzd Apple by Crispy Green	350	0.0	80.0	0.0	ONB		10|1 bag	1nry
+0184419003132	Nuts for You, Coffee Beans, Dark Chocolate by Nuts For You	475	2.5	50.0	35.0	ONB		40|40 g	1ntg
+0184739002501	Cherry by Hint	0	0.0	0.0	0.0	ONB		360|12 oz	1oag
+0187839000477	Olive Muffalata by That Pickle Guy	167	0.0	6.7	15.0	ONB		30|2 tbsp	1ox9
+0186337000941	Blackberry Morita Glaze by Cookwell & Company	233	0.0	60.0	0.0	ONB		15|15 g	1p18
+0185814000634	Ancient Grain Pasta, Spaghetti by Truroots	357	7.1	73.2	3.6	ONB		56|56 g	1p5l
+0185814001372	Quinoa & Ancient Grain Blend by Truroots	390	12.2	73.2	6.1	ONB		41|0.25 cup	1q22
+0186852001256	Strawberry Hibiscus by Talenti	111	0.0	28.2	0.0	ONB		135|135 g	1qvv
+0180332000784	180 by 180 Snacks	500	10.7	50.0	32.1	ONB		28|28 g	1qxh
+0186003000930	Premium Artisan Popcorn by Gary Poppins Popcorn	500	7.1	60.7	25.0	ONB		28|28 g	1rcs
+0181947000954	Sugar Cookie by Flying Apron Llc	469	2.1	66.7	21.9	ONB		96|96 g	1rk3
+0184500000262	Salted Caramel Apple With Butter by 18 Rabbits	448	10.3	69.0	17.2	ONB		29|29 g	1roi
+0182503000920	World Foods, Malaysian Rendang Curry Cooking Sauce by World Foods	106	0.0	15.3	4.7	ONB		85|85 g	1scj
+0182329000227	Sprouted Almond Butter, Original by Sprouted Almonds	562	20.7	20.7	37.9	ONB		29|29 g	1se6
+0182026000339	Skinny Water, Electrolytes Nutrient Enhanced Water Beverage, Raspberry Pomegranate by Skinny Water	0	0.0	0.0	0.0	ONB		240|8 oz	1sn8
+0186852001416	Chocolate Pretzel by Talenti	298	4.4	36.0	15.8	ONB		114|0.667 cup	1t12
+0189588000197	Garlic Olive Oil by Canaan Fair Trade Llc.	793	0.0	0.0	93.3	ONB		15|1 tbsp	1tjn
+0180530000968	Chocolate by Muscle Milk	48	7.6	2.7	1.4	ONB		330|11 fl oz	1tkb
+0188244000137	Alter Eco, Organic Royal Pearl Quinoa by Alter Eco	372	14.0	67.4	5.8	ONB		43|43 g	1tl5
+0189990700265	Mojo Plus by Garvey	475	15.0	50.0	30.0	ONB		40|40 g	1tle
+0186852001652	Sorbetto Bars by Talenti	101	0.7	23.7	0.0	ONB		139|3 bar	1tui
+0184739002938	Hint Black Raspberry by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	1ude
+0184678000323	Capraccino Almond Fudge by Laloo's	223	6.4	28.7	9.6	ONB		94|94 g	1v4y
+0181683000744	Atun Fabi-saa by Fabi-Saa	212	26.9	0.0	11.5	ONB		52|0.333 cup	1v65
+0182566000004	1-2-3 Gluten Free, Southern Glory, Biscuits Baking Mix by 1-2-3 Gluten Free	355	3.2	83.9	0.0	ONB		31|31 g	1va3
+0182280000045	Figs & Cocoa in Dark Chocolate by Original Melzy Creations	350	5.0	72.5	8.8	ONB		40|40 g	1vcq
+0181945000123	Cashew Butter Sweet Rejuvenation Macrobar by Go Macro	439	8.8	59.6	19.3	ONB		57|57 g	1vku
+0185544100000	Milk Caramel Spread by Gaucho Ranch	321	3.6	53.6	10.7	ONB		28|1 tbsp	1w3h
+0186852001089	Chocolate Cherry Cheesecake Gelato Layers by Talenti	273	3.6	32.7	14.6	ONB		110|110 g	1w5j
+0180999000691	Power Curls by Lesser Evil	464	21.4	50.0	21.4	ONB		28|18 curl	1w7q
+0186852000044	Sorbetto by Talenti	130	0.0	33.0	0.0	ONB		100|0.5 cup	1w81
+0185544400032	Gaucho Ranch, Chimichurri - Marinade, Condiment, Dipping Sauce, Carribean by Gaucho Ranch	267	0.0	6.7	26.7	ONB		15|1 tbsp	1xby
+0185689000272	High Protein Coffee by Chike	375	62.5	15.6	9.4	ONB		32|2 scoop	1xu3
+0180127000333	Zico, Premium Coconut Water by Zico	18	0.0	4.3	0.0	ONB		507|1 box	1sab
+0189588000609	Thyme Za'atar Palestinian Spice Blend by Canaan Fair Trade Llc.	457	14.3	21.4	40.0	ONB		7|0.25 oz	1yhk
+0184419002753	Nuts for You, Pretzels, Strawberry, Yogurt by Nuts For You	475	5.0	72.5	20.0	ONB		40|40 g	1yr5
+0182308402646	Cherrybrook Kitchen, Chocolate Frosting by Cherrybrook Kitchen	423	0.0	67.0	17.6	ONB		28.4|28.4 g	1yrk
+0180286000168	Swiss Preserves by Favorit	217	0.0	52.2	0.0	ONB		23|1 tbsp	1z7g
+0185889000270	Southwest Spice Baked Pea Crisps Snacks, Southwest Spice by Peeled Snacks	393	17.9	50.0	16.1	ONB		28|1 oz	1zbl
+0180430000143	Pure Canola Oil by Clover Valley	800	0.0	0.0	93.3	ONB		15|15 ml	1zlp
+0184500000538	Organic Granola Bar, Chocolate Banana by 18 Rabbits	433	6.7	66.7	16.7	ONB		30|30 g	200z
+0184500000439	Jr. Organic Granola Bar by 18 Rabbits	433	6.7	66.7	16.7	ONB		30|30 g	20c4
+0187839000491	Olive Muffalata by That Pickle Guy	167	0.0	6.7	15.0	ONB		30|2 tbsp	1ox9
+0182741000478	Nectar Nugget, Dark Peanut Butter Cup by Breton Enterprises Inc	599	15.8	41.0	37.8	ONB		31.7|31.7 g	20xq
+0186852000686	Caramel Cookie Crunch by Talenti	214	4.1	28.6	10.2	ONB		98|0.5 cup	21bm
+0184500000552	Organic Granola Bar by 18 Rabbits	407	6.7	63.3	16.7	ONB		30|30 g	21fx
+0185814001327	Brown Basmati Rice by Truroots	370	8.7	78.3	3.3	ONB		46|46 g	221z
+0186852000525	Talenti, Gelato, Tahitian Vanilla Bean by Talenti	200	4.0	25.0	9.0	ONB		100|100 g	225i
+0185889000119	Organic Trail Mix + Dark Chocolate Snacks by Peeled Snacks	467	10.0	56.7	23.3	ONB		30|30 g	22h2
+0180626000926	Cold Brew Coffee by Stumptown Coffee Roasters	1	0.0	0.3	0.0	ONB		325|325 ml	22qp
+0185255000590	Dried Strawberries by Crispy Green	417	8.3	83.3	0.0	ONB		12|1 bag	22xp
+0186852000501	Talenti, Gelato, Double Dark Chocolate by Talenti	240	5.0	32.0	11.0	ONB		100|100 g	232y
+0185889000843	Peeled Snacks, Apple Clusters, Berry by Peeled Snacks	400	0.0	93.3	0.0	ONB		15|0.25 cup	234w
+0185689000258	High Protein Coffee by Chike	375	62.5	15.6	9.4	ONB		32|2 scoop	1xu3
+0184739001535	Peach Raspberry by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	24vk
+0183832000803	Happy Valley Farms, Dried Mango by Happy Valley Farms	381	2.4	88.1	0.0	ONB		42|42 g	2564
+0186852001218	Dark Chocolate Cherry Gelato Layers, Dark Chocolate Cherry by Talenti	274	4.3	37.6	12.8	ONB		117|0.667 cup	261i
+0187283000023	Medium Salsa by D.A.M. Salsa	33	0.0	6.7	0.0	ONB		30|30 g	262q
+0181683000645	Chocolate Ambateno by Fabi-Saa	600	10.0	30.0	50.0	ONB		10|10 g	26d8
+0185544400018	Chimichurri Marinade, Condiment, Dipping Sauce by Gaucho Ranch	267	0.0	6.7	26.7	ONB		15|1 tbsp	26p3
+0185255000088	Crispy Pineapple Pack by Crispy Green	400	0.0	90.0	0.0	ONB		10|1 bag	27bj
+0181775000164	Wooden Table Baking Co, Handcrafted Cookies, Vanilla by Buenos Aires Pastries	377	3.2	58.1	12.9	ONB		31|31 g	27hk
+0181945000826	Macrobar Organic Vegan Snack Bars Cherries Berries Ounce Bars by Go Macro	357	7.1	69.6	7.1	ONB		56|1 bar	27qx
+0180127000487	Zicco Hydrate by Zico	26	0.0	6.0	0.0	ONB		500|16.9 fl oz	27sa
+0180187000571	Pita Chips by Best Pita	393	10.7	42.9	14.3	ONB		28|28 g	27u3
+0180286000229	Preserves by Favorit	209	0.0	52.2	0.0	ONB		23|1 tbsp	280j
+0184739001894	by Hint	0	0.0	0.0	0.0	ONB		500|1 bottle	285z
+0186013400669	Sundae Cup by Philadelphia	203	2.0	34.5	6.1	ONB		148|148 g	28b4
+0184419002951	Nuts for You, Sour Neon Gummi Worms by Nuts For You	350	2.5	77.5	0.0	ONB		40|40 g	28qt
+0185689000197	Chike Protein Coffee by Chike	400	66.7	13.3	8.3	ONB		30|2 scoop	292o
+0186852001478	Talenti Gelato Vanilla Peanut Butter Swirl by Talenti	256	6.0	26.3	15.0	ONB		133|0.667 cup	29a5
+0180332000852	180 Snacks, Light & Crispy Toasted Coconut Squares by 180 Snacks	571	3.6	50.0	42.9	ONB		28|28 g	2a5y
+0182285001047	Queso Fresco by Los Oiivos	250	17.9	3.6	21.4	ONB		28|1 oz	2a7m
+0186756000096	Mcsweet, Pickled Beets by Mcsweet	71	0.0	17.9	0.0	ONB		28|28 g	2aa5
+0185255000125	Fruit Snacks by Crispy Green	400	6.7	86.7	0.0	ONB		15|1 bag	2abq
+0182333440187	Juice by Singer Farm Naturals	360	3.3	93.3	0.0	ONB		30|30 ml	2ani
+0186852000440	Talenti, Gelato, Southern Butter Pecan by Talenti	224	4.1	24.5	12.2	ONB		98|98 g	2b7g
+0180332095100	Nutty Rice Bites by 180 Snacks	200	2.9	37.1	7.1	ONB		35|35 g	2bkh
+0184530003288	by City Barbeque	143	0.0	37.1	0.0	ONB		35|35 g	2bl3
+0187283000016	Mild Salsa by D.A.M. Salsa	17	0.0	6.7	0.0	ONB		30|30 g	2bt7
+0180332010066	Almond Pops With Mango by 180 Snacks	536	10.7	53.6	32.1	ONB		28|28 g	2bxi
+0184460000180	Sweet Orange Chile Ketchup by Dulcet	88	0.0	23.5	0.0	ONB		17|17 g	2ch1
+0185255000538	Crisp Greens by Crispy Green	389	5.6	88.9	0.0	ONB		18|1 bag	2cul
+0182503000104	World Foods, Malaysian Style Sweet Chili Coconut Dipping / Stir-fry Sauce by World Foods	100	0.0	20.0	3.3	ONB		30|30 ml	2cvt
+0181775000089	Wooden Table Baking Co, Alfajores Snickerdoodle Cookie, Vanilla by Buenos Aires Pastries	381	3.7	61.1	14.8	ONB		54|54 g	2d94
+0185544400025	Chimichurri Dipping Sauce by Gaucho Ranch	267	0.0	6.7	26.7	ONB		15|1 tbsp	2d95
+0185255000637	All Tangerine by Crispy Green	375	8.3	83.3	0.0	ONB		12|12 g	2e31
+0185889000577	Organic Nacho Baked Pea Puffs, Nacho by Peeled Snacks	464	14.3	57.1	21.4	ONB		28|1 oz	2egt
+0189990700036	Garvey, California Fruit Basket, Orange Slices by Garvey	325	0.0	82.5	0.0	ONB		40|40 g	2ery
+0186337000767	Chutney by Cookwell & Company	133	0.0	33.3	0.0	ONB		30|30 g	2fdl
+0187839000422	Olive Muffalata by That Pickle Guy	167	0.0	6.7	15.0	ONB		30|2 tbsp	1ox9
+0186852001454	Cookies and Cream by Talenti	277	4.5	35.7	13.4	ONB		112|0.667 cup	2fss
+0181945000819	Granola   Coconut by Go Macro	421	10.5	56.1	21.0	ONB		57|57 g	2gfy
+0187595000384	Kerala Curry, Tandoori Masala by Rolls Enterprises	0	0.0	0.0	0.0	ONB		0.5|0.5 g	2hfn
+0181945000086	Go Macro Macrobar Balanced Goodness Granola and Coconut by Go Macro	439	10.5	56.1	19.3	ONB		57|57 g	2hs0
+0181945000840	Cashew Butter Sweet Rejuvination Macrobar, Cashew Butter by Go Macro	421	7.0	59.6	17.5	ONB		57|57 g	2hzq
+0182308000057	Chocolate Frosting Mix by Cherrybrook Kitchen	381	4.8	95.2	0.0	ONB		21|21 g	2i74
+0184460000173	Peppery Moroccan Ketchup by Dulcet	59	0.0	17.6	0.0	ONB		17|17 g	2ibc
+0184530003318	Original Craft Barbeque Sauce by City Barbeque	143	0.0	34.3	0.0	ONB		35|35 g	2ih7
+0185689000487	High Protein Coffee by Chike	375	62.5	15.6	9.4	ONB		32|2 scoop	1xu3
+0186190000010	Soup by Crystal Noodle	346	3.9	76.9	0.0	ONB		26|26 g	2j6s
+0186003000602	Premium Artisan Popcorn by Gary Poppins Popcorn	500	7.1	60.7	25.0	ONB		28|28 g	1rcs
+0186570000838	Double Bastard, Double Burn Habanero Ale Hot Sauce by Carlsbad Gourmet	100	0.0	20.0	0.0	ONB		5|1 tbsp	2jo5
+0181536000372	Balthazar, Olive Bread by Provence	239	8.7	47.8	3.3	ONB		46|46 g	2jqx
+0180286000519	Iced Tea by Favorit	32	0.0	8.0	0.0	ONB		250|250 ml	2juq
+0180999001957	Lesserevil, That's a Good Cookie, Cookies, Quinoa Apple Pie by Lesser Evil	321	8.9	30.4	19.6	ONB		56|56 g	2juz
+0186852001096	Salted Caramel Truffle by Talenti	274	4.3	35.9	12.8	ONB		117|117 g	2key
+0181314000570	Raw Maca Inca Superfood Powder, Raw Maca by Dotta Foods	333	11.1	77.8	0.0	ONB		9|1 tbsp	2kmf
+0185255000132	Crispy Fruit Freeze-dried Mango by Crispy Green	400	0.0	90.0	0.0	ONB		10|1 bag	2kne
+0184739002945	Blueberry Grape by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	2kqj
+0181947000589	Flying Apron, Sugar Cookie by Flying Apron Llc	469	2.1	66.7	21.9	ONB		96|96 g	2l4b
+0189588000180	Canaan, Palestinian Thyme Crushed Olive Oil by Canaan Fair Trade Llc.	800	0.0	0.0	93.3	ONB		15|1 tbsp	2l90
+0188244000113	Organic Hom Mali Jasmine Rice by Alter Eco	354	6.2	79.2	0.0	ONB		48|48 g	2la0
+0189990700272	Premium Blend Extreme Energy Mix by Garvey	425	10.0	55.0	25.0	ONB		40|40 g	2lzq
+0182136000540	Aqua by Aqua Hydrate	0	0.0	0.0	0.0	ONB		473|16 oz	2n2x
+0180332095117	Nutty Rice Bites by 180 Snacks	200	2.9	37.1	7.1	ONB		35|35 g	2bkh
+0185255000064	Fruit Snacks by Crispy Green	400	6.7	86.7	0.0	ONB		15|1 bag	2abq
+0185814001525	Organic Quinoa, Brown Rice & Red Bean Blend by Truroots	164	5.0	30.0	3.2	ONB		140|1 cup	2o7u
+0184420000007	White Easter Bunny Chocolates by Waggoner Chocolates	536	3.6	60.7	32.1	ONB		28|28 g	2ofy
+0186852001119	Layers Black Raspberry Vanilla Gelato by Talenti	236	3.6	30.0	10.9	ONB		110|110 g	2onl
+0186986000408	Red Pesto by Legnano	268	3.6	7.1	25.0	ONB		56|56 g	2ovs
+0182783000351	Honey Ridge Farms, Honey Grilling Sauce, Hot by Honey Ridge Farms	117	0.0	30.0	0.0	ONB		30|30 g	2p08
+0185544000034	Caribbean Chimichurri by Gaucho Ranch	267	0.0	6.7	26.7	ONB		15|1 tbsp	2p92
+0183633000125	Extra Strength Pickle Juice Shots by The Pickle Juice Company	0	0.0	0.0	0.0	ONB		75|2.5 oz	2p95
+0180411001046	Heavy Whipping Cream by Sarah Farms	333	0.0	0.0	40.0	ONB		15|1 tbsp	2pb9
+0180855000513	Poblano Pineapple Verde by My Brother's Salsa	61	0.0	15.2	0.0	ONB		33|2 tbsp	2pfd
+0180362000013	Sauce Goddess, Sticky Sweet Grill Glaze by Sauce Goddess	206	2.9	50.0	0.0	ONB		34|2 tbsp	2pty
+0187595000193	Kerala Curry, Kera Curry Sauce by Rolls Enterprises	70	1.8	10.5	2.6	ONB		57|57 g	2pwn
+0184739001122	Sparkling Water With Blackberry Essence by Hint	0	0.0	0.0	0.0	ONB		500|1 bottle	2q70
+0187813000448	Gnocchi in Pomodoro Sauce by Gabriella's Kitchen	90	1.0	18.7	1.5	ONB		300|1 package	2q9x
+0180332000128	180 Snacks, Cranberry Pomegranate Trail Mix Crunch by 180 Snacks	536	14.3	39.3	39.3	ONB		28|28 g	2qkd
+0180332010042	180 Snacks, Almond Pops, Cranberries by 180 Snacks	536	14.3	53.6	32.1	ONB		28|28 g	2qt3
+0181462000194	All Natural Pepper Jelly by Brimstone Originals	263	0.0	73.7	0.0	ONB		19|1 tbsp	2qy1
+0187283000009	Salsa by D.A.M. Salsa	33	0.0	6.7	0.0	ONB		30|30 g	2qzy
+0184739002211	Sparkling Water by Hint	0	0.0	0.0	0.0	ONB		500|1 bottle	2rcl
+0180999000264	Lil’ Puffs by Lesser Evil	429	14.3	57.1	21.4	ONB		7|7 g	2rew
+0181945000857	Peanut Butter Macrobar by Go Macro	415	18.5	52.3	15.4	ONB		65|65 g	2rh5
+0188201000385	Hickory Harvest Foods, Roasted & Salted Almonds by Hickory Harvest Foods	600	20.0	20.0	50.0	ONB		30|0.25 cup	2rhl
+0184739001290	Pineapple by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	2rhq
+0182108000059	Garlic Dill Pickles by Real Pickles Cooperative	18	0.0	3.6	0.0	ONB		28|28 g	2rrc
+0181947000831	Sugar Cookie by Flying Apron Llc	469	2.1	66.7	21.9	ONB		96|96 g	1rk3
+0181947000619	Flying Apron, Peanut Butter Joy by Flying Apron Llc	447	9.4	50.6	25.9	ONB		85|85 g	2spx
+0182801000509	Breakfast Black Tea by Emprez	0	0.0	0.0	0.0	ONB		1.9|1.9 g	2ten
+0189094000056	Heidi's Raspberry, Lavender Jam by Kosmos	214	0.0	57.1	0.0	ONB		14|1 tbsp	2tk5
+0182741000126	Biscotti Savoiardi Lady Fingers by Breton Enterprises Inc	400	8.0	80.0	2.0	ONB		25|25 g	2trv
+0180855000001	Helen's Rustic Original, Mild by My Brother's Salsa	33	0.0	6.7	0.0	ONB		30|2 tbsp	2uow
+0180187000564	Pita Chips Whole Wheat by Best Pita	393	10.7	42.9	14.3	ONB		28|1 oz	2vzx
+0180855000476	Our House Salsa, Hot by My Brother's Salsa	15	0.0	6.1	0.0	ONB		33|2 tbsp	2w1q
+0182026000612	Skinny Water, Antioxidants + Electrolytes Nutrient Enhanced Water Beverage, Orange Cranberry Tangerine by Skinny Water	0	0.0	0.0	0.0	ONB		240|8 oz	2wgn
+0184500000255	Organic Granola Cereal by 18 Rabbits	400	10.3	55.2	17.2	ONB		29|29 g	2wp8
+0185689000050	High Protein Original Iced Coffe by Chike	389	55.6	25.0	6.9	ONB		36|1 packet	2wug
+0182801000554	Forest Fruit Black Tea Stick by Emprez	0	0.0	0.0	0.0	ONB		1.9|1.9 g	2wzp
+0186756000065	Mcsweer, Sweet 'n Sour Dills by Mcsweet	71	0.0	17.9	0.0	ONB		28|28 g	2x7s
+0182065000512	Granite Bay Farms, Organic Spicy Chipotle Salsa by Granite Bay Farms Specialty Foods Llc	31	0.0	9.4	0.0	ONB		32|32 g	2xmx
+0186866000429	Kelp Caviar, Salmon Caviar by Kelp Caviar	27	0.0	0.0	0.0	ONB		15|1 tbsp	2xqi
+0189990700050	Garvey Nut & Candy, California Fruit Basket Featuring Twin Cherries by Garvey	294	5.9	73.5	0.0	ONB		34|34 g	2yy3
+0182566000103	1-2-3 Gluten Free, Divinely Decadent, Silky & Rich Brownies Baking Mix by 1-2-3 Gluten Free	379	3.5	89.7	0.0	ONB		29|29 g	2zsp
+0183838000036	Tartlets Chocolat Caramel by Bonne Maman	500	6.7	66.7	23.3	ONB		30|30 g	3001
+0185615000642	Original Hummus by Good Neighbors Specialty Foods	179	7.1	10.7	14.3	ONB		28|28 g	3069
+0184739001870	Infused Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	30bp
+0180855000032	Black Bean & Corn, Mild by My Brother's Salsa	76	3.0	12.1	0.0	ONB		33|2 tbsp	30ox
+0184739001153	Unsweet Watermelon Sparkling Water by Hint	0	0.0	0.0	0.0	ONB		500|16.9 oz	30sn
+0182741000737	Cookies by Breton Enterprises Inc	480	8.0	72.0	20.0	ONB		25|25 g	30tw
+0184420000083	Truffle Fudge by Waggoner Chocolates	500	3.6	60.7	28.6	ONB		28|28 g	30zc
+0185889000126	Much Ado About Mango Peeled Dried Mango by Peeled Snacks	314	5.7	71.4	0.0	ONB		35|1 bag	31gh
+0183637000480	Whole Milk by Sheeder Cloverleaf Dairy	93	3.4	11.9	3.4	ONB		354|354 ml	31hc
+0188244000090	Thai Sticky Purple Rice by Alter Eco	354	8.3	77.1	1.0	ONB		48|48 g	31l2
+0187595000186	Kerala Curry, Vegetable Kurma Sauce by Rolls Enterprises	147	1.5	5.9	13.2	ONB		68|68 g	31y0
+0181947000688	Flying Apron, Bar, Peanut Butter by Flying Apron Llc	462	10.8	53.8	23.1	ONB		65|65 g	32ek
+0185255000095	Freeze Dried Pears by Crispy Green	350	0.0	80.0	0.0	ONB		10|1 bag	32wc
+0180187000045	Whole Wheat Pocket Pita Bread by Best Pita	216	10.8	48.6	0.0	ONB		37|1 pita	33y2
+0186337000729	Cookwell & Company, All Natural Olive & Lemon Vinaigrette by Cookwell & Company	267	0.0	6.7	26.7	ONB		30|30 ml	34tt
+0184500000026	18 Rabbits, Organic Walnuts, Flax, and Cacao Nibs Veritas Granola by 18 Rabbits	483	10.3	51.7	27.6	ONB		29|29 g	352b
+0184739000040	Water Infused With Raspberry Essence by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	355o
+0182285001153	Pan Chapin by Los Oiivos	438	7.1	52.4	21.4	ONB		42|42 g	35fl
+0184530007712	Salsa by City Barbeque	48	0.0	9.7	0.0	ONB		31|31 g	35wq
+0186756000164	Pickled Cocktail Onions by Mcsweet	67	0.0	13.3	0.0	ONB		15|1 oz	36fy
+0180626000711	Stumptown Coffee Roasters, Cold Brew Coffee by Stumptown Coffee Roasters	46	0.8	5.8	2.1	ONB		240|240 ml	36h5
+0185814000528	Sprouted Rice & Quinoa Blend by Truroots	368	7.9	79.0	2.6	ONB		38|0.333 cup	36p1
+0184739001009	Water Infused With Blood Orange Essence by Hint	0	0.0	0.0	0.0	ONB		474|474 ml	36p8
+0184419003293	Nuts for You, Dusted Mocha Truffle Almonds by Nuts For You	233	3.3	20.0	16.7	ONB		30|30 g	36pc
+0180626000216	Coffee by Stumptown Coffee Roasters	1	0.0	0.3	0.0	ONB		310|10.5 oz	371q
+0186570000609	Green Sauce by Carlsbad Gourmet	367	3.3	13.3	33.3	ONB		30|2 tbsp	374m
+0187471000026	Nugo Fiber Dlish Cinnamon Raisin by Nugo	289	6.7	71.1	6.7	ONB		45|1 bar	376b
+0186435000249	Honey + Aji Cristal by Primo Specialty Foods	321	0.0	85.7	0.0	ONB		14|14 g	376y
+0184500000484	Organic Granola Bar by 18 Rabbits	407	6.7	63.3	16.7	ONB		30|30 g	21fx
+0181314000204	Grilled Artichoke Halves by Dotta Foods	42	2.5	7.5	0.0	ONB		120|120 g	37yy
+0186337000156	Tortilla Soup by Cookwell & Company	28	0.8	4.3	1.2	ONB		254|1 cup	38as
+0185814001532	Quinoa, Brown Rice & Lentil Blend by Truroots	171	5.7	31.4	2.9	ONB		140|1 cup	38rm
+0180999001490	Organic Popcorn by Lesser Evil	400	8.0	56.0	16.0	ONB		25|0.88 oz	38xg
+0185055000011	Make It Italian Pork Sausage by Taverrite's	235	17.6	2.4	17.6	ONB		85|85 g	3940
+0186852000914	Pumpkin Pie Special Batch Gelato, Pumpkin Pie by Talenti	246	3.7	32.1	11.2	ONB		134|0.667 cup	397b
+0182741000744	Milk Chocolate Cookies, Milk Chocolate by Breton Enterprises Inc	480	8.0	68.0	20.0	ONB		25|25 g	39dy
+0184739001238	Hint Fizz, Unsweet Sparkling Water, Apple Cider by Hint	0	0.0	0.0	0.0	ONB		250|250 ml	39q6
+0187813000318	Superfood Teff Penne in Sweet Red Pepper Sauce by Gabriella's Kitchen	100	4.4	15.6	2.0	ONB		250|8.8 oz	39ww
+0185689000227	Espresso Coffee Whey Protein by Chike	367	66.7	10.0	6.7	ONB		30|2 scoop	3a18
+0181947000503	Berry Scone by Flying Apron Llc	383	5.2	52.8	16.6	ONB		193|193 g	3as2
+0184706000561	K O Pickles by Rick's Picks	54	3.6	10.7	0.0	ONB		28|28 g	3ate
+0180430000334	Pure Vegetable Oil by Clover Valley	800	0.0	0.0	93.3	ONB		15|15 ml	3bbu
+0185689000470	High Protien Coffee by Chike	406	62.5	15.6	10.9	ONB		32|1 packet	3bnq
+0182741000010	Original Gluten Free Cracklebred by Breton Enterprises Inc	395	5.3	84.2	2.6	ONB		19|4 crispbread	3bxr
+0180999000707	Sour Cream + Onion Sun Poppers by Lesser Evil	464	10.7	57.1	21.4	ONB		28|45 popper	3cb8
+0186337000781	Chutney by Cookwell & Company	133	0.0	33.3	0.0	ONB		30|30 g	2fdl
+0182308000064	Frosting Mix by Cherrybrook Kitchen	368	0.0	100.0	0.0	ONB		19|19 g	3cnj
+0184739000576	Hint, Fizz Sparkling Water, Strawberry Kiwi by Hint	0	0.0	0.0	0.0	ONB		355|355 ml	3d9x
+0185073000079	Hog Wash, Juice Drink, Sowberry Kiwi by Wis-Pak	0	0.0	0.0	0.0	ONB		296|296 ml	3ded
+0185889000362	Habanero Lime by Peeled Snacks	429	17.9	50.0	16.1	ONB		28|28 g	3dys
+0185814000030	Tru Roots, Organic Multigrain Pilaf Spanish Spice by Truroots	370	11.0	75.3	2.7	ONB		73|73 g	3ean
+0180286000120	Swiss Preserves Strawberry by Favorit	209	0.0	52.2	0.0	ONB		23|1 tbsp	3f1q
+0184500000019	Organic Granola Bar by 18 Rabbits	407	6.7	63.3	16.7	ONB		30|30 g	21fx
+0186852000006	Fudge Brownie Gelato, Fudge Brownie by Talenti	241	5.1	32.1	11.0	ONB		137|137 g	3fkg
+0183543000543	Denny Mike's, Pixie Dust Seasonings by Dennymike's 'Cue Stuff	0	0.0	0.0	0.0	ONB		0.6|0.6 g	3fwf
+0182329000159	Sprouted Almonds, Original Gourmet Sprouted Almond by Sprouted Almonds	562	20.7	20.7	37.9	ONB		29|29 g	3g08
+0184739000057	Water Pomegranate by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	3gl1
+0186337000125	Cheese Enchilada Soup by Cookwell & Company	53	1.2	9.0	1.6	ONB		245|1 cup	3gra
+0180332005178	180 Snacks, Coconut Cashew Crunch by 180 Snacks	536	10.7	42.9	35.7	ONB		28|28 g	3gz8
+0185689000517	High Protein Coffee by Chike	375	62.5	15.6	9.4	ONB		32|2 scoop	1xu3
+0186852000396	Toasted Almond Gelato, Toasted Almond by Talenti	220	4.0	28.0	10.0	ONB		100|100 g	3h9r
+0185889000591	Baked Organic Crunchy Pea Snack by Peeled Snacks	364	18.2	50.0	15.9	ONB		22|1 package	3hgg
+0187471000088	Nugo Fiber Dlish Cinnamon Raisin by Nugo	289	6.7	71.1	6.7	ONB		45|1 bar	376b
+0185814000603	Quinoa Sprtd Trio G by Truroots	395	13.2	71.0	7.9	ONB		38|38 g	3hq8
+0185615000550	Good Neighbors, Roasted Pine Nut Hummus by Good Neighbors Specialty Foods	214	7.1	14.3	14.3	ONB		28|2 tbsp	3i87
+0185689000210	High Protein Coffee by Chike	375	62.5	15.6	9.4	ONB		32|2 scoop	1xu3
+0184500000309	Organic Granola With Honey, Sunflower, Pumpkin & Sesame Seeds by 18 Rabbits	448	10.3	62.1	20.7	ONB		29|29 g	3j7m
+0185889000836	Peeled Snacks, Apple Clusters, Original by Peeled Snacks	400	0.0	93.3	0.0	ONB		15|15 g	3k83
+0187839000460	Olive Muffalata by That Pickle Guy	167	0.0	6.7	15.0	ONB		30|2 tbsp	1ox9
+0189270000009	Fire Roasted Salsa by Salsa	18	0.0	3.6	0.0	ONB		28|28 g	3lue
+0182308201744	Chocolate Chip Pancake Mix by Cherrybrook Kitchen	360	4.0	76.0	6.0	ONB		25|25 g	3m41
+0186852000860	Key Lime Pie Gelato by Talenti	230	3.2	29.4	11.1	ONB		126|126 g	3m4d
+0188628000555	High Altitude Gourmet, Habanero Mustard Sauce by Danny Cash Unlimited	0	0.0	0.0	0.0	ONB		5|5 g	3mll
+0184500000422	Organic Granola Bar by 18 Rabbits	407	6.7	63.3	16.7	ONB		30|30 g	21fx
+0188244000120	Organic Khao Deng Ruby Red Rice by Alter Eco	354	8.3	77.1	2.1	ONB		48|48 g	3n1k
+0185814000245	Organic Sprouted Mung Beans by Truroots	387	22.6	64.5	1.6	ONB		31|31 g	3n67
+0180332000166	180 Snacks, Nutty Rice Bites With Cranberries by 180 Snacks	393	7.1	71.4	12.5	ONB		28|28 g	3nke
+0182136000083	Purified Water by Aqua Hydrate	0	0.0	0.0	0.0	ONB		750|25.4 oz	3on2
+0185544400049	Gaucho Ranch, Chimichurri - Marinade, Condiment, Dipping Sauce, Mediterranean by Gaucho Ranch	267	0.0	6.7	26.7	ONB		15|1 tbsp	3oq7
+0183633000163	Pickle Juice by The Pickle Juice Company	0	0.0	0.0	0.0	ONB		240|8 oz	3ouq
+0180127000401	Zico by Zico	26	0.0	6.0	0.0	ONB		500|16.9 fl oz	3oyn
+0185086000325	Mariposa, Vanilla Cupcakes by Mariposa Baking	392	3.9	56.9	15.7	ONB		51|51 g	3pgb
+0180286000526	Swiss Premium Iced Tea by Favorit	30	0.0	7.2	0.0	ONB		250|8.5 oz	3phk
+0186852001164	Chocolate Mousse by Talenti	209	3.6	28.2	9.1	ONB		110|110 g	3pjx
+0184420000229	Waggoner Chocolates, Gummie Flowers by Waggoner Chocolates	321	3.6	64.3	0.0	ONB		28|28 g	3q07
+0185814000153	Organic Quinoa Whole Grain Premium Quality by Truroots	386	11.4	68.2	6.8	ONB		44|44 g	3qaq
+0185814000658	Organic Ancient Grain Elbow Pasta by Truroots	357	7.1	73.2	3.6	ONB		56|56 g	3qii
+0182783000290	Honey Ridge Farms, Honey Grilling Sauce, Mild by Honey Ridge Farms	117	0.0	30.0	0.0	ONB		30|30 g	3rfl
+0186852001270	Double Lemon Pie by Talenti	234	3.7	33.6	10.3	ONB		107|0.667 cup	3rgx
+0180187000519	Cinnamon N Sugar by Best Pita	393	10.7	42.9	14.3	ONB		28|28 g	3rsi
+0185689000500	High Protein Coffee by Chike	375	62.5	15.6	9.4	ONB		32|2 scoop	1xu3
+0186337000774	Sweet Chutney Peach by Cookwell & Company	133	0.0	33.3	0.0	ONB		30|30 g	3s9g
+0183543000512	Dennymike's Seasonings, Southwest Chicken Seasonings by Dennymike's 'Cue Stuff	0	0.0	0.0	0.0	ONB		0.6|0.6 g	3se3
+0186852001423	Confetti Cookie by Talenti	271	3.7	35.5	12.2	ONB		107|0.667 cup	3sru
+0180332000685	Blueberry Pomegrante by 180 Snacks	500	10.7	46.4	32.1	ONB		28|28 g	3sye
+0188314000609	Yuca Fries by Neilly's	94	0.9	22.5	0.3	ONB		227|1 cup	3tqb
+0182503000272	Worldfoods, Thai Pad Thai Noodle Sauce, Mild by World Foods	93	0.0	21.3	0.0	ONB		75|75 ml	3tt1
+0187749000062	High Country Orchards, Palisade Peach Jalapeno Preserves by High Country Orchards L.L.C.	125	0.0	35.0	0.0	ONB		20|1 tbsp	3u5o
+0184739001412	Unsweet Lemon Cayenne Infused Water by Hint	0	0.0	0.0	0.0	ONB		474|16 oz	3u6e
+0180187000540	Sour Cream N Onion Pita Chips by Best Pita	393	10.7	42.9	14.3	ONB		28|1 oz	3u8s
+0184500000521	Jr. Organic Granola Bar by 18 Rabbits	433	6.7	66.7	16.7	ONB		30|30 g	20c4
+0185814001365	Organic Sprouted Bean & Lentil Medley by Truroots	364	21.2	63.6	1.5	ONB		33|33 g	3ui3
+0182741000386	Creamy Cookie Butter Speculoos Spread by Breton Enterprises Inc	600	3.3	53.3	40.0	ONB		30|30 g	3urq
+0182801000561	T-stick Black Tea, Lemon by Emprez	0	0.0	0.0	0.0	ONB		1.9|1.9 g	3v9s
+0182783000504	Honey Ridge Farms, Medium Honey Grilling Sauce, Honey by Honey Ridge Farms	117	0.0	30.0	0.0	ONB		30|30 g	3vqe
+0180626000841	Stumptown Coffee Roasters, Cold Brew Coffee With Milk, Chocolate by Stumptown Coffee Roasters	46	0.8	7.9	1.2	ONB		240|240 ml	3w33
+0181314000273	Unsweetened Fruit Blend by Dotta Foods	57	0.7	13.6	0.4	ONB		140|140 g	3w6g
+0180855000377	My Brother's Salsa Cucumber Tomato by My Brother's Salsa	17	0.0	3.3	0.0	ONB		30|30 g	3wdu
+0180411000407	Fat Free Milk by Sarah Farms	38	3.8	5.0	0.0	ONB		240|240 ml	3wzz
+0185889000263	Peeled, Appleclusters, Berry by Peeled Snacks	417	0.0	94.4	0.0	ONB		18|18 g	3x0a
+0184739001962	Kids Water Cherry Pure Water Infused With Cherry by Hint	0	0.0	0.0	0.0	ONB		200|1 box	3xdd
+0180286000502	Iced Tea by Favorit	32	0.0	8.0	0.0	ONB		250|250 ml	2juq
+0188949042210	Baked Salmon in a Lemon Sauce With Roasted Potatoes by Big Y	124	9.4	9.4	4.7	ONB		170|170 g	3y10
+0185814000962	Multigrain Pilaf, Roasted Garlic by Truroots	366	9.9	76.1	2.8	ONB		71|71 g	3y2c
+0185889000669	Apple Gently Dried Fruit, Apple by Peeled Snacks	350	0.0	85.0	0.0	ONB		40|0.5 cup	3y56
+0182503000371	World Foods, Thai Creamy Chili Kaffir Lime Cooking Sauce by World Foods	82	1.2	10.6	3.5	ONB		85|85 g	3yg3
+0187595000278	Kerala Curry, Gunpowder by Rolls Enterprises	0	0.0	0.0	0.0	ONB		0.5|0.5 g	3yhs
+0186337000811	Pecos 83 Barbecue Marinade by Cookwell & Company	200	0.0	13.3	16.7	ONB		15|1 tbsp	3ylk
+0184419000612	Nuts for You, Chocolate Pretzels by Nuts For You	475	7.5	67.5	22.5	ONB		40|40 g	3ymx
+0184419000223	Dried Mango by Nuts For You	250	0.0	60.0	0.0	ONB		40|40 g	3yyw
+0180332000777	Nutty Rice Bites by 180 Snacks	200	2.9	37.1	7.1	ONB		35|35 g	2bkh
+0180530000975	Non Dairk Protein Shake, Vanilla Creme by Muscle Milk	48	7.6	1.8	1.4	ONB		330|11 fl oz	3znf
+0186337000101	All Natural Queso Con Salsa Escabeche by Cookwell & Company	50	0.0	10.0	0.0	ONB		30|30 g	3zoe
+0187939000186	Gelino, Jelly Candies, Orange, Cherry, Strawberry, Apricot, Blackberry by Gelino	375	0.0	92.5	0.0	ONB		40|40 g	3zx9
+0185073000086	Juice Drink by Wis-Pak	0	0.0	0.0	0.0	ONB		296|296 ml	4045
+0184739002136	Water Infused With Lemon Essence by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	408n
+0180999001889	Lesserevil, Super Bites, Crunchy Baked Nuggets, White Bean, Brown Rice, Quinoa, Lentil, Chia by Lesser Evil	370	11.1	63.0	11.1	ONB		27|27 g	40if
+0183543000260	Bbq Sauce by Dennymike's 'Cue Stuff	143	2.9	34.3	0.0	ONB		35|35 g	40x3
+0185615000581	Hummus Quartet by Good Neighbors Specialty Foods	214	7.1	14.3	14.3	ONB		28|28 g	411z
+0181683000805	Atun En Aceite by Fabi-Saa	200	26.7	0.0	10.0	ONB		60|2.12 oz	41sl
+0186852000600	Southern Butter Pecan by Talenti	240	4.7	25.6	13.2	ONB		129|129 g	41zj
+0188314000968	Grilled Chicken Wings Caribbean Style by Neilly's	404	10.7	0.0	39.3	ONB		28|28 g	429p
+0185889000706	Organic Banana, Mango, Pineapple Gently Dried Fruit, Banana, Mango, Pineapple by Peeled Snacks	325	2.5	80.0	0.0	ONB		40|0.5 cup	43i1
+0187813000301	Nutrient Dense Vegetarian Teff Macaroni & Cheese Superfood by Gabriella's Kitchen	124	4.8	15.2	4.8	ONB		250|250 g	43nt
+0186852001287	Coffee Cookie Crumble Gelato Layers by Talenti	261	4.5	36.9	11.7	ONB		111|111 g	43uz
+0186852000433	Old World Eggnog Special Batch Gelato, Old World Eggnog by Talenti	188	3.1	25.0	8.6	ONB		128|128 g	43w5
+0185255000460	Crispy Fruit All Banana by Crispy Green	400	6.7	86.7	0.0	ONB		15|1 bag	44jy
+0184500000828	Organic Bars by 18 Rabbits	444	6.7	62.2	20.0	ONB		45|1 bar	45r1
+0186905000021	Lefty's Spices, Llc, Bbq Sauce, Mild by Lefty's Spices	147	0.0	38.2	0.0	ONB		34|2 tbsp	45x2
+0187749000024	High Country Orchards, Polisade Peach Amaretto Preserves by High Country Orchards L.L.C.	125	0.0	35.0	0.0	ONB		20|1 tbsp	465r
+0184739001917	Fruity Water Apple by Hint	0	0.0	0.0	0.0	ONB		200|1 box	4664
+0181945000833	Wholehearted Heaven Almond Butter + Carob Macrobar, Almond Butter + Carob by Go Macro	404	7.0	63.2	15.8	ONB		57|57 g	46lh
+0186435000164	Primo, Preserves, Berry Pasilla by Primo Specialty Foods	200	0.0	42.9	0.0	ONB		14|14 g	46m4
+0183543000536	Dennymike's Seasonings, Cow Bell Hell Slightly Spicy Red Meat Seasoning by Dennymike's 'Cue Stuff	0	0.0	0.0	0.0	ONB		0.8|0.8 g	479n
+0189235000167	Cin-sational Rub by Cin Chili	455	0.0	90.9	0.0	ONB		1.1|1.1 g	47em
+0187471000064	Fiber Dlish Orange Cranberry by Nugo	333	6.7	68.9	6.7	ONB		45|45 g	47fn
+0184739002150	Blackberry Infused Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	47kh
+0181462000170	Habanero Pepper Jelly by Brimstone Originals	263	0.0	73.7	0.0	ONB		19|1 tbsp	47oc
+0188314000654	Zesty Rice & Beans by Neilly's	110	3.9	21.6	1.1	ONB		283|283 g	47os
+0185689000364	High Protein Coffee by Chike	375	62.5	15.6	9.4	ONB		32|2 scoop	1xu3
+0186337000798	Hatch Chile Viniagrette by Cookwell & Company	333	0.0	10.0	33.3	ONB		30|2 tbsp	483t
+0184678000316	Goat's Milk Ice Cream by Laloo's	163	5.4	21.7	6.5	ONB		92|92 g	484u
+0185544000027	Chimichurri Dipping Sauce by Gaucho Ranch	267	0.0	6.7	26.7	ONB		15|1 tbsp	2d95
+0180332000579	180 Snacks, Toasted Coconut Squares by 180 Snacks	500	3.6	53.6	32.1	ONB		28|28 g	48tu
+0184500000033	Organics Granola by 18 Rabbits	517	10.3	51.7	31.0	ONB		29|29 g	4939
+0185055000004	Pork Italian Sausage by Taverrite's	268	21.4	1.8	21.4	ONB		56|56 g	49g8
+0188244000151	Organic Mascobado Cane Sugar by Alter Eco	375	0.0	100.0	0.0	ONB		4|4 g	49ug
+0188201000378	Hickory Harvest Foods, Organics Raw Almonds by Hickory Harvest Foods	571	21.4	21.4	50.0	ONB		28|28 g	4a25
+0185889000560	Organic Butter & Sea Salt Baked Pea Puffs, Butter & Sea Salt by Peeled Snacks	464	14.3	60.7	21.4	ONB		28|1 oz	4a7r
+0180999001506	Popcorn Avocadolicious by Lesser Evil	429	7.1	50.0	21.4	ONB		28|3 cup	4afj
+0186756000034	Mcsweet, Pickled Giardiniera by Mcsweet	83	0.0	20.0	0.0	ONB		30|5 piece	4aue
+0184739000132	Hint, Water Infused With Pear by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	4axh
+0181947000510	Flying Apron, Pecan Cinnamon Roll by Flying Apron Llc	451	5.8	53.8	23.7	ONB		173|173 g	4bi4
+0184678000019	Vanilla Goat Milk Ice Cream by Laloo's	175	5.2	24.7	4.6	ONB		97|0.667 cup	4bn8
+0180411001145	Decadent Chocolate Milk by Sarah Farms	88	2.9	12.1	2.9	ONB		240|240 ml	4buv
+0180855000483	Farm Stand Hatch Chilli by My Brother's Salsa	30	0.0	6.1	0.0	ONB		33|2 tbsp	4cvn
+0183543000529	Dennymike's Seasonings, Sublime Swine Heavenly Pork & Rib Seasoning by Dennymike's 'Cue Stuff	0	0.0	0.0	0.0	ONB		0.8|0.8 g	4cz2
+0184739003409	Clementine Hint Vitamin by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	4d92
+0180999001810	Lesserevil, Buddha Bowl Foods, Popcorn, Avocado-licious by Lesser Evil	429	7.1	57.1	17.9	ONB		28|28 g	4ds3
+0185889000096	Coco Nash Trail Mix + Dark Chocolate by Peeled Snacks	467	10.0	56.7	26.7	ONB		30|0.25 cup	4e7j
+0180855000025	Helen's Rustic Original, Hot by My Brother's Salsa	33	0.0	6.7	0.0	ONB		30|2 tbsp	4ebt
+0189588000029	Organic Fair Trade Jenin Extra Virgin Olive Oil by Canaan Fair Trade Llc.	800	0.0	0.0	93.3	ONB		15|1 tbsp	4ewj
+0186866000528	Seaweed Based Caviar Imitation by Kelp Caviar	27	0.0	0.0	0.0	ONB		15|1 tbsp	4f08
+0183633000682	Sports Drink by The Pickle Juice Company	0	0.0	0.0	0.0	ONB		240|240 ml	4f3l
+0182566000080	1-2-3 Gluten Free, Sugar Cookies Mix by 1-2-3 Gluten Free	364	0.0	86.4	0.0	ONB		22|22 g	4fm3
+0184739002167	Cherry Infused Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	4frx
+0186852000556	Tahitian Vanilla Bean Gelato, Tahitian Vanilla Bean by Talenti	200	4.0	25.0	9.0	ONB		100|0.5 cup	4fyq
+0188201000361	Hickory Harvest Foods, Organics Halves & Pieces Walnuts by Hickory Harvest Foods	700	13.3	3.3	70.0	ONB		30|30 g	4gmc
+0188314001156	Cajun Gumbo & Rice Mix by Neilly's	357	8.9	76.8	1.8	ONB		56|56 g	4h2p
+0180855000445	New Mexican Green Chile by My Brother's Salsa	33	0.0	6.7	0.0	ONB		30|2 tbsp	4hei
+0189990700067	Sour Neon Worms by Garvey	310	7.1	71.4	0.0	ONB		42|42 g	4iwa
+0186852001102	Peanut Butter Vanilla Fudge by Talenti	299	6.0	34.2	16.2	ONB		117|0.667 cup	4iyh
+0187839000323	Chunky Giardiniera by That Pickle Guy	167	0.0	3.3	15.0	ONB		30|2 tbsp	4k9h
+0182065000611	Granite Bay Farms, Spicy Pickled Green Beans by Granite Bay Farms Specialty Foods Llc	50	3.3	10.0	0.0	ONB		30|30 g	4kkg
+0182065000222	Granite Bay Farms, Marinade, Tuscan Lemon Herb by Granite Bay Farms Specialty Foods Llc	312	0.0	0.0	31.2	ONB		16|16 g	4l2r
+0184500000279	Organic Granola Cereal by 18 Rabbits	400	10.3	55.2	17.2	ONB		29|29 g	2wp8
+0188628000579	Hot Dog Sauce by Danny Cash Unlimited	33	0.0	13.3	0.0	ONB		15|15 g	4mxy
+0186852000488	Simply Strawberry by Talenti	175	3.1	26.8	7.2	ONB		97|97 g	4my0
+0187471000293	Fiber Bar by Nugo	311	6.7	66.7	11.1	ONB		45|1 bar	4n6n
+0185255000071	Crispy Green Pineapples by Crispy Green	400	0.0	90.0	0.0	ONB		10|1 bag	4nse
+0189588000289	Olive Oil by Canaan Fair Trade Llc.	800	0.0	0.0	93.3	ONB		15|1 tbsp	4nsm
+0183087000016	Original Zip Sauce by Zip Sauce	29	5.9	0.0	0.0	ONB		17|1 tbsp	4nzw
+0182108000004	Organic Dill Pickles by Real Pickles Cooperative	18	0.0	3.6	0.0	ONB		28|28 g	4p7y
+0181947000664	Flying Apron, Cinnamon Roll, Pecan by Flying Apron Llc	451	5.8	53.8	23.7	ONB		173|173 g	4pcw
+0182783000580	Balsamic Honey Vinegar by Honey Ridge Farms	167	0.0	46.7	0.0	ONB		15|15 ml	4pdv
+0189588000036	Nabali Olive Oil by Canaan Fair Trade Llc.	793	0.0	0.0	93.3	ONB		15|1 tbsp	4pk8
+0185615000314	All Natural Salsa by Good Neighbors Specialty Foods	31	0.0	9.4	0.0	ONB		32|32 g	4puf
+0184706000769	Rick's Picks Snacking Cumin Lime Dill Pickle Spears by Rick's Picks	20	0.0	3.9	0.0	ONB		51|51 g	4qfo
+0186986000590	Red Pepper by Legnano	321	3.6	5.4	32.1	ONB		56|0.25 cup	4qu9
+0187471000491	Chocolate Brownie Soft Baked Delicious Treat Bar by Nugo	311	8.9	66.7	8.9	ONB		45|1 bar	4qwn
+0186852001638	Talenti Mini Gelato Bars by Talenti	209	5.5	22.7	10.9	ONB		110|3 bar	4qyn
+0184014000109	Distilled White Vinegar by Broad Foods Inc	0	0.0	0.0	0.0	ONB		15|15 ml	4r53
+0184420000090	Peanut Butter Egg Chocolate by Waggoner Chocolates	571	14.3	46.4	35.7	ONB		28|28 g	4ris
+0180999001834	Cookie by Lesser Evil	375	10.7	53.6	12.5	ONB		56|2 oz	4rkc
+0187471000378	Delicious Treat Bar by Nugo	356	6.7	66.7	11.1	ONB		45|45 g	4ryx
+0189588000173	Organic Chili Olive Oil by Canaan Fair Trade Llc.	793	0.0	0.0	93.3	ONB		15|1 tbsp	4sju
+0184739001283	Sparkling Water With Cherry Essence by Hint	0	0.0	0.0	0.0	ONB		500|1 bottle	4sjz
+0185814000252	Organic Sprouted Green Lentils by Truroots	385	23.1	64.1	1.3	ONB		39|39 g	4slt
+0183633000026	Food Shot by The Pickle Juice Company	0	0.0	0.0	0.0	ONB		75|2.5 oz	4t3q
+0185689000326	Powdered Peanut Butter by Chike	333	50.0	33.3	12.5	ONB		12|12 g	3sdi
+0187471000545	Peanut Chocolate Chip Soft Baked Delicious Treat Bar by Nugo	356	8.9	64.4	13.3	ONB		45|1 bar	4t8j
+0180855000346	Salsa, Peach Tomatillo, Medium by My Brother's Salsa	83	0.0	23.3	0.0	ONB		30|30 g	4tr2
+0184500000590	Organics Grain Free Granola, Almond, Cashew & Coconut by 18 Rabbits	627	16.7	30.0	53.3	ONB		30|30 g	4ty7
+0183637000503	Eggnog by Sheeder Cloverleaf Dairy	195	3.4	23.7	10.2	ONB		118|118 ml	4tzf
+0180626000735	Cold Brew Coffee With Milk by Stumptown Coffee Roasters	46	0.8	5.8	2.1	ONB		240|240 ml	4v98
+0184739002334	Blueberry Lemon Hint Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	4vb4
+0188314000074	Neilly's Foods, Jollof Rice Mix by Neilly's	171	3.6	37.5	1.2	ONB		56|56 g	4vqe
+0180286000137	Swiss Preserves by Favorit	217	0.0	52.2	0.0	ONB		23|1 tbsp	1z7g
+0184419003347	Nuts for You, Peanut Clusters, Milk Chocolate by Nuts For You	575	15.0	50.0	35.0	ONB		40|40 g	4whx
+0186337000224	Green Chile Stew by Cookwell & Company	36	0.8	7.2	0.4	ONB		125|0.5 cup	4wic
+0186986000606	Black Olive Pesto by Legnano	411	1.8	5.4	42.9	ONB		56|56 g	4wlw
+0180332000005	Nut & Seed Crunch Bar by 180 Snacks	516	16.1	38.7	38.7	ONB		31|31 g	4wn8
+0181947000916	Gluten-free & Vegan Sugar Cookie by Flying Apron Llc	469	2.1	66.7	21.9	ONB		96|96 g	4wo7
+0182741000515	Mediterranean Crackers, Leek & Onion Crackers by Breton Enterprises Inc	506	11.1	61.1	27.8	ONB		18|18 g	4xcy
+0180530000739	Banana Creme Genuine Non Dairy Protein Shake, Banana Creme by Muscle Milk	48	7.6	2.4	1.4	ONB		330|1 carton	4y1m
+0181945000192	Macrobar by Go Macro	400	16.0	56.0	14.0	ONB		25|1 bar	4y20
+0184500000835	Organic Bars by 18 Rabbits	444	6.7	62.2	20.0	ONB		45|1 bar	45r1
+0189588000166	Canaan Fair Trade, Basil Crushed Olive Oil, Basil by Canaan Fair Trade Llc.	800	0.0	0.0	93.3	ONB		15|1 tbsp	4yvv
+0184678000880	Laloos Strawberry Darling Goats Milk Ice Cream by Laloo's	172	4.6	25.3	5.8	ONB		87|0.5 cup	4z1z
+0184739001146	Sparkling Water With Strawberry + Kiwi Essences by Hint	0	0.0	0.0	0.0	ONB		500|500 mlt	4zb0
+0185814000238	Organic Germinated Brown Rice by Truroots	365	7.7	78.8	3.9	ONB		52|0.25 cup	4zcr
+0186003000626	Premium Artisan Popcorn by Gary Poppins Popcorn	500	7.1	60.7	25.0	ONB		28|28 g	1rcs
+0187132009108	West African Red Palm Oil by Everyday Cuisine	929	0.0	0.0	100.0	ONB		14|14 g	4zkk
+0180999001711	That's a Good Cookie by Lesser Evil	393	10.7	48.2	17.9	ONB		56|56 g	4zpl
+0185757000418	Red Gold Sea Salt by Hawaii Kai Corporation	0	0.0	0.0	0.0	ONB		1.4|1.4 g	50af
+0184739001115	Unsweet Sparkling Grapefruit Water by Hint	0	0.0	0.0	0.0	ONB		500|500 ml	50ge
+0184739001139	Sparkling Water With Peach Essence by Hint	0	0.0	0.0	0.0	ONB		500|1 bottle	50vm
+0188314000036	Neilly's Foods, Zesty Rice & Red Beans Mix by Neilly's	282	16.1	55.4	1.2	ONB		56|56 g	51pw
+0184739002532	by Hint	0	0.0	0.0	0.0	ONB		500|1 bottle	285z
+0182503000043	World Foods, Thai Sweet Chili With Kaffir Lime Dipping/ Stir-fry Sauce by World Foods	117	0.0	30.0	0.0	ONB		30|30 ml	524l
+0185814001501	Organic Roasted Garlic Quinoa & Brown Rice Blend, Roasted Garlic by Truroots	171	4.3	30.7	3.6	ONB		140|1 cup	527p
+0187939000193	Gelino, Jelly Candies, Tropical by Gelino	375	0.0	92.5	0.0	ONB		40|40 g	528o
+0186337000996	Bacon Vinaigrette Salad Dressing Bottle by Cookwell & Company	300	3.3	43.3	11.7	ONB		30|2 tbsp	528x
+0180626000377	Cold Brew Coffee With Milk by Stumptown Coffee Roasters	46	0.8	5.8	2.1	ONB		240|240 ml	4v98
+0180332000036	Nutty Rice Bites, Cranberries by 180 Snacks	343	5.7	57.1	10.0	ONB		35|35 g	52bz
+0187595000360	Hot Curry Powder by Rolls Enterprises	0	0.0	0.0	0.0	ONB		0.5|0.5 g	52c7
+0180855000063	Salsa, Medium by My Brother's Salsa	17	0.0	3.3	0.0	ONB		30|2 tbsp	52hb
+0187839000316	Chunky Giardiniera by That Pickle Guy	167	0.0	3.3	15.0	ONB		30|2 tbsp	4k9h
+0180999000516	Lesserevil, Chia Crisps, Baked Crunchy Black Bean Chips, Crunchy Dill Pickle by Lesser Evil	393	14.3	67.9	12.5	ONB		28|28 g	52qv
+0187839000262	Minced Hot Giardiniera by That Pickle Guy	167	0.0	3.3	15.0	ONB		30|2 tbsp	52vs
+0185889000942	Harvest Blend Organic Gently Dried Fruit by Peeled Snacks	500	17.5	50.0	25.0	ONB		40|0.25 cup	53a2
+0184460000036	Mild Indian Curry Sauce by Dulcet	467	0.0	20.0	40.0	ONB		15|15 g	53cb
+0186337000385	Orange Ginger Sesame Dressing by Cookwell & Company	467	0.0	26.7	43.3	ONB		30|30 ml	53pb
+0186852000075	Black Cherry Gelato, Black Cherry by Talenti	202	3.9	27.9	8.5	ONB		129|129 g	53x2
+0186752002087	Snacks 101, the First Baked Popcorn, Baked Popcorn, Sea Salt by Snacks101	532	7.1	57.1	28.6	ONB		28|1 oz	540f
+0180127000500	Zico, Natural Pure Premium Coconut Water From Concentrate by Zico	17	0.0	3.9	0.0	ONB		414|14 oz	541x
+0185889000225	Baked Organic Crunchy Pea Snack by Peeled Snacks	364	18.2	50.0	15.9	ONB		22|1 package	3hgg
+0183633000002	Pickle Juice by The Pickle Juice Company	0	0.0	0.0	0.0	ONB		240|8 oz	3ouq
+0189270000023	Fire Roasted Salsa by Salsa	18	0.0	3.6	0.0	ONB		28|28 g	3lue
+0180332000760	Cranberry Pomegranate by 180 Snacks	500	10.7	50.0	32.1	ONB		28|28 g	54mi
+0184706000028	Mean Beans Spicy Green Bean Pickles by Rick's Picks	71	3.6	14.3	0.0	ONB		28|1 oz	551c
+0185255000248	Crispy Fruit Tangerine by Crispy Green	350	10.0	80.0	0.0	ONB		10|1 bag	55i5
+0186435000157	Primo, Raspberry Habenero Preserves, Mild Heat by Primo Specialty Foods	200	0.0	42.9	0.0	ONB		14|14 g	55v7
+0187471000071	Fiber D'lish by Nugo	333	8.9	66.7	8.9	ONB		45|45 g	56ri
+0184420000250	Waggoner Chocolates, Caramel Corn by Waggoner Chocolates	500	7.1	60.7	28.6	ONB		28|28 g	56ya
+0180855000469	Our House Salsa, Mild by My Brother's Salsa	15	0.0	6.1	0.0	ONB		33|2 tbsp	571g
+0186852000471	Gelato Pop by Talenti	294	4.4	35.3	17.6	ONB		68|68 g	22m4
+0184706000226	Classic Sours Deli Style Pickle Spears by Rick's Picks	18	0.0	3.6	0.0	ONB		28|1 oz	5797
+0181945000437	Gomacro, Thrive, Ancient Seeds Superfood Nut Bar, Almond, Apricot by Go Macro	450	12.5	47.5	25.0	ONB		40|40 g	57bs
+0186337000828	Bock & Brown Sugar Marinade by Cookwell & Company	100	0.0	20.0	0.0	ONB		15|1 tbsp	58aw
+0180855000384	Corn Tortilla Chips by My Brother's Salsa	500	7.1	67.9	25.0	ONB		28|28 g	58de
+0186852000143	Banana Chocolate Swirl Gelato, Banana Chocolate by Talenti	207	3.0	31.1	8.2	ONB		135|135 g	58o8
+0182108000080	Organic Garlic Kraut by Real Pickles Cooperative	33	3.3	3.3	0.0	ONB		30|30 g	58tu
+0180999000530	Lesserevil, Chia Crisps, Black Bean Chips, Feta and Black Olive by Lesser Evil	393	14.3	67.9	12.5	ONB		28|28 g	58w1
+0185255000231	No Sugar Added 100% Freeze-dried Tangerine Crispy Fruit, Tangerine by Crispy Green	350	10.0	80.0	0.0	ONB		10|1 bag	58wy
+0186866000542	Kelp Caviar, Seaweed-based Caviar Imitation, Ginger by Kelp Caviar	27	0.0	0.0	0.0	ONB		15|1 tbsp	58zw
+0185544000416	Dulce De Leche Whit Chocolate by Gaucho Ranch	307	7.1	57.1	3.6	ONB		28|1 tbsp	5996
+0186852001539	Caramel Pretzel Blondie by Talenti	240	4.0	30.4	11.2	ONB		125|0.667 cup	59hc
+0186013001255	Red, White and Blue Italian Ice by Philadelphia	116	0.0	28.7	0.0	ONB		129|0.667 cup	59mg
+0187839000415	Olive Muffalata by That Pickle Guy	167	0.0	6.7	15.0	ONB		30|2 tbsp	1ox9
+0188314000661	Chicken Jambalaya by Neilly's	95	6.0	14.8	1.2	ONB		283|283 g	5anq
+0182108000028	Organic Kimchi by Real Pickles Cooperative	33	3.3	3.3	0.0	ONB		30|30 g	5asz
+0180999001421	Lesserevil, Good Cookie, Dark Chocolate Flax by Lesser Evil	375	10.7	50.0	16.1	ONB		56|56 g	5atq
+0182741000492	Sea Salt Crackers, All Natural With Extra Virgin Olive Oil by Breton Enterprises Inc	506	11.1	61.1	22.2	ONB		18|18 g	5av4
+0184420000267	Waggoner Chocolates, Sea Water Taffy by Waggoner Chocolates	375	0.0	90.0	5.0	ONB		40|40 g	5avo
+0186337000897	Glaze by Cookwell & Company	83	0.0	23.3	0.0	ONB		30|30 g	5b5a
+0184419000285	Nut for You, Boston Baked Beans by Nuts For You	450	7.5	75.0	15.0	ONB		40|40 g	5chf
+0185255000613	Freeze-dried Pineapple by Crispy Green	389	0.0	88.9	0.0	ONB		18|1 bag	5cl8
+0185814000665	Ancient Grain Penne Pasta by Truroots	357	7.1	73.2	3.6	ONB		56|56 g	5d0n
+0181536000167	Balthazar, Brioche by Provence	429	10.2	42.9	24.5	ONB		49|49 g	5d9m
+0186986000583	Original Artichoke Pesto by Legnano	286	1.8	5.4	30.4	ONB		56|56 g	5dth
+0186852001294	Banana Caramel Crunch by Talenti	255	4.5	37.3	10.0	ONB		110|110 g	5e5c
+0184420000106	Caramel Butter Pecan Egg by Waggoner Chocolates	500	3.6	75.0	21.4	ONB		28|28 g	5eaf
+0180923000094	Veracruzana Sauce by Rosa Mexicano Kitchen	33	0.0	6.7	0.0	ONB		15|1 tbsp	5egj
+0186013100132	Rainbow Ice, Cherry, Vanilla, Blueberry by Philadelphia	93	0.0	23.4	0.0	ONB		107|4 oz	5eo2
+0181314000679	Grilled Artichoke by Dotta Foods	36	0.0	7.1	0.0	ONB		28|3 piece	5epe
+0184460000043	Lemon, Mustard & Dill Sauce by Dulcet	400	0.0	13.3	40.0	ONB		15|15 g	5eyl
+0184500000514	Jr. Organic Granola Bar by 18 Rabbits	433	6.7	66.7	16.7	ONB		30|30 g	20c4
+0186986000576	Capers in Brine by Legnano	36	0.0	3.6	0.0	ONB		28|28 g	5f20
+0187595000445	Kerala Curry, Hot Mango Chutney by Rolls Enterprises	143	0.0	38.1	0.0	ONB		21|21 g	5foc
+0186986000439	Vegan Green Pesto Alla Genovese by Legnano	464	3.6	10.7	42.9	ONB		28|28 g	5g01
+0184739001399	Hint, Unsweet Infused Water, Apple Peat by Hint	0	0.0	0.0	0.0	ONB		474|16 oz	5hah
+0185738001243	Sugarfree Gum by Fresh Blast	250	0.0	50.0	0.0	ONB		2|1 piece	5heh
+0185689000395	High Protein Coffee by Chike	375	62.5	15.6	9.4	ONB		32|2 scoop	1xu3
+0182065000833	Granite Bay Farms, Tri-tip and Brisket Rub by Granite Bay Farms Specialty Foods Llc	0	0.0	0.0	0.0	ONB		0.6|0.6 g	5hmr
+0182108000073	Organic Beets by Real Pickles Cooperative	17	0.0	3.3	0.0	ONB		30|30 g	5hps
+0185889000300	White Cheddar Baked Pea Crisps, White Cheddar by Peeled Snacks	393	14.3	50.0	16.1	ONB		28|1 oz	5iqt
+0183543000277	Hot'n Nasty Bbq Sauce by Dennymike's 'Cue Stuff	143	2.9	34.3	0.0	ONB		35|35 g	5j1b
+0180332000135	180 Snacks, Pistachio Trail Mix Crunch by 180 Snacks	536	17.9	35.7	42.9	ONB		28|0.25 cup	5j2a
+0185814001358	Organic Sprouted Rice & Quinoa Medley by Truroots	368	7.9	79.0	2.6	ONB		38|0.333 cup	5jo6
+0184500000415	Organic Granola Bar by 18 Rabbits	407	6.7	63.3	16.7	ONB		30|30 g	21fx
+0182065000604	Granite Bay Farms, Asparagus Pickled, Garlic by Granite Bay Farms Specialty Foods Llc	33	3.3	3.3	0.0	ONB		30|3 spear	5k49
+0181947000626	Flying Apron, Chocolate Chip Cookie by Flying Apron Llc	485	3.0	57.6	27.3	ONB		33|33 g	5ke3
+0182108000042	Organic Ginger Carrots by Real Pickles Cooperative	33	0.0	3.3	0.0	ONB		30|30 g	5knj
+0185757000432	Black Lava Sea Salt by Hawaii Kai Corporation	0	0.0	0.0	0.0	ONB		1.4|1.4 g	5l32
+0186852001157	Ginger Matcha Organic Gelato, Ginger Matcha by Talenti	178	3.1	24.0	7.8	ONB		129|129 g	5l4m
+0180127000852	Zico, Coconut Water, Chocolate, Chocolate by Zico	27	0.0	5.6	0.4	ONB		414|414 ml	5l62
+0184419003286	Nuts for You, Burnt Caramel Dark Chocolate Almonds by Nuts For You	533	10.0	46.7	36.7	ONB		30|30 g	5l95
+0186337000163	Tomato Basil Soup by Cookwell & Company	78	1.2	4.5	6.1	ONB		245|1 cup	5la4
+0184460000166	Mild Indian Curry Ketchup by Dulcet	250	0.0	25.0	15.6	ONB		16|16 g	5lae
+0180626000971	Cold Brew Coffee Roasters by Stumptown Coffee Roasters	62	0.4	5.8	4.2	ONB		240|240 ml	5le3
+0182065000826	Granite Bay Farms, Italian Seasoning by Granite Bay Farms Specialty Foods Llc	0	0.0	0.0	0.0	ONB		1|1 g	5lhm
+0185689000418	High Protein Coffee by Chike	375	62.5	15.6	9.4	ONB		32|2 scoop	1xu3
+0187595000209	Kerala Curry, Hot Vindaloo Curry Sauce by Rolls Enterprises	118	1.5	7.3	8.8	ONB		68|68 g	5mci
+0182108000035	Organic Red Cabbage by Real Pickles Cooperative	33	3.3	3.3	0.0	ONB		30|30 g	5mic
+0185889000379	Gently Dried Organic Chili Mango by Peeled Snacks	325	5.0	72.5	0.0	ONB		40|40 g	5mjw
+0182308201706	Gluten Free Brownie Fidge Mix by Cherrybrook Kitchen	368	5.3	79.0	7.9	ONB		38|38 g	5mwr
+0186435000140	Primo, Blueberry Jalapeno Preserves by Primo Specialty Foods	200	0.0	42.9	0.0	ONB		14|14 g	5n38
+0185889000232	Organic Garden Herb Baked Pea Crisps, Garden Herb by Peeled Snacks	393	17.9	50.0	16.1	ONB		28|1 oz	5n90
+0184420000823	Waggoner Chocolates, Spring Buckeyes - Quality Chocolates by Waggoner Chocolates	531	8.8	53.1	31.0	ONB		11.3|11.3 g	5nh2
+0181457000062	Big Island Bees, Organic Hawaiian Honey, Lehua & Cinnamon by Big Island Bees	333	0.0	81.0	0.0	ONB		21|21 g	5ny4
+0187749000055	High Country Orchards, Palisade Bing Cherry Preserves by High Country Orchards L.L.C.	125	0.0	35.0	0.0	ONB		20|1 tbsp	5o09
+0180626000360	Cold Brew Coffee With Milk by Stumptown Coffee Roasters	46	0.8	5.8	2.1	ONB		240|240 ml	4v98
+0183543000987	Dennymike's, Savory Seafood Seasoning by Dennymike's 'Cue Stuff	0	0.0	0.0	0.0	ONB		0.8|0.8 g	5p1b
+0186852001300	Coconut Chocolate Cookie by Talenti	268	1.6	35.8	14.6	ONB		123|0.667 cup	5p22
+0186905000069	Bbq Sauce by Lefty's Spices	147	0.0	38.2	0.0	ONB		34|2 tbsp	5p3o
+0184706000776	Rick's Picks Snacking Garlic Dill Spears by Rick's Picks	20	0.0	3.9	0.0	ONB		51|51 g	5p6g
+0184706000097	Smokra by Rick's Picks	43	0.0	8.7	0.0	ONB		23|23 g	5pa9
+0185889000386	Organic Apple Gently Dried Fruit, Apple by Peeled Snacks	343	0.0	85.7	0.0	ONB		35|1 bag	5pnm
+0181683000652	La Molienda by Fabi-Saa	200	1.1	48.9	0.0	ONB		90|90 g	5pua
+0186337000316	Hatch Tomatillo Salsa by Cookwell & Company	33	0.0	6.7	0.0	ONB		30|2 tbsp	5py3
+0181945000994	Apple Cinnamon Morning Harvest Macrobar, Apple Cinnamon by Go Macro	407	8.5	57.6	17.0	ONB		59|59 g	5q1u
+0183543000284	Dennymike's, Mesquite Madness Bbq Sauce by Dennymike's 'Cue Stuff	143	0.0	34.3	0.0	ONB		35|35 g	5q2d
+0185814000276	Organic Chia Seeds by Truroots	500	18.8	37.5	31.2	ONB		32|32 g	5q6p
+0184420000212	Waggoner Chocolates, Gummie Bears Candy by Waggoner Chocolates	321	3.6	64.3	0.0	ONB		28|28 g	5q77
+0184460000029	Essential Balsamic Sauce & Dressing by Dulcet	567	0.0	13.3	56.7	ONB		30|30 g	5qa6
+0185814001587	Organic Just Green Pea Fusilli Pasta by Truroots	339	20.3	54.2	1.7	ONB		59|59 g	5qmh
+0189588000661	Freekeh Organic and Fair by Canaan Fair Trade Llc.	352	12.5	60.0	4.5	ONB		40|0.25 cup	5qz7
+0181775000157	Alfajorea by Buenos Aires Pastries	381	3.2	58.1	16.1	ONB		31|31 g	5r0c
+0186337000743	Asian Ginger Vinaigrette by Cookwell & Company	233	0.0	6.7	20.0	ONB		30|30 ml	5rlt
+0184739002129	Mango by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	5ryo
+0181314000013	Cherry Peppers Spicy & Sweet by Dotta Foods	67	0.0	20.0	0.0	ONB		30|4 piece	5rz1
+0184420000076	Peanut Butter Egg Chocolate by Waggoner Chocolates	571	14.3	46.4	35.7	ONB		28|28 g	4ris
+0186905000144	Fish N' Chicken Mix by Lefty's Spices	333	7.4	70.4	0.0	ONB		27|27 g	5swz
+0184419003309	Nuts for You, Lemon Creme White Chocolate Almonds by Nuts For You	567	10.0	50.0	36.7	ONB		30|30 g	5sy3
+0186752002094	The First Baked Popcorn by Snacks101	529	7.1	57.1	28.6	ONB		28|1 oz	5szb
+0185255000163	Crispy Fruit All Canraloupe by Crispy Green	350	10.0	80.0	0.0	ONB		10|1 bag	5tln
+0184739002174	Watermelon Infused Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	5tma
+0181775000294	Handcrafted Chocolate Cookies by Buenos Aires Pastries	395	5.3	68.4	11.8	ONB		38|1 cookie	5tx4
+0182065000246	Granite Bay Farms, Chipotle Lime Grill Sauce by Granite Bay Farms Specialty Foods Llc	188	0.0	37.5	4.7	ONB		32|32 g	5ufa
+0185544000010	Chimichurri Original Sauce by Gaucho Ranch	300	0.0	6.7	33.3	ONB		15|1 tbsp	5uk2
+0181945000895	Sunflower Butter + Chocolate Macrobar by Go Macro	400	15.4	56.9	13.8	ONB		65|65 g	5us1
+0186905000236	Spicy Fish N' Chicken Mix by Lefty's Spices	340	6.7	73.3	0.0	ONB		15|1 tbsp	5uto
+0187471000019	Fiber Bar by Nugo	311	6.7	66.7	11.1	ONB		45|1 bar	4n6n
+0186013200108	Lemon Italian Ice by Philadelphia	93	0.0	22.5	0.0	ONB		129|129 g	5vkd
+0182741000034	Sun Dried Tomato & Oregano Light & Crispy Texture by Breton Enterprises Inc	368	5.3	84.2	0.0	ONB		19|4 slice	5vpa
+0182741000102	Coarse Mediterranean Sea Salt by Breton Enterprises Inc	0	0.0	0.0	0.0	ONB		1.2|1.2 g	5w00
+0181775000232	Handcrafted Alfajores by Buenos Aires Pastries	436	5.1	59.0	20.5	ONB		39|39 g	5w4m
+0187839000224	Chicago Style Chunky Giardiniera by That Pickle Guy	167	0.0	3.3	15.0	ONB		30|2 tbsp	5wfz
+0186756000089	Pickled Cocktail Onions by Mcsweet	67	0.0	13.3	0.0	ONB		15|1 oz	36fy
+0187471000484	Soft Baked Delicious Treat by Nugo	289	6.7	71.1	6.7	ONB		45|1 bar	5wtt
+0184460000012	Toasted Sesame & Ginger Asian Sauce by Dulcet	375	6.2	25.0	31.2	ONB		16|16 g	5ww7
+0183633000088	Company Food Bxof by The Pickle Juice Company	0	0.0	0.0	0.0	ONB		240|8 fl oz	5wwy
+0186003000947	Premium Artisan Popcorn by Gary Poppins Popcorn	500	7.1	60.7	25.0	ONB		28|28 g	1rcs
+0182741000027	Natural Nectar - Multigrain Cracklebred (gluten-free), 3.5oz (100g) by Breton Enterprises Inc	368	5.3	84.2	0.0	ONB		19|19 g	5xxr
+0180286000144	Swiss Preserves by Favorit	217	0.0	52.2	0.0	ONB		23|1 tbsp	1z7g
+0185814000627	Sprouted Lentil Trio by Truroots	361	25.0	61.1	2.8	ONB		36|36 g	5yww
+0185814001518	Vegetable Medley Quinoa & Brown Rice Blend by Truroots	143	3.6	25.7	2.9	ONB		140|1 cup	5z7n
+0181945000116	Apple Cinnamon Macrobar by Go Macro	424	8.5	62.7	17.0	ONB		59|1 bar	5zja
+0184739001047	Crisp Apple Essence Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	602b
+0183838000029	Lemon Tartlets by Bonne Maman	432	3.6	64.8	18.0	ONB		27.8|2 tartlet	6096
+0181945000871	Cashew Caramel Macrobar by Go Macro	433	18.3	50.0	18.3	ONB		60|1 bar	60rg
+0186852000341	Double Dark Chocolate Gelato by Talenti	241	4.5	32.3	11.3	ONB		133|2 cup	60wj
+0180999001964	Trail Mix Good Cookie by Lesser Evil	339	8.9	44.6	16.1	ONB		56|2 oz	60xj
+0186852000327	Caribbean Coconut Gelato by Talenti	234	3.9	28.9	11.7	ONB		128|0.67 cup	612y
+0180530000746	Cookies 'n Creme Protein Shake by Muscle Milk	52	7.6	2.7	1.4	ONB		330|11 oz	615i
+0181945000055	Almond Butter + Carob Macrobar by Go Macro	404	7.0	63.2	15.8	ONB		57|1 bar	61at
+0181945000222	Peanut Butter Chocolate Chip Protein Pleasure Macrobar Mini by Go Macro	440	16.0	56.0	16.0	ONB		25|1 bar	61dg
+0186852000334	Caramel Cookie Crunch Gelato by Talenti	220	3.9	28.4	10.2	ONB		127|2 cup	6288
+0186852000846	Alphonso Mango Dairy-Free Sorbetto by Talenti	122	0.8	30.5	0.0	ONB		131|2 cup	62es
+0181945000109	Cherries Berries Macrobar by Go Macro	357	7.1	69.6	7.1	ONB		56|1 bar	62gq
+0180999001001	Himalayan Pink Salt Popcorn by Lesser Evil	429	7.1	50.0	21.4	ONB	organic	28|3 cup	jdi
+0181945000062	Peanut Butter Chocolate Chip Macrobar by GoMacro	420	15.9	56.5	15.9	ONB	organic	69|1 bar	jij
+0180999001025	Himalayan Popcorn by Lesser Evil	393	7.1	64.3	10.7	ONB	sweetness	28|2 cup	jsy
+0186852000242	Sea Salt Caramel Ice Cream by Talenti	250	4.7	32.0	10.9	ONB		128|0.67 cup	k6p
+0186852000822	Roman Raspberry Dairy-Free Sorbetto by Talenti	115	0.8	28.5	0.0	ONB	frozen gelato	130|0.67 cup	k6s
+0184739000316	Watermelon Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	k78
+0180127000432	Coconut Water by Zico	26	0.0	6.0	0.0	ONB	electrolyte drink	500|16.9 fl oz	kba
+0184739000309	Blackberry Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	kl8
+0186852000365	Mediterranean Mint Gelato by Talenti	221	3.8	28.2	10.7	ONB		131|0.67 cup	ktj
+0184739001276	Pineapple Water by Hint	0	0.0	0.0	0.0	ONB	unsweetened	474|1 bottle	kw9
+0180530000715	Zero Sugar Chocolate Protein Shake by Muscle Milk	48	7.6	2.7	1.4	ONB	genuine	330|1 carton	kwv
+0186852000389	Madagascan Vanilla Bean Gelato by Talenti	203	3.9	24.2	10.2	ONB		128|0.67 cup	l9a
+0180127000104	Natural Coconut Water by Zico	19	0.0	4.6	0.0	ONB		240|8 oz	m98
+0186852001669	Dark Chocolate Mini Gelato Bars by Talenti	218	3.6	24.6	12.7	ONB		110|3 bar	mef
+0184739002112	Lemon Essence Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	mf8
+0185814000184	Whole Grain Quinoa by Truroots	364	11.4	68.2	5.7	ONB		44|	mgn
+0181945000178	Sunflower Butter + Chocolate Protein Purity Macrobar by Go Macro	415	15.4	58.5	13.8	ONB		65|1 bar	mvc
+0186852001072	Vanilla Fudge Cookie Gelato Layers by Talenti	282	4.5	36.4	13.6	ONB		110|0.67 cup	mwc
+0180999001414	Himalayan Pink Salt Organic Popcorn by Lesser Evil	400	8.0	56.0	14.0	ONB		25|1 portion	n14
+0180187000533	Original Pita Chips by Best Pita	393	10.7	42.9	14.3	ONB		28|	n55
+0180855000087	Our House Salsa, Medium by My Brother's Salsa	15	0.0	6.1	0.0	ONB		33|2 tbsp	n70
+0182136000120	Purified Water With Electrolytes by Aqua Hydrate	0	0.0	0.0	0.0	ONB		473|16 oz	nct
+0186852000495	Coffee Chocolate Chip Gelato by Talenti	241	5.3	27.1	12.8	ONB		133|2 cup	nke
+0180530000821	Vanilla Creme Non Dairy Protein Shake by Muscle Milk	48	7.6	2.1	1.4	ONB		330|11 oz	nkm
+0183201000076	Granola Maine by Naked Granola	487	9.7	50.0	26.3	ONB		30|0.25 cup	nso
+0186852000372	Sicilian Pistachio Gelato by Talenti	229	5.1	25.4	11.9	ONB		118|0.67 cup	o5g
+0180530000890	Strawberries 'n Creme Non Dairy Protein Shake by Muscle Milk	48	7.6	2.4	1.4	ONB		330|11 oz	obm
+0183838000012	Raspberry Tartlets by Bonne Maman	400	0.0	70.0	13.3	ONB		30|2 tartlet	oih
+0187471000156	Fiber D'Lish Chocolate Brownie Bar by Nugo	311	8.9	66.7	8.9	ONB		45|1 bar	ojt
+0181945000154	Banana + Almond Butter Prolonged Power Macrobar by Go Macro	431	16.9	53.8	18.5	ONB		65|1 bar	on5
+0186852001553	Salted Chocolate Churro Gelato Pairings by Talenti	226	4.0	31.4	9.7	ONB		124|0.67 cup	p2k
+0186852001126	Mint Fudge Cookie Gelato Layers by Talenti	277	4.5	35.7	13.4	ONB		112|0.67 cup	p2v
+0180999000288	Strawberry Beet Lil’ Puffs by Lesser Evil	429	14.3	57.1	21.4	ONB		7|23 puff	p7c
+0186852000310	Belgian Chocolate Gelato by Talenti	220	4.5	30.3	9.1	ONB		132|2 cup	pbd
+0186852001140	Oak-Aged Vanilla Organic Gelato by Talenti	186	3.1	24.0	8.5	ONB		129|2 cup	plv
+0184739000163	Grapefruit Mango Infused Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	po7
+0181945000147	Peanut Butter Protein Replenishment Macrobar by Go Macro	431	16.9	55.4	16.9	ONB		65|1 bar	po8
+0184739001573	Cherry Essence Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	q5d
+0180127000395	Premium Chocolate Coconut Water Beverage by Zico	29	0.0	5.4	0.4	ONB		240|8 oz	qfh
+0185814000269	Sprouted Quinoa by Truroots	412	11.8	74.5	7.8	ONB		51|0.25 cup	r8n
+0186852001263	Dark Chocolate Dairy-Free Sorbetto by Talenti	179	2.2	29.8	7.5	ONB		134|2 cup	rba
+0186852000617	Black Raspberry Chocolate Chip Gelato by Talenti	247	4.1	28.9	13.4	ONB		129|0.5 cup	rvi
+0184739001405	Black Raspberry Infused Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	rw6
+0183201000014	Naked Granola by Naked Granola	460	8.7	50.0	24.3	ONB		30|0.25 cup	siv
+0184739000118	Strawberry Kiwi Infused Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	t5u
+0187471000170	Chocolate Brownie Bar by Nugo	333	6.7	66.7	10.0	ONB		45|1 bar	tcn
+0180999000578	Celestial Cheddar Lil Puffs by Lesser Evil	429	14.3	57.1	21.4	ONB		7|25 puff	toj
+0186852001645	Roman Raspberry Mini Sorbetto Bars by Talenti	100	0.7	26.4	0.0	ONB		140|3 bar	u26
+0184739001061	Peach Essence Water by Hint	0	0.0	0.0	0.0	ONB		474|1 each	u9v
+0180127000005	Zico, 100% Natural Premium Coconut Water by Zico	18	0.0	4.5	0.0	ONB		330|	utm
+0188314000975	Tostones Plantain Patties by Neilly's	371	0.0	0.0	32.1	ONB		28|	uyb
+0188314000104	Neilly's Foods, Brown Rice Jambalaya Mix by Neilly's	171	3.6	35.7	1.8	ONB		56|	wzf
+0184739002235	Hint by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	x10
+0185814001266	Organic Quinoa by Truroots	364	11.4	68.2	5.7	ONB		44|	x6c
+0187839000217	Hot Giardiniera by That Pickle Guy	167	0.0	3.3	15.0	ONB		30|2 tbsp	x81
+0187839000279	Minced Giardiniera by That Pickle Guy	167	0.0	3.3	15.0	ONB		30|2 tbsp	xx9
+0187471000002	Soft-baked Fiber Bar by Nugo	289	6.7	71.1	6.7	ONB		45|	y85
+0184739001627	Cherry Blackberry Hint by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	ye1
+0181775000171	Mini Alfajores by Buenos Aires Pastries	381	3.1	59.4	15.6	ONB		32|	yx3
+0187595000575	Kerala Curry, Curried Lemon Chutney by Rolls Enterprises	83	0.0	16.7	0.0	ONB		6|	za0
+0185889000188	Organic Mango Gently Dried Fruit, Mango by Peeled Snacks	314	5.7	71.4	0.0	ONB		35|1 bag	znc
+0188314000623	Beef and Vegetables Empanada by Neilly's	182	8.1	15.2	10.1	ONB		99|	10wp
+0186852001188	Gelato With Less Sugar Lemon Bar, Lemon by Talenti	143	3.6	31.2	6.2	ONB		112|	111s
+0184706000363	Rick's Picks, Garlic Dill Pickles by Rick's Picks	0	0.0	0.0	0.0	ONB		28|	11qi
+0180530000722	Muscle Milk by Muscle Milk	48	7.6	2.1	1.4	ONB		330|1 carton	11qj
+0184739001924	Water Infused With Cherry Essence by Hint	0	0.0	0.0	0.0	ONB		200|1 box	11sm
+0186756000027	Mcsweet, Pickled Dilly Beans by Mcsweet	100	0.0	23.3	0.0	ONB		30|1 oz	12cq
+0180855000018	Medium Helen's Rustic Original by My Brother's Salsa	15	3.0	3.0	0.0	ONB		33|2 tbsp	12fw
+0182801000516	Earl Grey Tea T-stick by Emprez	0	0.0	0.0	0.0	ONB		1.9|	12rz
+0188201000347	Hickory Harvest Foods, Organic Roasted and Salted Peanuts by Hickory Harvest Foods	567	23.3	16.7	46.7	ONB		30|	12uz
+0184706000356	Rick's Picks, Pickles, Spicy by Rick's Picks	0	0.0	0.0	0.0	ONB		28|	12zk
+0186852000631	Talenti, Gelato, German Chocolate Cake by Talenti	240	4.0	32.0	11.0	ONB		100|0.5 cup	13cd
+0180085000000	Sunflower Seeds by Wild Dutchman Sunflower Seeds	283	11.7	10.0	25.0	ONB		60|	13mk
+0180332000029	Nutty Rice Bites With Blueberries by 180 Snacks	200	2.9	37.1	7.1	ONB		35|	141k
+0185814000085	Tru Roots, Organic Multigrain Pilaf Curry Rice by Truroots	367	13.3	75.0	1.7	ONB		60|	1450
+0184420000021	Dark Chocolate by Waggoner Chocolates	536	3.6	60.7	32.1	ONB		28|	14au
+0180855000162	Fire Roasted Salsa by My Brother's Salsa	33	0.0	6.7	0.0	ONB		30|2 tbsp	14bm
+0185255000569	Crispy Fruit by Crispy Green	375	8.3	83.3	0.0	ONB		12|1 bag	14er
+0186435000218	Primo, Holiday Spread, Pumpkin by Primo Specialty Foods	107	0.0	35.7	0.0	ONB		14|1 tbsp	14wu
+0185814001150	Fair Trade Sprouted Quinoa Trio by Truroots	412	11.8	72.6	7.8	ONB		51|	15cx
+0182308201652	Gluten Free Dreams Pancake & Waffle Mix by Cherrybrook Kitchen	333	4.2	79.2	0.0	ONB		24|	16mi
+0180999000509	Southern Barbecue, Baked Crunchy Black Bean Chips by Lesser Evil	393	14.3	71.4	12.5	ONB		28|	172v
+0180855000353	Cranberry Orange Salsa, Medium by My Brother's Salsa	133	3.3	33.3	0.0	ONB		30|	177d
+0185889000553	Organic Aged Parmesan Baked Pea Puffs, Aged Parmesan by Peeled Snacks	464	14.3	60.7	21.4	ONB		28|1 oz	17pu
+0185544000355	Dulce De Leche Milk Caramel Dip & Breadsticks by Gaucho Ranch	367	6.7	61.7	10.0	ONB		60|	17vf
+0187471000309	Fiber Dlish Blueberry Cobbler by Nugo	333	6.7	68.9	6.7	ONB		45|	18at
+0186852001171	Brown Butter Caramel Organic Gelato, Brown Butter Caramel by Talenti	188	3.0	27.8	7.5	ONB		133|	18ec
+0184706000349	Rick's Picks, Sweet Pickles by Rick's Picks	36	0.0	7.1	0.0	ONB		28|	18w0
+0185814000610	Sprouted Rice Trio by Truroots	370	8.7	78.3	4.3	ONB		46|	18z2
+0182801000523	Lemon Green Tea T-stick by Emprez	0	0.0	0.0	0.0	ONB		1.9|	19js
+0184706000042	Aromatic Pickled Beets by Rick's Picks	107	3.6	21.4	0.0	ONB		28|	19qr
+0186013200658	Sundae Cup Vanilla Ice Cream by Philadelphia	209	2.7	35.1	6.1	ONB		148|	1akw
+0184706000325	Zesty Relish With Dill by Rick's Picks	36	0.0	7.1	0.0	ONB		14|1 tbsp	1amm
+0180411000797	Chocolate 1% Lowfat Milk by Sarah Farms	67	3.3	10.4	1.0	ONB		240|1 cup	1av4
+0187839000408	Classic Olive Muffalata by That Pickle Guy	167	0.0	6.7	15.0	ONB		30|2 tbsp	1b8i
+0185889000447	Dried Apple -2-the-core by Peeled Snacks	314	2.9	77.1	0.0	ONB		35|	1bgi
+0188201000354	Hickory Harvest Foods, Organics Roasted & Salted Cashews by Hickory Harvest Foods	567	16.7	30.0	46.7	ONB		30|	1biv
+0182308201768	Carrot Cake Mix by Cherrybrook Kitchen	370	3.4	84.1	0.0	ONB		29.7|	1bs9
+0180127000647	Hydrate by Zico	12	0.0	3.0	0.0	ONB		500|16.9 fl oz	1c0f
+0185255000118	100% Freeze-dried Banana by Crispy Green	400	6.7	86.7	0.0	ONB		15|1 bag	1cp0
+0186337000606	Mojo Marinade + Dressing by Cookwell & Company	433	0.0	6.7	46.7	ONB		30|2 tbsp	1d6a
+0185889000102	Organic Mango Staycation Trail Mix With Dark Chocolate by Peeled Snacks	400	10.0	60.0	20.0	ONB		30|	1dc6
+0186905000083	Spices Fish N Chicken Mix by Lefty's Spices	300	13.3	66.7	0.0	ONB		15|1 tbsp	1eav
+0182308220011	Gluten Free Chocolate Cake Mi by Cherrybrook Kitchen	345	1.8	85.4	0.9	ONB		55|	1elq
+0184739002648	Hint Variety Pack by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	1es5
+0185689000425	High Protein Vanilla Iced Coffee by Chike	400	66.7	10.0	10.0	ONB		30|2 scoop	1etm
+0186852001522	Bownbon Fudge Browine by Talenti	218	4.0	29.8	9.7	ONB		124|0.667 cup	1f5h
+0184739002525	Hint Water by Hint	0	0.0	0.0	0.0	ONB		360|12 oz	1fud
+0184739003461	Coconut Hint Vitamin by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	1fxm
+0186852000792	Chocolate Chip by Talenti	232	4.0	27.3	12.1	ONB		99|	1g9f
+0187471000422	Soft-baked Fiber Bar by Nugo	289	6.7	71.1	6.7	ONB		45|	y85
+0184739002556	Strawberry Lemon by Hint	0	0.0	0.0	0.0	ONB		474|	1hva
+0184739000156	Hint Peppermint by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	1i67
+0184420000458	Waggoner Chocolates, Buckeye Gift Tin, Real Chocolate and Creamy Peanut Butter by Waggoner Chocolates	545	18.2	36.4	40.9	ONB		11|1 piece	1i8w
+0186852000785	Talenti, Sorbetto, Alphonso Mango by Talenti	130	1.0	33.0	0.0	ONB		100|	1i9k
+0180530000845	Non-dairy Protein Shake by Muscle Milk	52	7.6	2.7	1.4	ONB		330|11 fl oz	1is0
+0188314000647	Neilly's, Global Cuisine, Chicken Stew & Rice, Caribbean Style by Neilly's	95	6.0	14.8	1.4	ONB		283|10 oz	1izd
+0182136000014	Purified Water With Electrolytes by Aqua Hydrate	0	0.0	0.0	0.0	ONB		473|16 oz	nct
+0184420000243	Waggoner Chocolates, Corn, Caramel by Waggoner Chocolates	500	3.6	67.9	21.4	ONB		28|	1jbt
+0189990548201	Huckleberry's Farm, Pistachios Chilli-lemon, Jalapeno, Lemon Salt, Tequila by Garvey	571	14.3	28.6	46.4	ONB		28|	1k4j
+0184014000024	Distilled White Vinegar 5% Acidity by Broad Foods Inc	0	0.0	0.0	0.0	ONB		15|	1k9l
+0186852001461	Honey Graham Gelato by Talenti	219	3.9	28.9	10.2	ONB		128|0.667 cup	1kzr
+0180530000838	Non Dairy Protein Shake, Banana Creme by Muscle Milk	48	7.6	2.4	1.4	ONB		330|11 fl oz	1lut
+0186852000136	Gelato by Talenti	230	5.0	25.0	13.0	ONB		100|0.5 cup	13ux
+0185255000606	Crispy Fruit by Crispy Green	375	8.3	83.3	0.0	ONB		12|1 bag	14er
+0187471000361	Fiber Dlish Blueberry Cobbler by Nugo	333	6.7	68.9	6.7	ONB		45|	18at
+0187839000453	Classic Olive Muffalata by That Pickle Guy	167	0.0	6.7	15.0	ONB		30|2 tbsp	1b8i
+0185814000214	Organic Quinoa by Truroots	364	11.4	68.2	5.7	ONB		44|	x6c
+0187839000378	Minced Giardiniera by That Pickle Guy	167	0.0	3.3	15.0	ONB		30|2 tbsp	xx9
+0184739002044	Blackberry Water by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	kl8
+0185255000583	Crispy Fruit by Crispy Green	375	8.3	83.3	0.0	ONB		12|1 bag	14er
+0185255000156	Crispy Fruit by Crispy Green	375	8.3	83.3	0.0	ONB		12|1 bag	14er
+0184739001948	Hint by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	x10
+0180530000814	Muscle Milk by Muscle Milk	48	7.6	2.1	1.4	ONB		330|1 carton	11qj
+0186852000648	Gelato by Talenti	230	5.0	25.0	13.0	ONB		100|0.5 cup	13ux
+0182136000465	Purified Water With Electrolytes by Aqua Hydrate	0	0.0	0.0	0.0	ONB		473|16 oz	nct
+0181945000802	Peanut Butter Chocolate Chip Macrobar by GoMacro	420	15.9	56.5	15.9	ONB	organic	69|1 bar	jij
+0185255000576	Crispy Fruit by Crispy Green	375	8.3	83.3	0.0	ONB		12|1 bag	14er
+0185255000378	Crispy Fruit by Crispy Green	375	8.3	83.3	0.0	ONB		12|1 bag	14er
+0180085000017	Sunflower Seeds by Wild Dutchman Sunflower Seeds	283	11.7	10.0	25.0	ONB		60|	13mk
+0180530000791	Muscle Milk by Muscle Milk	48	7.6	2.1	1.4	ONB		330|1 carton	11qj
+0184739002518	Pineapple Water by Hint	0	0.0	0.0	0.0	ONB	unsweetened	474|1 bottle	kw9
+0186852000679	Gelato by Talenti	230	5.0	25.0	13.0	ONB		100|0.5 cup	13ux
+0185255000149	Crispy Fruit by Crispy Green	375	8.3	83.3	0.0	ONB		12|1 bag	14er
+0186852000723	Gelato by Talenti	230	5.0	25.0	13.0	ONB		100|0.5 cup	13ux
+0180127000371	Coconut Water by Zico	26	0.0	6.0	0.0	ONB	electrolyte drink	500|16.9 fl oz	kba
+0185889000652	Organic Mango Gently Dried Fruit, Mango by Peeled Snacks	314	5.7	71.4	0.0	ONB		35|1 bag	znc
+0186852000945	Gelato by Talenti	230	5.0	25.0	13.0	ONB		100|0.5 cup	13ux
+0182136000236	Purified Water With Electrolytes by Aqua Hydrate	0	0.0	0.0	0.0	ONB		473|16 oz	nct
+0181775000133	Mini Alfajores by Buenos Aires Pastries	381	3.1	59.4	15.6	ONB		32|	yx3
+0186852000099	Gelato by Talenti	230	5.0	25.0	13.0	ONB		100|0.5 cup	13ux
+0185255000101	Crispy Fruit by Crispy Green	375	8.3	83.3	0.0	ONB		12|1 bag	14er
+0184739002266	Hint by Hint	0	0.0	0.0	0.0	ONB		474|1 bottle	x10
+0187839000361	Minced Giardiniera by That Pickle Guy	167	0.0	3.3	15.0	ONB		30|2 tbsp	xx9
+0182136000021	Purified Water With Electrolytes by Aqua Hydrate	0	0.0	0.0	0.0	ONB		473|16 oz	nct

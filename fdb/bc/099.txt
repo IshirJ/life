@@ -1,0 +1,71 @@
+0999482000021	Whole Foods Market, Butter Toffee Almonds by Whole Foods Market	533	13.3	53.3	33.3	ONB		30|12 piece	1n3p
+0999482000342	Whole Foods Market, Dried Cranberries Juice Sweetened by Whole Foods Market	325	0.0	85.0	1.2	ONB		40|0.333 cup	1nxe
+0999995167259	Fully Cooked Spiral-sliced Smoked Premium Ham With Natural Juices by High Liner Foods	143	23.2	1.8	1.8	ONB		56|2 oz	1uv4
+0999482000571	Whole Foods Market, Fig Bars by Whole Foods Market	321	3.6	64.3	3.6	ONB		28|1 bar	21dh
+0999482001639	Whole Foods Market, Unsweetened Cranberries by Whole Foods Market	417	0.0	100.0	0.0	ONB		6|0.25 cup	251l
+0999482000762	Dark Chocolate Covered Walnuts by Whole Foods Market	536	10.7	35.7	50.0	ONB		28|1 oz	2dd0
+0999482001462	Whole Foods Market, Organic Raw Brazil Nuts by Whole Foods Market	650	15.0	12.5	67.5	ONB		40|0.25 cup	2gkc
+0990662004785	Newman's Own, Lite Raspberry & Walnut Dressing, Raspberry & Walnut by Newman's Own	233	0.0	23.3	16.7	ONB		30|2 tbsp	2i8o
+0999482001325	Raw Macadamias by Whole Foods Market	714	7.1	14.3	75.0	ONB		28|16 piece	2jvp
+0999482000410	Sliced Mango by Whole Foods Market	316	5.3	76.3	0.0	ONB		38|0.333 cup	2t10
+0999482001523	Whole Foods Market, Organic Pine Nuts by Whole Foods Market	650	15.0	15.0	70.0	ONB		20|2 tbsp	2vo4
+0999482000267	Whole Foods Market, Organic Coconut by Whole Foods Market	688	6.2	25.0	62.5	ONB		16|2 tbsp	35pf
+0999482000427	Whole Foods Market, Sweetened Mango Slices by Whole Foods Market	275	0.0	62.5	0.0	ONB		40|5 piece	369d
+0993083929910	Biskitop, Assorted Delicious Wafer Sticks, Strawberry, Vanilla Milk, Cappuccino, Chocolate by Biskitop	512	4.3	68.0	24.8	ONB		100|3.53 oz	38eq
+0994171101294	Luwak, White Koffie, Premium Instant Coffee by Pt. Javaprima Abadi	550	5.0	75.0	15.0	ONB		20|20 g	39p8
+0999482000359	Organic Currants by Whole Foods Market	275	5.0	75.0	0.0	ONB		40|0.25 cup	3ajv
+0999482000960	Whole Foods Market, Roasted & Salted Pistachios by Whole Foods Market	571	21.4	32.1	42.9	ONB		28|0.25 cup	3b4c
+0999482000168	Whole Foods Market, Wasabi Peas by Whole Foods Market	429	21.4	64.3	10.7	ONB		28|0.33 cup	3b4y
+0999482000298	Whole Foods Market, Organic Apple Rings by Whole Foods Market	325	0.0	80.0	0.0	ONB		40|0.67 cup	3fcg
+0999482000403	Black Mission Figs by Whole Foods Market	300	2.5	72.5	0.0	ONB		40|4 piece	3g7m
+0999482001509	Whole Foods Market, Honey Roasted Peanuts by Whole Foods Market	536	21.4	28.6	42.9	ONB		28|0.25 cup	3j4c
+0999995165859	Sea Cuisine, Wild Pacific Salmon Fillets With a Sweet Honey and Smoky Chipotle Crust, Honey, Chipotle by High Liner Foods	206	15.6	16.2	8.1	ONB		160|5.7 oz	3jbq
+0999482000717	Whole Foods Market, Organic Raw Almonds by Whole Foods Market	571	21.4	21.4	50.0	ONB		28|0.25 cup	3khr
+0999482001394	Whole Foods Market, Whole Dried Sweetened Cranberries by Whole Foods Market	350	0.0	90.0	0.0	ONB		40|0.33 cup	3m3z
+0994922422227	Sunflower Oil by Angelino	867	0.0	0.0	100.0	ONB		15|1 tbsp	3p32
+0999482001486	Whole Foods Market, Roasted & Salted Cashews by Whole Foods Market	575	17.5	30.0	50.0	ONB		40|0.25 cup	3red
+0999482000380	Organic Medjool Dates by Whole Foods Market	275	2.5	72.5	0.0	ONB		40|2 piece	3wlr
+0999562060723	Chocome, Dark Chocolate by Chocome Kft.	513	7.7	41.0	35.9	ONB		39|3 square	3yv7
+0999482000625	Whole Foods Market, Politically Incorrect Mix by Whole Foods Market	536	17.9	42.9	35.7	ONB		28|0.25 cup	43bh
+0999482001479	Whole Foods Market, Organic Raw Cashew by Whole Foods Market	550	17.5	30.0	45.0	ONB		40|0.25 cup	46gw
+0999482001592	Roasted & Salted Pepitas by Whole Foods Market	525	32.5	12.5	42.5	ONB		40|0.25 cup	46sb
+0999482000557	Fig Bars by Whole Foods Market	321	3.6	67.9	7.1	ONB		28|1 bar	47dz
+0999482000205	Whole Foods Market, Butter Toffee Peanuts by Whole Foods Market	475	12.5	62.5	25.0	ONB		40|0.25 cup	4cg4
+0999995165866	High Liner, Sea Cuisine, Flounder, Almond Crusted by High Liner Foods	186	15.0	14.3	7.1	ONB		140|1 fillet	4d87
+0994922352227	Pure Vegetable Oil by Angelino	857	0.0	0.0	100.0	ONB		14|1 tbsp	4fn0
+0999482001578	Nummy Cubbies by Whole Foods Market	308	0.0	66.7	0.0	ONB		39|9 pc	4jyc
+0994504124310	Meiji, Biscuit Sticks Covered With Chocolate Lucky Stick by Meiji	467	6.7	62.2	22.2	ONB		45|1.59 oz	4o6a
+0999482000236	Whole Foods Market, Glazed Walnuts by Whole Foods Market	600	16.0	24.0	52.0	ONB		25|0.25 cup	4qe9
+0999482000175	Whole Foods Market, Almonds by Whole Foods Market	567	23.3	20.0	50.0	ONB		30|30 g	3xgy
+0999562063106	Chocome, Dark Chocolate, Pecans, Cranberry, Freeze-dried Sour Cherry by Chocome Kft.	524	7.1	38.1	38.1	ONB		42|3 square	4s75
+0999482000397	Whole Foods Market, White Figs by Whole Foods Market	300	2.5	72.5	0.0	ONB		40|4 piece	4sf8
+0999482001431	Peach Apricot Bars by Whole Foods Market	290	3.2	64.5	3.2	ONB		31|1 bar	4u6r
+0999482000953	Almonds by Whole Foods Market	571	21.4	21.4	50.0	ONB		28|0.25 cup	4wan
+0999482000229	Whole Foods Market, Glazed Pecans by Whole Foods Market	600	8.0	28.0	56.0	ONB		25|0.25 cup	4z24
+0999482000069	Whole Foods Market, Dried Blueberries by Whole Foods Market	325	0.0	85.0	0.0	ONB		40|0.33 cup	4zr3
+0999995167655	Black Forest Cooked Ham by High Liner Foods	89	16.1	1.8	1.8	ONB		56|2 oz	53ps
+0991672004550	Yuzuya, Citrus Juice by Yuzuya	0	0.0	0.0	0.0	ONB		5|0.2 oz	5471
+0999482001585	Juju Stars by Whole Foods Market	367	0.0	90.0	0.0	ONB		30|6 piece	548b
+0999482000830	Whole Foods, Dried Tart Cherries by Whole Foods Market	325	2.5	85.0	0.0	ONB		40|0.25 cup	5521
+0999482001516	Organic Raw Pecans by Whole Foods Market	679	10.7	14.3	71.4	ONB		28|0.25 cup	56i9
+0999482000373	Dates by Whole Foods Market	300	2.5	75.0	0.0	ONB		40|4 piece	592a
+0999482001554	Whole Foods Market, Gum Drops by Whole Foods Market	359	0.0	92.3	0.0	ONB		39|39 g	2sdj
+0999995167266	Premium Ham by High Liner Foods	196	16.1	5.4	12.5	ONB		56|2 oz	5gb4
+0999995167662	Premium Virginia Brand by High Liner Foods	89	16.1	1.8	1.8	ONB		56|2 oz	5gg5
+0999995165880	High Liner, Sea Cuisine, Potato Crusted Cod by High Liner Foods	169	14.9	12.8	6.1	ONB		148|5.3 oz	5hzm
+0999482001455	Microdried Aronia Berries by Whole Foods Market	375	0.0	83.3	0.0	ONB		12|0.25 cup	5lp2
+0999482000137	On the Trail Mix by Whole Foods Market	464	14.3	42.9	28.6	ONB		28|3 tbsp	5mi8
+0999482000458	Pruuns by Whole Foods Market	238	2.4	61.9	0.0	ONB		42|5 piece	5n1m
+0999995165873	High Liner, Sea Cuisine, Tortilla Crusted Tilapia by High Liner Foods	189	16.2	14.2	7.4	ONB		148|1 fillet	5nsd
+0999482000595	Nutty Delight Mix by Whole Foods Market	500	14.3	46.4	32.1	ONB		28|3 tbsp	5nwp
+0999562061959	Chocome, White Chocolate by Chocome Kft.	564	5.1	48.7	38.5	ONB		39|3 square	5okk
+0999482001561	Lemonade Rings by Whole Foods Market	357	0.0	92.9	0.0	ONB		28|4 piece	5pp2
+0999482000878	Whole Foods Market, Gummy Bears Candy, Agave by Whole Foods Market	316	0.0	79.0	0.0	ONB		38|10 pc	5qvr
+0999482000731	Whole Foods Market, Tamari Almonds by Whole Foods Market	500	21.4	17.9	42.9	ONB		28|0.25 cup	5vhh
+0999482000564	Whole Foods Market, Low-fat Fig Bars by Whole Foods Market	321	3.6	67.9	3.6	ONB		28|1 bar	5w0o
+0999482001288	Whole Foods Market, Vegetable Chips by Whole Foods Market	464	3.6	78.6	14.3	ONB		28|	x5h
+0999482000014	Slivered Almonds by Whole Foods Market	571	21.4	21.4	50.0	ONB		28|0.25 cup	105g
+0999482001530	Whole Foods Market, Walnut Harvest & Pieces by Whole Foods Market	643	14.3	14.3	64.3	ONB		28|0.25 cup	13ww
+0999482000038	Whole Foods Market, Sliced Almonds by Whole Foods Market	571	21.4	21.4	50.0	ONB		28|0.33 cup	1itc
+0999482000755	Whole Foods Market, Dark Chocolate Almonds by Whole Foods Market	500	10.0	47.5	37.5	ONB		40|	1i8u
+0999482001110	Whole Foods Market, Beet Chips by Whole Foods Market	567	10.0	46.7	40.0	ONB		30|	z8q

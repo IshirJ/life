@@ -1,0 +1,37 @@
+0901360272949	Bourbon, Butter Cookies by Bourbon	533	6.7	60.0	30.0	ONB		30|1.1 oz	1rl8
+0901005100866	Glico, Pretz Wheat Cracker by Glico	516	6.5	67.7	22.6	ONB		31|1.1 oz	1yvy
+0902777126764	Meiji, Choco Baby Candy by Meiji	533	6.7	60.0	30.0	ONB		30|1.1 oz	2086
+0903614201422	Jfc International, Wheat Snack by Jfc	423	3.3	76.7	10.0	ONB		30|30 g	22rb
+0901588017780	E. Wedel, Caramel White Chocolate With Salted Peanuts by E. Wedel	560	6.7	53.3	33.3	ONB		30|3 piece	261k
+0906213008034	Egoo, Natural Energy Bliss Energy Drink by Egoo	12	0.0	2.8	0.0	ONB		250|8.4 oz	2hw6
+0901005100682	Glico, Pocky, Chocolate, Coconut by Glico	569	8.1	56.9	32.5	ONB		24.6|0.86 oz	2uup
+0901360287721	Bourbon, Torte Cookies by Bourbon	500	6.7	66.7	23.3	ONB		30|1.1 oz	2v5i
+0904004412190	Mo'plleez, Khatta Meetha Snacks by Haldiram Foods International Pvt. Ltd.	540	10.0	54.0	32.0	ONB		50|1.76 oz	2w4o
+0901588017452	E. Wedel, Dark Chocolate With Cherry Filling by E. Wedel	500	5.0	60.0	25.0	ONB		40|4 piece	2ykd
+0900102008457	Wawel, Malaga by Wawel	475	2.5	65.0	22.5	ONB		40|2 candie	39hc
+0900102017732	Wawel, Fresh & Fruity Candies by Wawel	312	0.0	81.2	0.0	ONB		32|2 candie	3as0
+0901440211042	Eastern, Sesame Ball by Modi Cakes And Confectionary Pvt Ltd.	627	10.0	41.0	47.0	ONB		100|100 g	3fbd
+0901972058627	Dukes, Crispy 'n' Creamy Waffy Wafers, Orange by Dukes	500	3.3	70.0	23.3	ONB		30|3 wafer	3gaw
+0901440210663	Eastern, Achappam Cookies by Modi Cakes And Confectionary Pvt Ltd.	534	7.0	59.0	30.0	ONB		100|100 g	3mwv
+0903614201408	Jfc International, Kani Chips, Crab by Jfc	477	3.3	73.3	20.0	ONB		30|30 g	3nvv
+0902781000388	Malwa, Herbal Tea, Lemon Balm by Malwa	0	0.0	5.0	0.0	ONB		2|200 ml	3s1d
+0904006207091	Treff, Yummy Cream Biscuits, Vanilla by Treff	450	6.7	73.3	16.7	ONB		30|3 cookie	3zhu
+0901972055527	Danish Royal, Danish Royal by Dukes	486	5.7	65.7	22.9	ONB		35|4 cookie	45xy
+0902777088178	Meiji, Chelsea Butter Scotch Candy by Meiji	444	0.0	81.5	11.1	ONB		13.5|3 piece	4625
+0904006207053	Treff, Chocolate Flavoured Cream Biscuits by Treff	450	6.7	73.3	16.7	ONB		30|3 cookie	46iy
+0901063151367	Britannia, Good Day, Butter Cookies by Britannia Industries Ltd	500	5.9	67.6	23.5	ONB		34|4 biscuit	4fhp
+0901360272932	Bourbon, Chocochips Cookies by Bourbon	500	6.7	66.7	23.3	ONB		30|1.1 oz	4j11
+0901588016448	E. Wedel, Milk Chocolate With Strawberry Filling by E. Wedel	475	5.0	62.5	25.0	ONB		40|4 piece	4upf
+0904941750317	Blu, Energy Drink, Mojito, Lime, Lemon, Mint by Blu	45	0.4	10.8	0.0	ONB		250|250 mlt	4vm6
+0902516344268	Preserved Duck Egg by Golden Pak	133	11.7	1.7	10.0	ONB		60|1 egg	55x0
+0901440210694	Eastern, Baby Murukku by Modi Cakes And Confectionary Pvt Ltd.	524	5.0	63.0	28.0	ONB		100|100 g	57th
+0901005510054	Glico, Pocky, Chocolate Almond Crush by Glico	553	11.3	53.3	32.7	ONB		15|0.52 oz	59mn
+0900102003674	Wawel, Not a Descriptive Item by Wawel	412	3.9	77.0	9.3	ONB		100|100 g	5ita
+0900956300837	Herbapol, Herbal Tea, Zielnik Apteczny by Herbapol	0	0.0	0.0	0.0	ONB		1.5|1 tea	5j78
+0901005132171	Pretz Roast, Biscuit Stick by Glico	518	10.4	67.4	23.3	ONB		19.3|1 pack	5qrm
+0900102019002	Wawel, Fresh & Fruity Kwasne by Wawel	312	0.0	78.1	0.0	ONB		32|2 candie	umt
+0904051326563	Vembanadu Foods, Kerala Mixture by Divin Foods	561	18.8	39.9	36.2	ONB		28.4|1 oz	v4l
+0904006207084	Treff, Cream Biscuit, Strawberry by Treff	450	6.7	73.3	16.7	ONB		30|3 cookie	15ma
+0904004414316	Mo'plleez, Boondi Chick Peas Flour Balls by Haldiram Foods International Pvt. Ltd.	540	10.0	44.0	36.0	ONB		50|1.76 oz	1eex
+0901335001994	Koikeya, Potato Chips, Japanese Salt & Seaweed by Koikeya	571	7.1	53.6	35.7	ONB		28|1 oz	1ha6
+0901360307771	Bourbon, Chocoliere Biscuits by Bourbon	533	6.7	63.3	26.7	ONB		30|1.1 oz	1hqg

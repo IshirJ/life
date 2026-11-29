@@ -1,0 +1,577 @@
+0628055758044	Barbecue Sauce by Flow	121	3.0	27.3	0.0	ONB		33|33 g	1mfv
+0628834166138	Chocolate Fudge Cake, Chocolate Fudge by Charlotte's	380	2.5	48.1	20.2	ONB		79|1 slice	1mh1
+0629307040245	Red Creamer Potatoes by The Little Potato Company	54	1.4	12.2	0.0	ONB		148|5 to	1mqq
+0628667201174	Imported Virgin Sunflower Oil by Authentic Menu	900	0.0	0.0	100.0	ONB		14|1 tbsp	1n01
+0625252007166	Belgian Milk Chocolate Tofflet by Dufflet	550	5.0	55.0	35.0	ONB		20|0.7 oz	1nb4
+0629307017544	Potatoes by The Little Potato Company	62	1.8	14.2	0.0	ONB		113|4 oz	1nei
+0627770270022	Ocean Market, Scallops by Ocean Market	53	10.6	0.9	0.0	ONB		113|4 oz	1neo
+0629014012887	Cookie Kit by Create A Treat	425	5.0	75.0	12.5	ONB		40|0.083 kit	1nf5
+0627843001010	Cocoa Truffles by Pei Berries Ltd	633	3.3	43.3	40.0	ONB		30|4 truffle	1nf9
+0620811970103	Chedda! Balls by Pasta Gourmet Italia	500	7.1	64.3	25.0	ONB		28|28 g	1nib
+0628110716040	Organic Ranch by Mother Raw	333	3.3	6.7	33.3	ONB		30|2 tbsp	1oyy
+0627770233065	Flounder Fillets by Ocean Market	71	14.2	0.0	0.9	ONB		113|4 oz	1p37
+0629014011392	Create a Treat, Ugly Sweater Sugar Cookies Kit by Create A Treat	432	5.4	70.3	13.5	ONB		37|0.062 kit	1pkh
+0628356221063	Just Hemp Foods, Hulled Hemp Seed by Just Hemp Foods	600	33.3	3.3	50.0	ONB		30|30 g	1q6f
+0628055222033	Location Cookies by Flow	405	7.1	61.9	14.3	ONB		42|1.5 oz	1q8b
+0626394325101	Roasted Baru Nuts Supersnacks by Basse Inc.	500	21.4	46.4	28.6	ONB		28|1 pack	1qq2
+0628176694054	Smokin’ Bangers by The Very Good Butchers	192	23.2	14.1	5.0	ONB		99|1 sausage	1r6x
+0626608000978	Fermented Dairy Probiotic, Strawberry, Strawberry by Bio-K Plus	58	3.9	10.6	0.0	ONB		104|1 bottle	1rva
+0626608002125	Fermented Rice Probiotic by Bio-K Plus	58	1.9	13.5	0.0	ONB		104|1 bottle	1s5w
+0628586917415	Artisan Chocolate by Butcher's Bunches	100	0.0	20.0	0.0	ONB		15|1 tbsp	1snk
+0628553060151	Roasted Garlic Oval Bread, Roasted Garlic Oval by La Baguetterie	250	8.9	51.8	0.9	ONB		56|2 oz	1swf
+0627843577904	Kebab Shawarma Seitan Loaf by Pei Berries Ltd	240	24.0	6.0	14.0	ONB		50|50 g	1tbo
+0620514012704	Spice Mix for Palak Gosht by National Foods Limited	286	14.3	42.9	14.3	ONB		7|7 g	1tlc
+0629307015748	Fresh Creamer Potatoes With Barbeque Blend Seasoning Pack by The Little Potato Company	61	1.8	14.0	0.0	ONB		114|114 g	1u29
+0628110422538	Fettuccine Organic Shirataki Pasta With Oat Fiber by Mother Raw	15	0.0	4.0	0.0	ONB		100|3.5 oz	1u3u
+0628667401413	Authentic Menu, Artichoke Asiago Jalapeno Gourmet Cheese Spread by Authentic Menu	267	6.7	6.7	23.3	ONB		30|2 tbsp	1u6w
+0629307122743	Potatoes by The Little Potato Company	62	1.8	14.2	0.0	ONB		113|4 oz	1nei
+0620133600153	Panko Style Bread Crumbs by Kinnikinnick	367	3.3	83.3	5.0	ONB		30|0.25 cup	1urj
+0627404030169	Spring Roll Skin by 9999	340	2.1	82.5	0.2	ONB		100|100 g	1w1b
+0629307015649	Fresh Creamer Potatoes With Onion Medley Seasoning Pack by The Little Potato Company	79	2.6	17.5	0.0	ONB		114|0.25 package	1wnb
+0626394332208	Sprouted & Roasted Pili Nuts With Pink Himalayan Salt by Basse Inc.	714	10.7	3.6	78.6	ONB		28|1 pack	1wwu
+0620514010359	Pulao by National Foods Limited	250	10.0	50.0	10.0	ONB		10|10 g	1x2o
+0624777007903	Fermented Vegan Proteins+, Peanut Butter Chocolate by Genuine Health	400	27.3	49.1	14.6	ONB		55|1 bar	1x73
+0628110947123	Smoothie Cubes by Mother Raw	100	4.7	20.7	1.3	ONB		150|1 tray	1yw0
+0629014011743	Halloween Add on Kit Cookies by Create A Treat	408	4.1	73.5	12.2	ONB		49|0.25 kit	1z5v
+0625252007234	David's, Handmade Truffles, Belgian Chocolate by Dufflet	567	3.3	46.7	43.3	ONB		30|30 g	1z7i
+0628055012047	Caramel Apples With Peanuts by Flow	200	4.7	24.7	8.0	ONB		150|150 g	1zw5
+0628834170258	Pumpkin Squares by Charlotte's	400	4.0	52.0	18.0	ONB		50|0.5 square	204b
+0628834096107	Mini Sugar Cookies by Charlotte's	455	9.1	69.7	15.2	ONB		33|5 cookie	20gp
+0628451529071	Breakfast Bar by Chickapea	278	7.4	40.7	22.2	ONB		27|27 g	223p
+0629014009375	Create a Treat, Gingerbread Chalet Kit by Create A Treat	414	3.5	79.3	10.3	ONB		29|0.033 cookie	22x3
+0628586917590	Preserves by Butcher's Bunches	100	0.0	26.7	0.0	ONB		15|1 tbsp	23cp
+0621683920258	Fettucini Style Pad Thai Brown Rice Pasta by Tinkyda	375	7.1	78.6	3.6	ONB		56|0.75 inch	23ft
+0628834170005	Peanut Butter Chocolate Fudge Brownie Square, Peanut Butter Chocolate Fudge by Charlotte's	440	6.0	52.0	22.0	ONB		50|1 slice	23nh
+0628586559400	Karen Anne's Granola Almond Pecan by Butcher's Bunches	500	14.3	46.4	32.1	ONB		28|1 oz	23sc
+0628055758495	Verede Saucy Enchilada Sauce by Flow	50	0.0	3.3	3.3	ONB		30|30 g	23u0
+0628586539778	Kw Collards, Collard Greens, Original by Butcher's Bunches	98	1.0	4.9	8.8	ONB		102|0.5 cup	24mc
+0628451868040	Chickapea: Pasta Organic Spirals Chickpeas & Lentils Pasta by Chickapea	375	23.2	60.7	3.6	ONB		56|2 oz	24yu
+0628834170197	Made With Real Lemons by Charlotte's	360	4.0	50.0	14.0	ONB		50|0.5 square	258d
+0629014016991	Oreo Ginger Bread House by Create A Treat	344	3.1	68.8	7.8	ONB		32|0.045 kit	25sk
+0629014013082	Gingerbread House Kit, Gingerbread by Create A Treat	400	3.3	70.0	10.0	ONB		30|0.03 kit	25x0
+0628110947154	Asana Smoothie Cubes by Mother Raw	120	7.3	19.3	2.7	ONB		150|1 tray	26hs
+0629014630555	Soft & Delicious Frosted Sugar Cookies by Create A Treat	419	4.7	67.4	16.3	ONB		43|1 cookie	26jx
+0628834070039	Just Enough Brownie Bark by Charlotte's	333	3.3	60.0	11.7	ONB		30|30 g	26ur
+0628667401406	Authentic Menu, Gourmet Cheese Spread, Sundried Tomato by Authentic Menu	300	6.7	13.3	26.7	ONB		30|2 tbsp	26xe
+0628834166176	German Chocolate Cake by Charlotte's	380	2.5	48.1	20.2	ONB		79|1 slice	2706
+0621787027549	Grilled Vegetable and Potato Cuisine Oil by Wildly Delicious Preserve Co. Ltd.	700	0.0	0.0	80.0	ONB		10|2 tsp	275c
+0626608000763	Fermented Dairy Probiotic, Original, Original by Bio-K Plus	43	3.9	5.8	0.0	ONB		104|1 bottle	27dt
+0629537906038	Asian Meals, Malaysian Rice Noodle Soup Bowl, Ginger Spring Onion by Carefood Industries Sdn Bhd	219	5.7	42.9	1.9	ONB		105|1 bowl	27dy
+0621683020552	Organic Elbows Brown Rice Pasta by Tinkyda	368	7.0	79.0	3.5	ONB		57|0.5 cup	27fe
+0620133104095	Gluten Free Angel Food Cake Mix by Kinnikinnick	378	0.0	93.3	0.0	ONB		45|3 tbsp	27jb
+0628020103510	Star Cookies by Nafta Foods & Packaging	481	3.7	74.1	18.5	ONB		27|1 cookie	27nh
+0628110716583	Organic Caesar Style Dressing & Marinade by Mother Raw	300	6.7	6.7	30.0	ONB		30|2 tbsp	27ui
+0623720434667	Melanie, Extra Magnificent, Chocolate Collection by Melanie	583	7.1	50.0	41.7	ONB		24|0.85 oz	28h8
+0629307016042	Fresh Creamer Potatoes With Three Cheese Seasoning Pack by The Little Potato Company	79	2.6	17.5	0.0	ONB		114|114 g	28ks
+0627843052326	Extra Virgin Olive Oil by Pei Berries Ltd	786	0.0	0.0	85.7	ONB		14|1 tbsp	28pk
+0628055758563	Blueberry Almond Snack Bar by Flow	400	7.5	60.0	15.0	ONB		40|1 bar	28u1
+0628055012078	Moyers, Caramel Apples With Peanuts by Flow	200	4.7	24.7	8.0	ONB		150|150 g	29fi
+0627843468998	Soda by Pei Berries Ltd	39	0.0	9.6	0.0	ONB		355|1 bottle	29rx
+0629014011033	Giant Pumpkin Cookie Kit by Create A Treat	414	3.5	72.4	12.1	ONB		29|0.042 kit	2a46
+0628553060144	Multigrain Oval Bread, Multigrain Oval by La Baguetterie	286	8.9	51.8	5.4	ONB		56|2 oz	2abs
+0628110146137	Pizza Sauce by Mother Raw	81	1.6	6.5	4.8	ONB		62|62 g	2bbu
+0625252003236	Caramel Pistachio by Dufflet	525	10.0	52.5	32.5	ONB		40|40 g	2bci
+0625252007159	Nougato Belgian Dark Chocolate by Dufflet	533	6.7	53.3	30.0	ONB		15|0.5 oz	2bfk
+0620514004440	Carrot Pickle in Oil by National Foods Limited	233	1.7	11.7	23.3	ONB		30|30 g	2c5s
+0628055758020	Mild Salsa, Mild by Flow	33	0.0	6.7	0.0	ONB		30|30 g	2cbv
+0629014013181	Gingerbread Village Kit by Create A Treat	400	3.3	73.3	8.3	ONB		30|0.048 kit	2cki
+0625252004158	Fine Belgian Chocolate by Dufflet	395	5.3	50.0	21.0	ONB		38|38 g	2crp
+0627843515067	Mini Fruit Slices Candy, Assorted by Pei Berries Ltd	333	0.0	81.0	0.0	ONB		42|1.5 oz	2cse
+0628451868286	Organic Linguine by Chickapea	375	23.2	60.7	3.6	ONB		56|56 g	2did
+0620698887068	European Breads Bakery, Barley Quinoa Bread by European Breads Bakery	225	7.5	45.0	1.2	ONB		40|40 g	2dz8
+0628834170128	Cream Cheese Frosted Brownie Square, Cream Cheese Frosted Brownie by Charlotte's	460	4.0	52.0	26.0	ONB		50|1 slice	2eco
+0625252003939	Fine Belgian Milk Chocolate Cranberry Almond Bark by Dufflet	520	8.0	56.0	28.0	ONB		25|0.9 oz	2ejo
+0628451594000	100% Whole Grain Steel Cut Oats, Original by Chickapea	396	12.5	70.8	6.2	ONB		48|0.333 cup	2ez5
+0620811144276	Ocean Adventures Pasta by Pasta Gourmet Italia	357	14.3	73.2	1.8	ONB		56|0.667 cup	2f57
+0628520225019	Garlic and Fine Herbs by Celebrity	250	14.3	0.0	21.4	ONB		28|28 g	2f97
+0628110146175	Primavera Tomato Sauce by Mother Raw	56	1.6	6.3	4.8	ONB		126|0.5 cup	2g72
+0629014013471	Chocolate Halloween House Cookie Kit by Create A Treat	400	3.3	70.0	10.0	ONB		30|0.028 kit	2gf6
+0628451529026	Ginger Square Gingerbread by Chickapea	333	3.7	37.0	14.8	ONB		27|27 g	2h36
+0628619666648	Superfood Snack by Go Gourmet	67	1.1	15.6	0.0	ONB		90|1 pouch	2h4s
+0626394171050	Basse, Cashews, Roasted and Salted by Basse Inc.	580	16.0	32.0	46.0	ONB		50|0.33 cup	2hjx
+0628055997894	Mint Chocolate Chip by Flow	487	23.1	33.3	33.3	ONB		39|39 g	2hz1
+0628834045006	Charlotte's, Cookies, Peanut Butter Fudge by Charlotte's	375	9.4	59.4	18.8	ONB		32|1 cookie	2i54
+0628055758525	Sesame Ginger Sauce & Marinade by Flow	156	0.0	12.5	9.4	ONB		16|1 tbsp	2ins
+0620383012874	Dried Mushrooms Oyster by Dion	357	28.6	57.1	0.0	ONB		7|7 g	2iz5
+0628553031960	Organic White Batard by La Baguetterie	260	8.0	50.0	1.0	ONB		50|50 g	2j77
+0620698885118	European Breads Bakery, Pharaohs Kamut Bread by European Breads Bakery	225	10.0	42.5	2.5	ONB		40|40 g	2ker
+0621787022148	Tomatillo & Jalapeno Bruschetta by Wildly Delicious Preserve Co. Ltd.	78	3.1	9.4	4.7	ONB		32|32 g	2l8m
+0628055997542	Ridiculously Delicious Mint Chocolate Chip Flavor by Flow	487	23.1	33.3	33.3	ONB		39|39 g	2lph
+0625252003182	Dark Chocolate by Dufflet	500	5.0	55.0	35.0	ONB		40|40 g	2lxk
+0628586539723	slammin' Good Greens! by Butcher's Bunches	98	1.0	4.9	8.8	ONB		102|0.5 cup	2lzu
+0628055758211	Ketchup by Flow	118	0.0	29.4	0.0	ONB		17|17 g	2m6z
+0627843459088	Kids Chocolatey Chocolate Mix by Pei Berries Ltd	357	7.1	92.9	2.1	ONB		14|1 tbsp	2n49
+0621683920951	Brown Rice Pasta Hrand Shell by Tinkyda	385	7.7	78.8	2.9	ONB		52|7 piece	2nte
+0628553028014	Bakery Harvest Grain Oval Bread by La Baguetterie	286	8.9	50.0	5.4	ONB		56|2 oz	2nu9
+0628553080364	Garlic Ciabatta Breadsticks, Garlic Ciabatta by La Baguetterie	250	8.8	50.0	2.2	ONB		68|1 breadstick	2o0i
+0629014010258	Gingerbread House Kit by Create A Treat	394	3.0	72.7	10.6	ONB		33|33 g	2ot0
+0625252007548	Maple Cashews by Dufflet	525	10.0	50.0	35.0	ONB		40|40 g	2ozq
+0628020102346	Mini Gingerbread Boys by Nafta Foods & Packaging	500	4.2	66.7	20.8	ONB		24|2 cookie	2pmc
+0628553038266	Cheddar & Onion Demi-baguette Bread, Cheddar & Onion by La Baguetterie	250	8.9	44.6	3.6	ONB		56|2 oz	2r6q
+0620811144177	Ocean Adventures Pasta by Pasta Gourmet Italia	357	14.3	73.2	1.8	ONB		56|0.667 cup	2f57
+0620221280014	Bevanda Fresca Italiana Coconut and Lemon Beverage by Jones	25	0.0	5.6	0.3	ONB		355|12 oz	2sci
+0626394171036	Selected Almonds by Basse Inc.	640	18.0	20.0	54.0	ONB		50|0.33 cup	2sct
+0626608000268	Probiotic Fermented Rice Probiotic by Bio-K Plus	58	1.9	13.5	0.0	ONB		104|1 bottle	2sey
+0628834166473	Lemon Curd Cake, Lemon Curd by Charlotte's	342	2.5	48.1	15.2	ONB		79|1 slice	2sm6
+0628020101035	Nafta Foods & Packaging, Vanilla Pumpkin Cookies by Nafta Foods & Packaging	442	5.3	77.9	11.6	ONB		95|95 g	2tc3
+0628834045037	Peanut Butter Cookies by Charlotte's	344	9.4	56.2	15.6	ONB		32|32 g	2u15
+0629014011729	Halloween Mini House Kit Chocolate Cookie by Create A Treat	375	3.1	75.0	9.4	ONB		32|0.17 kit	2umd
+0620514004204	Kasundi Peeled Mango Pickle in Oil by National Foods Limited	233	1.7	11.7	23.3	ONB		30|30 g	2uzq
+0620811144160	Trains Planes & Automobiles Pasta by Pasta Gourmet Italia	375	12.5	75.0	1.8	ONB		56|56 g	2va7
+0628055758471	Fody Foods Vegan Garden Herb Salad Dressing by Flow	533	0.0	3.3	60.0	ONB		30|30 ml	2vfk
+0625252007074	Belgian Dark Chocolate by Dufflet	550	5.0	45.0	40.0	ONB		20|0.7 oz	2vx5
+0628039100302	Sweet Chili Bbq Sauce by Cattle Boyz	200	3.3	50.0	0.0	ONB		30|1 oz	2w09
+0620811970011	Corn Snacks Balls by Pasta Gourmet Italia	500	3.6	50.0	32.1	ONB		28|0.75 cup	2w9k
+0626608000022	Bio-k Plus by Bio-K Plus	29	1.0	6.7	0.0	ONB		104|104 ml	2wl0
+0629014011705	Create a Treat, Skeleton Family Cookie Kit, Chocolate by Create A Treat	406	3.1	71.9	10.9	ONB		32|0.083 kit	2wm8
+0629014011613	Easter Cookies by Create A Treat	452	7.1	76.2	14.3	ONB		42|0.083 kit	2xyi
+0620133002230	Donuts by Kinnikinnick	400	4.4	64.4	15.6	ONB		45|1 donut	2y1s
+0629014011590	Valentine Message Cookie Kit by Create A Treat	444	5.6	75.0	13.9	ONB		36|0.083 kit	2ych
+0620811144153	Space Adventutes Pasta by Pasta Gourmet Italia	375	12.5	75.0	1.8	ONB		56|56 g	2yhw
+0629014013426	Chocolate Graveyard Cookie Kit by Create A Treat	400	3.3	73.3	10.0	ONB		30|0.04 kit	2zw9
+0629014011712	Create a Treat, Sugar Skull Cookie Kit, Vanilla by Create A Treat	440	6.0	76.0	12.0	ONB		50|0.125 kit	2zy3
+0620133000441	Pain Blanc Sans Gluten by Kinnikinnick	246	1.8	52.6	3.5	ONB		57|2 slice	300c
+0625252003670	Brownie Crisp Milk Chocolate by Dufflet	500	6.7	36.7	30.0	ONB		30|1.1 oz	309i
+0628055209454	Red Lentil Elbow Pasta by Flow	357	25.0	62.5	1.8	ONB		56|56 g	30gk
+0621787033953	Compote for Cheddar Cheese by Wildly Delicious Preserve Co. Ltd.	167	1.3	26.7	6.7	ONB		15|15 g	311m
+0620514011882	Spice Mix for Butter Chicken by National Foods Limited	286	0.0	50.0	9.3	ONB		7|7 g	313q
+0625252003212	Chocolate Peppermint Bark by Dufflet	500	5.0	67.5	27.5	ONB		40|1.4 oz	315g
+0628055429906	Alkaline Spring Water by Flow	0	0.0	0.0	0.0	ONB		500|1 container	31nv
+0627733002059	Cacao Butter Ounces by Organic Traditions	900	0.0	0.0	100.0	ONB		20|2 tbsp	31te
+0628176496078	Living Vinegar Strawberry Rosé by The Very Good Butchers	53	0.0	13.3	0.0	ONB		15|15 ml	31ym
+0628055758082	Fody Foods Vegan Extra Virgin Olive Oil by Flow	800	0.0	0.0	93.3	ONB		15|1 tbsp	320a
+0628520225194	Celebrity International, Honey Goat Cheese, Honey by Celebrity	286	14.3	10.7	17.9	ONB		28|1 oz	325n
+0629014012894	Vanilla Cookies With Icing and Candies Valentine Cookie Kit, Vanilla by Create A Treat	444	5.6	75.0	12.5	ONB		36|36 g	32h9
+0629014011026	Giant Halloween Monster Cookie Kit by Create A Treat	406	6.2	68.8	14.1	ONB		32|0.05 kit	32uk
+0628055758198	Fody Foods Vegan Extra Virgin Olive Oil by Flow	800	0.0	0.0	93.3	ONB		15|1 tbsp	320a
+0628020101516	Orbit Cookies, Bunny & Egg Cookie Decorating Kit by Nafta Foods & Packaging	471	5.9	76.5	14.7	ONB		34|1 decorated	33kg
+0621787033946	Wildly, Cranberry, Port & Pecan Compote by Wildly Delicious Preserve Co. Ltd.	233	0.7	46.7	3.3	ONB		15|15 g	342e
+0620133005576	Kinnikinnick Foods, Pizza Crusts by Kinnikinnick	333	5.3	54.7	9.3	ONB		75|75 g	34kj
+0629014011231	Create a Treat, Message Cookie Kit by Create A Treat	419	6.5	74.2	11.3	ONB		31|0.167 kit	34p4
+0629014006268	Chocolate Cookie House Kit, Chocolate Cookie by Create A Treat	394	3.0	75.8	9.1	ONB		33|0.033 kit	34zs
+0620133003640	Kinnitoos by Kinnikinnick	486	2.7	73.0	18.9	ONB		37|3 cookie	3595
+0625252003885	Handmade Truffles by Dufflet	600	3.3	43.3	50.0	ONB		30|1.1 oz	35pv
+0629307016240	Fresh Creamer Potatoes With Tomato Basil Seasoning Pack, Tomato Basil by The Little Potato Company	80	2.7	17.9	0.0	ONB		112|4 oz	35xk
+0628586582170	Cueritos Pork Skin in Brine by Butcher's Bunches	107	14.3	0.0	5.4	ONB		56|2 oz	368q
+0620221200906	Jones Soda Birthday Cake Cane Sugar Soda by Jones	45	0.0	11.8	0.0	ONB		355|1 bottle	36ur
+0621500007001	Lawry's, Seasoned Salt by Lawry's	0	0.0	0.0	0.0	ONB		1.2|1.2 g	2qdz
+0628834166152	Lemon Curd Cake by Charlotte's	329	2.5	48.1	12.7	ONB		79|1 slice	38sp
+0624967404109	Beef Frankfurters by Al Safa Halal	281	12.3	3.5	22.8	ONB		57|57 g	38y2
+0628020101004	Sugar Cookies by Nafta Foods & Packaging	481	7.4	70.4	18.5	ONB		27|27 g	39rg
+0628055758150	Organic Woodpecker Trail Mix by Flow	567	16.7	30.0	46.7	ONB		30|0.25 cup	39vr
+0624777007927	Fermented Vegan Protein+ Protein Bar by Genuine Health	382	23.6	45.4	16.4	ONB		55|55 g	3a13
+0626570626671	river Rat Cheese by Soog Head Foods	321	17.9	10.7	25.0	ONB		28|2 tbsp	3a2c
+0628553060137	Ciabatta Bread by La Baguetterie	250	8.9	51.8	0.0	ONB		56|56 g	3aai
+0627770210066	Skinless and Boneless Tilapia Fillets by Ocean Market	71	17.7	0.0	0.0	ONB		113|4 oz	3alk
+0628834152056	Peanut Butter Chocolate Fudge Cake by Charlotte's	403	6.0	47.8	22.4	ONB		67|67 g	3avl
+0627843126201	Traditional Tortilla Chips by Pei Berries Ltd	500	7.1	64.3	28.6	ONB		28|1 oz	3awm
+0628619880174	Creamy Banana Chocolate! by Go Gourmet	101	7.1	16.2	1.5	ONB		99|1 pouch	3b0n
+0628834172108	Butter Ooey Gooey Squares, Butter by Charlotte's	440	4.0	50.0	26.0	ONB		50|0.5 square	3b0o
+0629014011378	Spooky Cookie Kit by Create A Treat	441	5.9	73.5	13.2	ONB		34|0.063 kit	3b2o
+0627843402640	Spicy Ketchup by Pei Berries Ltd	62	0.0	12.5	0.0	ONB		16|1 tbsp	3bnv
+0628619880075	Watermelon Kiwi Burst! Superfood Smoothie by Go Gourmet	81	5.0	14.1	0.0	ONB		99|1 pouch	3bp3
+0628586582187	Cueritos Pork Skins in Brine by Butcher's Bunches	107	14.3	0.0	5.4	ONB		56|2 oz	3c15
+0628553013263	Chicago Style Sourdough by La Baguetterie	250	7.1	50.0	1.8	ONB		56|2 oz	3cbh
+0620133002216	Donuts by Kinnikinnick	400	4.4	64.4	15.6	ONB		45|1 donut	2y1s
+0628176694542	Plant Based Ribs by The Very Good Butchers	165	19.6	13.5	4.5	ONB		133|133 g	3cw7
+0628055012108	Apple Penguin by Flow	100	2.0	18.0	3.0	ONB		100|100 g	3dah
+0625252007111	Belgian Milk Chocolate by Dufflet	583	8.3	54.2	37.5	ONB		24|0.8 oz	3ewp
+0620383012850	Dried Mushrooms by Dion	357	28.6	57.1	0.0	ONB		7|7 g	3fb2
+0629014590804	Soft & Delicious Frosted Sugar Cookies by Create A Treat	419	4.7	67.4	16.3	ONB		43|1 cookie	26jx
+0629307122842	Potatoes by The Little Potato Company	62	1.8	14.2	0.0	ONB		113|4 oz	1nei
+0626608002415	100% Probiotic Fermented Pea & Hemp by Bio-K Plus	77	4.8	7.7	2.9	ONB		104|3.5 oz	3fd1
+0628020102957	Sweet Heart Sugar Cookies by Nafta Foods & Packaging	464	7.1	75.0	17.9	ONB		28|1 cookie	3fdv
+0620133003596	Graham Animal Crackers by Kinnikinnick	467	3.3	76.7	16.7	ONB		30|12 cookie	3fr7
+0628110947147	Evive by Mother Raw	120	7.3	16.7	4.0	ONB		150|1 tray	3fsp
+0628834172252	Squares White Chocolate Raspberry Brownie by Charlotte's	400	4.0	54.0	22.0	ONB		50|0.5 square	3fzw
+0622300095878	Dona Pepa Cookies With Chocolate by Field	478	3.9	79.1	16.5	ONB		23|0.8 oz	3g5p
+0628553060212	Baguette White Demis Bread by La Baguetterie	250	7.1	50.0	1.8	ONB		56|2 oz	3gxc
+0628110716088	Spicy Vegan Queso Cheese-style Sauce by Mother Raw	406	9.4	9.4	40.6	ONB		32|2 tbsp	3hra
+0620811912073	Crisps N' Twists Snack Mix by Pasta Gourmet Italia	464	10.7	71.4	16.1	ONB		28|0.667 cup	3hry
+0628055429425	Alkaline Spring Water by Flow	0	0.0	0.0	0.0	ONB		500|1 container	31nv
+0628834170296	Charlotte's 7 Layer Squares by Charlotte's	440	4.0	54.0	26.0	ONB		50|0.5 square	3htu
+0629014014331	Ornament Cookies by Create A Treat	405	4.8	69.0	11.9	ONB		42|42 g	3hus
+0627733007054	Almonds by Organic Traditions	600	10.0	30.0	46.7	ONB		30|10 piece	3i9y
+0620514010342	Spice Mix for Shami Kabab by National Foods Limited	200	0.0	40.0	0.0	ONB		5|5 g	3ici
+0626608000862	Fermented Soy Probiotic Dairy Free Cultures by Bio-K Plus	48	2.9	8.7	0.0	ONB		104|1 bottle	3im2
+0625252003496	Cranberry Almond Bark Fine Belgian Milk Chocolate, Cranberry Almond Bark by Dufflet	520	8.0	56.0	32.0	ONB		25|0.9 oz	3inh
+0626570601531	Sweet Italian Veal Sausage by Soog Head Foods	161	14.4	1.1	12.2	ONB		90|1 link	3j9l
+0628110422057	Fettuccine Au Soja Biologiques by Mother Raw	374	42.0	38.0	6.0	ONB		50|50 g	3jaj
+0621683721251	Tinkyada, Pasta Joy, Vegetable Spirals Brown Rice Pasta by Tinkyda	362	6.9	77.6	3.5	ONB		58|0.75 cup	3jps
+0628451868248	Vegan Mac by Chickapea	371	24.3	58.6	4.3	ONB		70|70 g	3jwj
+0628451684381	Veggitaly Fire Roasted Vegetables & Goat Cheese by Chickapea	208	5.6	33.3	6.2	ONB		72|0.167 pizza	3jwp
+0620133000502	English Muffins by Kinnikinnick	223	3.2	45.7	3.7	ONB		94|1 bun	3k9q
+0620811130088	Meat Tortellini by Pasta Gourmet Italia	180	7.0	33.0	1.5	ONB		100|1 cup	3l55
+0628110146182	Roseé Tomato Sauce by Mother Raw	135	0.8	9.5	10.3	ONB		126|0.5 cup	3l76
+0629014004653	Create a Treat Ltd, Message Cookie Kit by Create A Treat	444	5.6	75.0	16.7	ONB		36|1 cookie	3l9a
+0628619880068	Protein Pomegranate Grape Crush! by Go Gourmet	81	5.0	13.1	0.5	ONB		99|1 pouch	3lew
+0621683021153	Organic Brown Rice Penne Pasta by Tinkyda	364	7.3	80.0	2.7	ONB		55|0.5 cup	3lov
+0629014011361	Skull Faces Sugar Cookie Kit by Create A Treat	442	4.7	72.1	14.0	ONB		43|0.062 kit	3lzc
+0629014011903	Gingerbread Cookie Decorating Kit by Create A Treat	383	4.3	72.3	10.6	ONB		47|0.045 kit	3m2d
+0620811912080	Crisps N' Twists Bold Snack Mix by Pasta Gourmet Italia	464	7.1	64.3	17.9	ONB		28|0.666 cup	3mnp
+0620514006765	Spice Mix for Quorma by National Foods Limited	286	14.3	42.9	14.3	ONB		7|7 g	3ndk
+0629014011910	Gingerbread Nativity Kit by Create A Treat	405	2.7	73.0	10.8	ONB		37|37 g	3nil
+0621787027532	Cuisine Oil by Wildly Delicious Preserve Co. Ltd.	700	1.0	0.0	80.0	ONB		10|2 tsp	3o8v
+0628553031588	Potato Chive Focaccia by La Baguetterie	260	8.0	50.0	3.0	ONB		50|50 g	3omo
+0627843577843	Saucisse De Blé Vegan by Pei Berries Ltd	216	23.9	6.8	11.4	ONB		88|88 g	3p81
+0627843515050	Mini Fruit Slices Candy by Pei Berries Ltd	333	0.0	81.0	0.0	ONB		42|1.5 oz	3pgm
+0620514012681	National, Spice Mix for Bihari Kabab, Bbq by National Foods Limited	250	10.0	40.0	10.0	ONB		10|10 g	3phg
+0628020101059	Glazed Decorated Cookie by Nafta Foods & Packaging	442	5.3	77.9	11.6	ONB		95|1 decorated	3q1a
+0628451166115	Powdered Almond Butter by Chickapea	417	41.7	41.7	12.5	ONB		12|2 tbsp	3qjp
+0628055222095	Booby Boons Caramel Crunch Lactation Cookies by Flow	447	7.1	65.9	16.5	ONB		42.5|1.5 oz	3qk7
+0620698885019	European Breads Bakery, Ukrainian 100% Rye Bread by European Breads Bakery	275	12.5	55.0	2.5	ONB		40|40 g	3qtm
+0628039100029	Original Bbq Sauce by Cattle Boyz	213	3.3	43.3	0.0	ONB		30|30 ml	3quw
+0621787021769	Wildly Delicious, Grilling Sauce by Wildly Delicious Preserve Co. Ltd.	150	3.3	33.3	0.3	ONB		30|30 ml	3r0n
+0629014007265	Target Corporation, Ghost Train Prebaked Cookie Kit, Chocolate by Create A Treat	382	2.9	76.5	8.8	ONB		34|0.1 kit	3r30
+0629014007296	Target Corporation, Mini House Cookie Kit, Gingerbread by Create A Treat	414	3.5	75.9	10.3	ONB		29|0.167 kit	3r32
+0628110716002	Organic Greek Dressing by Mother Raw	267	0.0	3.3	26.7	ONB		30|2 tbsp	3rgi
+0628055997627	Love Good Fats by Flow	538	23.1	30.8	35.9	ONB		39|1 bar	3ruk
+0620514012698	Spice Mix for Aaloo Palak by National Foods Limited	286	14.3	42.9	14.3	ONB		7|7 g	3rxy
+0628451839804	The New Salt & Pepper One Rub by Chickapea	278	0.0	55.6	0.0	ONB		1.8|0.25 tsp	3s7v
+0628451868187	Organic Shells & Cheese White Cheddar Chickpea Lentil Pasta & Cheese Sauce, Shells & Cheese White Cheddar by Chickapea	386	27.1	60.0	5.7	ONB		70|2.5 oz	3s9v
+0628110422002	Organic Black Bean Spaghetti by Mother Raw	368	38.6	38.6	6.1	ONB		57|0.25 package	3sa1
+0628834040605	Avengers Celebration Chocolate Brownie Bark by Charlotte's	367	3.3	60.0	13.3	ONB		30|3 piece	3thh
+0627843174462	Sun Dried Tomato With Ground Peppercorn by Pei Berries Ltd	440	12.0	64.0	8.0	ONB		25|1 piece	3tzd
+0626394326153	Roasted, Candied, Yogurt & Milk Chocolate Covered Peanuts With Roasted Almonds and Cranberries Party Mix by Basse Inc.	533	16.7	40.0	33.3	ONB		30|30 g	3u4x
+0628586827066	Jalapeno & Cilantro Sun Dip by Butcher's Bunches	268	3.6	3.6	28.6	ONB		28|1 oz	3ue8
+0621787025392	Wildly Delicious, Butternut Squash With White Bean & Brown Sugar Warm Dip by Wildly Delicious Preserve Co. Ltd.	100	1.3	10.0	6.7	ONB		30|30 g	3uwm
+0627733001342	Turmeric Latte With Probiotics and Saffron by Organic Traditions	500	5.0	62.5	31.2	ONB		8|1 tbsp	3uwp
+0628553060168	Ciabatta Rolls Bread, Ciabatta Rolls by La Baguetterie	250	8.0	52.0	0.5	ONB		100|3.5 oz	3ved
+0622210307559	Bassetts, Jelly Babies by Terry's	342	3.6	80.5	0.0	ONB		100|100 g	3vh8
+0628176694535	Maple Bourbon Bbq by The Very Good Butchers	150	19.6	12.8	4.5	ONB		133|0.333 piece	3vid
+0628667601073	Gourmet Cheese Spread by Authentic Menu	333	3.3	26.7	23.3	ONB		30|2 tbsp	3w8k
+0624777008276	Fermented Vegan Proteins+ Digestive Support, Lemon Coconut by Genuine Health	382	25.4	47.3	16.4	ONB		55|1 bar	3wgu
+0628110716477	Ketchup Style Sauce by Mother Raw	88	0.0	17.6	0.0	ONB		17|1 tbsp	3wpp
+0620698886016	European Breads Bakery, Georgian Baklava by European Breads Bakery	321	7.1	50.0	10.7	ONB		28|1 oz	3wrh
+0628834166374	Cookies & Cream Cake, Cookies & Cream by Charlotte's	343	3.0	41.8	17.9	ONB		67|1 slice	3wys
+0621787021028	Oven Roasted Tomato & Basil Bruschetta by Wildly Delicious Preserve Co. Ltd.	141	0.9	12.5	9.4	ONB		32|32 g	3x4x
+0629014011736	Create a Treat, Halloween Add on Kit Cookie, Vanilla by Create A Treat	422	4.4	73.3	11.1	ONB		45|0.25 kit	3xeg
+0622687832202	Osprey Organics, Organic Maple Water by Osprey Organics	10	0.0	2.4	0.0	ONB		250|250 mlt	3xm9
+0620221203020	Zilch Soda by Jones	0	0.0	0.3	0.0	ONB		355|12 oz	3xxu
+0628451529132	Glutenull, Goji Berries in Chocolate by Chickapea	352	7.4	40.7	22.2	ONB		27|27 g	3y4g
+0628553037924	Bakery White Ciabatta Demi Bread by La Baguetterie	268	7.1	50.0	3.6	ONB		56|2 oz	3y7f
+0628553060175	White Dinner Rolls Breads, White Dinner Rolls by La Baguetterie	263	8.8	54.4	0.0	ONB		57|1 roll	3ymc
+0625252003076	Cigar by Dufflet	611	5.6	44.4	50.0	ONB		18|0.6 oz	3yqu
+0620514012599	Spice Mix for Lahori Fish by National Foods Limited	300	15.0	55.0	7.5	ONB		20|20 g	3yum
+0628834166213	Carrot Cake With Cream Cheese Frosting, Carrot by Charlotte's	380	2.5	49.4	19.0	ONB		79|1 slice	3zg1
+0628667601080	Gourmet Cheese Spread by Authentic Menu	333	3.3	26.7	23.3	ONB		30|2 tbsp	3w8k
+0627404040144	New Lamthong, Toddy Palm & Jackfruit in Syrup by 9999	93	0.8	23.3	0.0	ONB		129|0.5 cup	3zxw
+0628055997603	Chocolate Chip Cookie Dough Snack Bar by Flow	487	18.0	35.9	35.9	ONB		39|39 g	40cp
+0628110716507	Ranch Style Salad Dressing by Mother Raw	318	4.5	9.1	31.8	ONB		44|1 packet	427l
+0628553060120	Demi Baguette Bread, Demi Baguette by La Baguetterie	250	8.9	51.8	1.8	ONB		56|2 oz	42d1
+0629014013488	Chocolate Cookie Halloween Mini House by Create A Treat	400	3.3	73.3	10.0	ONB		30|0.167 kit	42rr
+0628055997955	Chocolate Chip Cookie Dough Protein Bars by Flow	487	18.0	35.9	35.9	ONB		39|1 bar	4329
+0628055997856	Peanut Butter Chocolately by Flow	513	25.6	30.8	35.9	ONB		39|1 bar	43cz
+0628055733003	Goldens Fresh Sliced Apples by Flow	52	0.3	13.4	0.1	ONB		142|5 oz	43yp
+0621787033939	Caramelized Onion & Balsamic by Wildly Delicious Preserve Co. Ltd.	200	0.7	33.3	6.7	ONB		15|15 g	44fj
+0629014010852	Holiday Decorating Cookie Kit by Create A Treat	400	3.3	76.7	10.0	ONB		30|0.031 kit	44o7
+0628110716026	Japanese Style Dressing by Mother Raw	267	3.3	10.0	26.7	ONB		30|2 tbsp	44q5
+0628055997658	Love Good Fats by Flow	538	23.1	30.8	35.9	ONB		39|1 bar	3ruk
+0628553021497	Bakery White Rustic Italian Oval Bread by La Baguetterie	250	7.1	51.8	0.0	ONB		56|2 oz	45kg
+0628176694764	Plant-based Bratwurst Sausages by The Very Good Butchers	160	15.0	9.0	8.0	ONB		100|1 sausage	45u6
+0628055012115	Fruit Dip and Dessert Sauce by Flow	450	2.0	80.0	12.5	ONB		20|20 g	45xl
+0628055997597	Love Good Fats by Flow	538	23.1	30.8	35.9	ONB		39|1 bar	3ruk
+0627843907374	Allergy Smart by Pei Berries Ltd	100	0.8	13.1	5.4	ONB		130|2 cookie	46ct
+0620811700007	Lil' Dippers, Crunchy Biscuits Sticks & Chocolatey Dip by Pasta Gourmet Italia	480	4.0	52.0	28.0	ONB		25|1 pack	46qp
+0626570620228	Pineapple Smash by Soog Head Foods	109	0.0	25.0	0.0	ONB		32|2 tbsp	471o
+0620698885125	European Breads Bakery, Ancient Roman Spelt Bread by European Breads Bakery	225	10.0	47.5	2.5	ONB		40|40 g	479k
+0629014012917	Cookie Kit by Create A Treat	425	5.0	75.0	12.5	ONB		40|0.083 kit	1nf5
+0628834172191	S'mores Square by Charlotte's	455	3.0	63.6	21.2	ONB		33|0.125 square	4805
+0627733001311	Matcha Latte by Organic Traditions	455	9.1	54.6	27.3	ONB		11|11 g	4886
+0625252003069	Sweet & Salty Bark by Dufflet	520	8.0	44.0	36.0	ONB		25|0.9 oz	4aes
+0628834040186	Brownie Chew Cookies by Charlotte's	400	3.3	63.3	16.7	ONB		30|3 cookie	4agj
+0627843240020	Kombucha by Pei Berries Ltd	12	0.0	3.0	0.0	ONB		250|1 cup	4b0z
+0620221200890	Jones, Flavored Soda, Peanut Butter and Jelly by Jones	48	0.0	11.6	0.0	ONB		355|355 ml	4bbq
+0620133003213	Montanas Chocolate Chip Cookies by Kinnikinnick	485	3.0	69.7	21.2	ONB		33|4 cookie	4bfn
+0628110716095	Ranch Dip by Mother Raw	355	6.5	6.5	35.5	ONB		31|2 tbsp	4buu
+0620811144146	Three Little Bears Pasta by Pasta Gourmet Italia	375	12.5	75.0	1.8	ONB		56|56 g	4cyc
+0629014012337	Cookie Kit by Create A Treat	425	5.0	75.0	12.5	ONB		40|0.083 kit	1nf5
+0629014007302	Target, Gingerbread Add on Cookie Kit by Create A Treat	421	2.6	73.7	10.5	ONB		38|0.25 kit	4czq
+0628110146151	Tomato Basil by Mother Raw	56	1.6	6.4	2.8	ONB		125|125 g	4d3c
+0628110716590	Organic Mediterranean Style Dressing & Marinade by Mother Raw	200	0.0	6.7	20.0	ONB		30|2 tbsp	4djr
+0627404022133	Spring Roll Skin by 9999	340	2.1	82.5	0.2	ONB		100|100 g	1w1b
+0629014015581	Gingerbread Reindeer and Sled by Create A Treat	424	3.0	78.8	10.6	ONB		33|33 g	4dwv
+0625252007142	Dufflet, Small Indulgences Dark Chocolate Clusterific by Dufflet	543	5.7	48.6	37.1	ONB		35|1.2 oz	4e3z
+0629014011927	16 Ugly Sweater Cookies by Create A Treat	405	5.4	70.3	13.5	ONB		37|37 g	4eiq
+0629014012344	Party Pack Pumpkin Cookies Kit by Create A Treat	432	4.5	75.0	13.6	ONB		44|0.033 kit	4ewh
+0628055012061	Cherrycandy Apples With Peanuts by Flow	200	4.7	24.7	8.0	ONB		150|1 apple	4fu7
+0623720434650	Premium Chocolate by Melanie	583	7.1	50.0	41.7	ONB		24|0.85 oz	4g0x
+0628055429647	Organic Watermelon + Lime Flavored Water by Flow	0	0.0	0.0	0.0	ONB		500|1 container	4g9n
+0628451529651	Lemon Coconut Cookies by Chickapea	409	9.1	16.4	36.4	ONB		11|11 g	4gpf
+0625252007043	Dufflet, Samll Indulgences Petites, Amigos Winter Wonderland Chocolates by Dufflet	533	6.7	53.3	33.3	ONB		30|1.1 oz	4gzl
+0621683020156	Organic Brown Rice Pasta Spaghetti Style by Tinkyda	375	7.1	78.6	2.7	ONB		56|2 oz	4hr7
+0620514006673	Batter Mix for Chicken Broast by National Foods Limited	300	12.5	65.0	5.0	ONB		20|20 g	4ilp
+0626608000770	Original Fermented Dairy Probiotic by Bio-K Plus	43	3.9	5.8	0.0	ONB		104|1 bottle	4j3n
+0628110716019	Mother Raw Organic Italian by Mother Raw	267	3.3	6.7	30.0	ONB		30|2 tbsp	4j4z
+0624827610725	Starr Culinary Delights, Coffee Cake, Mini Apple Caramel by Starr Culinary Delights Inc.	481	3.7	63.0	22.2	ONB		27|1 cake	4jik
+0628055758068	Dark Chocolate Nuts & Sea Salt Snack Bar by Flow	525	15.0	40.0	35.0	ONB		40|1 bar	4jqy
+0628020101042	Ghost Cookie by Nafta Foods & Packaging	442	5.3	77.9	11.6	ONB		95|95 g	4kgw
+0628834172023	Chocolate Fudge Frosted Brownie Square, Chocolate Fudge by Charlotte's	340	4.0	56.0	22.0	ONB		50|1 slice	4kjx
+0628055012146	Gourmet Candy Apple by Flow	100	2.0	18.0	3.0	ONB		100|4 oz	4kzg
+0628834170302	Gourmet Brownie by Charlotte's	440	6.0	52.0	26.0	ONB		50|0.5 square	4l9b
+0627843402695	Bbq Sauce by Pei Berries Ltd	32	0.0	9.7	0.0	ONB		31|2 tbsp	4li3
+0629014007289	Target, Giant Sugar Cookie Decorating Kit by Create A Treat	400	3.3	73.3	11.7	ONB		30|0.083 kit	4lys
+0628586350700	Sausage by Butcher's Bunches	253	16.0	1.3	21.3	ONB		75|2.5 oz	4n3b
+0620514010335	National, Spice Mix for Shahi Daal by National Foods Limited	300	0.0	40.0	20.0	ONB		5|5 g	4njz
+0628834046065	Simply, Peanut Butter Cookies by Charlotte's	406	9.4	56.2	18.8	ONB		32|2 cookie	4nm8
+0628055758570	Peanut Butter Chocolate Quinoa by Flow	500	15.0	40.0	35.0	ONB		40|1 bar	4op9
+0628586804319	Kombucha by Butcher's Bunches	20	0.4	4.4	0.0	ONB		227|8 oz	4oxc
+0628451529170	Glutenull, Hemp Energy Protein Bar by Chickapea	325	25.0	35.0	20.0	ONB		20|20 g	4p5e
+0628451594024	Apple Cinnamon Instant Lower Sugar Oatmeal, Apple Cinnamon by Chickapea	387	9.7	74.2	4.8	ONB		31|1 packet	4p61
+0628176496030	Garden Heat by The Very Good Butchers	53	0.0	13.3	0.0	ONB		15|15 ml	4pro
+0628451529095	Granola Bar by Chickapea	300	10.0	20.0	20.0	ONB		20|20 g	4prp
+0628451711032	Snow Farms, Dried Cranberries by Chickapea	325	2.5	82.5	0.0	ONB		40|0.3 cup	4q30
+0628020103817	Orbit Cookies, Star Cookies by Nafta Foods & Packaging	464	7.1	75.0	17.9	ONB		28|1 cookie	4qhh
+0625252007258	Chocolate Peppermint Bark by Dufflet	500	5.0	67.5	27.5	ONB		40|1.4 oz	315g
+0626853108887	Serious Chocolate by Antidote	582	9.2	49.2	40.0	ONB		32.5|32.5 g	4r23
+0628586917507	Dirty Diana Passionately Pulsed Cherry Blast Handcrafted Preserves by Butcher's Bunches	100	0.0	20.0	0.0	ONB		15|1 tbsp	4r92
+0625252007661	S'mores by Dufflet	475	7.5	57.5	27.5	ONB		40|40 g	4rlr
+0620221200401	Jones, Pumpkin Pie Soda by Jones	34	0.0	8.2	0.0	ONB		355|355 ml	4spn
+0620514005935	Chilli Sauce by National Foods Limited	156	0.0	37.5	0.0	ONB		16|16 g	4to2
+0620811241418	Chedda!, Balls-boules Corn Snacks, Cheese by Pasta Gourmet Italia	500	3.6	67.9	25.0	ONB		28|0.2 of	4u01
+0628055222026	Lactation Cookies by Flow	381	7.1	59.5	19.0	ONB		42|1.5 oz	4u36
+0628110716255	Organic Caesar Style Dressing and Marinade by Mother Raw	318	4.5	6.8	31.8	ONB		44|1 packet	4u5w
+0620514009285	Spice Mix for Chapli Kabab by National Foods Limited	250	10.0	50.0	10.0	ONB		20|20 g	4v3t
+0628520225774	Cranberry With Cinnamon Goat Cheese by Celebrity	286	10.7	25.0	16.1	ONB		28|1 oz	4v6p
+0621683021351	Tinkyada, Pasta Joy, Organic Brown Rice Pasta, Lasagne by Tinkyda	370	6.5	78.3	3.3	ONB		46|2 piece	4vcw
+0621683921354	Brown Rice Pasta Lasagne by Tinkyda	370	6.5	80.4	3.3	ONB		46|2 piece	4vf4
+0628055222019	Lactation Cookies by Flow	381	7.1	59.5	19.0	ONB		42|1.5 oz	4u36
+0627843126157	Traditional Tortilla Chips by Pei Berries Ltd	500	7.1	64.3	28.6	ONB		28|1 oz	3awm
+0627843866251	Heartbeat Hot Sauce by Pei Berries Ltd	100	0.0	20.0	0.0	ONB		5|1 tsp	4xmn
+0629014011750	Haunted House Cookie Kit by Create A Treat	400	3.3	73.3	10.0	ONB		30|0.028 kit	4y2t
+0628055733027	Grannys Fresh Sliced Apples, Grannys by Flow	52	0.3	13.4	0.1	ONB		142|5 oz	4ygz
+0625252005063	Almond Bark by Dufflet	520	8.0	48.0	40.0	ONB		25|0.9 oz	4yk6
+0620133003671	Cookie Ktoos Fdg Crm by Kinnikinnick	486	2.7	73.0	21.6	ONB		37|3 cookie	4yma
+0629014010265	Gingerbread Train Kit by Create A Treat	400	3.3	70.0	10.0	ONB		30|30 g	4yqm
+0621683021252	Organic Spirals Brown Rice Pasta by Tinkyda	364	7.3	80.0	2.7	ONB		55|0.75 cup	4zf4
+0628110422026	Organic Edamame Mung Bean Spaghetti by Mother Raw	368	38.6	38.6	6.1	ONB		57|0.25 package	4ziw
+0628055758679	Believe It or Nut by Flow	500	15.0	40.0	35.0	ONB		40|40 g	4zkw
+0629014011453	Ugly Sweater Cookie Kit by Create A Treat	405	2.7	73.0	10.8	ONB		37|0.083 kit	4zxv
+0628586917583	Handcrafted Preserves by Butcher's Bunches	107	0.0	20.0	0.0	ONB		15|1 tbsp	4zzn
+0628451868606	Organic Elbows Pasta by Chickapea	375	23.2	60.7	3.6	ONB		56|2 oz	50du
+0629014011422	Pumpkin Vanilla Cookies Kit, Vanilla by Create A Treat	429	4.8	71.4	11.9	ONB		42|0.062 kit	50l3
+0622210147698	Terry's, Chocolate Minis, Chocolate Orange by Terry's	525	5.4	60.5	28.5	ONB		100|100 g	518l
+0628055033202	Nud, Spirulina Banana Crisps by Flow	409	9.1	45.4	24.2	ONB		33|33 g	519z
+0629014015314	Gingerbread Kids by Create A Treat	410	5.1	71.8	11.5	ONB		39|39 g	52pv
+0621683921453	Tinkyada, Pasta Joy, Brown Rice Pasta, Little Dreams by Tinkyda	380	8.0	80.0	3.0	ONB		50|0.5 cup	52wc
+0627404026193	9999, Fish Sauce by 9999	84	20.0	0.0	0.0	ONB		15|1 tbsp	54hd
+0628110716057	Mothers Raw Ceasar by Mother Raw	300	6.7	6.7	30.0	ONB		30|2 tbsp	54p6
+0628110716569	Organic Japanese Style Dressing & Marinade by Mother Raw	267	3.3	10.0	26.7	ONB		30|2 tbsp	54s6
+0629014011019	Haunted Mini Village Kit by Create A Treat	394	3.0	75.8	10.6	ONB		33|0.04 kit	54ti
+0625252003687	Macaroon Crisp by Dufflet	423	3.9	42.3	26.9	ONB		26|0.9 oz	55eo
+0628110716231	Mother Raw Organic Mediterranean Dressing by Mother Raw	200	0.0	6.7	20.0	ONB		30|2 tbsp	55xq
+0620133005996	Pie Crust by Kinnikinnick	417	4.2	50.0	25.0	ONB		24|24 g	55yl
+0628055758365	Fody Salsa Verde by Flow	33	0.0	6.7	0.0	ONB		30|2 tbsp	561r
+0625252007586	Cocofudge by Dufflet	600	5.0	45.0	40.0	ONB		20|0.7 oz	566z
+0628055997634	Coconut Chocolate Chip Bar by Flow	487	20.5	33.3	35.9	ONB		39|39 g	56ci
+0628110947192	Sapphire Smoothie Cubes by Mother Raw	93	4.7	16.7	1.3	ONB		150|1 tray	56wj
+0628055222040	Booby Boons Cowgal Lactation Cookies Trail Mix Blend by Flow	471	9.4	61.2	23.5	ONB		42.5|1.5 oz	577d
+0628305000060	Gluten-free Premium Biscuit Mix by Duinkerken Foods Incorporated	333	0.0	83.3	0.0	ONB		24|24 g	57hj
+0626570614104	Turkey Burgers, Turkey by Soog Head Foods	127	20.5	1.3	4.5	ONB		112|4 oz	57rh
+0628834040513	Charlotte's, Bark Cookies, Butter, Chocolate Chip by Charlotte's	423	3.9	57.7	19.2	ONB		26|3 cookie	57t1
+0629307015243	Zesty Italian Fresh Creamer Potatoes by The Little Potato Company	79	2.6	17.5	0.0	ONB		114|114 g	57vg
+0628451529347	Buckwheat Chocolate Cookies, Cookies by Chickapea	350	7.5	37.5	17.5	ONB		40|40 g	58d9
+0628110716675	Lemon Tahini Dressing & Marinade by Mother Raw	200	3.3	13.3	15.0	ONB		30|30 ml	58ek
+0628451868569	Chickpea Pasta by Chickapea	375	23.2	60.7	3.6	ONB		56|2 oz	58o0
+0628553060113	White Baguette Bread by La Baguetterie	268	8.9	53.6	0.0	ONB		56|2 oz	58v7
+0629014011118	8 Gingerbread Cookies to Decorate by Create A Treat	406	3.1	75.0	10.9	ONB		32|0.063 kit	59nv
+0628055758464	Fody \oohlala\&quot;frenchdressing by Flow	467	0.0	10.0	46.7	ONB		30|30 ml	59xi
+0626608001913	Probiotic Fermented Dairy, Strawberry by Bio-K Plus	58	3.9	10.6	0.0	ONB		104|3.5 oz	59yh
+0627770250055	Salmon Fillets by Ocean Market	106	18.6	0.0	3.1	ONB		113|4 oz	59yr
+0620811700014	Crunchy Biscuit Sticks & Chocolate Dip by Pasta Gourmet Italia	480	4.0	52.0	28.0	ONB		25|1 pack	5ajl
+0625252006879	David's, Belgian Dark Chocolate, Pretzel and Sponge Toffee by Dufflet	480	4.0	64.0	24.0	ONB		25|0.9 oz	5b2l
+0627733001403	Yacon Syrup by Organic Traditions	400	0.0	100.0	0.0	ONB		5|1 tsp	5b81
+0624827610732	Coffee Cake With Cream Cheese Icing by Starr Culinary Delights Inc.	370	3.7	55.6	16.7	ONB		27|27 g	5b8u
+0620811400020	Corn Puffs by Pasta Gourmet Italia	536	3.6	50.0	32.1	ONB		28|1 oz	5ba7
+0628586541948	Uoriki Fresh, Seafood Sticks, Crab by Butcher's Bunches	80	9.0	10.0	1.0	ONB		100|100 g	5bqh
+0620221290051	Soda by Jones	8	0.0	4.2	0.0	ONB		355|355 ml	5bqq
+0629014007319	Cookie House Kit by Create A Treat	424	3.0	75.8	10.6	ONB		33|0.033 kit	5cwy
+0621787025002	Bruschetta by Wildly Delicious Preserve Co. Ltd.	94	4.1	6.2	7.8	ONB		32|32 g	5dp5
+0625252007715	Handmade Truffles by Dufflet	600	3.3	43.3	50.0	ONB		30|1.1 oz	35pv
+0628176496641	Hot Honey Acv Dressing by The Very Good Butchers	233	0.0	10.0	23.3	ONB		30|2 tbsp	5e5k
+0628110716071	Cheese Style Sauce by Mother Raw	419	9.7	9.7	41.9	ONB		31|2 tbsp	5e6y
+0623237000201	6 Kaiser Buns by Sorrento Bakery	240	7.0	48.0	1.2	ONB		50|1 bun	5e7b
+0627843304173	Aunt Ettie's, All Butter Maple Oat Cookies by Pei Berries Ltd	469	6.2	65.6	21.9	ONB		32|4 cookie	5edl
+0628553060243	Multigrain Oval Bread by La Baguetterie	286	8.9	50.0	6.2	ONB		56|2 oz	5egq
+0629307040146	Yellow Creamer Potatoes by The Little Potato Company	61	1.4	14.2	0.0	ONB		148|5 to	5f3m
+0628834170289	Cherry & Oat Squares, Cherry & Oat by Charlotte's	339	5.4	48.2	14.3	ONB		56|0.5 square	5f9u
+0628055758037	Salsa Just a Kick Medium by Flow	33	0.0	6.7	0.0	ONB		30|30 g	5fnp
+0628020102049	Bell & Tree Sugar Cookie Platter by Nafta Foods & Packaging	464	7.1	75.0	17.9	ONB		28|1 cookie	5gif
+0628110422576	Organic Shirataki Oat Fiber Penne by Mother Raw	15	0.0	4.0	0.0	ONB		100|0.25 package	5gtl
+0628055012023	Caramel Apple With Peanuts by Flow	200	4.7	24.7	8.0	ONB		150|150 g	5hcu
+0629014004639	Egg Cookies to Decorate by Create A Treat	462	7.7	76.9	12.8	ONB		39|0.083 kit	5hhl
+0627733009959	Daily Probiotic Cranberry Supreme by Organic Traditions	500	50.0	50.0	0.0	ONB		2|1 tsp	5hms
+0626608000879	Fermented Soy Probiotic, Mango, Mango by Bio-K Plus	48	2.9	8.7	0.0	ONB		104|1 bottle	5hvq
+0620133002209	Donuts Vanilla Glazed by Kinnikinnick	396	3.8	69.8	11.3	ONB		53|1 donut	5hx2
+0628553012099	White Baguette Bread, Baguette by La Baguetterie	250	8.9	51.8	1.8	ONB		56|2 oz	5idc
+0629014010272	Gingerbread Village Kit by Create A Treat	400	3.3	73.3	8.3	ONB		30|0.048 kit	2cki
+0627841300009	Baguette Crisps, Garlic, Chives & Parsley by Sabine's Collections	393	10.7	60.7	8.9	ONB		28|10 crisp	5izl
+0628834096404	Charlotte's, Mini Sugar Cookies by Charlotte's	433	6.7	70.0	15.0	ONB		30|4 cookie	5j77
+0621683920753	Brown Rice Pasta Shells by Tinkyda	383	6.7	80.0	3.3	ONB		60|0.5 cup	5jcv
+0628834040612	Captain America Chocolate Chip Bark by Charlotte's	433	6.7	60.0	20.0	ONB		30|3 piece	5jg7
+0629014610878	Oatmeal Raisin Cookies by Create A Treat	410	5.1	71.8	11.5	ONB		39|1 cookie	5kfk
+0628055733188	Artic Goldens Apple Slices by Flow	52	0.3	13.4	0.1	ONB		142|5 oz	5lau
+0628553060298	Dinner Rolls White by La Baguetterie	245	7.5	49.1	1.9	ONB		53|1 roll	5lf8
+0628110716552	Organic Greek Style Dressing & Marinade by Mother Raw	267	0.0	3.3	26.7	ONB		30|2 tbsp	5mcb
+0629307017445	Lemon and Garden Herb Fresh Creamer Potatoes by The Little Potato Company	62	1.8	14.2	0.0	ONB		113|4 oz	5ms5
+0621787013603	Wildly Delicious, Asian Wasabi Stir Fry Oil by Wildly Delicious Preserve Co. Ltd.	800	1.0	0.0	90.0	ONB		10|2 tsp	5mxs
+0629014006091	Gingerbread House Kit by Create A Treat	394	3.0	72.7	10.6	ONB		33|33 g	2ot0
+0628055012009	Chocolate Caramel Apple by Flow	100	2.0	18.0	3.0	ONB		100|100 g	5nv3
+0627843402633	Ketchup by Pei Berries Ltd	62	0.0	12.5	0.0	ONB		16|1 tbsp	5o0h
+0629014009610	Create a Treat Pre Built Gingerbread House Kit Candy by Create A Treat	400	2.9	80.0	8.6	ONB		35|0.042 kit	5o3y
+0621787013627	Wildly Delicious Fine Foods, Pizza Drizzling Oil, Pro Cuisine by Wildly Delicious Preserve Co. Ltd.	800	0.0	0.0	90.0	ONB		10|2 tsp	5obf
+0629014011842	Create a Treat, Patriotic Cookie Kit by Create A Treat	450	5.0	75.0	12.5	ONB		40|0.833 kit	5oj0
+0628520225132	Garlic and Fine Herbs by Celebrity	250	14.3	0.0	21.4	ONB		28|28 g	2f97
+0620514000381	Quick Cook Haleem Spice & Lentil Mix by National Foods Limited	286	14.3	65.7	2.9	ONB		70|70 g	5pao
+0628055758518	Kirean Bbq Sauce & Marinade by Flow	78	3.1	9.4	3.1	ONB		32|32 g	5q55
+0627770290051	Salad Shrimp by Ocean Market	82	16.5	0.0	1.2	ONB		85|3 oz	5rab
+0628834046058	Peanut Butter Fudge Cookies by Charlotte's	406	6.2	56.2	18.8	ONB		32|2 cookie	5s4o
+0629014011385	Gingerbread Ornament Cookies by Create A Treat	429	5.7	74.3	11.4	ONB		35|0.063 kit	5t2b
+0627733018708	Natural Roasted Baru Seeds by Organic Traditions	533	23.3	30.0	40.0	ONB		30|3 tbsp	5t9s
+0629014017004	Oreo Train by Create A Treat	387	3.2	74.2	9.7	ONB		31|0.05 kit	5u3p
+0628451529187	Glutenull, Coco D' Lish Raw Paleo Bar by Chickapea	375	5.0	35.0	20.0	ONB		20|20 g	5ua4
+0620514000688	Mango Pickle in Oil by National Foods Limited	267	1.7	11.7	23.3	ONB		30|30 g	5uqm
+0628055429159	Water by Flow	0	0.0	0.0	0.0	ONB		500|500 ml	5uua
+0620514011875	Murgh Cholay Mix by National Foods Limited	250	15.0	40.0	15.0	ONB		10|10 g	5uxr
+0628020101097	Giant Eagle, Glazed Decorated Cookie by Nafta Foods & Packaging	442	5.3	77.9	11.6	ONB		95|1 decorated	5uzt
+0629014011804	Sweater Cookie Kit, Sweater by Create A Treat	405	2.7	75.7	10.8	ONB		37|0.25 kit	5v3z
+0620811144115	Alphabet Pasta by Pasta Gourmet Italia	375	12.5	75.0	1.8	ONB		56|56 g	5vkc
+0628110422040	Organic Soy Bean Spaghetti by Mother Raw	374	42.0	38.0	6.0	ONB		50|50 g	5vo8
+0628553060250	Garlic Oval Bread by La Baguetterie	250	7.1	48.2	1.8	ONB		56|2 oz	5vxb
+0628520225125	Goat Cheese Animal Rennet Free by Celebrity	250	14.3	0.0	21.4	ONB		28|28 g	5w11
+0629014590422	Create a Treat, Soft & Delicious Frosted Sugar Cookies by Create A Treat	419	2.3	69.8	14.0	ONB		43|1 cookie	5w7q
+0625252003854	Belgian Chocolate Handmade Truffles by Dufflet	567	3.3	46.7	43.3	ONB		30|30 g	5wck
+0627843126195	Traditional Tortilla Chips by Pei Berries Ltd	500	7.1	64.3	28.6	ONB		28|1 oz	3awm
+0621683620158	Tinkyada, Pasta Joy Ready, Spinach Spaghetti Style Brown Rice Pasta by Tinkyda	375	7.1	78.6	2.7	ONB		56|12 oz	5xab
+0628586917576	Gilligan's Ginger by Butcher's Bunches	100	0.0	20.0	0.0	ONB		15|1 tbsp	5xtj
+0620221200098	Jones Cream Soda by Jones	45	0.0	10.1	0.0	ONB		355|1 bottle	5xu0
+0626853108405	Antidote, 84% Raw + Roasted Cacao, Serious Chocolate by Antidote	606	12.1	39.4	45.4	ONB		33|33 g	5xvs
+0620698100044	European Breads Bakery, Poppy Buns by European Breads Bakery	321	7.1	50.0	10.7	ONB		28|1 oz	5y02
+0627843011811	Pure Fruit Puree by Pei Berries Ltd	50	0.0	11.7	0.0	ONB		60|2 oz	5yc6
+0629307123344	Potatoes by The Little Potato Company	62	1.8	14.2	0.0	ONB		113|4 oz	1nei
+0620133002247	Chocolate Dipped Donuts by Kinnikinnick	396	3.8	67.9	13.2	ONB		53|1 donut	5zfu
+0620133000458	Multigrain Bread by Kinnikinnick	263	5.3	35.1	10.5	ONB		57|2 slice	5zlj
+0628055758013	Tomato Basil Pasta Sauce by Flow	28	0.8	3.6	1.0	ONB		250|1 cup	5zq5
+0620133003091	Graham Style Crackers by Kinnikinnick	469	3.1	75.0	15.6	ONB		32|2 cracker	603h
+0628055758457	Vegan Caesar Salad Dressing by Flow	533	0.0	0.0	60.0	ONB		30|2 tbsp	60g3
+0629307121944	Creamer Potatoes by The Little Potato Company	61	1.4	12.8	0.0	ONB		148|5 potato	60kn
+0628055429586	Organic Strawberry + Rose Flavored Water by Flow	0	0.0	0.0	0.0	ONB		500|1 container	6153
+0621683921156	Brown Rice Penne Pasta by Tinkyda	382	7.3	80.0	3.6	ONB		55|0.5 cup	61n9
+0620133003626	Vanilla Sandwich Creme Cookies by Kinnikinnick	486	0.0	75.7	21.6	ONB		37|3 cookie	61xo
+0621683920159	Brown Rice Spaghetti Style Pasta by Tinkyda	375	7.1	78.6	3.6	ONB		56|2 oz	624u
+0621683920555	Brown Rice Elbow Pasta by Tinkyda	371	8.1	79.0	3.2	ONB		62|0.5 cup	62oc
+0628110716729	Balsamic Vinaigrette & Marinade by Mother Raw	233	0.0	16.7	20.0	ONB		30|2 tbsp	l6z
+0628451868057	Organic Chickpeas and Lentils Shells Pasta by Chickapea	375	23.2	60.7	3.6	ONB		56|2 oz	mih
+0628055997504	Peanut Butter Chocolatey Bar by Flow	538	23.1	33.3	33.3	ONB		39|1 bar	mz4
+0620221200203	Cane Sugar Soda by Jones	45	0.0	10.7	0.0	ONB		355|1 bottle	n7q
+0628176496023	Meyer Lemon Honey Living Vinegar by The Very Good Butchers	53	0.0	13.3	0.0	ONB		15|	n8g
+0620133003251	Vanilla Wafers by Kinnikinnick	444	2.8	75.0	13.9	ONB		36|8 wafer	o1f
+0628110716767	Organic Roasted Garlic Caesar Style Dressing & Marinade by Mother Raw	333	3.3	6.7	33.3	ONB		30|2 tbsp	ori
+0621683921255	Brown Rice Spirals Pasta by Tinkyda	379	6.9	79.3	3.5	ONB		58|0.75 cup	pkx
+0629307016448	Roasted Red Pepper & Onion Fresh Creamer Potatoes by The Little Potato Company	54	1.8	13.4	0.0	ONB		112|4 oz	q8l
+0629307015342	Fresh Creamer Potatoes with Garlic Parsley Seasoning Pack by The Little Potato Company	54	1.8	13.4	0.0	ONB		112|4 oz	q95
+0628055997511	Peanut Butter Chocolatey Snack Bars by Flow	513	25.6	30.8	35.9	ONB		39|1 bar	qo3
+0620133004340	Graham Style Crumbs by Kinnikinnick	467	3.3	76.7	16.7	ONB		30|0.25 cup	qpk
+0628451868064	Organic Chickpeas and Lentils Penne Pasta by Chickapea	375	23.2	60.7	3.6	ONB		56|2 oz	qrz
+0629307016349	Fresh Creamer Potatoes by The Little Potato Company	80	2.7	17.9	0.0	ONB		112|4 oz	rh9
+0629307015045	Fresh Creamer Potatoes with Savory Herb Seasoning Pack by The Little Potato Company	71	1.8	16.1	0.0	ONB		112|4 oz	rse
+0628055758006	Marinara Pasta Sauce by Flow	32	0.8	3.2	1.6	ONB		250|1 cup	rxg
+0628055758488	Vegan Maple Dijon Salad Dressing by Flow	500	0.0	10.0	53.3	ONB		30|2 tbsp	t6z
+0628451868279	Organic Chickpeas and Lentils Spaghetti Pasta by Chickapea	375	23.2	60.7	3.6	ONB		56|2 oz	twm
+0628553060267	Ciabatta White Buns by La Baguetterie	240	8.0	49.0	1.5	ONB		100|1 bun	ux4
+0629014630623	Create a Treat, Peanut & Tree Nut Free Soft & Delicious Frosted Sugar Cookies by Create A Treat	419	2.3	69.8	14.0	ONB		43|1 cookie	v24
+0628055733065	Sweet, Crunchable and Delicious Dried Apples Bursting With Flavor Snacks by Flow	429	0.0	96.4	0.0	ONB		28|1 oz	v7c
+0627841154008	Baguette Crisps by Sabine's Collections	429	14.3	71.4	8.9	ONB		28|	vjh
+0628020102018	Orbit Cookies, Ghost & Pumpkin Sugar Cookie Platter by Nafta Foods & Packaging	464	7.1	75.0	17.9	ONB		28|	w3m
+0628110716224	Goji Berry Organic Vinaigrette & Marinade by Mother Raw	267	0.0	16.7	23.3	ONB		30|2 tbsp	wlx
+0627843610533	Whole Root Turmeric Paste by Pei Berries Ltd	21	0.4	3.4	0.8	ONB		235|1 tbsp	wrg
+0628667201167	Sunflower Oil by Authentic Menu	900	0.0	0.0	100.0	ONB		14|1 tbsp	ws9
+0629014590293	Frosted Sugar Cookies by Create A Treat	419	4.7	67.4	16.3	ONB		43|1 cookie	wxc
+0627843577850	Saucisse De Blé Vegane Española Paprika Fumé by Pei Berries Ltd	216	22.7	6.8	11.4	ONB		88|	x3n
+0628958050061	Coppola Krunchies Cocktail Cucumbers by Coppola Farms	12	1.2	3.8	0.0	ONB		80|	xe1
+0628176496061	Smoked Malt Living Vinegar by The Very Good Butchers	53	0.0	13.3	0.0	ONB		15|	xm0
+0628055997535	Mint Chocolate Chip Bar by Flow	538	23.1	33.3	33.3	ONB		39|1 bar	xo7
+0628451594017	Banana Nut Instant Protein Oatmeal, Banana Nut by Chickapea	393	16.4	65.6	8.2	ONB		61|1 packet	y65
+0625252007104	Milk, Dark & White Belgian Chocolate by Dufflet	537	7.3	56.1	34.2	ONB		41|1.4 oz	z66
+0628834152100	Peanut Butter Chocolate Fudge, Peanut Butter Chocolate by Charlotte's	400	5.3	45.3	22.7	ONB		75|1 slice	za9
+0625718750247	Wild Caught Alaska Pollock by Sinbad	56	12.0	0.0	0.4	ONB		125|	100w
+0620221200012	Cane Sugar Soda by Jones	45	0.0	10.7	0.0	ONB		355|1 bottle	n7q
+0629014011088	Create a Treat Gingerbread Ginger Bread Train Kit by Create A Treat	375	3.1	71.9	9.4	ONB		32|	138o
+0627843237037	Pure Maple Water by Pei Berries Ltd	8	0.0	2.0	0.0	ONB		250|8.45 oz	13ty
+0620698885026	European Breads Bakery, Russian Black Bread by European Breads Bakery	200	7.5	45.0	1.2	ONB		40|	13y3
+0627733004893	Macaccino by Organic Traditions	375	12.5	75.0	6.2	ONB		8|1 tbsp	14t9
+0628834166558	S'mores Cake by Charlotte's	418	2.5	49.4	24.0	ONB		79|	15ez
+0627733002240	Cacao Powder by Organic Traditions	400	25.0	55.0	10.0	ONB		20|3 tbsp	15g1
+0628619880235	Pureed Superfood Snack by Go Gourmet	67	1.1	15.6	0.0	ONB		90|1 pouch	15vc
+0620811970110	Snacks by Pasta Gourmet Italia	464	3.6	57.1	25.0	ONB		28|	167y
+0620133003619	Gluten Free Animal Cookies by Kinnikinnick	467	3.3	80.0	15.0	ONB		30|12 cookie	16af
+0628055733058	Dried Apple Snack by Flow	429	0.0	96.4	0.0	ONB		28|1 bag	16at
+0627733001335	Matcha Latte With Probiotics and Vanilla by Organic Traditions	500	5.0	50.0	31.2	ONB		8|1 tbsp	16n0
+0628055893035	Crispy Quinoa Brittle by Flow	516	12.9	51.6	25.8	ONB		31|1 serving	16ow
+0626608000961	Fermented Dairy Probiotic by Bio-K Plus	58	2.9	10.6	0.0	ONB		104|	17kb
+0628586350762	Mexicano Brand Horizo by Butcher's Bunches	253	16.0	1.3	21.3	ONB		75|2.5 oz	187y
+0628586350854	Chicken Cabalito Chorizo by Butcher's Bunches	253	16.0	1.3	21.3	ONB		75|2.5 oz	18go
+0620133001950	Waffles by Kinnikinnick	284	2.7	51.4	9.5	ONB		74|2 waffle	18ls
+0628055209492	Zimmunity by Flow	357	25.0	62.5	1.8	ONB		56|2 oz	193g
+0628110716576	Ranch Style Dressing & Marinade by Mother Raw	333	3.3	6.7	33.3	ONB		30|2 tbsp	19yc
+0621683520151	Tinkyada, Pasta Joy, Spaghetti Style White Rice Pasta by Tinkyda	357	5.4	80.4	0.9	ONB		56|2 oz	1a1v
+0628553060236	Ciabatta Loaf Bread by La Baguetterie	250	7.1	50.0	1.8	ONB		56|2 oz	1ara
+0628055733089	Dried Apple Snack by Flow	429	0.0	96.4	0.0	ONB		28|1 bag	16at
+0629307015847	Fresh Creamer Potatoes With Garlic Herb Seasoning Pack by The Little Potato Company	70	1.8	15.8	0.0	ONB		114|	1awx
+0629307042041	Terrific Trio Potatoes by The Little Potato Company	68	2.0	15.5	0.0	ONB		148|5 to	1ayg
+0628055733195	Grannys Nonbrowning Tart Apple Slices, Tart Apple by Flow	52	0.3	13.4	0.1	ONB		142|5 oz	1bey
+0628110716248	California Fig Vinaigrette and Marinade by Mother Raw	233	0.0	16.7	20.0	ONB		30|2 tbsp	1bvv
+0620811970035	Ring O's!, Corn Snacks, Onion by Pasta Gourmet Italia	607	3.6	42.9	46.4	ONB		28|0.75 cup	1c5q
+0628110716101	French Onion Dip by Mother Raw	355	6.5	6.5	35.5	ONB		31|2 tbsp	1cly
+0625252003083	Bourbon Truffle Cigar by Dufflet	611	5.6	44.4	50.0	ONB		18|0.6 oz	1d0w
+0628055012085	Chocolate Caramel Apples Orchard Crisp by Flow	252	2.5	37.4	9.2	ONB		163|	1d1i
+0620811941417	Popcorn by Pasta Gourmet Italia	420	2.0	86.0	7.0	ONB		50|0.333 of	1d5f
+0628451684343	Thin Crust Pizza by Chickapea	218	7.3	29.1	7.3	ONB		55|0.167 pizza	1deu
+0628055012092	Moyers, Apple Snowman, White Chocolate & Caramel by Flow	100	2.0	18.0	3.0	ONB		100|	1dkc
+0620221290099	Jones Stripped, Flavored Soda, Huckle-berry by Jones	8	0.0	2.2	0.0	ONB		355|12 oz	1e1b
+0627733004251	Dried Pomegranate by Organic Traditions	333	6.1	60.6	3.6	ONB		33|4 tbsp	1etl
+0628553021664	White Ciabatta Lunga Bread, White by La Baguetterie	250	7.1	50.0	1.8	ONB		56|2 oz	1fu6
+0620221200081	Cane Sugar Soda by Jones	45	0.0	10.7	0.0	ONB		355|1 bottle	n7q
+0628055758235	Taco Seasoning by Flow	0	0.0	0.0	0.0	ONB		0.5|0.25 tsp	1g4b
+0628834166145	Vanilla Cake, Vanilla by Charlotte's	343	3.0	41.8	19.4	ONB		67|1 slice	1h2b
+0628834166169	Red Velvet Cake, Red Velvet by Charlotte's	380	2.5	46.8	19.0	ONB		79|1 slice	1h81
+0628020100212	Bell & Tree Sugar Cookies Platter by Nafta Foods & Packaging	481	3.7	74.1	18.5	ONB		27|1 cookie	1hbq
+0625252004080	All Natural Sponge Toffee by Dufflet	457	2.9	68.6	20.0	ONB		35|1.2 oz	1hc6
+0627770290013	Raw Shrimp Shell on & Deveined by Ocean Market	99	21.2	0.0	1.2	ONB		85|3 oz	1hfn
+0627733006217	Sprouted Chia & Flax Seed Powder by Organic Traditions	533	20.0	33.3	33.3	ONB		15|1 heaping	1hhq
+0628176496047	Apple Cider Maple Living Vinegar by The Very Good Butchers	53	0.0	13.3	0.0	ONB		15|	1hyk
+0628110716033	Poppy Seed Vinaigrette by Mother Raw	333	3.3	13.3	30.0	ONB		30|2 tbsp	1i7d
+0620221200128	Jones Soda Green Apple by Jones	48	0.0	11.3	0.0	ONB		355|1 bottle	1i87
+0628055758136	Mockingbird Trail Mix Peanuts, Roasted Almonds, Walnuts, Banana Chips, Chocolate Chips, & Dark Chocolate Coated Puffed Quinoa by Flow	533	16.7	23.3	46.7	ONB		30|0.25 cup	1ir3
+0620811400044	El Toro Loco Snacks, Salsa Cheese Balls by Pasta Gourmet Italia	357	0.0	7.1	35.7	ONB		28|1 oz	1j04
+0628110716514	Japanese Style Salad Dressing by Mother Raw	273	2.3	11.4	27.3	ONB		44|1 packet	1kl2
+0628451529156	Granola Raw Hemp Organic by Chickapea	464	10.7	50.0	25.0	ONB		28|1 cup	1kv1
+0628045690019	Boneless & Skinless Chicken Breasts by Pgp Poultry	80	18.0	0.0	1.2	ONB		200|1 piece	1l9o
+0629014011279	Create a Treat, Gingerbread Train Cookie Kit by Create A Treat	394	3.0	78.8	7.6	ONB		33|0.05 kit	1llj
+0629307025846	Fresh Creamer Potatoes by The Little Potato Company	80	2.7	17.9	0.0	ONB		112|4 oz	rh9
+0628045690026	Boneless & Skinless Chicken Breasts by Pgp Poultry	80	18.0	0.0	1.2	ONB		200|1 piece	1l9o
+0627841303000	Baguette Crisps by Sabine's Collections	429	14.3	71.4	8.9	ONB		28|	vjh
+0627841306001	Baguette Crisps by Sabine's Collections	429	14.3	71.4	8.9	ONB		28|	vjh
+0628055733072	Dried Apple Snack by Flow	429	0.0	96.4	0.0	ONB		28|1 bag	16at
+0620221200913	Cane Sugar Soda by Jones	45	0.0	10.7	0.0	ONB		355|1 bottle	n7q
+0627841302003	Baguette Crisps by Sabine's Collections	429	14.3	71.4	8.9	ONB		28|	vjh
+0629014690368	Frosted Sugar Cookies by Create A Treat	419	4.7	67.4	16.3	ONB		43|1 cookie	wxc
+0620221200111	Cane Sugar Soda by Jones	45	0.0	10.7	0.0	ONB		355|1 bottle	n7q
+0628619666617	Pureed Superfood Snack by Go Gourmet	67	1.1	15.6	0.0	ONB		90|1 pouch	15vc
+0628619880181	Pureed Superfood Snack by Go Gourmet	67	1.1	15.6	0.0	ONB		90|1 pouch	15vc
+0627841150000	Baguette Crisps by Sabine's Collections	429	14.3	71.4	8.9	ONB		28|	vjh
+0629014630821	Frosted Sugar Cookies by Create A Treat	419	4.7	67.4	16.3	ONB		43|1 cookie	wxc
+0627841308005	Baguette Crisps by Sabine's Collections	429	14.3	71.4	8.9	ONB		28|	vjh
+0620221200043	Cane Sugar Soda by Jones	45	0.0	10.7	0.0	ONB		355|1 bottle	n7q
+0627841304007	Baguette Crisps by Sabine's Collections	429	14.3	71.4	8.9	ONB		28|	vjh
+0629307122545	Fresh Creamer Potatoes by The Little Potato Company	80	2.7	17.9	0.0	ONB		112|4 oz	rh9
+0629014630746	Frosted Sugar Cookies by Create A Treat	419	4.7	67.4	16.3	ONB		43|1 cookie	wxc
+0627841151007	Baguette Crisps by Sabine's Collections	429	14.3	71.4	8.9	ONB		28|	vjh
+0620221200036	Cane Sugar Soda by Jones	45	0.0	10.7	0.0	ONB		355|1 bottle	n7q
+0627841309002	Baguette Crisps by Sabine's Collections	429	14.3	71.4	8.9	ONB		28|	vjh
+0620221200357	Cane Sugar Soda by Jones	45	0.0	10.7	0.0	ONB		355|1 bottle	n7q
+0627733002073	Cacao Powder by Organic Traditions	400	25.0	55.0	10.0	ONB		20|3 tbsp	15g1
+0620221200104	Cane Sugar Soda by Jones	45	0.0	10.7	0.0	ONB		355|1 bottle	n7q
+0629307122040	Terrific Trio Potatoes by The Little Potato Company	68	2.0	15.5	0.0	ONB		148|5 to	1ayg
+0628619666624	Pureed Superfood Snack by Go Gourmet	67	1.1	15.6	0.0	ONB		90|1 pouch	15vc
+0628619666631	Pureed Superfood Snack by Go Gourmet	67	1.1	15.6	0.0	ONB		90|1 pouch	15vc

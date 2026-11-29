@@ -1,0 +1,21 @@
+0481022498202	Fresh Finds, Chunky Salsa, Mild by Fresh Finds	48	0.0	9.7	0.0	ONB		31|2 tbsp	1nwx
+0481008989007	Fresh Finds, Steak Seasoning by Fresh Finds	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	1qof
+0481022520705	Apple Cider Vinegar by Fresh Finds	0	0.0	0.0	0.0	ONB		15|1 tbsp	1x5k
+0481026011704	Fresh Finds, Celery Salt by Fresh Finds	0	0.0	0.0	0.0	ONB		1|0.25 tsp	25tv
+0481013623309	Imported Manzanilla Olives Stuffed With Minced Pimento by Fresh Finds	140	0.0	6.7	13.3	ONB		15|6 olive	2f1x
+0481022498400	Chunky Salsa by Fresh Finds	48	0.0	9.7	0.0	ONB		31|2 tbsp	2j9h
+0481008968903	Fresh Finds, Soul Food Seasoning by Fresh Finds	0	0.0	0.0	0.0	ONB		1.1|0.25 tsp	2r9l
+0481008989304	Minced Garlic by Fresh Finds	0	0.0	0.0	0.0	ONB		5|1 tsp	348i
+0485514251016	Maxwell House, Cafe-style Beverage Mix, Iced French Vanilla by Maxwell House	366	0.0	97.6	0.0	ONB		16.4|0.57 oz	36aa
+0481022498301	Fresh Finds, Chunky Salsa, Medium by Fresh Finds	48	0.0	9.7	0.0	ONB		31|2 tbsp	36eh
+0481015133004	Sparkling Water Beverage by Fresh Finds	0	0.0	0.0	0.0	ONB		240|8 oz	3hlq
+0481008989205	Meat Tenderizer by Fresh Finds	0	0.0	0.0	0.0	ONB		1.2|0.25 tsp	3tj9
+0488981447005	Artificially Flavored Candy by American Licorice Co.	400	0.0	72.5	11.2	ONB		40|40 g	3zrf
+0481026011605	Cinnamon Sugar by Fresh Finds	375	0.0	100.0	0.0	ONB		4|1 tsp	46zd
+0481008988901	Fresh Finds, Lemon Pepper by Fresh Finds	0	0.0	0.0	0.0	ONB		1|0.25 tsp	4ocs
+0481015132908	Sparkling Water Beverage by Fresh Finds	0	0.0	0.0	0.0	ONB		240|8 oz	3hlq
+0481026001804	Fresh Finds, Chicken Flavor Bouillon Cubes by Fresh Finds	125	0.0	25.0	0.0	ONB		4|1 cube	58x1
+0481008969009	Poultry Seasoning by Fresh Finds	0	0.0	0.0	0.0	ONB		1.2|1 tsp	5bhf
+0481026001705	Fresh Finds, Bouillon Cubes, Beef by Fresh Finds	125	0.0	25.0	0.0	ONB		4|1 cube	5blb
+0481015152104	Sparkling Water Beverage by Fresh Finds	0	0.0	0.0	0.0	ONB		240|8 oz	3hlq
+0481021527002	Fresh Finds, Hamburger Dill Chips Pickles by Fresh Finds	0	0.0	3.6	0.0	ONB		28|1 oz	1086

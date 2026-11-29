@@ -1,0 +1,1398 @@
+0643843716587	Premier Protein Chocole Penut Butter by Premier Protein	48	9.1	1.8	0.9	ONB		330|1 shake	1mkc
+0648505500191	Savory Italian and Herb Artisan Vinaigrette by Lucini	367	0.0	0.0	40.0	ONB		30|2 tbsp	1mpz
+0647671500691	Whole Foods Market, Jalapeno Hummus by Garden Fresh Gourmet	250	3.6	14.3	17.9	ONB		28|28 g	1mrr
+0640410513495	Greek Yogurt Spinach Parmesan Dip & Spread by La Terra Fina	167	10.0	10.0	13.3	ONB		30|30 g	1mw4
+0643362111023	Fine Gourmet Dried Mushrooms by Earthy Delights	300	10.0	60.0	0.0	ONB		10|10 g	1nj7
+0644209412204	Duncan Hines, Holiday Velvets Moist Cake Mixes by Duncan Hines	405	2.4	78.6	9.5	ONB		42|42 g	1nma
+0644209412709	Duncan Hines by Duncan Hines	395	4.7	83.7	4.7	ONB		43|43 g	1nxf
+0645230058928	Mexican Style Aged Flavor Grating Cheese by Fud	321	21.4	3.6	25.0	ONB		28|28 g	1nyq
+0644209000562	Syrup by Duncan Hines	367	0.0	93.3	0.0	ONB		30|2 tbsp	1o8j
+0649632001667	Sweet Apples With Gummy Rings by Dippin' Stix	113	1.6	25.8	0.0	ONB		62|62 g	1odb
+0647671501278	Spinach Artichoke Dip, Spinach Artichoke by Garden Fresh Gourmet	393	7.1	3.6	39.3	ONB		28|28 g	1ogo
+0648505102500	Artisan Vinaigrette by Lucini	367	0.0	13.3	36.7	ONB		30|2 tbsp	1oie
+0644209411801	Duncan Hines, Signature Cake Mix, Strawberry Supreme by Duncan Hines	410	2.6	79.5	7.7	ONB		39|39 g	1ola
+0646345330442	South Georgia Pecan Co., Pecan Halves by South Georgia Pecan	714	10.7	14.3	71.4	ONB		28|1 oz	1onm
+0643345983869	Bbq Sauce by Mendel's	94	0.0	21.9	0.0	ONB		32|32 g	1os1
+0649815000517	Gum Sugar-free Lemon-lime by Verve	357	0.0	71.4	0.0	ONB		1.4|1.4 g	1p25
+0649619116353	Tostadas by El Milagro	485	6.1	72.7	18.2	ONB		33|1.2 oz	1pb9
+0645136000533	Hummus by Oregon Harvest	200	6.7	33.3	11.7	ONB		30|30 g	1pi0
+0644209425075	Blueberry Flavored Muffin Mix Mug Cakes, Blueberry by Duncan Hines	400	3.1	80.0	7.7	ONB		65|65 g	1psg
+0643843200413	Crispy Snack Bar by Premier Protein	365	28.8	50.0	11.5	ONB		52|52 g	1pzp
+0648436101443	Kimchi Flavored Ramen by Paldo	426	7.8	63.5	15.6	ONB		115|115 g	1pzq
+0644209000890	Log Cabin, Syrup, Vanilla by Duncan Hines	333	0.0	88.3	0.0	ONB		60|60 ml	1q0m
+0648570025155	Dry Roasted & Salted California Pistachios by Rita's Pure Earth Organics	283	11.7	11.7	23.3	ONB		60|60 g	1q19
+0647878248754	Mixed Vegetables by California Healthy Harvest	36	0.8	7.2	0.0	ONB		125|0.5 cup	1q24
+0647613010875	Lorina, Virgin Mojito Non-alcoholic Sparkling Beverage by Geyer Freres	45	0.0	11.2	0.0	ONB		240|240 ml	1q4g
+0643392500422	Dark Chocolate With Raspberries & Sea Salted Almonds by Scharffen Berger Chocolate Maker	558	9.3	41.9	44.2	ONB		43|43 g	1q4r
+0648505112509	Artisan Vinaigrette by Lucini	367	0.0	13.3	36.7	ONB		30|2 tbsp	1oie
+0643392500088	Scharffen Berger, Fine Artisan Dark Chocolate, Bittersweet by Scharffen Berger Chocolate Maker	509	9.1	45.4	41.8	ONB		55|55 g	1q77
+0644209411405	Duncan Hines, Classic Butter Golden Cake Mix, Butter Golden, Butter Golden by Duncan Hines	436	2.6	79.5	10.3	ONB		39|39 g	1qdl
+0640173370021	Organic Princess Pasta by Pastabilities	351	12.3	71.9	0.9	ONB		57|2 oz	1qid
+0645230087836	Crema Natural Mexican Style Sour Cream by Fud	200	3.3	6.7	20.0	ONB		30|30 g	1qoj
+0643843200055	Fiber Crispy Snack Bar by Premier Protein	365	28.8	51.9	11.5	ONB		52|1 bar	1qtk
+0646670307164	Natural Salad Dressing by Sprouts	117	0.0	16.7	5.0	ONB		30|30 g	1r1v
+0643130300147	Chicago Authentic Deep Dish Pizza by Gino's East Of Chicago	282	12.8	20.8	14.8	ONB		149|149 g	1r9c
+0644209471034	Duncan Hines, Creamy Home-style Frosting, Chocolate Buttercream by Duncan Hines	400	0.0	62.9	14.3	ONB		35|2 tbsp	1rik
+0641227751018	Breakfash Sausage by Pederson's	316	14.0	3.5	28.1	ONB		57|2 oz	1rr6
+0643700218940	Grape Seed Oil by Aramco Imports Inc.	800	0.0	0.0	93.3	ONB		15|15 ml	1rub
+0648570018621	Organic Banana Chips by Rita's Pure Earth Organics	500	3.3	66.7	26.7	ONB		30|30 g	1ryp
+0643362110828	Fine Gourmet Dried Mushrooms by Earthy Delights	300	10.0	60.0	0.0	ONB		10|10 g	1nj7
+0643130310009	Gino's East of Chicago, Uncured Pepperoni Authentic Deep Dish Pizza by Gino's East Of Chicago	238	9.9	23.8	11.3	ONB		151|0.167 pizza	1s1a
+0641520055349	Jesus Lives! Cross Pop and Bookmark by Scripture Candy	353	0.0	94.1	0.0	ONB		17|1 pop	1s4e
+0641548550154	Honey Butter by Chef Shamy Gourmet	553	0.7	51.3	40.0	ONB		15|15 g	1s6j
+0647671501896	Garden Fresh Naturals, Hummus, Original, Original by Garden Fresh Gourmet	250	7.1	14.3	21.4	ONB		28|28 g	1sbx
+0643795545129	Totis, Churritos Corn Snack, Chilli & Lime by Totis	536	7.1	60.7	25.0	ONB		28|1 oz	1sfc
+0643130300116	Chicago Authentic Deep Dish Pizza by Gino's East Of Chicago	282	12.8	20.8	14.8	ONB		149|149 g	1r9c
+0644225726170	Power Crunch Smores by Power Crunch	550	32.5	27.5	35.0	ONB		40|1 cookie	1sjk
+0648570014562	Toffee Peanuts by Rita's Pure Earth Organics	467	16.7	40.0	30.0	ONB		30|1.1 oz	1soj
+0643130101157	Traditional Cheese Thin Crust Pizza, Cheese by Gino's East Of Chicago	221	13.3	18.6	10.6	ONB		113|113 g	1son
+0649632001698	Sliced Apples With Chocolate Caramels and Pretzels by Dippin' Stix	206	2.9	33.8	7.3	ONB		68|1 package	1t5g
+0643700219480	Jasmine Rice by Aramco Imports Inc.	356	6.7	80.0	0.0	ONB		45|45 g	1t6n
+0647671503425	Hummus Snack Packs by Garden Fresh Gourmet	254	5.6	14.1	19.7	ONB		71|71 g	1t9y
+0643130307153	Authentic Sausage + Pepperoni Chicago Deep Dish Pizza, Authentic Sausage + Pepperoni by Gino's East Of Chicago	232	8.6	17.9	13.2	ONB		151|151 g	1tkn
+0641394235014	Yakitori Sauce by Obaachan Sauce Company	200	0.0	40.0	0.0	ONB		5|5 g	1u3h
+0647086042274	Grass Fed Ribeye Steak by Nature's Reserve	312	17.0	0.0	26.8	ONB		112|4 oz	1u8c
+0644209404711	Sunrise Cinnamon French Toast Mix, Cinnamon French Toast by Duncan Hines	443	5.7	74.3	14.3	ONB		70|1 pouch	1uer
+0648570011950	Organic Banana Chips by Rita's Pure Earth Organics	500	3.3	66.7	26.7	ONB		30|30 g	1ryp
+0644209415243	Duncan Hines, Chocolate Lovers Brownie & Glaze Mixes by Duncan Hines	375	4.2	87.5	4.2	ONB		24|24 g	1un1
+0647312008128	Seasoning Key Lime by Kitchen Fusions Llc	261	0.0	87.0	0.0	ONB		1.1|1.15 g	1usj
+0648436300068	Aloe Vera Drink by Paldo	42	0.0	9.4	0.0	ONB		180|180 ml	1uy3
+0647613000388	Blood Orange by Geyer Freres	38	0.0	9.2	0.0	ONB		240|240 ml	1v2k
+0640855730235	Peppermint Puffs by Queen City Candy	375	0.0	93.8	0.0	ONB		16|3 piece	1v80
+0641548139144	Honey Butter, Strawberry by Chef Shamy Gourmet	545	0.0	45.4	40.9	ONB		11|11 g	1vlr
+0644209415212	Duncan Hines, Perfect Size, Cheesecake Filling & Graham Cracker Crust Mixes by Duncan Hines	404	2.1	85.1	5.3	ONB		47|47 g	1vmd
+0643362110514	Fine Gourmet Dried Mushrooms by Earthy Delights	300	10.0	60.0	0.0	ONB		10|10 g	1nj7
+0643392502433	Natural Cocoa Powder by Scharffen Berger Chocolate Maker	300	20.0	40.0	20.0	ONB		5|5 g	1vtw
+0643639161003	Orange Soda With Other Natural Flavors by Intrastate Distributors	42	0.0	10.8	0.0	ONB		240|240 ml	1w6e
+0641548550291	Chef Shamy Pumpkin Butter by Chef Shamy Gourmet	455	0.0	45.4	36.4	ONB		11|1 tbsp	1wbu
+0648436100194	Bowl Noodle Soup Beef Flavor by Paldo	430	10.5	64.0	15.1	ONB		86|3.03 oz	1wga
+0641509128224	Grass-fed Ground Beef by Spring Crossing Cattle Co	179	19.6	0.0	9.8	ONB		112|112 g	1wtl
+0644923585970	Butt Rub Barbecue Seasoning by Bad Byron's	0	0.0	0.0	0.0	ONB		0.9|0.9 g	1wtq
+0643843715528	Protein Drink by Premier Protein	18	4.0	0.2	0.0	ONB		500|500 ml	1wuo
+0648036101102	Pampeano, Corned Beef by Rancher's	232	25.0	1.8	14.3	ONB		56|56 g	1ww5
+0641548144100	Garlic Butter by Chef Shamy Gourmet	650	1.7	1.7	72.5	ONB		12|12 g	1x3v
+0640034000623	Prune Lekvar by Bakers Choice	267	0.0	66.7	0.0	ONB		30|30 g	1x5s
+0643130323610	Deep Dish Meaty Legend by Gino's East Of Chicago	232	9.9	23.8	11.3	ONB		151|0.167 pizza	1x84
+0644209004126	Duncan Hines, Creamy Frosting, Maple Spice, Maple Spice by Duncan Hines	400	0.0	65.7	17.1	ONB		35|35 g	1xe9
+0647671310115	Tortilla Chips by Garden Fresh Gourmet	500	7.1	57.1	25.0	ONB		28|1 oz	1xfi
+0643795544931	Wheat Snack by Totis	500	8.3	58.3	29.2	ONB		24|2 cup	1y5h
+0640173370052	Organic Dinosaur Pasta by Pastabilities	351	12.3	71.9	0.9	ONB		57|2 oz	1ynb
+0648371000603	Biscuit Sandwich by Maple View Farms	317	8.6	23.7	20.9	ONB		139|139 g	1yp5
+0648036001969	Premium Taco Seasoned Beef by Rancher's	111	15.9	4.8	3.2	ONB		63|63 g	1yrr
+0643392500064	Scharffen Berger, Bittersweet Dark Chocolate by Scharffen Berger Chocolate Maker	512	9.3	46.5	41.9	ONB		43|43 g	1yrs
+0648649256350	Uncured Hot Sopressata by Niman Ranch	321	25.0	3.6	25.0	ONB		28|28 g	1yu5
+0644050029354	Oregano Leaves by Espiga De Teresita	300	0.0	100.0	0.0	ONB		1|1 g	1yum
+0644209421350	Peach Cobbler Kit by Duncan Hines	162	1.9	37.1	0.0	ONB		105|105 g	1z2h
+0648436300051	Boisson De Vera D’aloe by Paldo	42	0.0	9.4	0.0	ONB		180|180 ml	1z5m
+0643700219459	Organic Sunflower Oil by Aramco Imports Inc.	867	0.0	0.0	93.3	ONB		15|15 ml	1za8
+0644209424245	Frosting Creations Flavor Mix by Duncan Hines	333	0.0	100.0	0.0	ONB		3|3 g	1zgt
+0644209415489	Drizzle Topping by Duncan Hines	286	2.9	68.6	0.0	ONB		35|35 g	1zrn
+0648570005904	Milk Chocolate Cranberries by Rita's Pure Earth Organics	475	2.5	65.0	25.0	ONB		40|40 g	1zyr
+0643342815316	Dodoni Crumbled Feta Cheese by Dodoni	300	16.7	1.7	23.3	ONB		30|0.25 cup	206i
+0643843715023	Energy for Every Day, High Protein Shake, Bananas & Cream by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	20ky
+0641548139052	Butter by Chef Shamy Gourmet	506	0.6	46.9	36.9	ONB		16|16 g	20so
+0648649090183	Niman Ranch, Apple Cinnamon Uncured Breakfast Sausage by Niman Ranch	298	14.0	3.5	26.3	ONB		57|57 g	20ug
+0647312007121	Sweet Orange Habanero by Kitchen Fusions Llc	261	0.0	87.0	0.0	ONB		1.1|1.15 g	20w1
+0643843715306	Dark Chocolate Almond Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|72 g	20yd
+0643843000204	Double Chocolate Crunch by Premier Protein	389	41.7	36.1	8.3	ONB		72|72 g	214l
+0647613000029	Pop Beverage by Geyer Freres	31	0.0	7.5	0.0	ONB		360|12 oz	21fn
+0648570018584	Organic Raw Walnuts by Rita's Pure Earth Organics	700	16.7	10.0	66.7	ONB		30|30 g	21m2
+0644209004133	Creamy Frosting by Duncan Hines	400	2.9	60.0	17.1	ONB		35|35 g	21pn
+0645175520139	Jin Ramen by Ottogi	417	9.2	65.8	12.5	ONB		120|120 g	221t
+0641748825885	Vegan Multigrain Pop Cakes by J.R. Michaels & Company	320	20.0	80.0	0.0	ONB		5|5 g	229l
+0643843715542	Clear Protein Drink by Premier Protein	18	4.0	0.2	0.0	ONB		500|500 ml	22cb
+0644209404841	Creamy Home-style Frosting by Duncan Hines	400	0.0	65.7	17.1	ONB		35|35 g	22d0
+0647671502992	Whole Foods Market, Beet Horseradish Hummus by Garden Fresh Gourmet	179	3.6	14.3	12.5	ONB		28|28 g	22f6
+0648649250822	Uncured Capocollo by Niman Ranch	286	25.0	0.0	21.4	ONB		28|28 g	22ip
+0643843716785	Creamy Layered Bar by Premier Protein	390	33.9	33.9	17.0	ONB		59|1 bar	22u1
+0648570011356	Simply Organic Granola, Very Berry by Rita's Pure Earth Organics	483	10.0	60.0	26.7	ONB		30|30 g	2365
+0647669165055	Sweet Bread by Nikola's Biscotti & European Specialties Inc.	314	2.9	53.9	8.8	ONB		102|102 g	236o
+0647671000221	Mango Peach Salsa by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	23c8
+0640855030397	Queen City Candy, Creme Drops Candy by Queen City Candy	419	2.3	83.7	9.3	ONB		43|43 g	23m6
+0643130101805	Traditional Sausage Thin Crust Pizza, Sausage by Gino's East Of Chicago	250	12.5	23.5	11.0	ONB		136|136 g	23qn
+0640793813359	Reserve Confections, Glow, Creamy Milk Chocolate by Walnut Ridge Group	545	6.1	54.6	33.3	ONB		33|33 g	23zk
+0648649256978	by Niman Ranch	316	14.0	8.8	24.6	ONB		57|57 g	240y
+0643831000636	Monterey Jack Cheese by Meister Cheese Co.	357	25.0	0.0	28.6	ONB		28|28 g	243s
+0646345331708	Walnuts Halves & Pieces by South Georgia Pecan	654	14.3	14.3	64.3	ONB		28|1 oz	24gk
+0645288009200	Sweet Fire Ale Mustard by Earth & Vine Provisions	300	0.0	40.0	10.0	ONB		5|5 g	24iz
+0647671503371	Restaurant Style Salasa by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	24sq
+0643174000508	Homestyle Mashed Potatoes by Pineland Farms	100	2.1	15.7	3.6	ONB		140|140 g	24xs
+0640173376023	Began Pasta N’ Cheese by Pastabilities	353	11.8	71.8	1.8	ONB		85|85 g	25cr
+0647671503098	The Fresh Hummus Co., Roasted Red Pepper, Hummus by Garden Fresh Gourmet	250	5.4	14.3	19.6	ONB		56|56 g	25il
+0643130101164	Traditional Sausage & Pepperoni Thin Crust Pizza, Sausage & Pepperoni by Gino's East Of Chicago	239	13.3	18.6	12.4	ONB		113|113 g	2696
+0647146257105	Homestyle Beef Pot Pie by Prairies Pride	168	5.3	19.0	8.4	ONB		226|1 cup	26fc
+0647613011391	Sparkling Soda, Elderflower by Geyer Freres	32	0.0	7.9	0.0	ONB		240|240 ml	26tf
+0647671000061	Garden Fresh Gourmet, Sweet Onion Salsa, Mild, Mild by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	273s
+0644209412457	Signature Cake Mix by Duncan Hines	419	2.3	79.1	9.3	ONB		43|0.1 package	278g
+0649632001438	Reichel, Pro2 Snax, Baby Carrots With Sriracha Jack Cheese by Dippin' Stix	99	5.6	7.0	5.6	ONB		71|71 g	27e9
+0643831000629	Mild Cheddar Cheese by Meister Cheese Co.	393	25.0	0.0	32.1	ONB		28|28 g	27ew
+0647671503227	Spinach Dip by Garden Fresh Gourmet	214	3.6	7.1	17.9	ONB		28|28 g	27rx
+0649632000813	Sliced Apples & Caramel With Peanuts by Dippin' Stix	179	2.6	30.8	5.1	ONB		78|78 g	289w
+0647466022391	Crumb Cake by Something Sweet	365	3.9	46.2	19.2	ONB		52|52 g	28bf
+0644808000284	Hommus W/sundried Tomatoes & Basil by Asmar's Mediterranean Foods	167	10.0	16.7	6.7	ONB		30|30 g	28do
+0645230056221	Fud Jalapeno and Cheddar by Fud	298	11.9	7.1	23.8	ONB		84|84 g	28ha
+0645288006155	Blood Orange Balsamic Finishing Sauce by Earth & Vine Provisions	200	0.0	53.3	0.0	ONB		15|15 ml	28ka
+0644209411009	Duncan Hines, Moist Cake Mix, Lemon Supreme by Duncan Hines	410	2.6	79.5	7.7	ONB		39|39 g	28ng
+0647671160215	Black Bean & Corn Salsa by Garden Fresh Gourmet	54	3.6	10.7	0.0	ONB		28|28 g	28o3
+0648960235553	Honey Nut Granola, Honey Nut by Grandy Organics	439	14.0	56.1	21.0	ONB		57|57 g	290i
+0644209412501	Salted Caramel Brownie Mix, Salted Caramel by Duncan Hines	419	3.2	80.6	6.5	ONB		31|0.062 package	2944
+0647669185039	Nikola's Bakery, Cinnamon Swirl Crumb Cake by Nikola's Biscotti & European Specialties Inc.	392	3.9	51.0	16.7	ONB		102|102 g	29d8
+0640344011104	Salsa Mango by Nature's Kitchen	56	0.0	11.1	0.0	ONB		18|2 tbsp	29el
+0644225770142	Power Crunch Pro by Power Crunch	534	34.5	27.6	36.2	ONB		58|58 g	29o0
+0644209408207	Duncan Hines Chocolate Chip Cookie Cake by Duncan Hines	419	4.8	75.8	14.5	ONB		62|62 g	29rw
+0647854720007	100% Crushed Fruit Concentrate Smoothie Mix by Dr. Smoothie Enterprises	173	0.0	41.3	0.0	ONB		75|8 oz	2a1m
+0643392500095	Scharffen Berger, Dark Chocolate, Semisweet by Scharffen Berger Chocolate Maker	491	7.3	52.7	36.4	ONB		55|55 g	2a3u
+0643392200018	Scharffen Berger, Tasting Squares Fine Artisan Chocolate by Scharffen Berger Chocolate Maker	500	10.0	47.5	40.0	ONB		40|8 piece	2a6j
+0643392500194	Scharffen Berger, Semisweet Dark Chocolate by Scharffen Berger Chocolate Maker	488	7.0	51.2	37.2	ONB		43|43 g	2aa7
+0644209021154	Epic Chocolate Chip Caramel Cookie Kit by Duncan Hines	429	2.0	75.5	12.2	ONB		49|49 g	2ala
+0648114190042	Blackberry Seedless by Spring Valley Farms	167	0.0	38.9	0.0	ONB		18|18 g	2axv
+0640344065886	Butternut Squash by Nature's Kitchen	47	1.2	12.9	0.0	ONB		85|1 cup	2azq
+0644209004041	Fruity Pebbles Cake Kit by Duncan Hines	407	2.5	74.1	11.1	ONB		81|0.1 cake	2b1c
+0648436100040	Kimchi Noodle Bowl by Paldo	467	9.3	60.5	20.9	ONB		43|0.5 bowl	2b1s
+0644225722103	Chocolate Mint Protein Energy Bars by Power Crunch	512	32.5	25.0	32.5	ONB		40|40 g	2b6w
+0648436104185	Oriental Style Noodle With Soup Base by Paldo	425	7.5	65.0	15.0	ONB		60|60 g	2bb7
+0643831000681	Ghost Pepper Colby Jack Cheese by Meister Cheese Co.	393	21.4	3.6	32.1	ONB		28|1 oz	2bcz
+0644209411757	Signature Perfectly Moist Orange Supreme Cake Mix by Duncan Hines	395	2.3	83.7	4.7	ONB		43|0.1 package	2bte
+0644209425235	Decadent Cake Mix by Duncan Hines	417	5.6	73.6	12.5	ONB		72|72 g	2bvw
+0643843718291	Café Latte by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	2bwx
+0646670314452	Organic Frosted Flakes by Sprouts	375	5.0	90.0	0.0	ONB		40|40 g	2c5u
+0644216613199	Taro Bubble Tea Oatmeal by Nature's Bakery	420	10.0	62.0	16.0	ONB		50|1 cup	2cfd
+0644209425327	Chocolate Lover's Cake Mix by Duncan Hines	417	6.9	73.6	12.5	ONB		72|72 g	2cju
+0648505132507	Artisan Vinaigrette by Lucini	367	0.0	13.3	36.7	ONB		30|2 tbsp	1oie
+0645230056245	Hot Links Sausage Made With Chicken & Pork by Fud	274	10.7	7.1	21.4	ONB		84|84 g	2cyq
+0643342215659	Feta Cheese in Brine by Dodoni	250	17.9	0.0	21.4	ONB		28|28 g	2d0a
+0647878234306	California Healthy Harvest, Premium Quality Stewed Tomatoes in Tomato Juice by California Healthy Harvest	27	0.8	5.5	0.0	ONB		128|128 g	2d2m
+0648570019116	Roasted & Salted Cashews by Rita's Pure Earth Organics	607	14.3	35.7	46.4	ONB		28|28 g	2da6
+0648960201374	Grandyoats, Nori Sesame Cashews by Grandy Organics	536	14.3	32.1	42.9	ONB		28|28 g	2dai
+0644225727207	Power Crunch, Protein Energy Bar, Mocha Creme by Power Crunch	512	32.5	25.0	32.5	ONB		40|40 g	2deo
+0645230055842	Turkey Franks by Fud	214	16.1	3.6	16.1	ONB		56|2 link	2dg0
+0649925000100	Farmer Steve's Popcorn, Lightly Salted by Amwell Valley Organic Grains	383	13.3	76.7	0.0	ONB		30|5 cup	2dil
+0647671500806	Whole Foods Market, Salsa, Mild, Mild by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	2dj2
+0640410513655	Florentine Quiche by La Terra Fina	238	10.0	17.7	14.6	ONB		130|130 g	2dk7
+0642526681778	Country House, Cashew Chia + Flaxseed by Country House	500	16.7	40.0	36.7	ONB		30|30 g	2doi
+0648436100279	King Noodle by Paldo	418	9.1	68.2	12.7	ONB		110|3.88 oz	2ds3
+0644209414550	Confetti Cake by Duncan Hines	395	2.3	83.7	4.7	ONB		43|0.1 package	2e11
+0647671503258	Organic Jack's Cantina Style Salsa by Garden Fresh Gourmet	18	0.0	7.1	0.0	ONB		28|2 tbsp	2e1e
+0644209303809	Mrs.butterworth’s by Duncan Hines	367	0.0	86.7	0.0	ONB		30|2 tbsp	2e2d
+0643130101188	Thin Crust Pizza by Gino's East Of Chicago	133	9.7	8.8	7.1	ONB		113|113 g	2e3a
+0646745252054	White Eagle Bakery, Cheese Cake Drops by White Eagle Bakery	357	3.6	25.0	25.0	ONB		28|28 g	2e40
+0645230087676	Mexican Style Crumbling Cheese by Fud	286	17.9	7.1	21.4	ONB		28|1 oz	2ehn
+0645288003086	Earth & Vine Provisions, Grilling & Dipping Sauce, Papaya, Chili, Pineapple by Earth & Vine Provisions	153	0.0	40.0	0.0	ONB		15|1 tbsp	2en0
+0647466275209	New York Style Crunch Cake by Something Sweet	436	3.6	54.6	23.6	ONB		55|55 g	2eu3
+0646670317965	Ketchup by Sprouts	88	0.0	23.5	0.0	ONB		17|1 tbsp	2ev7
+0647878321365	Premium Quality Whole Kernel Corn by California Healthy Harvest	78	1.6	10.9	0.8	ONB		128|128 g	2ews
+0644209425211	Cookie and Cream Cake Mix by Duncan Hines	431	5.6	75.0	11.1	ONB		72|72 g	2ewy
+0648570028293	Cherry Slices by Rita's Pure Earth Organics	350	0.0	85.0	0.0	ONB		40|40 g	2f01
+0643392500101	Dark Chocolate by Scharffen Berger Chocolate Maker	509	14.6	25.4	54.6	ONB		55|55 g	2f3p
+0649241893998	Bread by Himala Salt	357	10.7	66.1	5.4	ONB		56|56 g	2f86
+0648649070208	Niman Ranch, Uncured Bacon, Pepper, Applewood Smoked, Center Cut by Niman Ranch	467	13.3	6.7	46.7	ONB		15|15 g	2fj6
+0648649186183	Ground Beef by Niman Ranch	259	17.0	0.0	20.5	ONB		112|112 g	2fsd
+0644209411108	Duncan Hines, Classic Dark Chocolate Fudge Cake Mix by Duncan Hines	410	5.1	71.8	10.3	ONB		39|39 g	2fvm
+0645230087690	Queso Fresco by Fud	286	17.9	7.1	21.4	ONB		28|1 oz	2g07
+0640344034301	Taco Dip by Nature's Kitchen	77	4.0	6.2	4.0	ONB		225|225 g	2g17
+0640173380037	Petite Pumpkins Zucchette Organic Pasta by Pastabilities	357	12.5	73.2	0.9	ONB		56|56 g	2g4a
+0647671502985	Whole Foods Market, Hummus, Edamame Ginger, Edamame Ginger by Garden Fresh Gourmet	250	7.1	10.7	17.9	ONB		28|28 g	2g94
+0648436300488	Aloe Pomegranate by Paldo	40	0.0	10.0	0.0	ONB		180|180 ml	2h5j
+0644209415441	Chocolate Hazelnut Frosting by Duncan Hines	464	0.0	64.3	21.4	ONB		28|28 g	2hbf
+0644209425747	Creamy Vanilla Flavored Frosting Over Sugar Cookie Pudding, Creamy Vanilla by Duncan Hines	123	0.0	21.7	3.8	ONB		106|1 pudding	2hiv
+0644209301423	Complete Pancake & Waffle Mix by Duncan Hines	348	8.7	71.7	3.3	ONB		46|0.333 cup	2hlw
+0644209410606	Moist Signature Spice Cake Mix by Duncan Hines	410	2.6	79.5	7.7	ONB		39|0.083 package	2hn8
+0648505302504	Aged Balsamic Vinegar by Lucini	167	0.0	40.0	0.0	ONB		15|15 ml	2hr5
+0644225730184	Classic Vanilla by Power Crunch	550	35.0	25.0	37.5	ONB		40|40 g	2iby
+0645230059116	Melting Cheese by Fud	393	25.0	3.6	32.1	ONB		28|0.25 cup	2ik1
+0644209411306	Duncan Hines, Pineapple Supreme Moist Cake Mix by Duncan Hines	410	2.6	79.5	7.7	ONB		39|39 g	2j1f
+0648505312503	Savory Fig Balsmic Vinegar by Lucini	233	0.0	53.3	0.0	ONB		15|15 ml	2j2y
+0644209414109	Duncan Hines, Cupcake Mix, Devil's Food Cupcakes by Duncan Hines	400	5.0	80.0	10.0	ONB		20|20 g	2j7k
+0643130307207	Gino's East, Golden Crispy Thin Crust Pizza, Sausage & Pepperoni by Gino's East Of Chicago	258	11.7	20.3	14.1	ONB		128|128 g	2jnb
+0644225727146	Chocolate Coconut by Power Crunch	550	32.5	30.0	35.0	ONB		40|1 cookie	2jnj
+0647878233170	California Healthy Harvest, Bartlett Pear Halves in Syrup by California Healthy Harvest	79	0.0	18.9	0.0	ONB		127|127 g	2jry
+0644209425532	Chocolate Chip Cookie Gooey, Chocolate Chip Cookie by Duncan Hines	452	3.2	64.5	19.4	ONB		31|31 g	2kdu
+0647293004706	Cajohns, Salsa Mild by Cajohns Fiery Foods Company	54	0.0	14.3	0.0	ONB		28|1 oz	2kez
+0644209404896	Signature Carrot Cake Mix by Duncan Hines	395	4.7	79.1	7.0	ONB		43|43 g	2kyg
+0644209415205	Duncan Hines, Key Lime Filling & Graham Cracker Crust Mixes, Key Lime Pie by Duncan Hines	400	2.9	85.7	5.7	ONB		35|35 g	2l4n
+0645230011336	Smoked Turkey Breast and White Turkey by Fud	125	15.6	6.2	4.7	ONB		32|32 g	2laz
+0649815004300	Gum Pops, Sweet Strawberry, Crisp Green Apple, Juicy Orange by Verve	412	0.0	100.0	0.0	ONB		17|0.59 oz	2lr0
+0644209414208	Duncan Hines, Confetti Cupcake Mix, Confetti Cupcake, Confetti Cupcake by Duncan Hines	400	5.0	80.0	7.5	ONB		20|20 g	2lu8
+0640855046312	Sweet Treats by Queen City Candy	350	0.0	85.0	0.0	ONB		40|40 g	2m5a
+0642322000667	Peach Preserves by Lane Southern Orchards	250	0.0	70.0	0.0	ONB		20|20 g	2m5f
+0645230087614	Cotija by Fud	321	21.4	3.6	25.0	ONB		28|1 oz	2mdq
+0644209425594	Carrot Cake Mix With Cream Cheese Frosting Mug Cakes, Carrot Cake by Duncan Hines	424	3.3	73.9	13.0	ONB		92|92 g	2men
+0640173330070	Italian Inspired Pumpkin Patch Pasta by Pastabilities	357	12.5	73.2	0.9	ONB		56|2 oz	2mfn
+0645433014028	Margarita's Tortilla Factory, Organic Southern Tortilla, Burrito Grande by Margarita's Gourmet Flour Tortillas	232	8.1	43.4	5.0	ONB		99|99 g	2mgi
+0648436330652	Paldo, Pororo Milk, Milk by Paldo	53	0.0	13.3	0.0	ONB		180|180 ml	2mme
+0647671501285	Mexicali Dip by Garden Fresh Gourmet	286	3.6	3.6	28.6	ONB		28|28 g	2ngk
+0646670311550	Apple Juice by Sprouts	46	0.0	11.7	0.0	ONB		240|8 fl oz	2nnh
+0644209004034	Cookie Dough Cookie Kit by Duncan Hines	423	3.9	73.1	13.5	ONB		52|0.083 cookie	2npr
+0647671502275	Tortilla Strips by Garden Fresh Gourmet	500	7.1	57.1	25.0	ONB		28|28 g	2o7p
+0646345331814	Macadamia Nuts by South Georgia Pecan	714	7.1	14.3	75.0	ONB		28|1 oz	2osh
+0649619621178	Tortilla by El Milagro	200	4.0	44.0	2.0	ONB		25|25 g	2otr
+0648194500700	Apple Butter by The Jam Shoppe	94	0.0	25.0	0.0	ONB		16|1 tbsp	2p3z
+0643130400014	Four Cheese Chicago Tavern Style Thin Crust Pizza by Gino's East Of Chicago	257	16.8	19.5	12.4	ONB		113|113 g	2p7m
+0643843720447	Pumpkin Spice by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	2piu
+0644209425648	Brownie Mix With Chocolate Frosting Mug Cakes, Brownie by Duncan Hines	426	4.3	77.7	10.6	ONB		94|94 g	2pj4
+0644209412914	Signature Tres Leches Deliciously Moist Cake Mix by Duncan Hines	412	2.9	79.4	8.8	ONB		34|0.083 package	2pjp
+0646670311536	Organic Maple Suyup by Sprouts	333	0.0	88.3	0.0	ONB		60|60 ml	2pqq
+0645112008508	Mango With Chamoy Sorbet by Deli-Cream	80	0.4	19.0	0.0	ONB		236|8 oz	2py5
+0643174000225	Natural Redskin Mashed Potatoes by Pineland Farms	93	2.1	15.7	2.9	ONB		140|140 g	2pzq
+0640344011500	Sunbelt Organic Salsa by Nature's Kitchen	26	0.0	5.3	0.0	ONB		19|2 tbsp	2q29
+0640410514959	Cheesecake Dip for Fruit & Snacks by La Terra Fina	233	6.7	20.0	15.0	ONB		30|30 g	2q4w
+0647293004386	Jolokia, Mustard by Cajohns Fiery Foods Company	286	0.0	0.0	28.6	ONB		7|0.25 oz	2qav
+0644209415267	Coffee Cake & Streusel Topping Mixes by Duncan Hines	425	5.0	80.0	8.8	ONB		40|40 g	2qke
+0642392000406	Tea by Ruved	0	0.0	0.0	0.0	ONB		1.5|1.5 g	2qyp
+0646670530470	Ground Turkey by Sprouts	188	17.0	0.0	13.4	ONB		112|4 oz	2qzp
+0647671500813	Whole Foods Market, Medium Salsa by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	2r16
+0647086010228	Wild Ground Buffalo by Nature's Reserve	170	20.5	0.0	9.8	ONB		112|4 oz	2rdr
+0644209410064	Duncan Hines, Signature, Moist Caramel Cake Mix by Duncan Hines	410	2.6	79.5	9.0	ONB		39|0.08 package	2rek
+0640445002254	Brioche Pasquier - Hand-braided French Brioche Tressée (bread Sliced Loaf), 17.6oz (500g) by Brioche Pasquier	356	8.9	46.7	13.3	ONB		45|45 g	2req
+0648649060674	Fearless Uncured Beef Franks by Niman Ranch	218	15.4	1.3	16.7	ONB		78|78 g	2rjf
+0648570031064	Walnut Pieces by Rita's Pure Earth Organics	700	16.7	10.0	66.7	ONB		30|1.1 oz	2rjm
+0648570011943	Organic Turkish Apricots by Rita's Pure Earth Organics	176	2.0	43.1	0.0	ONB		51|51 g	2rp7
+0643843717089	Chocolate Brownie Flavored Creamy Layered Protein Bars, Chocolate Brownie by Premier Protein	390	33.9	33.9	17.0	ONB		59|1 bar	2rxe
+0640265995064	Anisa's Secrets, Poultry Seasoning by Universal Caddy Products Inc.	0	0.0	0.0	0.0	ONB		0.1|0.06 g	2s4i
+0647671690019	Mango Peach Salsa by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	23c8
+0647086010150	Taco Seasoned Ground Beef, Taco by Nature's Reserve	308	26.8	4.5	19.6	ONB		112|4 oz	2sga
+0648960201015	Maple Roasted Cashes by Grandy Organics	571	14.3	39.3	42.9	ONB		28|28 g	2shs
+0644404137162	Cotija Cheese by Colorado Ranchers	393	25.0	0.0	32.1	ONB		28|1 oz	2str
+0649632001469	Sliced Apples With Mild Cheddar Cheese, Dried Cranberries & Cashews by Dippin' Stix	189	6.8	20.3	10.8	ONB		74|74 g	2swr
+0646670467219	Mixed Nuts by Sprouts	606	21.2	18.2	54.6	ONB		33|0.25 cup	2sxd
+0641548139069	Garlic & Herb Saute Butter by Chef Shamy Gourmet	667	0.0	0.0	77.8	ONB		9|1 tbsp	2syj
+0647669165031	Pound Cake by Nikola's Biscotti & European Specialties Inc.	353	4.9	41.2	18.6	ONB		102|102 g	2szm
+0643639161126	Strawberry Melon Soda by Intrastate Distributors	38	0.0	10.0	0.0	ONB		240|240 ml	2t5u
+0640855405614	Queen City Candy, Butterscotch Disks by Queen City Candy	375	0.0	100.0	0.0	ONB		16|16 g	2tbn
+0647669165048	Nikola's Bakery, Sweet Bread, Apple Strudel by Nikola's Biscotti & European Specialties Inc.	333	2.9	55.9	11.8	ONB		102|102 g	2tc7
+0648172105347	Spaghetti by Cara Nonna	357	12.5	73.2	1.8	ONB		56|56 g	2tfh
+0643392500378	Natural Cocoa Powder by Scharffen Berger Chocolate Maker	300	20.0	40.0	20.0	ONB		5|5 g	1vtw
+0646345330954	Pecan Chips by South Georgia Pecan	689	10.7	14.3	71.4	ONB		28|28 g	2tkz
+0643843716440	Chocolate Milkshake 100% Whey Protein Powder, Chocolate Milkshake by Premier Protein	383	63.8	17.0	8.5	ONB		47|1 scoop	2tli
+0642998000244	Water Drink, Berry Frost by True Drinks	0	0.0	0.0	0.0	ONB		296|1 bottle	2tlm
+0647671503302	Roasted Red Peppers Organic Hummus by Garden Fresh Gourmet	250	3.6	14.3	21.4	ONB		28|28 g	2trz
+0644209411207	Duncan Hines, Signature Cake Mix, Swiss Chocolate by Duncan Hines	410	2.6	76.9	10.3	ONB		39|0.083 package	2twh
+0644209020171	Keto Cookie by Duncan Hines	520	12.0	52.0	28.0	ONB		25|0.1 dry	2tya
+0647671000023	Garden Fresh Gourmet, Wild Salsa, Mild, Mild by Garden Fresh Gourmet	33	0.0	6.7	0.0	ONB		30|30 g	2ub4
+0641548139083	Saute Butter by Chef Shamy Gourmet	658	1.7	2.5	73.3	ONB		12|12 g	2uut
+0643843716556	Premier Protein by Premier Protein	48	9.1	0.9	0.9	ONB		330|1 shake	2uzx
+0645433018019	Margarita's Tortilla Factory, Organic Spelt Tortilla by Margarita's Gourmet Flour Tortillas	241	8.1	46.0	4.0	ONB		37|37 g	2v37
+0641227301404	Pederson's Natural Farms Uncured Hickory Smoked Bacon by Pederson's	273	18.2	0.0	18.2	ONB		11|11 g	2vd4
+0645136000267	Classic Hummus by Oregon Harvest	233	6.7	23.3	11.7	ONB		30|30 g	2vh0
+0644209414963	Duncan Hines, Strawberry Cake Mix & Lemon Glaze Mix, Strawberry Lemon Kiss, Strawberry Lemon Kiss by Duncan Hines	417	2.1	87.5	7.3	ONB		48|48 g	2vkp
+0643362110729	Fine Gourmet Dried Mushrooms by Earthy Delights	300	10.0	60.0	0.0	ONB		10|10 g	1nj7
+0643843717898	Cafe Latte by Premier Protein	46	8.7	1.4	0.9	ONB		345|1 shake	2vry
+0648649060315	Niman Ranch, All-natural Fully Cooked Chorizo Sausage by Niman Ranch	286	16.7	2.4	22.6	ONB		84|84 g	2vv6
+0646232235133	Peeled & Deveined White Shrimp Iqf by Ocean King International	107	20.5	0.9	1.8	ONB		112|4 oz	2w69
+0643843715504	Clear Protein Drink by Premier Protein	18	4.0	0.2	0.0	ONB		500|500 ml	22cb
+0643342815200	Feta Cheese by Dodoni	250	17.9	0.0	21.4	ONB		28|28 g	2w9o
+0649632001452	Baby Carrot With White Cheddar Cheese & Almonds by Dippin' Stix	197	8.4	8.4	14.1	ONB		71|71 g	2wv6
+0647671501094	Whole Foods Market, Tzatziki by Garden Fresh Gourmet	179	3.6	3.6	14.3	ONB		28|28 g	2x1d
+0641748264356	Pine Nuts (pignolas) by J.R. Michaels & Company	771	3.6	26.4	67.9	ONB		28|28 g	2x68
+0641548121705	Vanilla Sweet Butter by Chef Shamy Gourmet	538	0.0	46.2	38.5	ONB		13|1 tbsp	2x8b
+0642526686094	Country House, Coconut & Nuts by Country House	500	16.7	30.0	40.0	ONB		30|30 g	2xdu
+0642392000420	Tea Sachets by Ruved	0	0.0	0.0	0.0	ONB		1.5|1.5 g	2xeh
+0648436100705	Kokomen King Noodle by Paldo	428	7.5	64.2	15.1	ONB		53|53 g	2xgg
+0640445002247	Brioche Pasquier - Milk Rolls (pains Au Lait), 9.8oz (280g) by Brioche Pasquier	343	8.6	48.6	11.4	ONB		35|35 g	2xop
+0640173330032	Whole Wheat Angel Hair Pasta by Pastabilities	333	14.0	71.9	1.8	ONB		57|57 g	2xtv
+0644209000142	Complete Pancake Mix Keto Friendly by Duncan Hines	543	22.9	40.0	31.4	ONB		35|0.333 cup	2xuh
+0643130101089	Authentic Chicago Stuffed Pizza by Gino's East Of Chicago	242	9.8	27.3	10.6	ONB		132|132 g	2xv4
+0643843720485	Premier Protein by Premier Protein	48	9.1	0.9	0.9	ONB		330|1 shake	2uzx
+0645433010013	Margarita's Tortilla Factory, Organic White Tortilla by Margarita's Gourmet Flour Tortillas	243	8.1	43.2	4.0	ONB		37|37 g	2xw9
+0644209425334	Chocolate Peanut Butter Mug Cakes Mix by Duncan Hines	441	5.9	72.1	14.7	ONB		68|68 g	2xyf
+0647086002216	Grass Fed Ground Beef Patties by Nature's Reserve	295	17.0	0.0	25.0	ONB		112|1 patty	2y37
+0644209415502	Apple Cinnamon Drizzle Topping by Duncan Hines	182	0.0	45.4	0.0	ONB		33|33 g	2ydz
+0644209425082	Chocolate Chip Muffin Mix by Duncan Hines	431	5.6	72.2	15.3	ONB		72|72 g	2yfp
+0649632000837	Sliced Apples & Peanut Butter by Dippin' Stix	218	7.7	15.4	14.1	ONB		78|78 g	2yhb
+0644209425051	Confetti Cake Mix Mug Cakes, Confetti Cake by Duncan Hines	400	4.6	78.5	7.7	ONB		65|65 g	2yjd
+0647293010073	Perez Pepper Sauce by Cajohns Fiery Foods Company	0	0.0	0.0	0.0	ONB		5|1 tsp	2yjg
+0647086001950	Meatloaf Mix by Nature's Reserve	223	17.9	0.0	16.1	ONB		112|4 oz	2ykb
+0644216038701	Umami Bone Broth by Nature's Bakery	10	2.5	0.0	0.0	ONB		240|1 cup	2yz3
+0644209425037	Mug Cakes Cinnamon Coffee Cake Mix by Duncan Hines	438	5.5	74.0	13.7	ONB		73|73 g	2z9c
+0647671503395	Avocado Verde Salsa by Garden Fresh Gourmet	71	0.0	7.1	3.6	ONB		28|28 g	2z9k
+0647669255244	Lemon Poppy Seed Muffins by Nikola's Biscotti & European Specialties Inc.	354	4.4	43.4	18.6	ONB		113|113 g	2zbm
+0648194500199	Jam by The Jam Shoppe	219	0.0	62.5	0.0	ONB		16|16 g	2zh5
+0647613008919	Lorina, Premium French Spda, Pomegranate by Geyer Freres	42	0.0	10.0	0.0	ONB		240|240 ml	2zsq
+0648649256985	Smoked Bacon Uncured Breakfast Sausage by Niman Ranch	298	14.0	0.0	26.3	ONB		57|2 link	2zt5
+0644209001132	Country Kitchen, Lite Reduced Calorie Syrup by Duncan Hines	167	0.0	43.3	0.0	ONB		30|2 tbsp	304h
+0643843718048	Crunchy Nut Bar- Chocolate Peanut Butter by Premier Protein	409	27.3	38.6	22.7	ONB		44|44 g	307e
+0649925000209	Pop Corn by Amwell Valley Organic Grains	383	13.3	76.7	0.0	ONB		30|5 cup	30ch
+0643700149503	Canola Oil & Extra Virgin Olive Oil by Aramco Imports Inc.	800	0.0	0.0	93.3	ONB		15|15 ml	311q
+0647671503289	Organic Restaurant Style Salsa by Garden Fresh Gourmet	17	0.0	3.3	0.0	ONB		30|2 tbsp	315z
+0647613000050	Sparkling Pink Citrus Lemonade Prestige by Geyer Freres	36	0.0	8.9	0.0	ONB		360|12 oz	31bx
+0643639161195	Tiger Citrus Punch by Intrastate Distributors	46	0.0	10.8	0.0	ONB		240|240 ml	31gn
+0644225727221	Power Crunch, Protein Energy Bar, Original, Cookies & Creme by Power Crunch	550	32.5	30.0	32.5	ONB		40|40 g	31jc
+0646345331739	Blanched Slivered Almonds by South Georgia Pecan	575	21.4	21.4	50.0	ONB		28|1 oz	323z
+0648371000757	Bacon Breakfast Bowl by Maple View Farms	217	11.1	10.6	13.1	ONB		198|198 g	328x
+0647671501858	Three Olive Hummus by Garden Fresh Gourmet	250	7.1	14.3	21.4	ONB		28|28 g	32au
+0646670519833	Baby Boule by Sprouts	214	7.1	44.6	0.0	ONB		56|2 oz	32hb
+0641520088934	12 Candy Canes & 12 Bookmarks, Scripture Candy by Scripture Candy	417	0.0	100.0	0.0	ONB		12|12 g	32ja
+0644209404957	Smores Cake Mix by Duncan Hines	425	5.5	75.3	12.3	ONB		73|73 g	32lf
+0643843300021	High Protein Fruit Smoothie by Premier Protein	57	6.2	6.6	0.8	ONB		244|244 ml	339w
+0647671503760	Original Hummus by Garden Fresh Gourmet	286	7.1	14.3	21.4	ONB		28|28 g	33cd
+0646361000060	Lord De Pastry, Round Cake by Lord De Pastry	450	5.0	45.0	25.0	ONB		20|20 g	33cu
+0640445003022	Brioche Pasquier - Chocolate Croissants (pains Au Chocolat), 9.5oz (270g) by Brioche Pasquier	400	6.7	51.1	20.0	ONB		45|45 g	33e2
+0648194500168	Jam by The Jam Shoppe	219	0.0	62.5	0.0	ONB		16|16 g	2zh5
+0643843716822	Vanilla Almond Creamy Layered Protein Bar by Premier Protein	390	33.9	33.9	15.2	ONB		59|1 bar	346z
+0643843718307	Caramel by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	34an
+0647671502466	Medium Fire Roasted Tomatillo Salsa by Garden Fresh Gourmet	18	0.0	7.1	0.0	ONB		28|28 g	34gp
+0644209414451	Chocolate Chip Cookies Cookie Mix by Duncan Hines	406	3.1	84.4	7.8	ONB		32|32 g	34j9
+0645230058997	Salvadoran Style Cream by Fud	200	3.3	6.7	20.0	ONB		30|30 ml	34jw
+0648114160113	Pepper Relish by Spring Valley Farms	100	0.0	20.0	0.0	ONB		15|15 g	3526
+0643392500156	Natural Cocoa Powder by Scharffen Berger Chocolate Maker	300	20.0	40.0	20.0	ONB		5|5 g	1vtw
+0647669165017	Pound Cake by Nikola's Biscotti & European Specialties Inc.	353	4.9	41.2	18.6	ONB		102|102 g	2szm
+0647086010181	Fresh Ground Beef by Nature's Reserve	295	16.1	0.0	25.0	ONB		112|112 g	35e3
+0647086002032	Ground Beef by Nature's Reserve	214	18.8	0.0	15.2	ONB		112|4 oz	35fg
+0645376990229	Cheese Snack Bites by Parrano	357	26.2	0.0	26.2	ONB		21|21 g	35hl
+0648649060308	Niman Ranch, Andouille Sausage by Niman Ranch	286	16.7	2.4	22.6	ONB		84|84 g	35l3
+0648912002080	Kalamata Olive Hummus by Olive Tree	161	7.1	17.9	8.9	ONB		28|28 g	35om
+0648505557201	Premium Sauce by Lucini	32	0.8	4.0	1.6	ONB		125|0.5 cup	35x7
+0646670307140	Natural Salad Dressing by Sprouts	117	0.0	16.7	5.0	ONB		30|30 g	1r1v
+0643392501511	Baking Chunks Fine Artisan Dark Chocolate by Scharffen Berger Chocolate Maker	533	6.7	46.7	40.0	ONB		15|15 g	36a8
+0645230087157	Queso Oaxaca by Fud	286	21.4	3.6	21.4	ONB		28|28 g	36fr
+0644209424122	Duncan Hines, Frosting Creations Mix, White Chocolate Raspberry by Duncan Hines	333	0.0	66.7	0.0	ONB		3|3 g	36pm
+0640410513761	Spinach & Artichoke Florentine Quiche by La Terra Fina	218	8.2	18.2	12.9	ONB		170|170 g	370h
+0644216612895	Toasted Black Sesame Oatmeal by Nature's Bakery	420	16.0	52.0	26.0	ONB		50|1 cup	371o
+0648570011875	Rita's Pure Earth Organics, Cashews Roasted No Salt by Rita's Pure Earth Organics	586	17.9	28.6	46.4	ONB		28|1 oz	377g
+0646670316791	Hatch Green Chilie Mac & Cheese by Sprouts	352	12.7	73.2	1.4	ONB		71|2.5 oz	378d
+0648912001090	Vegan Mac 'n Cheese by Olive Tree	187	6.1	21.0	8.8	ONB		114|114 g	379x
+0641548121521	Honey Butter Cinnamon & Brown Sugar by Chef Shamy Gourmet	545	0.0	45.4	40.9	ONB		11|11 g	37bg
+0646345331777	Roasted No Salt Cashews by South Georgia Pecan	579	17.9	28.6	46.4	ONB		28|1 oz	37f1
+0644209410200	Duncan Hines, Deliciously Moist Cake Mix, Classic Yellow by Duncan Hines	410	2.6	79.5	7.7	ONB		39|39 g	37lg
+0643831001169	Wild Morel & Leek Jack by Meister Cheese Co.	393	25.0	0.0	28.6	ONB		28|1 oz	37m7
+0643843716679	Cafe Latte Shake by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	37uh
+0648371660043	Maple View Farms, Spicy Chicken Sandwich by Maple View Farms	238	11.5	35.2	4.1	ONB		122|122 g	37ws
+0643843717874	Premier Protein Shake - Peaches & Cream by Premier Protein	46	8.7	0.9	0.9	ONB		345|1 shake	37zb
+0643795548748	Donitas by Totis	536	7.1	53.6	32.1	ONB		28|1 oz	37zh
+0645112740385	A Frozen Dairy Dessert by Deli-Cream	163	3.1	22.4	7.1	ONB		196|196 g	385c
+0640265995040	Anisa's Secrets, Pink Himalayan Salt by Universal Caddy Products Inc.	0	0.0	0.0	0.0	ONB		600|600 g	38ao
+0643392401026	Unsweetened Dark Chocolate by Scharffen Berger Chocolate Maker	571	14.3	35.7	50.0	ONB		14|0.5 piece	38ay
+0641548550192	European Style Butter by Chef Shamy Gourmet	778	0.0	0.0	77.8	ONB		9|1 tbsp	38bv
+0643795544849	Chicharrones Wheat Snack by Totis	475	7.5	62.5	20.0	ONB		40|1 package	38g1
+0644823001792	The Great American, Malted Milk Ball, Peanut Butter by The South Bend Chocolate Company	500	5.0	65.0	27.5	ONB		40|40 g	38wa
+0646670515194	Chickpea Fusilli by Sprouts	411	21.4	66.1	6.2	ONB		56|2 oz	393w
+0648172104890	Egg & Spinach Fettuccine Pasta, Egg Macaroni Product by Cara Nonna	357	14.3	71.4	5.4	ONB		56|56 g	39ey
+0641748825540	Coco Lite Multigrain Pop Cakes Blueberry Cinnamon Pop Cakes by J.R. Michaels & Company	320	20.0	80.0	0.0	ONB		5|1 piece	39ir
+0647671501902	Artichoke & Spinach Hummus, Artichoke & Spinach by Garden Fresh Gourmet	214	3.6	10.7	16.1	ONB		28|2 tbsp	39ja
+0646670530463	All Natural Ground Turkey Breast 99% Lean 1 % Fat by Sprouts	107	23.2	0.0	1.3	ONB		112|4 oz	39ks
+0648230079962	Spanish Chorizo Pizza by Grupo Empresarial	269	10.8	32.3	10.8	ONB		130|130 g	3a0b
+0648194500250	Jam by The Jam Shoppe	219	0.0	62.5	0.0	ONB		16|16 g	2zh5
+0645288003024	Earth & Vine Provisions, Grilling & Dipping Sauce, Mango Tequila Jalapeno by Earth & Vine Provisions	167	0.0	46.7	0.0	ONB		15|15 ml	3agm
+0647086621004	Bone-in Goat Cubes by Nature's Reserve	257	18.6	0.0	20.4	ONB		113|4 oz	3an5
+0647671000115	Thick & Chunky Salsa by Garden Fresh Gourmet	33	0.0	6.7	0.0	ONB		30|30 g	3ao6
+0644216383856	Chia Penne Gluten Free by Nature's Bakery	386	8.9	80.4	1.6	ONB		56|1 cup	3aqr
+0644209004157	Birthday Cake Mix by Duncan Hines	500	13.3	53.3	25.0	ONB		60|1 container	3aqx
+0643843716099	Cookies & Cream High Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	3atf
+0644209420162	Duncan Hines, Simple Mornings, Premium Muffin Mix, Wild Maine Blueberry by Duncan Hines	324	5.9	73.5	2.9	ONB		34|34 g	3axu
+0648570024875	Raw Mixed Nuts by Rita's Pure Earth Organics	597	20.7	24.1	55.2	ONB		29|29 g	3b01
+0644209425181	Pineapple Cake Mix by Duncan Hines	415	6.2	75.4	10.8	ONB		65|65 g	3b98
+0643831000674	Jack Cheese Creamery by Meister Cheese Co.	393	25.0	0.0	28.6	ONB		28|1 oz	3baz
+0648505052508	Delicate Lemon Extra Virgin Olive Oil by Lucini	733	0.0	13.3	80.0	ONB		15|15 ml	3bf0
+0641548139021	French Onion Butter With Asiago Cheese by Chef Shamy Gourmet	675	1.7	2.5	74.2	ONB		12|12 g	3bjl
+0644225767401	Power Crunch Strawberry Shortcake by Power Crunch	562	34.4	21.9	37.5	ONB		32|32 g	3bpk
+0641520010577	Jesus Promise, Seeds Candy by Scripture Candy	357	0.0	92.9	0.0	ONB		14|1 packet	3bsm
+0644209022380	Duncan Hines Galaxy Cup Cake by Duncan Hines	443	6.6	68.8	16.4	ONB		61|61 g	3bv2
+0648505015053	Everyday Extra Virgin Olive Oil by Lucini	867	0.0	0.0	93.3	ONB		15|15 ml	3c3l
+0648114190486	Butter by Spring Valley Farms	139	0.0	38.9	0.0	ONB		18|18 g	3c5t
+0644209311347	Chewy Fudge by Duncan Hines	414	3.5	86.2	5.2	ONB		29|0.1 package	3cah
+0642998000169	Sugar Free Water Drinks by True Drinks	0	0.0	0.0	0.0	ONB		355|355 ml	3ccx
+0640141021115	Akesson's, Single Plantation Chocolate by Akesson's	570	9.3	31.4	45.8	ONB		100|100 g	3cxj
+0647671501964	Village Style Hummus, Village Style by Garden Fresh Gourmet	250	7.1	17.9	17.9	ONB		28|28 g	3cy4
+0643843200581	Whey Protein Milkshake by Premier Protein	383	63.8	17.0	6.4	ONB		47|47 g	3d3f
+0647671609134	Couscous Apricot and Cranberry Salad by Garden Fresh Gourmet	280	5.0	43.0	10.0	ONB		100|0.5 cup	3d3j
+0646670315053	Mushroom Pasta Sauce by Sprouts	72	1.6	8.0	1.6	ONB		125|0.5 cup	3d3l
+0644209425808	Decadent Flavored Pudding Cups, Decadent by Duncan Hines	170	0.9	27.4	5.7	ONB		106|106 g	3d5j
+0648172105378	Rigatoni by Cara Nonna	357	12.5	73.2	1.8	ONB		56|56 g	3d6i
+0648649080467	Niman Ranch, Roast Sliced Beef Rubeed With Natural Seasonings by Niman Ranch	143	21.4	1.8	4.5	ONB		56|56 g	3dat
+0641548139038	Honey Butter by Chef Shamy Gourmet	553	0.7	51.3	40.0	ONB		15|15 g	1s6j
+0647671502398	Sweet Potato With Curry Hummus, Sweet Potato by Garden Fresh Gourmet	214	3.6	10.7	17.9	ONB		28|2 tbsp	3dwj
+0648912005081	Hot Red Chili Hummus by Olive Tree	161	7.1	17.9	8.9	ONB		28|28 g	3e2t
+0648230588921	Sliced Spanish Tapas by Grupo Empresarial	483	24.1	0.0	41.4	ONB		29|7 slice	3e2w
+0647086002452	Grass Fed Ground Beef Patties by Nature's Reserve	295	17.0	0.0	25.0	ONB		112|1 patty	2y37
+0644209425501	Funtastic Color Changing Vanilla Cake Mix, Vanilla by Duncan Hines	417	6.7	76.7	10.0	ONB		60|60 g	3e9u
+0640265995170	Anisa's Secrets, Lemon Dill by Universal Caddy Products Inc.	0	0.0	0.0	0.0	ONB		0.1|0.06 g	3ena
+0649632001445	Sweet Gala Apples With Mild Cheddar Cheese & Pretzels by Dippin' Stix	162	5.9	19.1	7.3	ONB		68|68 g	3eq2
+0647671609073	Pearl Couscous Salad by Garden Fresh Gourmet	110	3.0	21.0	1.5	ONB		100|0.5 cup	3exu
+0645230056009	Chorizo by Fud	371	14.3	2.9	32.9	ONB		70|70 g	3f6d
+0640855031455	Queen City Candy, Jelly Bells by Queen City Candy	350	0.0	85.0	0.0	ONB		40|40 g	3f8d
+0644209422005	Duncan Hines, Fruit Toppers, Blueberry, Blueberry by Duncan Hines	91	0.0	21.2	0.0	ONB		33|2 tbsp	3fgt
+0644209415250	Duncan Hines, Cake, Filling & Glaze Mixes, Vanilla Creme Cake by Duncan Hines	382	0.0	91.2	1.5	ONB		34|34 g	3fx1
+0649632001285	Sliced Apples With Caramel, Peanuts & Chocolate by Dippin' Stix	167	2.6	32.0	4.5	ONB		78|78 g	3fxr
+0644209425716	Rich Chocolate Frosting Over Smooth Yellow Cake Decadent Flavored Pudding, Rich Chocolate Frosting Over Smooth Yellow Cake by Duncan Hines	170	0.9	27.4	5.7	ONB		106|106 g	3fy3
+0644808004022	Pita Chips Garlic by Asmar's Mediterranean Foods	455	9.1	69.7	15.2	ONB		33|33 g	3g01
+0645136000359	Lilly's, Chocolate Hummus by Oregon Harvest	267	6.7	33.3	13.3	ONB		30|30 g	3gkr
+0647671310283	Basha, Premium Hommus, Original, Original by Garden Fresh Gourmet	250	3.6	14.3	21.4	ONB		28|2 tbsp	3gm2
+0642998000251	Water Drink, Strawberry Lemonade by True Drinks	0	0.0	0.0	0.0	ONB		296|10 oz	3gna
+0644823009729	The South Bend Chocolate Company, Pumpkin Turtles by The South Bend Chocolate Company	425	5.0	50.0	25.0	ONB		40|40 g	3gos
+0646670532283	Cooked Dhrimp by Sprouts	118	22.4	1.2	1.8	ONB		85|3 oz	3gv8
+0647466480269	Old Fashioned Apple Cake by Something Sweet	333	3.7	55.6	11.1	ONB		54|54 g	3gxx
+0641394235007	Yakitori Sauce by Obaachan Sauce Company	200	0.0	40.0	0.0	ONB		5|5 g	1u3h
+0643843200574	100% Whey Protein by Premier Protein	383	63.8	17.0	7.5	ONB		47|1 scoop	3h4k
+0649474125699	Corn Tortillas by Tortilleria Los Comanches	240	16.0	48.0	4.0	ONB		25|25 g	3h67
+0643831000599	Medium Cheddar Cheese by Meister Cheese Co.	393	25.0	0.0	32.1	ONB		28|28 g	3h6q
+0644209408252	Easy Brownie Kit Double Fudge Brownie Mix by Duncan Hines	432	5.4	75.7	12.2	ONB		37|37 g	3h7b
+0642628019189	Drink Mix by Big Train	450	5.0	67.5	17.5	ONB		40|40 g	3h89
+0644209471119	Creamy Strawberries 'n Cream Flavored Frosting by Duncan Hines	400	0.0	68.6	14.3	ONB		35|2 tbsp	3hby
+0645112970614	Tripple Chocolate Cone by Deli-Cream	295	4.2	43.2	13.7	ONB		95|95 g	3hcc
+0644808003230	Tahineh by Asmar's Mediterranean Foods	700	26.7	10.0	60.0	ONB		30|30 g	3hgd
+0648230583551	Pizza Serrano Ham by Grupo Empresarial	255	13.6	25.4	10.0	ONB		110|110 g	3hjm
+0646670307126	Natural Salad Dressing by Sprouts	117	0.0	16.7	5.0	ONB		30|30 g	1r1v
+0644225703157	Power Crunch Pro by Power Crunch	534	34.5	27.6	36.2	ONB		58|58 g	29o0
+0644209404391	Chocolate Decadent Mocha Cake Mix, Mocha by Duncan Hines	429	5.7	72.9	12.9	ONB		70|70 g	3ilq
+0640265995033	Cherrywood Smoked Sea Salt by Universal Caddy Products Inc.	0	0.0	0.0	0.0	ONB		600|600 g	3ipm
+0643130101140	Traditional Bbq Chicken Thin Crust Pizza by Gino's East Of Chicago	133	9.7	8.8	7.1	ONB		113|113 g	3iwc
+0648172105354	Linguine, Enriched Macaroni Product by Cara Nonna	357	12.5	73.2	1.8	ONB		56|56 g	3j1x
+0644209414932	Duncan Hines, Decadent Brownie Mix, Irish Cream by Duncan Hines	387	3.2	80.6	6.5	ONB		31|31 g	3j9o
+0644209425099	Brownie Mix Mug Cakes, Brownie by Duncan Hines	440	4.0	76.0	13.3	ONB		75|75 g	3k09
+0643843717461	Premier Protein Smooth & Creamy Shake With Oats by Premier Protein	45	6.1	3.9	0.9	ONB		330|1 shake	3k6x
+0649632001674	Sliced Apples, Chocolate Caramels & Pretzels by Dippin' Stix	183	1.4	29.6	5.6	ONB		71|71 g	3kbl
+0640855766043	Gummi Peach Rings by Queen City Candy	312	3.1	75.0	0.0	ONB		32|32 g	3kfu
+0643843715498	Clear Protein Drink by Premier Protein	18	4.0	0.2	0.0	ONB		500|500 ml	22cb
+0644209425112	Strawberry Shortcake Mix Mug Cakes, Strawberry Shortcake by Duncan Hines	420	4.3	76.8	10.1	ONB		69|69 g	3l26
+0647671310023	Salsa Mango, Mild Salsa by Garden Fresh Gourmet	36	0.0	10.7	0.0	ONB		28|28 g	3lsd
+0645230058836	Strawberry Smoothie by Fud	64	2.1	9.6	1.6	ONB		94|94 ml	3lux
+0644824218007	Gazpacho by Whole Foods	49	0.8	5.3	3.3	ONB		245|1 cup	3lwt
+0648505322502	Lucini Italia, Balsamico Artisan Vinegar, Dark Cherry by Lucini	233	0.0	53.3	0.0	ONB		15|15 ml	3lys
+0644209004560	Creamy Coconut Pecan Frosting by Duncan Hines	429	0.0	51.4	22.9	ONB		35|35 g	3m37
+0644209332502	California Walnut Brownie Mix, Walnut by Duncan Hines	452	6.5	77.4	12.9	ONB		31|0.062 package	3m3e
+0643831000605	Colby Jack Cheese by Meister Cheese Co.	393	21.4	0.0	32.1	ONB		28|28 g	3mcs
+0645175440406	Sesame Oil by Ottogi	857	0.0	0.0	100.0	ONB		14|14 g	3mh0
+0643831000667	Kindred Creamery, Wild Ginseng & Garlic Jack Cheese by Meister Cheese Co.	357	25.0	0.0	32.1	ONB		28|28 g	3mix
+0644209425013	Banana Bread Mix by Duncan Hines	443	7.1	68.6	17.1	ONB		70|70 g	3mj6
+0648505010010	Everyday Extra Virgin Oil Olive by Lucini	867	0.0	0.0	93.3	ONB		15|15 ml	3mrv
+0647146102108	Chicken Pot Pie by Prairies Pride	159	5.8	19.0	7.1	ONB		226|226 g	3ms9
+0643843716105	Cookies&cream Shake by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	3n23
+0647495013001	Dr.snack, Whole Wheat Raspberry Bar by Dr.Snack	343	5.7	65.7	7.1	ONB		35|35 g	3n2m
+0640173350030	All Natural Seashells Conchiglie by Pastabilities	351	14.0	71.9	0.9	ONB		57|57 g	3na7
+0648649060520	Apple Gouda Uncured Sausage by Niman Ranch	247	16.5	3.5	24.7	ONB		85|85 g	3nax
+0640700000094	100% Pure Balck Sesame Oil by Flavor Full Foods Inc.	840	0.0	0.0	93.3	ONB		15|15 ml	3ncf
+0647671503777	Roasted Red Pepper Hummus by Garden Fresh Gourmet	250	3.6	14.3	17.9	ONB		28|28 g	3neq
+0643362111016	Sliced Shiitake Dried Mushrooms by Earthy Delights	300	10.0	80.0	0.0	ONB		10|10 g	3nfu
+0640173375071	Vegan Mac'n Cheese by Pastabilities	370	12.4	71.6	3.1	ONB		81|2.9 oz	3nm4
+0644209425242	Coffee Cake Mix by Duncan Hines	438	5.5	72.6	15.1	ONB		73|73 g	3no3
+0647671310917	Margaritaville by Garden Fresh Gourmet	464	7.1	60.7	21.4	ONB		28|28 g	3nr0
+0646345331715	Walnut Chopped Pieces by South Georgia Pecan	654	14.3	14.3	64.3	ONB		28|1 oz	3o60
+0641882254794	Target Corporation, Cheese Balls, White Cheddar by Target Corporation	536	7.1	57.1	32.1	ONB		28|28 g	3ogz
+0646345331647	Sweet Potato Pie Pecan Butter by South Georgia Pecan	719	9.4	18.8	68.8	ONB		32|32 g	3ovf
+0647671000306	Blue Corn Tortilla Chips by Garden Fresh Gourmet	500	7.1	53.6	25.0	ONB		28|28 g	3oxl
+0647671000047	Screamn' Hot Salsa by Garden Fresh Gourmet	33	0.0	6.7	0.0	ONB		30|30 g	3p08
+0647671503005	Whole Foods Market, French Lentil Hummus by Garden Fresh Gourmet	214	7.1	14.3	16.1	ONB		28|2 tbsp	3p7e
+0640410513815	Organic Classic Ranch Dip & Dressing by La Terra Fina	167	3.3	10.0	13.3	ONB		30|30 g	3pc1
+0644209414352	Duncan Hines, Brownie Mix, Chewy Fudge Brownies by Duncan Hines	394	6.1	81.8	7.6	ONB		33|33 g	3puz
+0646670314896	Organic Mild Salsa by Sprouts	33	0.0	6.7	0.0	ONB		30|2 tbsp	3q1d
+0647466090468	Jewish Apple Cake by Something Sweet	333	3.5	49.1	14.0	ONB		57|57 g	3q2m
+0645136000328	Lilly's, Cracked Hummus, Pepper by Oregon Harvest	233	6.7	23.3	11.7	ONB		30|30 g	3q5x
+0644209422012	Duncan Hines, Fruit Toppers, Cherry, Cherry by Duncan Hines	91	0.0	24.2	0.0	ONB		33|33 g	3q6o
+0648436300532	Paldo, Aloe Drink, Mango by Paldo	42	0.0	10.6	0.0	ONB		180|180 ml	3q9i
+0646670316678	Red Wine Vinegar by Sprouts	0	0.0	0.0	0.0	ONB		15|1 tbsp	3qbq
+0644209425068	Decadent Caramel Cake Mix by Duncan Hines	432	5.4	75.7	12.2	ONB		74|74 g	3qq9
+0647671501841	Roasted Garlic Hummus, Roasted Garlic by Garden Fresh Gourmet	250	7.1	14.3	21.4	ONB		28|28 g	3qqu
+0646345330978	Chopped Walnuts by South Georgia Pecan	679	10.7	14.3	64.3	ONB		28|28 g	3qr3
+0648253202026	Tandoori Grill Sauce by Masala Maza	167	0.0	20.0	13.3	ONB		15|15 g	3qrc
+0649804042320	Old Fashioned Smoked Ham by Badger	107	18.2	0.0	3.6	ONB		55|55 g	3qrw
+0647671501407	Medium Jack's Cantina Style Salsa by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	3qtx
+0640344029987	Fresh Salsa by Nature's Kitchen	26	0.0	0.0	0.0	ONB		19|19 g	3r4k
+0641520003272	Milk Chocolate Individually Wrapped in Scripture by Scripture Candy	533	6.7	60.0	30.0	ONB		30|30 g	3rhn
+0647086124307	Ground Beef by Nature's Reserve	214	18.8	0.0	15.2	ONB		112|4 oz	35fg
+0647671500134	Hommus Original by Garden Fresh Gourmet	250	3.6	14.3	21.4	ONB		28|28 g	3rm3
+0643843718321	Cinnamon Roll by Premier Protein	48	9.1	0.9	0.9	ONB		330|1 shake	3rms
+0645230058874	Strawberry Smoothie by Fud	64	2.1	9.6	1.6	ONB		94|94 ml	3lux
+0645175130147	Korean Bbq, Bulgogi Marinade Sauce by Ottogi	150	2.5	37.5	0.0	ONB		40|40 g	3s44
+0644209425426	Sunrise Cinnamon Coffee Cake Mix, Cinnamon by Duncan Hines	438	5.5	72.6	15.1	ONB		73|73 g	3s8j
+0648960000809	Granola Coconola Super Hemp Organic by Grandy Organics	533	20.0	30.0	43.3	ONB		30|30 g	3scl
+0644808004053	Asmar's, Pita Chips, Zaatar by Asmar's Mediterranean Foods	455	0.0	69.7	15.2	ONB		33|33 g	3skl
+0646670310270	Organic Black Beans by Sprouts	88	4.0	11.2	0.0	ONB		125|0.5 cup	3sx9
+0648505012502	by Lucini	800	0.0	0.0	93.3	ONB		15|15 ml	3t6b
+0649632000806	Sliced Apple & Caramel by Dippin' Stix	128	1.3	29.5	0.6	ONB		78|78 g	3t6d
+0645230021571	Beef Taquitos by Fud	257	6.4	29.3	13.6	ONB		140|140 g	3t6l
+0649815000005	Natural Chewing Gum, Peppermint by Verve	357	0.0	71.4	0.0	ONB		1.4|1.4 g	3thv
+0644823002768	The South Bend Chocolate Company, Twelve Cookies of Christmas by The South Bend Chocolate Company	447	5.3	73.7	21.0	ONB		38|38 g	3tsg
+0647878250863	Refried Beans by California Healthy Harvest	108	4.8	17.6	1.6	ONB		125|125 g	3ttw
+0644209412907	Duncan Hines, Cake Mix, Coconut Supreme by Duncan Hines	410	2.6	79.5	9.0	ONB		39|39 g	3twm
+0644209412853	Signature Perfectly Moist French Vanilla Cake Mix by Duncan Hines	395	2.3	81.4	7.0	ONB		43|0.1 package	3typ
+0644209303793	Mrs Butter Worth's Cinnamon Roll Pancake Mix Breakfast Cup by Duncan Hines	446	5.4	73.0	14.9	ONB		74|1 cup	3u4v
+0647671000146	Garden Fresh Gourmet, Jack's Special Salsa, Medium Hot, Medium Hot by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	3ua9
+0644209001224	Syrup by Duncan Hines	367	0.0	93.3	0.0	ONB		30|2 tbsp	1o8j
+0641331041050	Goya, Mango Jam by Goya	290	0.0	71.4	0.0	ONB		21|1 tbsp	3ubl
+0644209425402	Decadent Brownie Mix by Duncan Hines	440	4.0	76.0	13.3	ONB		75|75 g	3ubs
+0648505557218	Organic Sauce by Lucini	28	0.8	4.0	1.2	ONB		125|0.5 cup	3uyc
+0641548139045	Honey Butter by Chef Shamy Gourmet	553	0.7	51.3	40.0	ONB		15|15 g	1s6j
+0643392500774	Scharffen Berger Chololate Maker, Milk Chocolate With Sea Slated Almonds, Chocolate by Scharffen Berger Chocolate Maker	512	14.0	44.2	34.9	ONB		43|43 g	3uz8
+0643213000018	Chicken Nuggets by E.J. Farms	250	11.9	15.5	15.5	ONB		84|84 g	3v0w
+0648505352509	Lucini, Pinot Grigio Italian Wine Vinegar by Lucini	0	0.0	0.0	0.0	ONB		15|15 ml	3v1m
+0648649250839	Uncured Hot Sopressata by Niman Ranch	321	25.0	3.6	25.0	ONB		28|28 g	1yu5
+0649626018022	Kokita, Gado Gado Indonesian Salad Dressing by Pt. Ikafood Putramas	300	6.7	33.3	13.3	ONB		15|15 g	3v36
+0647671060508	Toasted Sesame Kettle Style Tortilla Chips, Toasted Sesame by Garden Fresh Gourmet	536	7.1	64.3	28.6	ONB		28|28 g	3v8g
+0645175291305	Ottogi, 3min Black Bean Sauce by Ottogi	88	2.5	13.8	2.5	ONB		160|160 g	3vc3
+0649815000548	Natural Chewing Gum Wintergreen by Verve	357	0.0	71.4	0.0	ONB		1.4|1.4 g	3vhs
+0644209122349	Keto Icinf by Duncan Hines	538	0.0	50.0	38.5	ONB		26|2 tbsp	3vip
+0644209412402	Duncan Hines, Signature Pink Velvet Cake Mix, Buttery Vanilla, Buttery Vanilla by Duncan Hines	410	2.6	79.5	9.0	ONB		39|39 g	3vj3
+0648436300594	Aloe Born Drink, Mango by Paldo	39	0.0	10.0	0.0	ONB		180|6.08 oz	3vku
+0641548121507	Strawberry Honey Butter by Chef Shamy Gourmet	545	0.0	45.4	40.9	ONB		11|11 g	3vq1
+0644209412808	Duncan Hines, Signature Cake Mix, French Vanilla by Duncan Hines	410	2.6	79.5	7.7	ONB		39|39 g	3vzc
+0641548550208	Lemon Herb Butter by Chef Shamy Gourmet	667	0.0	0.0	77.8	ONB		9|1 tbsp	3w17
+0646670313271	Organic Cacao Powder by Sprouts	400	20.0	60.0	10.0	ONB		5|1 tbsp	3wa0
+0644209303786	Chocolate Chip Pancake Mix by Duncan Hines	432	5.4	71.6	16.2	ONB		74|1 cup	3wdj
+0648570019277	Joseph Xavier Fine Foods, Honey Mustard Pretzel Bite by Rita's Pure Earth Organics	429	10.7	82.1	7.1	ONB		28|28 g	3wfn
+0649241929154	Pasture-raised Jersey Cow's Plain Milk Yogurt by Himala Salt	71	4.1	4.7	4.1	ONB		170|6 oz	3wit
+0643392500026	Chocolate Maker's Series Bean to Bar by Scharffen Berger Chocolate Maker	512	11.6	39.5	44.2	ONB		43|43 g	3wp1
+0644404137155	Quesadilla Cheese by Colorado Ranchers	357	21.4	0.0	28.6	ONB		28|28 g	3wv5
+0647671000184	Garden Fresh Gourmet, Salsa, Mild, Mild by Garden Fresh Gourmet	33	0.0	6.7	0.0	ONB		30|30 g	3wwc
+0647671500684	Whole Foods Market, Greek Hummus by Garden Fresh Gourmet	250	7.1	14.3	17.9	ONB		28|28 g	3x37
+0647854720106	Smoothie Mix Fruit Concentrate by Dr. Smoothie Enterprises	173	1.3	41.3	0.0	ONB		75|8 oz	3x40
+0641227401401	Smoked Uncured Bacon by Pederson's	273	18.2	0.0	18.2	ONB		11|1 cooked	3x5g
+0640855405201	Queen City Candy, Caramel Creams Candy by Queen City Candy	382	5.9	67.6	8.8	ONB		34|34 g	3x7i
+0644209425549	Double Chocolate Brownie Gooey by Duncan Hines	457	5.7	60.0	22.9	ONB		35|0.125 brownie	3xiy
+0640410513020	Artichoke & Jalapeno Dip & Spread by La Terra Fina	300	6.7	3.3	26.7	ONB		30|2 tbsp	3xpn
+0640445002889	Brioche Pasquier, French Macarons by Brioche Pasquier	467	10.0	50.0	23.3	ONB		30|30 g	3xpu
+0647671501827	Original Hummus, Original by Garden Fresh Gourmet	250	7.1	14.3	21.4	ONB		28|28 g	3xsx
+0648649250815	Uncured Genoa Salame by Niman Ranch	321	25.0	3.6	25.0	ONB		28|28 g	3xzy
+0643130400151	Kosher Spinach Dish Pizza by Gino's East Of Chicago	176	8.1	19.8	7.3	ONB		136|136 g	3y93
+0645136000557	Oregon Harvest, Smoked Tomato & Basil Hummus by Oregon Harvest	200	6.7	23.3	11.7	ONB		30|30 g	3yg0
+0644209414970	Duncan Hines, Perfect Size, Cake Mix & Glaze Mix, Red Velvet Crush and Chocolate by Duncan Hines	429	2.0	81.6	10.2	ONB		49|49 g	3yg9
+0648579500097	Chicken Burgers by Nadines	106	18.5	0.7	3.0	ONB		151|151 g	3yho
+0644209425105	S'mores Cake Mix Pouches by Duncan Hines	426	4.4	73.5	13.2	ONB		68|1 pouch	3ynf
+0643130400144	Authentic Chicago Deep Dish Pizza by Gino's East Of Chicago	199	10.3	21.3	8.1	ONB		136|136 g	3ypr
+0642703012029	Hoisin Teriyaki Sauce and Marinade by Asian Menn	194	5.6	44.4	0.0	ONB		18|1 tbsp	3yy3
+0646361000145	Nazook Pastry by Lord De Pastry	409	4.5	50.0	20.4	ONB		22|22 g	3z5a
+0644923120676	Bad Byron's, Butt Rub, Barbeque Seasoning by Bad Byron's	0	0.0	0.0	0.0	ONB		0.9|0.9 g	3z68
+0644209425174	Vanilla Bean Cake Mix by Duncan Hines	417	5.0	76.7	8.3	ONB		60|60 g	3z8t
+0646345331722	Sliced Almonds by South Georgia Pecan	575	21.4	21.4	50.0	ONB		28|1 oz	3zfv
+0644209415410	Strawberry Frosting by Duncan Hines	464	0.0	67.9	21.4	ONB		28|28 g	3zli
+0644225770012	Power Crunch Pro by Power Crunch	534	34.5	27.6	36.2	ONB		58|58 g	29o0
+0644209022397	Vanilla Flavored Pink Cake Mix With Sprinkles by Duncan Hines	438	4.7	73.4	14.1	ONB		64|64 g	3zui
+0647878245203	California Healthy Harvest, Bartlett Sliced Pears in Light Syrup by California Healthy Harvest	63	0.0	15.8	0.0	ONB		127|127 g	3zwc
+0648371000733	Croissant Breakfast Sandwich by Maple View Farms	352	8.6	21.9	25.0	ONB		128|128 g	3zz0
+0644225727795	Peanut Butter Protein Energy Bar by Power Crunch	550	32.5	30.0	32.5	ONB		40|40 g	401s
+0644209415052	Decorator Preferred Yellow Cake Mix by Duncan Hines	395	4.7	79.1	8.1	ONB		43|43 g	40k2
+0642998000220	Water Drink by True Drinks	0	0.0	0.0	0.0	ONB		296|1 bottle	40lc
+0643843716792	Chocolatr Peanut Butter by Premier Protein	390	33.9	33.9	17.0	ONB		59|1 bar	40mm
+0644225727702	Protein Energy Bar, Salted Caramel by Power Crunch	512	32.5	22.5	32.5	ONB		40|40 g	40pp
+0643700210395	Olive Oil by Aramco Imports Inc.	800	0.0	0.0	93.3	ONB		15|15 ml	40r2
+0644209412105	Duncan Hines, Blue Velvet Moist Cake Mix, Buttery Vanilla by Duncan Hines	410	2.6	79.5	9.0	ONB		39|0.083 package	40ti
+0644225730122	Lemon Meringue Protein Bar by Power Crunch	550	32.5	27.5	35.0	ONB		40|40 g	40y1
+0643639670086	Towne Club, Soda by Intrastate Distributors	46	0.0	11.7	0.0	ONB		240|240 ml	40zi
+0644209792245	Mrs Butterworth Original Syrup by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	4184
+0647125301317	Breakfast Topper by Real Health	525	25.0	25.0	37.5	ONB		4|1 rounded	41d5
+0640855715072	Sweet Treats Gummi Bears by Queen City Candy	325	7.5	72.5	0.0	ONB		40|40 g	41qi
+0640855730112	Caramel Vanilla Tips by Queen City Candy	413	2.2	67.4	19.6	ONB		46|4 piece	420q
+0644209001026	Complete Pancake Mix Keto Friendly by Duncan Hines	543	22.9	40.0	31.4	ONB		35|0.333 cup	2xuh
+0641497153826	Weis, Balsamic Garlic Oil by Weis	533	0.0	6.7	60.0	ONB		15|15 ml	4263
+0641548121699	Strawberry Honey Butter, Strawberry by Chef Shamy Gourmet	545	0.0	45.4	40.9	ONB		11|11 g	426v
+0648505152505	Robust & Tangy Balsamic With Extra Virgin Artisan Vinaigrette by Lucini	400	0.0	10.0	40.0	ONB		30|30 ml	42h8
+0645175520160	Jin Ramen by Ottogi	417	9.2	65.8	12.5	ONB		120|120 g	221t
+0647613011223	Sparkling Lavender Lemonade by Geyer Freres	31	0.0	7.5	0.0	ONB		360|360 ml	42k0
+0648505500184	Artisan Vinaigrette by Lucini	367	0.0	13.3	36.7	ONB		30|2 tbsp	1oie
+0647086000632	Lean Beef Patty 85 by Nature's Reserve	214	17.0	0.0	15.2	ONB		112|4 oz	42uj
+0641520051921	Scripture Candy, Lollipop by Scripture Candy	400	0.0	100.0	0.0	ONB		20|20 g	42xu
+0646345330961	Chopped Pecans by South Georgia Pecan	689	10.7	14.3	71.4	ONB		28|28 g	42xv
+0640410513280	Fire Roasted Veggie Fiesta Dip, Made With Real Cheese by La Terra Fina	200	6.7	10.0	15.0	ONB		30|30 g	435n
+0644209404315	Sunrise Maple Brown Sugar Oatcup Mix by Duncan Hines	448	6.0	71.6	14.9	ONB		67|67 g	435x
+0645136000106	Hummus by Oregon Harvest	200	6.7	33.3	11.7	ONB		30|30 g	1pi0
+0642392000413	Propita Tea by Ruved	0	0.0	0.0	0.0	ONB		1.5|1.5 g	43f5
+0647671503265	Jack's Special Cantina Style Salsa by Garden Fresh Gourmet	18	0.0	7.1	0.0	ONB		28|2 tbsp	43h6
+0640855405188	Peppermint Starlight Mints by Queen City Candy	400	0.0	100.0	0.0	ONB		15|15 g	43uq
+0640173330018	Angel Hair Pasta by Pastabilities	351	12.3	71.9	0.9	ONB		57|57 g	43x7
+0640700000018	Sesame Expert, 100% Pure Black Sesame Oil by Flavor Full Foods Inc.	800	0.0	0.0	93.3	ONB		15|15 ml	44g2
+0643843200185	Crunch Protein Bar by Premier Protein	365	28.8	50.0	11.5	ONB		52|52 g	44ko
+0648649091524	Pulled Pork by Niman Ranch	153	10.2	20.3	3.4	ONB		59|59 g	4502
+0644209303304	Complete Pancake & Waffle Mix by Duncan Hines	348	8.7	71.7	3.3	ONB		46|0.333 cup	2hlw
+0644209009169	Birthday Cake Cookie Kit by Duncan Hines	408	4.1	79.6	8.2	ONB		49|0.083 cookie	4532
+0646345330855	Shelled Walnuts by South Georgia Pecan	679	14.3	14.3	64.3	ONB		28|28 g	4581
+0645230087812	Mexican Style Melting Cheese by Fud	300	20.0	3.3	26.7	ONB		30|30 g	458a
+0647671501926	Garden Fresh Naturals, Hummus, Olive, Olive by Garden Fresh Gourmet	250	3.6	14.3	17.9	ONB		28|28 g	458z
+0645691700213	Guarana Energy Drink by V	48	0.0	10.8	0.0	ONB		250|8.5 oz	45an
+0648570011837	Rita's Pure Earth Organics, Organic Pecans by Rita's Pure Earth Organics	667	10.0	13.3	66.7	ONB		30|30 g	45bt
+0644209412006	Duncan Hines, Signature Cake Mix, Red Velvet by Duncan Hines	410	2.6	76.9	10.3	ONB		39|39 g	45ck
+0643843718574	Premier Protein by Premier Protein	48	9.1	0.9	0.9	ONB		330|1 shake	2uzx
+0644209425433	Easy Cake Kit Cheesecake Filling in Graham Cracker Crust by Duncan Hines	397	3.5	86.2	5.2	ONB		58|58 g	45pm
+0644823014204	Dark Double Dipped Peanuts by The South Bend Chocolate Company	550	10.0	52.5	35.0	ONB		40|40 g	45wr
+0645175620808	Ottogi, Dried Pollock Soup by Ottogi	344	31.2	50.0	4.1	ONB		16|16 g	460v
+0640976501066	Shredded Imitation Mozzarella Cheese by Palmas Distributing Llc	321	3.6	25.0	17.9	ONB		28|28 g	462n
+0644209425419	Decadent Chocolate Lover's Cake Mix by Duncan Hines	417	5.6	75.0	11.1	ONB		72|72 g	466h
+0647086000625	Ground Beef by Nature's Reserve	214	18.8	0.0	15.2	ONB		112|4 oz	35fg
+0643130400038	Italian Sausage + Pepperoni Chicago Tavern-style Thin Crust Pizza, Italian Sausage + Pepperoni by Gino's East Of Chicago	246	13.6	19.5	12.7	ONB		118|0.167 pizza	46cv
+0641520055271	Scripture Candy, Jesus Inspirational Valentine Cards & Pops by Scripture Candy	389	0.0	100.0	0.0	ONB		9|9 g	46ns
+0647671501872	Artichoke & Spinach Hummus by Garden Fresh Gourmet	250	7.1	14.3	17.9	ONB		28|28 g	46ow
+0648114090083	Pepper Jelly by Spring Valley Farms	167	0.0	46.7	0.0	ONB		15|15 g	46um
+0644209004393	Duncan Hines, Creamy Home-style Frosting, Milk Chocolate by Duncan Hines	400	0.0	62.9	14.3	ONB		35|2 tbsp	46vo
+0644209405930	Duncan Hines, Whipped Frosting, Chocolate by Duncan Hines	423	0.0	57.7	19.2	ONB		26|26 g	46ws
+0643843716877	Chocolate Caramel Creamy Layered Protein Bar by Premier Protein	390	33.9	33.9	17.0	ONB		59|1 bar	46xa
+0644209405039	Family Recipe, Chocolate Chip Cookie Mix, Chocolate Chip, Chocolate Chip by Duncan Hines	406	3.1	84.4	7.8	ONB		32|32 g	47tu
+0643392500248	Milk Chocolate by Scharffen Berger Chocolate Maker	535	7.0	53.5	37.2	ONB		43|43 g	47w4
+0648505302559	Balsamic Vinegar of Modena by Lucini	100	0.0	20.0	0.0	ONB		15|1 tbsp	47z1
+0645136001417	Keto Hummus Ranch Dill by Oregon Harvest	161	3.6	7.1	14.3	ONB		28|28 g	4801
+0648172105606	Cara Nonna, Tomato & Broccoli Sauce by Cara Nonna	58	0.8	8.3	1.7	ONB		120|120 g	484s
+0645230055682	Turkey Franks by Fud	214	16.1	3.6	16.1	ONB		56|2 link	2dg0
+0641497153796	Weis, Benissimo Mediterranean Garlic Oil by Weis	733	0.0	6.7	80.0	ONB		15|15 ml	48k3
+0645136000311	Hummus, Black Beans by Oregon Harvest	220	7.7	23.7	11.2	ONB		30|30 g	48np
+0644209425136	German Chocolate Cake Mix by Duncan Hines	429	5.7	74.3	11.4	ONB		70|70 g	48oo
+0645112532119	Mangoneada Sorbet by Deli-Cream	80	0.4	19.0	0.0	ONB		236|8 oz	48pv
+0647671120042	All Natural Zesty Guacamole by Garden Fresh Gourmet	125	3.6	7.1	14.3	ONB		28|1 oz	48r5
+0643130308006	Deep Dish Cheese Pizza by Gino's East Of Chicago	232	10.6	23.8	10.6	ONB		151|0.167 pizza	48th
+0640173900228	Pasta by Pastabilities	340	11.3	66.0	2.8	ONB		53|53 g	4916
+0646232014165	Cooked Peeled & Deveined Vannamei White Shrimp Iqf by Ocean King International	107	20.5	0.9	1.8	ONB		112|4 oz	491i
+0646345330848	Pecan Halves by South Georgia Pecan	689	10.7	14.3	71.4	ONB		28|28 g	496z
+0644209404438	Walnut Brownie Mix Mug Cakes, Walnut Brownie by Duncan Hines	431	6.2	76.9	10.8	ONB		65|65 g	49bg
+0648194500625	Jam by The Jam Shoppe	219	0.0	62.5	0.0	ONB		16|16 g	2zh5
+0643831000698	Cheddar Cheese by Meister Cheese Co.	393	25.0	0.0	32.1	ONB		28|1 oz	49vs
+0647671503210	French Onion Dip, French Onion by Garden Fresh Gourmet	214	3.6	7.1	16.1	ONB		28|28 g	49yf
+0644225722790	Bionutritional Research Group Peanut Butter Creme Energy Bars by Power Crunch	500	32.5	25.0	30.0	ONB		40|40 g	4a58
+0644209425167	Chocolate Lover's Cake Mix Mug Cakes, Chocolate Lover's by Duncan Hines	417	5.6	75.0	11.1	ONB		72|1 pouch	4ab8
+0647086124055	Grass Fed Angus Ground Beef for Chili by Nature's Reserve	161	17.9	0.0	9.8	ONB		112|4 oz	4afx
+0647293004720	Cajohns, Salsa, Hot by Cajohns Fiery Foods Company	54	0.0	14.3	0.0	ONB		28|1 oz	4aq0
+0647671503906	Roasted Pine Nut Hummus, Roasted Pine Nut by Garden Fresh Gourmet	286	7.1	14.3	21.4	ONB		28|28 g	4asu
+0646670310300	Organic Pinto Beans by Sprouts	85	5.4	15.4	0.0	ONB		130|0.5 cup	4b7r
+0642526682034	Cranberry Chia + Flaxseed by Country House	467	13.3	46.7	30.0	ONB		30|30 g	4bng
+0641548121729	Garlic Butter by Chef Shamy Gourmet	650	1.7	1.7	72.5	ONB		12|12 g	1x3v
+0647466420807	Cake by Something Sweet	463	3.7	59.3	22.2	ONB		54|54 g	4c27
+0646670520822	Black Bean Hummus by Sprouts	179	3.6	14.3	10.7	ONB		28|28 g	4c4h
+0648570015095	Organic Golden Flax Seeds by Rita's Pure Earth Organics	536	17.9	28.6	42.9	ONB		28|28 g	4ca5
+0641394720046	Yache, Miso & Brown Rice Soup by Obaachan Sauce Company	350	12.5	70.0	2.5	ONB		40|40 g	4caq
+0644209332496	Duncan Hines, Brownie Mix, Milk Chocolate Chunk by Duncan Hines	419	3.2	80.6	9.7	ONB		31|31 g	4cch
+0644808004046	Asmar's, Pita Chip, Plain by Asmar's Mediterranean Foods	455	12.1	78.8	1.5	ONB		33|33 g	4cjk
+0643174000539	Classic Mashed Potatoes by Pineland Farms	150	2.1	15.7	9.3	ONB		140|0.667 cup	4cqx
+0647671502565	Garden Fresh Naturals Kettle Style Thin Tortilla Chips by Garden Fresh Gourmet	500	7.1	53.6	32.1	ONB		28|28 g	4d2f
+0644209021413	Double Chocolate Chunk Pan Mega Cookie Mix, Double Chocolate Chunk by Duncan Hines	417	4.2	79.2	8.3	ONB		24|0.1 package	4db7
+0645288003017	Pineapple Sake Teriyaki Marinade by Earth & Vine Provisions	167	0.0	40.0	0.0	ONB		15|15 ml	4db8
+0647671504071	Mango Salsa by Garden Fresh Gourmet	50	0.0	13.3	0.0	ONB		30|2 tbsp	4drz
+0644209009121	Fruity Pebbles Epic Frosting by Duncan Hines	419	0.0	67.7	16.1	ONB		31|31 g	4e1m
+0644209421633	Triple Chocolate Chunk Brownie Mix, Triple Chocolate Chunk by Duncan Hines	438	3.1	78.1	10.9	ONB		32|0.062 package	4e4k
+0649815000128	Natural Chewing Gum, Mixed Berry by Verve	357	0.0	71.4	0.0	ONB		1.4|1.4 g	4e4z
+0643843000471	Premier Protein, Gluten Free High Protein Bar, Chocolate, Peanut Butter by Premier Protein	403	41.7	34.7	11.1	ONB		72|72 g	4e6l
+0640034005307	White Chocolate Chips by Bakers Choice	571	0.0	71.4	32.1	ONB		14|14 g	4e8c
+0642526682027	Country House, Mixed Nuts, Chia, Flaxseed by Country House	500	16.7	40.0	33.3	ONB		30|30 g	4e9d
+0640265994951	Anisa's Secrets, Rosemary Lemon Pepper by Universal Caddy Products Inc.	0	0.0	0.0	0.0	ONB		0.1|0.06 g	4ea5
+0646670514449	Sprouts Organic French Fried Onions Gluten Free by Sprouts	571	14.3	42.9	42.9	ONB		7|2 tbsp	4efc
+0643392500279	Scharffen Berger, Chocolate, Extra Rich Milk by Scharffen Berger Chocolate Maker	488	11.6	48.8	32.6	ONB		43|43 g	4eje
+0641548101349	Garlic Butter With Parmesan & Basil by Chef Shamy Gourmet	667	2.2	2.2	74.4	ONB		9|9 g	4em2
+0644216847396	Mexicana Galletas Mixtas by Nature's Bakery	417	4.2	66.7	10.4	ONB		24|24 g	4ev8
+0643843718390	Chocolate Peanut Butter Premier Protein by Premier Protein	46	8.7	1.7	0.9	ONB		345|1 shake	4eyv
+0644209414659	Duncan Hines, Golden Sugar Cookies Cookie Mix by Duncan Hines	375	3.1	87.5	3.1	ONB		32|32 g	4fp7
+0643831000704	Forage Mushroom & Spring Onion Jack Cheese by Meister Cheese Co.	393	25.0	0.0	28.6	ONB		28|1 oz	4fsn
+0641497153819	Weis, Benissimo, Chili Pepper Oil by Weis	733	0.0	6.7	80.0	ONB		15|15 ml	4g5k
+0648194500687	The Jam Shoppe, Apricot Jam by The Jam Shoppe	156	0.0	37.5	0.0	ONB		16|1 tbsp	4gav
+0643795548625	Donitas Wheat Snacks by Totis	545	4.5	54.6	31.8	ONB		22|22 g	4gf7
+0645288001013	Earth & Vine Provisions, Red Bell Pepper Ancho Chili Jam by Earth & Vine Provisions	176	0.0	47.1	0.0	ONB		17|17 g	4gfj
+0645376990021	Parrano Cheese by Parrano	397	26.7	0.0	30.0	ONB		30|1 oz	4gk6
+0648036001938	Our Premium Meatballs in Gravy by Rancher's	157	11.4	7.9	8.6	ONB		140|140 g	4gkr
+0644209414505	Duncan Hines, Signature Cake Mix, Confetti by Duncan Hines	410	2.6	79.5	7.7	ONB		39|39 g	4gky
+0647086002018	Kobe Ground Beef by Nature's Reserve	254	17.0	0.0	20.0	ONB		100|100 g	4h78
+0648194500205	Jam by The Jam Shoppe	219	0.0	62.5	0.0	ONB		16|16 g	2zh5
+0648570005126	Elizabeth's Naturals, Raw Macadamia Nuts by Rita's Pure Earth Organics	725	7.1	14.3	75.0	ONB		28|28 g	4hg2
+0640173375026	Organic Mac 'n Cheese Dog Bone & Paw Shaped Pasta + Cheese Mix, Mac 'n Cheese by Pastabilities	358	13.6	69.1	3.1	ONB		81|81 g	4hgr
+0645376990298	Smoked Gouda by Parrano	317	23.3	0.0	26.7	ONB		30|30 g	4hmp
+0641752303065	Natural Coconut Water by Courtesy Signs	19	0.0	4.6	0.0	ONB		240|8 oz	4hxt
+0646670511103	Organic Potato Bites by Sprouts	179	2.4	23.8	8.3	ONB		84|3 oz	4i23
+0648172105583	Puttanesca Sauce by Cara Nonna	56	0.8	7.5	1.7	ONB		120|120 g	4i5i
+0647669185060	Crumb Cake by Nikola's Biscotti & European Specialties Inc.	382	4.9	49.0	19.6	ONB		102|102 g	4iep
+0640410514126	Queso Cheese Dip, Queso Cheese by La Terra Fina	267	10.0	6.7	23.3	ONB		30|2 tbsp	4iz7
+0647671501834	Roasted Red Pepper Hummus, Roasted Red Pepper by Garden Fresh Gourmet	214	3.6	14.3	17.9	ONB		28|28 g	4j0y
+0648371660012	Maple View Farms, Chicken Sandwich by Maple View Farms	213	11.5	32.8	2.5	ONB		122|122 g	4j12
+0643843718345	Prefiero Protein by Premier Protein	48	9.1	1.8	0.9	ONB		330|1 shake	4j1l
+0644209425204	Carrot Cake Mix by Duncan Hines	420	5.8	75.4	11.6	ONB		69|69 g	4j1o
+0648194500786	The Jam Shoppe, Spiced Peach Butter by The Jam Shoppe	94	0.0	25.0	0.0	ONB		16|1 tbsp	4jaz
+0640410514331	Cheesy Artichoke Dip and Spread by La Terra Fina	300	10.0	6.7	26.7	ONB		30|2 tbsp	4jcu
+0643700187185	Turkish Assorted Nougat by Aramco Imports Inc.	413	4.0	84.0	6.8	ONB		100|100 g	4je4
+0644209000678	Sirope Original by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	4jio
+0643213007062	Ej Farms, Hickory Smoked Bacon by E.J. Farms	562	0.0	0.0	50.0	ONB		16|16 g	4jtt
+0645433010020	Margarita's Tortilla Factory, Organic Burrito Grande White Tortilla by Margarita's Gourmet Flour Tortillas	244	8.5	43.9	4.9	ONB		82|82 g	4k4x
+0646670312021	Vegetable Broth by Sprouts	4	0.0	0.8	0.3	ONB		245|1 cup	4kcz
+0644225722738	Bionutritional Research Group Peanut Butter Fudge Bars by Power Crunch	500	32.5	25.0	30.0	ONB		40|40 g	4key
+0642628019158	Spiced Chai Latte by Big Train	467	13.3	53.3	16.7	ONB		15|1 cup	4kkm
+0648436300433	Aloe Juice, Pomegranate by Paldo	40	0.0	10.0	0.0	ONB		180|180 ml	4koq
+0646670522956	Colby Jack Shredded Cheese by Sprouts	393	25.0	3.6	28.6	ONB		28|0.25 cup	4kr2
+0644216383658	Chia Pasta Elbows by Nature's Bakery	386	8.9	80.4	1.6	ONB		56|1 cup	4ksi
+0641548139175	Beutter Craft Butter by Chef Shamy Gourmet	667	0.0	0.0	77.8	ONB		9|1 tbsp	4kxu
+0647108000053	Tartar Sauce by Pike Place Fish	533	0.0	3.3	56.7	ONB		30|30 g	4l30
+0647541022025	Chamoy Flavor Sauce by Chilera tapatia	0	0.0	0.0	0.0	ONB		5.1|1 tsp	4ljw
+0643795549080	Chile Y Limon Wheat Snack by Totis	536	7.1	53.6	32.1	ONB		28|1 oz	4lk2
+0647086010143	Caramelized Onion Seasoned Ground Beef, Caramelized Onion by Nature's Reserve	308	26.8	4.5	19.6	ONB		112|4 oz	4lpm
+0644209425471	Chocolate Chip Cookie Cake Mix Mug Cakes, Chocolate Chip Cookie Cake by Duncan Hines	444	5.6	73.6	15.3	ONB		72|72 g	4lq2
+0647613000395	Lorina, Sparkling Soda, Pink Lemonade by Geyer Freres	53	0.0	12.9	0.0	ONB		240|240 ml	4lqj
+0644209022427	Confetti Cake Mix by Duncan Hines	415	6.2	76.9	9.2	ONB		65|65 g	4lri
+0642998000312	Mickey Mouse & Friends Water Drink by True Drinks	0	0.0	0.0	0.0	ONB		296|1 bottle	4lvl
+0643213091375	Frozen Striped Pangasius Fillets by E.J. Farms	125	17.9	0.0	5.4	ONB		112|112 g	4lzc
+0648230079979	Meat Feast Pizza by Grupo Empresarial	269	10.8	32.3	10.8	ONB		130|130 g	4m3o
+0640265994944	Anisa's Secrets, Steak Rub by Universal Caddy Products Inc.	0	0.0	0.0	0.0	ONB		0.1|0.06 g	4mpo
+0645230058768	Fud, Crema Dip, Hot Chipotle Ranch by Fud	233	3.3	10.0	20.0	ONB		30|30 ml	4mr6
+0644209414956	Duncan Hines, Decadent Brownie Mix, Chocolate Candy by Duncan Hines	419	3.2	80.6	8.1	ONB		31|31 g	4n1p
+0645136000304	Lilly's, Kalamata Olive Hummus by Oregon Harvest	240	6.7	23.3	12.3	ONB		30|30 g	4n2b
+0645288005035	Earth & Vine, Mandarin Pumpkin Marmalade by Earth & Vine Provisions	219	0.0	56.2	0.0	ONB		16|16 g	4nff
+0648436100552	King Noodle Seafood Flavor by Paldo	418	9.1	61.8	14.6	ONB		55|55 g	4nlv
+0643342815224	Feta Cheese by Dodoni	250	17.9	0.0	21.4	ONB		28|28 g	2w9o
+0648649250846	Uncured Pepperoni by Niman Ranch	357	21.4	3.6	28.6	ONB		28|28 g	4nv4
+0647671608007	Lime Habanero Tortilla Chips by Garden Fresh Gourmet	464	7.1	57.1	25.0	ONB		28|1 oz	4nvt
+0648570015200	Organic Brown Flax Seeds by Rita's Pure Earth Organics	519	22.2	33.3	33.3	ONB		27|27 g	4nx6
+0648436100255	Bowl Noodle Soup by Paldo	453	9.3	58.1	20.9	ONB		43|0.5 bowl	4o1j
+0645230021588	Chicken Taquitos by Fud	257	7.9	28.6	12.9	ONB		140|5 taquito	4o1t
+0644209413409	Duncan Hines, German Chocolate Cake Mix by Duncan Hines	420	6.0	74.0	12.0	ONB		50|50 g	4o92
+0644209413003	Duncan Hines, Cake Mix, Classic Carrot by Duncan Hines	400	4.0	76.0	8.0	ONB		50|50 g	4ols
+0645376990823	Truffle Cheese by Parrano	393	28.6	0.0	28.6	ONB		28|1 oz	4omo
+0645288007084	Vinaigrette by Earth & Vine Provisions	150	0.0	16.7	8.3	ONB		30|30 g	4or2
+0645230087591	Queso Cotija - Grating Cheese. by Fud	357	21.4	7.1	25.0	ONB		28|0.25 cup	4org
+0648436100019	Bowl Noodle Soup by Paldo	453	9.3	58.1	20.9	ONB		43|0.5 bowl	4o1j
+0647671503876	Medium Chipotle Adobo Hummus, Medium, Chipotle Adobo by Garden Fresh Gourmet	179	7.1	14.3	10.7	ONB		28|28 g	4oy2
+0645230058911	Fresh Cheese by Fud	214	14.3	14.3	10.7	ONB		28|28 g	4p2c
+0644216962297	Mast Oat Milk Chocolate by Nature's Bakery	571	5.7	51.4	40.0	ONB		35|35 g	4pa8
+0648194500663	The Jam Shoppe, Jam, Red Raspberry by The Jam Shoppe	156	0.0	37.5	0.0	ONB		16|1 tbsp	4pcj
+0643843716624	Cafe Latte by Premier Protein	46	8.7	1.4	0.9	ONB		345|1 shake	2vry
+0640445310212	Mini Butter Croissants by Brioche Pasquier	349	7.0	30.2	23.3	ONB		43|1 croissant	4pl5
+0644209411702	Duncan Hines, Cake Mix, Orange Supreme by Duncan Hines	410	2.6	79.5	7.7	ONB		39|39 g	4pzy
+0641548556040	Honey Butter by Chef Shamy Gourmet	553	0.7	51.3	40.0	ONB		15|15 g	1s6j
+0643700206497	All Natural Young Coconut Juice With Pulp by Aramco Imports Inc.	31	0.0	7.3	0.4	ONB		260|260 ml	4q7h
+0644209004027	Epic by Duncan Hines	421	3.5	79.0	8.8	ONB		57|57 g	4q84
+0647671310450	Roasted Red Pepper Premium Hommus by Garden Fresh Gourmet	250	3.6	14.3	17.9	ONB		28|2 tbsp	4r7l
+0647671500714	French Onion Dip by Garden Fresh Gourmet	214	3.6	7.1	16.1	ONB		28|2 tbsp	4r94
+0647671500172	Garden Fresh Gourmet, Premium Spinach Dip by Garden Fresh Gourmet	321	0.0	3.6	32.1	ONB		28|28 g	4rcc
+0645136000489	Classic Hummus & Crackers by Oregon Harvest	233	6.7	23.3	11.7	ONB		30|30 g	4rfq
+0648570015019	Organic Chia Seeds by Rita's Pure Earth Organics	490	16.0	44.0	31.0	ONB		100|100 g	4ri4
+0643392500163	Cacao Nibs Roasted & Shelled Cacao Beans by Scharffen Berger Chocolate Maker	636	9.1	27.3	54.6	ONB		22|22 g	4rjp
+0646670541032	Organic Fresh Baby Spinach by Sprouts	29	2.4	4.7	0.0	ONB		85|85 g	4rl4
+0648371660067	Mini Chicken Sandwiches Breaded White Meat by Maple View Farms	203	11.7	31.2	2.3	ONB		128|128 g	4rna
+0647671000177	Roasted Garlic & Green Onion Salsa, Roasted Garlic & Green Onion by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	4rw4
+0640034005024	Oven Proof Apricot Pastry Filling by Bakers Choice	250	0.0	65.0	3.2	ONB		40|40 g	4s3u
+0644209410859	Signature Perfectly Moist Banana Supreme Cake Mix by Duncan Hines	395	2.3	83.7	4.7	ONB		43|0.1 package	4s71
+0647146259000	Uncured Roast Pork-n-bacon Pot Pie by Prairies Pride	168	5.8	19.0	8.0	ONB		226|226 g	4s8y
+0646670512261	Cage Free Liquid Egg Whites by Sprouts	54	10.9	0.0	0.0	ONB		46|3 tbsp	4sjn
+0643795545167	Donitas Wheat Snack by Totis	500	4.5	59.1	22.7	ONB		22|22 g	4smg
+0643174000102	Natural Homestyle Mashed Potatoes by Pineland Farms	100	1.4	16.4	3.6	ONB		140|140 g	4sxw
+0648649250877	All-natural* Uncured Pepperoni by Niman Ranch	357	21.4	3.6	28.6	ONB		28|28 g	4tbp
+0647671501971	Roasted Red Pepper Hummus by Garden Fresh Gourmet	250	3.6	14.3	17.9	ONB		28|28 g	3neq
+0643843000563	Premier Protein, High Protein Bar, Dark Chocolate Mint, Dark Chocolate Mint by Premier Protein	389	41.7	36.1	9.7	ONB		72|72 g	4tlo
+0640344021967	Sliced Radishes by Nature's Kitchen	68	3.6	14.3	0.0	ONB		28|28 g	4tmd
+0648036001976	Burrito Seasoned Beef by Rancher's	111	17.5	4.8	4.8	ONB		63|63 g	4txg
+0644225727290	Protein Energy Bar, Original Wild Berry Creme by Power Crunch	550	32.5	25.0	37.5	ONB		40|40 g	4tye
+0648649250884	Uncured Diced Pancetta by Niman Ranch	357	14.3	0.0	32.1	ONB		14|14 g	4tzz
+0647671690002	Margaritaville Medium Salsa by Garden Fresh Gourmet	50	0.0	10.0	0.0	ONB		30|2 tbsp	4u0f
+0644225730085	Original Red Velvet by Power Crunch	538	30.0	32.5	32.5	ONB		40|1 cookie	4u1j
+0647671690026	Bruschetta by Garden Fresh Gourmet	117	0.0	6.7	11.7	ONB		30|2 tbsp	4uoy
+0643843715245	Protein Bars, Salted Caramel by Premier Protein	403	41.7	36.1	9.7	ONB		72|72 g	4uqi
+0644209004171	Keto Friendly Walnut Fudge Brownie by Duncan Hines	529	14.3	47.1	31.4	ONB		70|1 container	4uqo
+0644209004010	Duncan Hines Epic S'mores Brownie Kit by Duncan Hines	419	4.7	81.4	8.1	ONB		43|0.063 brownie	4vif
+0644209415496	Frosting by Duncan Hines	464	0.0	64.3	21.4	ONB		28|28 g	4vnz
+0643843716815	Vanilla Almond Creamy Layered Bar by Premier Protein	390	33.9	33.9	15.2	ONB		59|1 bar	4vop
+0647669165024	Nikola's Bakery, French Pound Cake, Vanilla by Nikola's Biscotti & European Specialties Inc.	333	4.9	39.2	17.6	ONB		102|102 g	4vp0
+0640410514133	Sriracha Three Cheese Dip & Spread by La Terra Fina	300	10.0	6.7	26.7	ONB		30|2 tbsp	4vq6
+0647086010679	Ground Beef by Nature's Reserve	214	18.8	0.0	15.2	ONB		112|4 oz	35fg
+0648371660029	Cheese Burger by Maple View Farms	269	13.1	26.9	10.8	ONB		130|130 g	4w2y
+0647671501988	Garden Fresh Gourmet, Greek - Style Hummus by Garden Fresh Gourmet	250	7.1	14.3	17.9	ONB		28|2 tbsp	4w3f
+0648172105613	Marinara Sauce by Cara Nonna	58	0.8	8.3	1.7	ONB		120|120 g	4w5d
+0643362110620	Oyster Mushrooms by Earthy Delights	300	10.0	80.0	0.0	ONB		10|10 g	4wc8
+0646745252078	White Eagle Bakery, Cheese Cake Drops, Salted Caramel by White Eagle Bakery	321	3.6	25.0	25.0	ONB		28|28 g	4wey
+0642998000336	Water Drink by True Drinks	0	0.0	0.0	0.0	ONB		296|1 bottle	40lc
+0644209412952	Signature Perfectly Moist Coconut Supreme Cake Mix by Duncan Hines	395	2.3	83.7	4.7	ONB		43|0.1 package	4wr2
+0643843715009	High Protein Shake Bananas & Cream by Premier Protein	48	9.1	1.5	0.9	ONB		330|330 ml	4wt5
+0641509000063	Ground Beef Patties by Spring Crossing Cattle Co	179	19.6	0.0	9.8	ONB		112|112 g	4wvc
+0644209425372	Duncan Hines Golden Fudge by Duncan Hines	417	1.7	70.0	15.0	ONB		60|60 g	4x2b
+0649192011717	Garlic & Oil Sauce, All I Oli by Conserves Ferrer	692	0.3	1.7	76.0	ONB		30|30 g	4x2y
+0644209408009	Easy Cake Kit Chocolate Lovers Cake Mix by Duncan Hines	433	3.3	71.7	16.7	ONB		60|60 g	4x9o
+0647854720304	100% Crushed Smoothie Mix Fruit Concentrate by Dr. Smoothie Enterprises	173	1.3	41.3	0.0	ONB		75|75 ml	4xec
+0645136000113	Roasted Garlic Hummus by Oregon Harvest	287	6.7	33.3	11.7	ONB		30|30 g	4xh9
+0643843717508	Blueberyy by Premier Protein	45	6.1	3.9	0.9	ONB		330|1 shake	4xkj
+0648570015316	Organic Banana Chips by Rita's Pure Earth Organics	500	3.3	66.7	26.7	ONB		30|30 g	1ryp
+0643213000032	Breaded Chicken Breast Patties by E.J. Farms	238	11.9	15.5	14.3	ONB		84|84 g	4xnx
+0644209301126	Buttermilk Complete Pancake & Waffle Mix by Duncan Hines	370	10.9	71.7	3.3	ONB		46|0.333 cup	4y9q
+0647466250770	Blueberry Morning Crumb Kake by Something Sweet	387	5.8	46.2	19.2	ONB		52|52 g	4yca
+0643843200024	Fiber Crispy Snack Bar, Peanut Butter Caramel by Premier Protein	385	28.8	48.1	15.4	ONB		52|52 g	4ycv
+0642526681792	Pumpkin Seed by Country House	500	20.0	36.7	33.3	ONB		30|30 g	4yj9
+0641227760102	Smoked Sausage by Pederson's	340	14.0	4.0	28.0	ONB		50|50 g	4yrc
+0648570490052	Brazil Nuts by Rita's Pure Earth Organics	679	14.3	14.3	67.9	ONB		28|28 g	4z3k
+0647671502121	Garden Fresh Gourmet, Medium Salsa, Chipotle Garlic, Chipotle Garlic by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|28 g	4z6h
+0645230058904	Mexican Style Crumbling Cheese by Fud	286	17.9	7.1	21.4	ONB		28|1 oz	2ehn
+0645230011848	Turkey Franks by Fud	214	16.1	3.6	16.1	ONB		56|2 link	2dg0
+0647671503432	Hummus Snack Pepper by Garden Fresh Gourmet	225	5.6	14.1	16.9	ONB		71|71 g	4z91
+0647854720205	100% Crushed Smoothie Mix Fruit Concentrate by Dr. Smoothie Enterprises	173	1.3	41.3	0.0	ONB		75|75 ml	4xec
+0648230594663	Organic Chorizo by Grupo Empresarial	500	25.0	0.0	42.9	ONB		28|1 oz	4zeb
+0641520010171	Jelly Bean Candies by Scripture Candy	357	0.0	92.9	0.0	ONB		14|14 g	4zjh
+0644808001113	Hommus by Asmar's Mediterranean Foods	167	10.0	16.7	6.7	ONB		30|30 g	4znr
+0648570011882	Rita's Pure Earth Organics, Organic Raw Mixed Nuts by Rita's Pure Earth Organics	636	17.9	17.9	46.4	ONB		28|28 g	4zru
+0644225767388	Power Crunch Kids Protein Snak by Power Crunch	562	31.2	25.0	37.5	ONB		32|1 cookie	4zzx
+0648570031781	Mango Strips by Rita's Pure Earth Organics	400	0.0	100.0	0.0	ONB		40|40 g	500i
+0644209425624	Mug Cakes Confetti Cake Mix With Vanilla Frosting by Duncan Hines	429	2.2	78.0	11.0	ONB		91|91 g	508x
+0647086010129	Sriracha Seasoned Ground Beef, Sriracha by Nature's Reserve	308	26.8	4.5	19.6	ONB		112|4 oz	509c
+0645230011183	Tocino Selecto Sliced Bacon by Fud	409	27.3	0.0	31.8	ONB		11|2 fried	509n
+0644209404865	Devil's Food Deliciously Moist Cake Mix, Devil's Food by Duncan Hines	395	4.7	76.7	9.3	ONB		43|0.1 package	50be
+0644209021390	Mega Pan Sugar Cookie Mix, Sugar Cookie by Duncan Hines	391	4.3	82.6	6.5	ONB		23|23 g	50eq
+0645691700220	V, Blue Energy Drink, Guarana by V	60	0.0	14.0	0.0	ONB		250|8.5 oz	50er
+0644209421589	Chocolate Peanut Butter Brownie Mix by Duncan Hines	433	3.3	80.0	11.7	ONB		30|0.062 package	50ij
+0642998000060	Aquaball, Flavored Water Drink, Berry Frost by True Drinks	0	0.0	0.0	0.0	ONB		355|355 ml	50n3
+0645230056047	Beef & Beans Burritos by Fud	228	7.9	35.1	14.9	ONB		114|1 burrito	50zt
+0649632001421	Sweet Gala Apples With Almonds by Dippin' Stix	147	4.4	14.7	10.3	ONB		68|68 g	510s
+0644209021420	Chocolate Chunk Pan Mega Cookie Mix, Chocolate Chunk by Duncan Hines	440	4.0	80.0	8.0	ONB		25|25 g	513w
+0640855032766	Queen City Candy, Holiday Sours by Queen City Candy	375	0.0	95.0	0.0	ONB		40|40 g	515i
+0644209021376	Oatmeal Chocolate Chip Pan Mega Cookie Mix, Oatmeal Chocolate Chip by Duncan Hines	417	4.2	79.2	8.3	ONB		24|24 g	51ca
+0647086001349	Ground Lamb by Nature's Reserve	283	16.8	0.0	17.7	ONB		113|4 oz	51i0
+0648649251980	Pulled Pork by Niman Ranch	153	10.2	20.3	3.4	ONB		59|59 g	4502
+0643342218131	Feta Cheese in Brine by Dodoni	250	17.9	0.0	21.4	ONB		28|28 g	2d0a
+0646670530487	All Natural Ground Turkey by Sprouts	152	18.8	0.0	7.1	ONB		112|4 oz	51wm
+0643392500781	Scharffen Berger, Milk Nibby, Milk Chocolate With Roasted Cacao Nibs by Scharffen Berger Chocolate Maker	512	11.6	46.5	34.9	ONB		43|43 g	51wq
+0640855030076	Cherry Slices by Queen City Candy	350	0.0	85.0	0.0	ONB		40|3 piece	51y6
+0645288003116	Earth & Vine Provisions, Apricot Bourbon Barbecue Sauce, Spicy by Earth & Vine Provisions	153	6.7	40.0	0.0	ONB		15|15 ml	520f
+0643130308013	Golden Crispy Thin Crust Pizza by Gino's East Of Chicago	258	11.7	20.3	14.1	ONB		128|128 g	5211
+0647854720502	Fruit Concentrate by Dr. Smoothie Enterprises	173	1.3	44.0	0.0	ONB		75|75 ml	521p
+0646345331043	Golden-tree, Walnut Halves & Pieces by South Georgia Pecan	679	14.3	14.3	64.3	ONB		28|28 g	5223
+0646345331807	Pecan Pieces by South Georgia Pecan	714	10.7	14.3	71.4	ONB		28|1 oz	52kr
+0648436330669	Pororo Juice Drink by Paldo	54	0.0	13.9	0.0	ONB		180|180 ml	52r8
+0644209425129	Muffin Mix by Duncan Hines	400	6.7	74.7	9.3	ONB		75|75 g	52zi
+0641497153802	Weis, Rosemary Garlic Oil by Weis	733	0.0	6.7	80.0	ONB		15|15 ml	534m
+0648649060537	Spicy Italian Uncured Sausage by Niman Ranch	224	15.3	1.2	23.5	ONB		85|85 g	5378
+0647671500837	Whole Foods Market, Chipotle Garlic Salsa by Garden Fresh Gourmet	18	0.0	3.6	0.0	ONB		28|28 g	53cn
+0640410514065	Green Chile and Cheese Spread by La Terra Fina	300	10.0	6.7	26.7	ONB		30|2 tbsp	53el
+0649815000029	Natural Chewing Gum, Cinnamon by Verve	357	0.0	71.4	0.0	ONB		1.4|1.4 g	53fg
+0643392500224	Scharffen Berger, Mocha Dark Chocolate With Freshly Roasted Coffee by Scharffen Berger Chocolate Maker	465	7.0	51.2	34.9	ONB		43|43 g	53oz
+0648436300143	Aloe Vera Drink by Paldo	42	0.0	9.4	0.0	ONB		180|180 ml	1uy3
+0643831000643	Natural Smoked Gouda Cheese by Meister Cheese Co.	357	25.0	3.6	28.6	ONB		28|28 g	5413
+0644225730030	Protein Energy Bar, Salted Caramel by Power Crunch	512	32.5	22.5	32.5	ONB		40|40 g	40pp
+0644209307562	Perfectly Moist Dark Chocolate Fudge Cake Mix by Duncan Hines	395	4.7	79.1	4.7	ONB		43|0.1 package	54ah
+0646670307102	Salad Dressing by Sprouts	333	0.0	6.7	33.3	ONB		30|30 g	54br
+0644209425518	Hot Chocolate Cake Mix by Duncan Hines	438	6.2	73.8	13.8	ONB		80|80 g	54pa
+0643700174826	Roasted and Peeled Chestnuts by Aramco Imports Inc.	220	3.0	38.0	1.0	ONB		100|100 g	54ri
+0643843717133	High Protein Shake Cookies and Cream by Premier Protein	46	8.7	1.2	0.9	ONB		345|1 shake	5532
+0641548121675	Parmesan & Basil by Chef Shamy Gourmet	667	0.0	0.0	77.8	ONB		9|1 tbsp	555h
+0645112970164	Strawberry Crunch Cone by Deli-Cream	322	3.3	38.9	16.7	ONB		90|90 g	55e0
+0644209420964	Dark Chocolate by Duncan Hines	414	3.5	86.2	5.2	ONB		29|0.1 package	55hl
+0645288007077	Vinaigrette by Earth & Vine Provisions	150	0.0	16.7	8.3	ONB		30|30 g	4or2
+0644209004140	Creamy Frosting by Duncan Hines	400	2.9	60.0	17.1	ONB		35|35 g	21pn
+0640445003046	12 French Macarons by Brioche Pasquier	385	7.7	50.0	15.4	ONB		26|26 g	55si
+0647669063115	Jalapeno Corn Bread by Nikola's Biscotti & European Specialties Inc.	352	5.5	46.2	16.5	ONB		91|91 g	569m
+0643843800606	Winter Milk Chocolate by Premier Protein	47	8.8	1.5	0.9	ONB		340|1 shake	56a3
+0646670531446	Ground Turkey by Sprouts	188	17.0	0.0	13.4	ONB		112|4 oz	2qzp
+0645288001020	Peach Chipotle Jam by Earth & Vine Provisions	222	0.0	55.6	0.0	ONB		18|18 g	56jz
+0643130311006	Authentic Spinach Chicago Deep Dish Pizza, Authentic Spinach by Gino's East Of Chicago	205	9.9	18.5	9.9	ONB		151|151 g	56s2
+0646345331791	Shelled Pecans by South Georgia Pecan	689	10.7	14.3	71.4	ONB		28|1 oz	5709
+0648505022501	Garden Basil by Lucini	733	0.0	13.3	80.0	ONB		15|15 ml	5719
+0647086010204	100% Ground Beef Steak Burger by Nature's Reserve	259	17.0	0.0	20.5	ONB		112|4 oz	571n
+0646670307188	Natural Salad Dressing by Sprouts	117	0.0	16.7	5.0	ONB		30|30 g	1r1v
+0640410513778	Classic Lorraine Quiche by La Terra Fina	247	11.2	17.6	14.7	ONB		170|170 g	57ie
+0640173375057	Organic Kids Dinosaur Shaped Mac N Cheese by Pastabilities	358	13.6	69.1	3.1	ONB		81|2.9 oz	57lv
+0648649250907	Hot Sopressata, Provolone & Olives by Niman Ranch	306	16.5	1.2	24.7	ONB		85|85 g	58dc
+0641548139168	Better Butter by Chef Shamy Gourmet	545	0.0	45.4	40.9	ONB		11|1 tbsp	58kh
+0641548101479	Fresh Churned Butter, Honey Butter by Chef Shamy Gourmet	536	0.9	46.4	40.0	ONB		11|11 g	58ln
+0643843717386	Protein Powder by Premier Protein	45	6.1	3.9	0.9	ONB		330|1 shake	58tc
+0644225727153	Protein Energy Bar  Sabor Cinamon Roll by Power Crunch	550	32.5	27.5	35.0	ONB		40|1 cookie	597w
+0643130101171	Traditional Spinach & Applewood Bacon Thin Crust Pizza, Spinach & Applewood Bacon by Gino's East Of Chicago	221	12.4	18.6	11.5	ONB		113|0.167 slice	59gw
+0643342215291	Feta Cheese, Feta by Dodoni	250	17.9	0.0	21.4	ONB		28|28 g	59he
+0648505560058	Spicy Sundried Tomato Pesto by Lucini	340	4.0	22.0	26.0	ONB		50|0.25 cup	59jw
+0644209421404	Decadent Cherry Cobbler Kit, Cherry Cobbler by Duncan Hines	162	1.9	37.1	0.0	ONB		105|105 g	59pp
+0643700226785	100% Coconut Water With Pulp by Aramco Imports Inc.	41	0.0	10.0	0.0	ONB		290|290 ml	59qy
+0644216992904	Pomegranate Sparkling Cbd Seltzer 20mg Cbd by Nature's Bakery	6	0.0	1.7	0.0	ONB		355|355 ml	5a7t
+0640793048706	Lollipops by Walnut Ridge Group	314	0.0	84.2	0.0	ONB		9.5|9.5 g	5aok
+0647671504118	Fire Roasted Salsa by Garden Fresh Gourmet	33	0.0	6.7	0.0	ONB		30|2 tbsp	5b7l
+0644823001839	The South Bend Chocolate Company, the Great American Malted Milk Ball, Dark Chocolate by The South Bend Chocolate Company	525	7.5	62.5	30.0	ONB		40|3 piece	5bdv
+0643700170361	Whole Green Olives by Aramco Imports Inc.	167	0.0	6.7	16.7	ONB		15|15 g	5be5
+0648253101015	Korma Simmer Sauce by Masala Maza	122	1.7	17.4	7.0	ONB		57.5|57.5 g	5bjf
+0643843717003	Premier Nutrition High Protein Shake Chocolate by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	5bkc
+0648436330683	Pororo (tropical Fruits Flavor Drink) by Paldo	55	0.0	13.6	0.0	ONB		235|7.95 fl oz	5bkl
+0645175620105	Ottogi, Seaweed Soup by Ottogi	322	0.0	55.6	11.1	ONB		9|1 block	5bku
+0640671889933	Eat This, Orange Saffron and Cardamom Marmalade by R & M Trombley Enterprises	175	0.0	40.0	0.0	ONB		20|20 g	5bpm
+0647671500646	Whole Foods Market, Roasted Red Pepper Hummus by Garden Fresh Gourmet	250	7.1	14.3	17.9	ONB		28|28 g	5bqr
+0643831000650	Sweet Fire Mango Jack Cheese by Meister Cheese Co.	393	25.0	3.6	28.6	ONB		28|28 g	5c2f
+0641548139014	Garlic Butter by Chef Shamy Gourmet	650	1.7	1.7	72.5	ONB		12|12 g	1x3v
+0644209301201	All Natural Pancake Mix by Duncan Hines	333	9.5	76.2	1.2	ONB		42|0.333 cup	5c3c
+0647466444162	Something Sweet, Inc., Lemon Meringue Pie by Something Sweet	280	1.7	48.3	9.3	ONB		118|118 g	5c43
+0647671310290	Original Premium Hommus, Original by Garden Fresh Gourmet	250	3.6	14.3	21.4	ONB		28|2 tbsp	5c4j
+0644209425020	Lemon Cake Mix Mug Cakes, Lemon by Duncan Hines	431	4.2	77.8	11.1	ONB		72|72 g	5cd2
+0644209420285	Apple Cinnamon With Oatmeal Granola Topping Premium Muffin Mix, Apple Cinnamon by Duncan Hines	395	5.3	73.7	9.2	ONB		38|38 g	5cd9
+0646670310287	Garbanzo Beans by Sprouts	100	5.4	16.2	1.5	ONB		130|0.5 cup	5cm6
+0644209307586	Butter Recipe Fudge Perfectly Moist Cake Mix by Duncan Hines	395	4.7	81.4	4.7	ONB		43|0.1 package	5cpu
+0643831000612	Kindred Creamery, Pepper Jack Cheese by Meister Cheese Co.	393	25.0	0.0	32.1	ONB		28|28 g	5cu9
+0647671503388	Restaurant Style Salsa by Garden Fresh Gourmet	36	0.0	7.1	0.0	ONB		28|2 tbsp	5cy4
+0648570028279	Orange Slice by Rita's Pure Earth Organics	350	0.0	85.0	0.0	ONB		40|40 g	5czf
+0643843780038	Vanilla High Protein Shake, Vanilla by Premier Protein	39	7.3	1.2	0.7	ONB		411|14 oz	5d35
+0644209422029	Duncan Hines, Fruit Toppers, Strawberry Topping, Strawberry, Strawberry by Duncan Hines	103	0.0	23.5	0.0	ONB		34|34 g	5dba
+0643795549325	Snack Donitas Chile Limon by Totis	536	7.1	53.6	32.1	ONB		28|1 oz	5dej
+0644209009114	Cookie Dough Flavored Frosting by Duncan Hines	419	0.0	64.5	16.1	ONB		31|2 tbsp	5dl3
+0645376990038	Uniekaas Reserve Cheese by Parrano	464	28.6	0.0	39.3	ONB		28|28 g	5dlz
+0647671500158	Premium Cream Cheese & Salsa Dip, Cream Cheese & Salsa by Garden Fresh Gourmet	250	3.6	10.7	21.4	ONB		28|28 g	5dq8
+0648036002942	Corned Beef by Rancher's	214	25.0	0.0	14.3	ONB		56|0.25 cup	5ds9
+0641096404541	Organic Baby Kale by Savory Sensations	47	4.7	8.2	1.2	ONB		85|85 g	5e05
+0641548121712	French Onion Butter With Asiago Cheese by Chef Shamy Gourmet	675	1.7	2.5	74.2	ONB		12|12 g	3bjl
+0647466200782	Shortbread Tart by Something Sweet	407	3.7	54.3	19.8	ONB		81|81 g	5e7o
+0640410514249	Queso Cheese Dip by La Terra Fina	267	10.0	6.7	23.3	ONB		30|2 tbsp	5edf
+0640344032307	Southwestern Medium Salsa by Nature's Kitchen	71	3.6	14.3	0.0	ONB		28|28 g	5eg7
+0643843999744	Double Chocolate Crunch Bars, Chocolate by Premier Protein	375	41.7	34.7	8.3	ONB		72|72 g	5eq5
+0644209001149	Country Kitchen Syrup Bonus by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	5eqw
+0645112302217	Bolis Frezquitos by Deli-Cream	45	0.0	10.7	0.0	ONB		177|6 oz	5esy
+0649369200012	Drum Rock Products, Fis-chic Wonder Batter by Drum Rock Specialty Co. Inc.	333	10.0	73.3	1.7	ONB		30|30 g	5exl
+0640215001029	Organic Energy Chews by Sharkies Inc.	300	0.0	80.0	0.0	ONB		30|30 g	5f94
+0647669185046	Creme Caramel Crumb Cake by Nikola's Biscotti & European Specialties Inc.	373	3.9	52.9	16.7	ONB		102|102 g	5fbl
+0643130309218	Gino's East, Golden Crispy Thin Crust Sausage Pizza by Gino's East Of Chicago	250	11.7	20.3	13.3	ONB		128|128 g	5ffr
+0643843715573	Premier Protein Caramel by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	5fiv
+0647613009428	Lorina, Sparkling Soda, Coconut-lime, Coconut-lime by Geyer Freres	38	0.0	9.6	0.0	ONB		240|240 ml	5fja
+0642998000114	Flavored Water Drink, Fruit Punch by True Drinks	0	0.0	0.0	0.0	ONB		355|1 bottle	5fp4
+0647466123326	Something Sweet, Pecan Pie by Something Sweet	373	4.0	45.2	19.0	ONB		126|126 g	5gb0
+0645175200154	Citron Tea by Ottogi	300	0.0	75.0	0.0	ONB		20|20 g	5gd5
+0647671501957	Garden Fresh Naturals, Vegetable Hummus by Garden Fresh Gourmet	214	3.6	14.3	17.9	ONB		28|28 g	5go5
+0644216829309	Homestyle Marinara Sauce With Meatballs & Sausages by Nature's Bakery	164	9.3	6.4	12.1	ONB		140|5 oz	5gy5
+0643392500262	Chocolate Bar by Scharffen Berger Chocolate Maker	488	11.6	39.5	44.2	ONB		43|43 g	5gz2
+0644209411900	German Chocolate by Duncan Hines	395	4.7	81.4	4.7	ONB		43|0.1 package	5h6z
+0648649186206	All Natural Ground Beef by Niman Ranch	174	19.8	0.0	9.9	ONB		113|4 oz	5h9h
+0643342815026	Goat Cheese in Brine by Dodoni	250	17.9	0.0	25.0	ONB		28|28 g	5hcm
+0640173670770	Support Our Troops Pasta by Pastabilities	351	14.0	71.9	0.9	ONB		57|57 g	5hfp
+0649815004102	Gum Pops by Verve	412	0.0	100.0	0.0	ONB		17|17 g	5hix
+0644209404155	Duncan Hines, Perfect Size, Red Velvet Cake Mix & Cream Cheese Frosting Mix by Duncan Hines	396	1.9	84.9	6.6	ONB		53|53 g	5hoo
+0644209421305	Decadent Premium Chocolate Baking Mix, Chocolate by Duncan Hines	400	5.0	77.5	8.8	ONB		40|0.25 cup	5huk
+0649632000820	Sliced Apples & Yogurt Fruit Dip by Dippin' Stix	115	1.3	26.9	0.6	ONB		78|78 g	5hxp
+0643392500293	Dark Chocolate With Sea Salted Pistachio by Scharffen Berger Chocolate Maker	512	9.3	41.9	41.9	ONB		43|43 g	5hyx
+0644209404209	Duncan Hines, Perfect Size, Cake & Frosting Mix, Strawberries, Creme by Duncan Hines	396	1.9	86.8	5.7	ONB		53|53 g	5iao
+0643700176028	Falafet by Aramco Imports Inc.	357	21.4	60.7	3.6	ONB		28|28 g	5ic9
+0644209404360	Caramel Flavored Brownie Mix Mug Cakes, Caramel Brownie by Duncan Hines	440	4.0	76.0	13.3	ONB		75|1 pouch	5j11
+0645230059161	Crema Natural by Fud	200	3.3	6.7	20.0	ONB		30|2 tbsp	5j2l
+0640445002360	Angel Food Cake, Angel Food by Brioche Pasquier	263	5.3	57.9	0.0	ONB		57|0.125 slice	5j3e
+0647671501865	Caramelized Onion Hummus, Caramelized Onion by Garden Fresh Gourmet	214	3.6	14.3	16.1	ONB		28|28 g	5jr3
+0649632000844	Baby Carrots & Ranch Dip by Dippin' Stix	115	1.3	12.8	7.7	ONB		78|78 g	5jy0
+0643843716129	Whey Powder Chocolate Milkshake by Premier Protein	367	61.2	18.4	7.1	ONB		49|1 scoop	5jyp
+0648649256992	Pork Breakfast Sausage by Niman Ranch	304	14.3	1.8	25.0	ONB		56|56 g	5k27
+0643843715184	Protein Drink by Premier Protein	18	4.0	0.2	0.0	ONB		500|500 ml	1wuo
+0643843718017	Crunchy Nut Bar by Premier Protein	404	25.5	40.4	21.3	ONB		47|47 g	5kbd
+0647466275360	Apple Caramel Crunch Cake by Something Sweet	364	3.6	49.1	18.2	ONB		55|55 g	5kex
+0647613013388	Naturally Flavored Sparkling Soda by Geyer Freres	36	0.0	9.2	0.0	ONB		360|12 oz	5kgj
+0647466275285	Raspberry Crumb Cake by Something Sweet	364	3.6	50.9	16.4	ONB		55|55 g	5kl1
+0647854728102	Raz-berry Belnd by Dr. Smoothie Enterprises	173	1.3	41.3	0.0	ONB		75|8 oz	5km5
+0646670541018	Organic Spring Mix Salad by Sprouts	24	2.4	3.5	0.0	ONB		85|3 oz	5l36
+0648649256626	Jalapeno Cheddar Smoked Uncured Sausage by Niman Ranch	298	15.5	2.4	26.2	ONB		84|1 link	5l63
+0644209000159	Cocoa Pebbles Cake Kit by Duncan Hines	391	2.9	78.3	7.2	ONB		69|0.1 cake	5l8h
+0642526686087	Country House, Yogurt & Nuts by Country House	536	14.3	42.9	35.7	ONB		28|28 g	5l9i
+0648194500113	Jam by The Jam Shoppe	219	0.0	62.5	0.0	ONB		16|16 g	2zh5
+0640173375040	Organic Pasta & Organic Cheddar Cheese Mix by Pastabilities	358	13.6	69.1	3.1	ONB		81|2.9 oz	5lfq
+0648649060582	Uncured Canadian Bacon by Niman Ranch	136	18.2	3.0	6.8	ONB		66|66 g	5lti
+0646670311451	Sprouts by Sprouts	217	1.7	3.3	21.7	ONB		60|0.25 cup	5m5r
+0641548139076	Saute Butter by Chef Shamy Gourmet	658	1.7	2.5	73.3	ONB		12|12 g	2uut
+0644209425297	Sunrise Apple Cinnamon Oatcup Mix by Duncan Hines	417	6.7	71.7	11.7	ONB		60|60 g	5mdr
+0643362110323	Chanterelles by Earthy Delights	150	10.0	20.0	0.0	ONB		10|10 g	5mhu
+0647671501933	Tabouli Hummus, Tabouli by Garden Fresh Gourmet	214	3.6	14.3	17.9	ONB		28|28 g	5mi4
+0648570018690	Organic Loaded Antioxidant Mix by Rita's Pure Earth Organics	472	9.4	56.2	25.0	ONB		32|32 g	5mjr
+0648649080443	Niman Ranch, Uncured Corned Sliced Beef by Niman Ranch	179	19.6	0.0	10.7	ONB		56|56 g	5mmd
+0649632001414	Sliced Apple With Mild Cheddar Cheese by Dippin' Stix	113	4.2	11.3	6.3	ONB		71|71 g	5mmz
+0648253303037	Madras Coconut Curry by Masala Maza	148	2.6	19.1	7.0	ONB		57.5|57.5 g	5mtt
+0640855766036	Sour Neon Gummi Bears by Queen City Candy	333	3.3	76.7	0.0	ONB		30|11 piece	5mty
+0645136000281	Smoked Tomato & Basil Hummus by Oregon Harvest	200	6.7	23.3	11.7	ONB		30|30 g	5mwg
+0645175290315	Ottogi, Medium Curry by Ottogi	68	1.6	10.5	2.1	ONB		190|190 g	5mya
+0644209414901	Duncan Hines, Decadent Red Velvet Brownie Mix, Red Velvet, Red Velvet by Duncan Hines	387	3.2	80.6	8.1	ONB		31|0.063 package	5n18
+0647671500677	Whole Foods Market, Olive Hummus by Garden Fresh Gourmet	250	3.6	14.3	17.9	ONB		28|28 g	5n9e
+0647086002438	Organic Grass Fed Ground Beef Patties by Nature's Reserve	232	17.9	0.0	17.9	ONB		112|1 patty	5n9u
+0643639161102	Michigan Cherry Soda by Intrastate Distributors	42	0.0	10.4	0.0	ONB		240|240 ml	5nai
+0648960003589	Organic Vanilla Almond Granola by Grandy Organics	386	14.0	68.4	7.9	ONB		57|57 g	5ncl
+0644209303618	Chocolate Chip Pancake Mix by Duncan Hines	432	5.4	71.6	16.2	ONB		74|1 cup	3wdj
+0644808003148	Rose Water by Asmar's Mediterranean Foods	0	0.0	0.0	0.0	ONB		5|5 ml	5nll
+0648960000908	Grandyoats Organic Granola Chocolate Chunk Coconola by Grandy Organics	533	13.3	40.0	40.0	ONB		30|0.25 cup	5nq8
+0645175290308	Ottogi, Curry, Mild by Ottogi	68	1.6	10.5	2.1	ONB		190|190 g	5nrw
+0643831000582	Sharp Cheddar Cheese by Meister Cheese Co.	393	25.0	0.0	32.1	ONB		28|1 oz	5o1g
+0646670316029	Lightly Salted Brown Rice Cakes by Sprouts	373	14.9	74.6	0.0	ONB		6.7|1 rice	5o99
+0649632001742	Sliced Apples, Petite Belgium Waffles, Red Grapes by Dippin' Stix	243	5.2	26.6	13.9	ONB		173|173 g	5oat
+0644209410002	Classic Moist White Cake Mix by Duncan Hines	410	2.6	79.5	7.7	ONB		39|39 g	5ofi
+0648570011394	Joseph Xavier Fine Foods, Honey Roasted Sesame Stix by Rita's Pure Earth Organics	533	10.0	53.3	33.3	ONB		30|30 g	5oig
+0647613000036	Sparkling Pop Beverage, Blood Orange by Geyer Freres	31	0.0	7.5	0.0	ONB		360|360 ml	5omb
+0641548101431	Cinnamon Brown Sugar Honey Butter by Chef Shamy Gourmet	545	0.0	45.4	40.9	ONB		11|11 g	5on0
+0647613013807	Lorina Sparkling by Geyer Freres	31	0.0	7.5	0.0	ONB		360|12 oz	5p2x
+0648371660005	Fish Sandwich by Maple View Farms	256	12.0	32.3	7.5	ONB		133|133 g	5p63
+0641548139151	Honey Butter by Chef Shamy Gourmet	553	0.7	51.3	40.0	ONB		15|15 g	1s6j
+0647293002405	Cajohns, Picante Sauce, Gourmet Salsa, Mild by Cajohns Fiery Foods Company	54	0.0	14.3	0.0	ONB		28|28 g	5pjp
+0648570019246	Honey Mustard Party Mix by Rita's Pure Earth Organics	500	13.3	56.7	26.7	ONB		30|30 g	5po5
+0644209004102	Mermaid Cake Cup by Duncan Hines	426	4.9	73.8	13.1	ONB		61|61 g	5pqm
+0641752925489	Lemonint, Mint Infused Lemonade, Peach by Courtesy Signs	34	0.0	9.7	0.0	ONB		237|237 ml	5pru
+0644216383559	Chia Milk by Nature's Bakery	9	1.0	0.8	0.5	ONB		240|8 oz	5ptf
+0644209412303	Duncan Hines, Autumn Velvets, Cake Mix by Duncan Hines	420	4.0	78.0	10.0	ONB		50|50 g	5pva
+0644209412150	Duncan Hines, Summer Velvets, Moist Cake Mix, Red Velvet, Blue Velvet by Duncan Hines	405	2.4	78.6	9.5	ONB		42|0.08 package	5q0n
+0647466200287	Shortbread Tart by Something Sweet	407	3.7	54.3	19.8	ONB		81|81 g	5e7o
+0644216912421	Bethlehem Bar by Nature's Bakery	475	7.5	62.5	22.5	ONB		40|40 g	5qc6
+0644050028012	Black Beans by Espiga De Teresita	341	21.6	62.4	1.6	ONB		194|194 g	5qev
+0646670512544	Organic Almond -milk Unsweetened Vanilla by Sprouts	17	0.4	0.8	1.2	ONB		240|1 cup	5qg4
+0644209307470	Premium Cake Mix by Duncan Hines	410	2.6	79.5	7.7	ONB		39|39 g	5qks
+0647125301126	Cacao Powder by Real Health	467	20.0	53.3	20.0	ONB		15|15 g	5qpo
+0641668070318	Pumpkin Pie Almonds by Foxfire Foods	550	10.0	50.0	37.5	ONB		40|40 g	5qqk
+0645230087249	Fud, Mexican Style Crumbling Fresco Cheese by Fud	286	21.4	0.0	21.4	ONB		28|28 g	5qto
+0644209415403	Frosting by Duncan Hines	464	0.0	64.3	21.4	ONB		28|28 g	4vnz
+0646670311437	Unsweetened Coconut Milk by Sprouts	183	1.7	3.3	18.3	ONB		60|0.25 cup	5r5f
+0644225726118	Lemon Meringue Protein Energy Bars by Power Crunch	550	32.5	27.5	35.0	ONB		40|1 cookie	5r8n
+0644209421510	Turtle Brownie Mix by Duncan Hines	438	6.2	75.0	10.9	ONB		32|0.067 package	5rax
+0644209410804	Duncan Hines, Signature Cake Mix, Banana Supreme by Duncan Hines	410	2.6	79.5	9.0	ONB		39|0.833 package	5rlv
+0647671501100	Whole Foods Market, Low Fat Hummus by Garden Fresh Gourmet	89	3.6	14.3	0.0	ONB		28|2 tbsp	5ruv
+0643843718475	Shake With Oats, Chocolate Hazelnut by Premier Protein	45	6.1	4.5	0.9	ONB		330|1 shake	5s81
+0647613011407	Sparkling Soda by Geyer Freres	39	0.2	9.6	0.0	ONB		240|240 ml	5si1
+0644209410408	Classic Cake Mix Devil's Food by Duncan Hines	410	5.1	76.9	10.3	ONB		39|39 g	5sxd
+0644209425396	Easy Cake Kit Strawberries Creme Cake Mix by Duncan Hines	450	1.7	75.0	15.0	ONB		60|60 g	5t9v
+0645230058584	Fresco Tradicional Mexican Style Crumbling Cheese by Fud	250	17.9	7.1	17.9	ONB		28|1 oz	5toy
+0640344021943	Shredded Radishes by Nature's Kitchen	68	3.6	14.3	0.0	ONB		28|28 g	5tr0
+0644209004478	Creamy Home-style Frosting by Duncan Hines	400	0.0	65.7	17.1	ONB		35|35 g	22d0
+0648960075104	Grandyoats Grain Free Coffee Crunch Coconola by Grandy Organics	531	12.5	40.6	40.6	ONB		32|0.333 cup	5u0x
+0643174000232	Pineland Farms, Natural Mashed Potatoes, Sour Cream & Chive by Pineland Farms	93	2.1	16.4	2.5	ONB		140|140 g	5u58
+0646345331005	Pecans by South Georgia Pecan	679	10.7	14.3	71.4	ONB		28|28 g	5u6h
+0647671690040	Sweet Onion, Salsa by Garden Fresh Gourmet	50	0.0	10.0	0.0	ONB		30|2 tbsp	5u7k
+0649632001506	Sliced Apples, Turkey Sausage Bites, White Cheddar Cheese, & Dried Cranberries by Dippin' Stix	152	6.8	17.3	6.8	ONB		191|191 g	5u8c
+0644209425631	Chocolate Lover's Cake Mix With Chocolate Frosting Mug Cakes by Duncan Hines	419	4.3	75.3	10.8	ONB		93|93 g	5uad
+0648114190455	Apple Butter by Spring Valley Farms	139	0.0	38.9	0.0	ONB		18|18 g	5ucz
+0645288009163	Earth & Vine, Roma Tomato Chili Jam by Earth & Vine Provisions	188	0.0	43.8	0.0	ONB		16|16 g	5udr
+0647671501919	Garlic & Chive Hummus, Garlic & Chive by Garden Fresh Gourmet	250	7.1	14.3	17.9	ONB		28|28 g	5v1r
+0648649250891	Genoa Salame, Provolone & Taralli Bread by Niman Ranch	388	18.8	24.7	22.4	ONB		85|3 oz	5vj8
+0644216912322	Raspberry, White Chocolate Chunks, Sliced Almonds Bethlehem Bar, Raspberry, White Chocolate Chunks, Sliced Almonds by Nature's Bakery	434	5.7	58.5	22.6	ONB		53|1 bar	5vja
+0648194500793	Blueberry Jam by The Jam Shoppe	156	0.0	37.5	0.0	ONB		16|16 g	5vkn
+0646670510441	Unsalted Butter by Sprouts	714	0.0	0.0	78.6	ONB		14|1 tbsp	5wab
+0646670311994	Organic Chicken Broth by Sprouts	4	0.4	0.4	0.0	ONB		245|1 cup	5wca
+0648505017507	Premium Select Extra Virgin Olive Oil by Lucini	867	0.0	0.0	93.3	ONB		15|1 tbsp	5wlu
+0649192014893	Tapas Mojo Picon Sauce by Conserves Ferrer	500	0.0	3.3	53.3	ONB		30|2 tbsp	5wox
+0643639161232	Towne Club, Lion Rush Energy Drink by Intrastate Distributors	42	0.0	11.2	0.0	ONB		240|240 ml	5wwa
+0648960203453	Organic Honey Nut Granola by Grandy Organics	439	14.0	56.1	19.3	ONB		57|57 g	5wym
+0640034001729	Dairy Caramel Cream by Bakers Choice	380	8.2	70.0	7.5	ONB		40|40 g	5x60
+0643362110422	Fine Gourmet Dried Mushrooms by Earthy Delights	300	10.0	60.0	0.0	ONB		10|10 g	1nj7
+0648436300556	Aloe Born by Paldo	37	0.0	8.9	0.0	ONB		180|180 ml	5xt2
+0642392000437	Natural Support for the Immune System and Overall Body Wellness by Ruved	0	0.0	0.0	0.0	ONB		1.5|1.5 g	5xw1
+0647293004713	Ca Johns, Medium Salsa by Cajohns Fiery Foods Company	54	0.0	14.3	0.0	ONB		28|1 oz	5xwh
+0645433011010	Organic Whole Wheat Tortilla by Margarita's Gourmet Flour Tortillas	265	8.8	47.1	5.9	ONB		34|34 g	5y4l
+0640265995057	Anisa's Secrets, French Grey Salt by Universal Caddy Products Inc.	0	0.0	0.0	0.0	ONB		600|600 g	5y7e
+0644209415458	Caramel Drizzle Topping by Duncan Hines	343	2.9	71.4	4.3	ONB		35|35 g	5yjz
+0644225722387	Original French Vanilla Creme Protein Energy Bar by Power Crunch	500	35.0	20.0	32.5	ONB		40|40 g	5yl3
+0648505540340	Organic Savory Golden Tomato Sauce by Lucini	48	1.6	6.4	2.0	ONB		125|0.5 cup	5z3r
+0646670512636	Almond Milk by Sprouts	25	0.4	3.3	1.0	ONB		240|240 ml	5z7i
+0643843714903	Caramel High Protein Shake by Premier Protein	48	9.1	1.2	0.9	ONB		330|325 g	5zeq
+0648505507213	Organic Spicy Tuscan Sauce by Lucini	28	0.8	4.0	1.2	ONB		125|0.5 cup	5zia
+0644225727788	Red Velvet Protein Energy Bar by Power Crunch	538	30.0	32.5	32.5	ONB		40|1 cookie	5zre
+0643843715566	Caramel High Protein Shake by Premier Protein	48	9.1	1.2	0.9	ONB		330|325 g	5zeq
+0646670317958	Ketchup by Sprouts	88	0.0	23.5	0.0	ONB		17|1 tbsp	2ev7
+0644209000852	Sugar Free Syrup by Duncan Hines	33	0.0	13.3	0.0	ONB		30|2 tbsp	60cr
+0644225722295	Wild Berry Cream Protein Bar by Power Crunch	512	35.0	22.5	32.5	ONB		40|1 bar	60gr
+0644225727108	Chocolate Mint Protein Energy Bar by Power Crunch	550	32.5	27.5	35.0	ONB		40|1 cookie	60ig
+0649241929147	French Vanilla Yogurt by Himala Salt	88	3.5	11.2	3.5	ONB		170|6 oz	60rh
+0648505507244	Organic Tuscan Marinara Sauce by Lucini	20	0.8	4.0	0.0	ONB		125|0.5 cup	60ui
+0644225730115	Chocolate Lava Flavor High Protein Snack Bars by Power Crunch	547	31.2	28.1	34.4	ONB		32|1 cookie	619r
+0647671000108	Kettle Style Tortilla Chips by Garden Fresh Gourmet	464	7.1	60.7	25.0	ONB		28|1 oz	61a8
+0648960203552	Honey Nut Gluten Free Granola by Grandy Organics	228	7.0	28.1	10.5	ONB		57|0.5 cup	61af
+0644225730092	Kids Peanut Butter Honey Protein Snack Bar by Power Crunch	547	34.4	28.1	34.4	ONB		32|1 cookie	61c9
+0648505035006	Organic Premium Select Extra Virgin Olive Oil by Lucini	867	0.0	0.0	93.3	ONB		15|1 tbsp	61gb
+0644209290475	Sugar Free Syrup by Duncan Hines	33	0.0	13.3	0.0	ONB		30|2 tbsp	60cr
+0643843715047	Caramel Flavored High Protein Shake by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	626q
+0644225730054	Protein Genius Bars by Power Crunch	512	35.0	22.5	32.5	ONB		40|1.4 cookie	62ly
+0643843715351	Vanilla Protein Shake by Premier Protein	48	9.1	1.2	0.9	ONB	flavored high	330|1 shake	jn3
+0644209791293	Original Pancake Syrup by Mrs. Butterworth's	367	0.0	90.0	0.0	ONB	thick and rich	30|2 tbsp	jof
+0643843715344	Chocolate Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB	flavored high	330|1 shake	joy
+0643843718314	Chocolate Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	jrl
+0644225730825	Triple Chocolate Protein Bar by Power Crunch	550	32.5	27.5	32.5	ONB	energy bars	40|1 cookie	jsx
+0644225730016	French Vanilla Creme Protein Bar by Power Crunch	550	35.0	27.5	32.5	ONB	energy bars	40|1 cookie	jy4
+0644209307494	Classic Yellow Cake Mix by Duncan Hines	395	2.3	83.7	4.7	ONB		43|0.1 package	jyc
+0644209411887	Classic Yellow Cake Mix by Duncan Hines	395	2.3	83.7	4.7	ONB		43|0.1 package	jyc
+0643843715900	Vanilla Milkshake Whey Protein Powder by Premier Protein	385	76.9	5.1	5.1	ONB		39|2 scoops	k2s
+0644209411030	Lemon Supreme Cake Mix by Duncan Hines	395	2.3	83.7	4.7	ONB	perfectly moist	43|1.52 oz	kce
+0644209001620	Table Syrup by Duncan Hines	367	0.0	86.7	0.0	ONB		30|2 tbsp	kco
+0644225730023	Chocolate Mint Protein Bars by Power Crunch	550	32.5	27.5	35.0	ONB	energy	40|1 cookie	kdc
+0644225727382	French Vanilla Creme Protein Energy Bar by Power Crunch	550	35.0	27.5	32.5	ONB		40|1 cookie	kdy
+0648505507206	Tomato Basil Organic Sauce by Lucini	28	0.8	4.0	1.2	ONB	rustic	125|0.5 cup	kfi
+0644209001125	Original Syrup by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	ki8
+0643843716686	Cafe Latte Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB	high	330|1 shake	knu
+0644209471133	Cream Cheese Frosting by Duncan Hines	400	0.0	65.7	14.3	ONB	creamy flavored	35|2 tbsp	ksf
+0643843716594	Chocolate Peanut Butter Protein Shake by Premier Protein	48	9.1	1.8	0.9	ONB		330|1 shake	kxt
+0644209793471	Original Syrup by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	ki8
+0644209311316	Chewy Fudge Brownie Mix by Duncan Hines	423	3.9	84.6	5.8	ONB	premium	26|0.05 package	l64
+0648036002935	Roast Beef by Rancher's	100	13.3	3.3	4.0	ONB	fully cooked	150|0.67 cup	lbl
+0644209290246	Lite Syrup by Mrs. Butterworth's	167	0.0	43.3	0.0	ONB		30|2 tbsp	ll0
+0644209427437	Blueberry Streusel Premium Muffin Mix with Crumb Topping by Duncan Hines	341	4.9	75.6	3.7	ONB		41|0.083 package	lyb
+0643843714514	Vanilla High Protein Shake by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	lyo
+0644225722837	Triple Chocolate Protein Energy Bar by Power Crunch	512	32.5	25.0	32.5	ONB		40|1 bar	m11
+0644209411870	Chewy Fudge Brownie Mix by Duncan Hines	423	3.9	84.6	5.8	ONB	premium	26|0.05 package	l64
+0644209420957	Dark Chocolate Fudge Brownie Mix by Duncan Hines	414	3.5	82.8	5.2	ONB		29|0.056 package	m7c
+0644209000814	Original Syrup by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	ki8
+0644209411856	Strawberry Supreme Cake Mix by Duncan Hines	395	2.3	83.7	4.7	ONB		43|0.1 package	mdv
+0643843717157	Chocolate High Protein Shake by Premier Protein	46	8.7	1.4	0.9	ONB		345|	mfp
+0644225727733	Peanut Butter Fudge Protein Energy Bar by Power Crunch	538	32.5	30.0	32.5	ONB		40|1 cookie	mgb
+0640410513969	Spinach Artichoke & Parmesan Dip & Spread La Terra Fina by La Terra Fina	300	6.7	6.7	26.7	ONB		30|2 tbsp	mjg
+0644225730795	Peanut Butter Creme Protein Energy Bars by Power Crunch	550	32.5	30.0	32.5	ONB		40|1 cookie	mlw
+0644225730061	Peanut Butter Fudge Protein Energy Bars by Power Crunch	538	32.5	30.0	32.5	ONB		40|1 cookie	mmh
+0644209307593	Butter Golden Cake Mix by Duncan Hines	395	2.3	81.4	7.0	ONB		43|0.1 package	mpl
+0644209307500	Classic White Cake Mix by Duncan Hines	395	2.3	79.1	9.3	ONB		43|0.1 package	mpn
+0644209405985	Whipped Cream Cheese Flavored Frosting by Duncan Hines	407	0.0	63.0	18.5	ONB		27|2 tbsp	mpy
+0644209004386	Vanilla Flavored Frosting by Duncan Hines	400	0.0	68.6	14.3	ONB		35|2 tbsp	mu0
+0647671000153	Jack's Special Salsa by Garden Fresh Gourmet	33	0.0	6.7	0.0	ONB		30|2 tbsp	n1n
+0641227730006	Pederson's Natural Farms Mild Uncured Kielbasa by Pederson's	260	18.0	2.0	22.0	ONB		50|	n57
+0644808001298	Baba Ghannouj Eggplant Dip by Asmar's Mediterranean Foods	133	3.3	10.0	8.3	ONB		30|	n5l
+0648570001067	Joseph Xavier Fine Foods, Sun Dried Tomatoes by Rita's Pure Earth Organics	267	13.3	46.7	0.0	ONB		15|	nbq
+0649815000111	Natural Chewing Gum, Spearmint by Verve	357	0.0	71.4	0.0	ONB		1.4|	nd7
+0643795544658	Totis by Totis	520	6.7	56.0	29.3	ONB		75|1 package	nlx
+0648649252055	Uncured Applewood Smoked Ham Steak by Niman Ranch	175	28.1	1.8	6.1	ONB		57|2 oz	nrq
+0644209101139	Vanilla Frosting by Duncan Hines	542	0.0	54.2	33.3	ONB		24|2 tbsp	nws
+0643843715887	Chocolate Milkshake 100% Whey Protein Powder by Premier Protein	366	73.2	7.3	4.9	ONB		41|2 scoop	nww
+0643843717850	Bananas & Cream High Protein Shake by Premier Protein	46	8.7	1.2	0.9	ONB		345|	ny9
+0643843714484	Chocolate High Protein Shake by Premier Protein	46	8.7	1.4	0.9	ONB		345|	mfp
+0648505015008	Extra Virgin Olive Oil by Lucini	867	0.0	0.0	93.3	ONB		15|1 tbsp	o2x
+0643843714668	Strawberries & Cream High Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	o41
+0646345330466	Halves Pecans by South Georgia Pecan	714	10.7	14.3	71.4	ONB		30|0.25 cup	o5r
+0647086001455	Grass Fed Ground Beef by Nature's Reserve	152	20.5	0.0	7.1	ONB		112|4 oz	o7z
+0644209419005	Angel Food Cake Mix by Duncan Hines	368	7.9	81.6	0.0	ONB		38|0.083 package	oqg
+0645230011152	Original Cooked Ham by Fud	108	13.5	5.4	2.7	ONB		37|1 slice	oso
+0644225770135	Peanut Butter Creme Protein Energy Bar by Power Crunch	552	34.5	25.9	36.2	ONB		58|1 cookie	ouv
+0647671000207	Kettle Style Salted Tortilla Chips by Garden Fresh Gourmet	500	7.1	57.1	25.0	ONB		28|1 oz	ovv
+0646670310676	Baking Powder by Sprouts	0	0.0	0.0	0.0	ONB		0.6|0.125 tsp	p0q
+0649241893981	Pan Sobao by Himala Salt	268	8.9	53.6	1.8	ONB		56|2 oz	p3w
+0643843716983	Caramel Protein Shake by Premier Protein	46	8.7	1.2	0.9	ONB		345|	p58
+0644225770029	Pro High DH Hydrolyzed Triple Chocolate Whey Protein Bar by Power Crunch	534	34.5	24.1	37.9	ONB		58|1 cookie	p69
+0646670314698	Toasted Organic Oats by Sprouts	385	12.8	76.9	6.4	ONB		39|1.67 cup	pg3
+0644225727115	Lemon Meringue Protein Energy Bar by Power Crunch	550	32.5	27.5	35.0	ONB		40|1 bar	pgn
+0646670513565	Heavy Whipping Cream by Sprouts	333	0.0	0.0	33.3	ONB		15|1 tbsp	pjd
+0648505035013	Organic Everyday Extra Virgin Olive Oil by Lucini	867	0.0	0.0	93.3	ONB		15|1 tbsp	pln
+0645230042538	Oaxaca Authentic Mexican String Cheese by Fud	286	21.4	3.6	21.4	ONB		28|1 oz	ppc
+0647086000618	Grass Fed Ground Beef by Nature's Reserve	152	20.5	0.0	7.1	ONB		112|4 oz	o7z
+0643843714651	Strawberries & Cream High Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	o41
+0644209412259	Red Velvet Cake Mix by Duncan Hines	395	4.7	81.4	4.7	ONB		43|0.1 package	q34
+0644209471041	Creamy Home-Style Buttercream Premium Frosting by Duncan Hines	400	0.0	68.6	14.3	ONB		35|2 tbsp	qe7
+0647086124109	Grass Fed Angus Ground Beef by Nature's Reserve	143	20.5	0.0	7.1	ONB		112|4 oz	qnw
+0648649070079	Uncured Applewood Smoked Bacon by Niman Ranch	467	13.3	0.0	46.7	ONB		15|1 slice	qqd
+0644209410651	Perfectly Moist Spice Cake Mix by Duncan Hines	395	2.3	83.7	4.7	ONB		43|0.1 package	qzz
+0647671608014	Guacamole Tortilla Chips by Garden Fresh Gourmet	464	7.1	57.1	25.0	ONB		28|11 chip	r22
+0646345330985	Pecan Butter by South Georgia Pecan	750	9.4	12.5	75.0	ONB		32|	rae
+0644209425617	Strawberry Shortcake Flavored Mug Cakes Mix with Flavored Cream Cheese Frosting by Duncan Hines	421	3.2	77.9	10.5	ONB		95|	red
+0644209405947	Whipped Fluffy White Flavored Frosting by Duncan Hines	407	0.0	63.0	18.5	ONB		27|2 tbsp	rhb
+0644209405565	Milk Chocolate Flavored Brownie Mix by Duncan Hines	385	3.9	84.6	5.8	ONB		26|0.05 package	rmi
+0640410513273	Spinach Artichoke & Parmesan Dip & Spread La Terra Fina by La Terra Fina	300	6.7	6.7	26.7	ONB		30|2 tbsp	mjg
+0644209405923	Whipped Vanilla Flavored Frosting by Duncan Hines	407	0.0	63.0	18.5	ONB		35|3 tbsp	sms
+0644225727139	Strawberry Creme Flavored Protein Energy Bar by Power Crunch	550	32.5	27.5	35.0	ONB		40|1 cookie	sso
+0648505507237	Organic Roasted Garlic Sauce by Lucini	28	0.8	4.8	1.2	ONB		125|0.5 cup	t6f
+0644209405008	Creamy Lemon Supreme Flavored Frosting by Duncan Hines	400	0.0	68.6	14.3	ONB		35|2 tbsp	t6u
+0643795549707	Wheat Chicharrones Totis by Totis	464	3.6	60.7	21.4	ONB		28|1 oz	tfq
+0644225727832	Triple Chocolate Protein Energy Bar by Power Crunch	512	32.5	25.0	32.5	ONB		40|1 bar	m11
+0644225730238	Strawberry Creme Protein Energy Bar by Power Crunch	550	32.5	27.5	35.0	ONB		40|1 cookie	to5
+0647086124208	Grass Fed Angus Beef Patties by Nature's Reserve	161	17.9	0.0	9.8	ONB		112|4 oz	tpw
+0645230011404	Fud, Turkey Ham Cured Turkey Thigh Meat by Fud	125	15.6	6.2	4.7	ONB		32|1 slice	twq
+0644209307579	Cookie Dough Cookie Bar Kit by Duncan Hines	395	4.7	79.1	7.0	ONB		43|0.1 package	u07
+0647086124000	Grass Fed Angus Ground Beef by Nature's Reserve	143	20.5	0.0	7.1	ONB		112|4 oz	qnw
+0648960000700	Original Coconola Organic Granola by Grandy Organics	556	11.1	37.0	40.7	ONB		27|0.25 cup	u47
+0646670315428	Apple Cider Vinegar by Sprouts	0	0.0	0.0	0.0	ONB		15|1 tbsp	ucg
+0648649080450	Nman Ranch, Uncured Beef Pastrami by Niman Ranch	179	19.6	5.4	8.9	ONB		56|	unw
+0647671503142	Garden Fresh Naturals, White Queso Dip, Medium by Garden Fresh Gourmet	250	14.3	7.1	17.9	ONB		28|	v0e
+0648649251973	Pulled Pork With Smoky Chipotle Barbecue Sauce by Niman Ranch	136	10.2	18.6	3.4	ONB		59|	v0o
+0648172103312	Le Lunghe Fusilli Col Buco Pasta by Cara Nonna	357	12.5	78.6	1.8	ONB		56|	vbk
+0648194500748	Pecan Apple Butter by The Jam Shoppe	125	0.0	25.0	0.0	ONB		16|	vgf
+0643843718611	Chocolate Peanut Butter Cup Protein Shake by Premier Protein	48	9.1	1.8	0.9	ONB		330|1 fl oz	vpo
+0643700189455	Bettino, Grapeseed Oil by Aramco Imports Inc.	800	0.0	0.0	93.3	ONB		15|	vui
+0644209022991	Dolly Partons Fabulous Fudgy by Duncan Hines	419	3.2	80.6	9.7	ONB		31|0.062 package	vzs
+0644209424047	Flavor Mix by Duncan Hines	200	0.0	40.0	0.0	ONB		5|	w5e
+0647671502350	Hummus by Garden Fresh Gourmet	250	7.1	14.3	21.4	ONB		28|	w6e
+0643906404352	Date Lady, Dates by The Swann Group	300	2.5	80.0	0.0	ONB		40|	w9u
+0649474238009	Tortillas De Nopal - Cactus Tortilla by Tortilleria Los Comanches	286	19.0	57.1	4.8	ONB		21|1 piece	weu
+0642076210039	Pineapple Slices in Light Syrup by King's Diamond	64	0.0	15.7	0.0	ONB		140|	wlk
+0643639161096	&quot;honolulu Blue&quot; Cream Soda by Intrastate Distributors	42	0.0	10.4	0.0	ONB		240|	wrl
+0647669185053	Nikola's Bakery, Powdered Crumb, Crumb Cake by Nikola's Biscotti & European Specialties Inc.	373	4.9	44.1	19.6	ONB		102|	x5e
+0644216825318	6" Famous Original Cannoli Pie by Nature's Bakery	232	5.8	31.9	8.7	ONB		138|	x6g
+0643843717751	Apple Cinnamon With Oats by Premier Protein	45	6.1	3.9	0.9	ONB		330|1 shake	x7b
+0647854728201	Organic Fruit Concentrate by Dr. Smoothie Enterprises	173	1.3	42.7	0.0	ONB		75|	xcw
+0640265994937	Seasoning Salt by Universal Caddy Products Inc.	0	0.0	0.0	0.0	ONB		0.1|	xjd
+0640671889988	Eat This, Flamin Raspberry Preserve by R & M Trombley Enterprises	250	0.0	60.0	0.0	ONB		20|	xl0
+0648371660074	Mini Biscuits Sandwiches by Maple View Farms	380	9.3	25.0	26.8	ONB		108|	xts
+0643843717232	Pumpkin Spice Protein Shake by Premier Protein	46	8.7	0.9	0.9	ONB		345|1 shake	xuo
+0645230007193	Tacino Original Sliced Bacon by Fud	400	26.7	0.0	33.3	ONB		15|2 fried	xw8
+0641432000451	Living Tree Community Foods, Organic Raw Black Sesame Tahini by Living Tree Community Foods	600	20.0	26.7	40.0	ONB		30|2 tbl	y1l
+0644209425044	Sunrise Apple Cinnamon Muffin Mix by Duncan Hines	433	6.0	73.1	13.4	ONB		67|	y21
+0644209303779	Buttermilk Pancake Mix by Duncan Hines	437	5.6	71.8	15.5	ONB		71|1 cup	y2u
+0647669255220	Muffins by Nikola's Biscotti & European Specialties Inc.	345	4.4	45.1	17.7	ONB		113|	yae
+0644225722226	Original Cookies & Creme Protein Energy Bar by Power Crunch	512	35.0	22.5	32.5	ONB		40|1 cookie	yct
+0648172105361	Penne Rigate by Cara Nonna	357	12.5	73.2	1.8	ONB		56|2 oz	yen
+0644209415465	Strawberry Drizzle Topping by Duncan Hines	182	0.0	42.4	0.0	ONB		33|	yjm
+0645175680086	Honey Ginger Tea by Ottogi	275	0.0	70.0	0.0	ONB		20|	ypr
+0640855046336	Spice Drops by Queen City Candy	333	0.0	83.3	0.0	ONB		42|	yzj
+0647671502374	Spinach Artichoke Hummus by Garden Fresh Gourmet	214	3.6	14.3	17.9	ONB		28|	z0a
+0646745004004	Chruściki by White Eagle Bakery	357	3.6	32.1	21.4	ONB		28|	zak
+0648271000130	Butter Cookies by Top Country Farms	500	6.7	66.7	23.3	ONB		30|3 piece	zf4
+0644209410705	Duncan Hines, Deliciously Moist Cake Mix, Fudge Marble by Duncan Hines	410	2.6	79.5	7.7	ONB		39|	zm6
+0640344032321	Hot Salsa by Nature's Kitchen	26	0.0	0.0	0.0	ONB		19|	znm
+0648960025666	Swiss Style Muesli by Grandy Organics	385	15.4	64.1	9.0	ONB		39|0.333 cup	zqd
+0644216962594	Hazelnut Chocolate by Nature's Bakery	571	10.7	46.4	39.3	ONB		28|1 bar	zqp
+0644209332472	Brownie Mix by Duncan Hines	419	3.2	80.6	9.7	ONB		31|0.062 package	zut
+0647854728850	Organic Carrot-apple Concentrate by Dr. Smoothie Enterprises	173	1.3	38.7	0.0	ONB		75|	zvi
+0648036001952	Seasoned Beef by Rancher's	111	15.9	4.8	3.2	ONB		63|	zwo
+0641520003234	Jesusour Shining Hope, Filled With Old-fashioned Soft Peppermint by Scripture Candy	375	0.0	100.0	0.0	ONB		16|	zzi
+0642526686063	Country House, Yogurt & Sesame by Country House	536	10.7	46.4	35.7	ONB		28|	102f
+0644209404872	Deliciously Moist Cake Mix by Duncan Hines	419	2.3	79.1	9.3	ONB		43|0.1 package	1087
+0647613003587	Lorina, Sparkling Pomegranate Blueberry Prestige by Geyer Freres	36	0.0	8.8	0.0	ONB		240|	10hq
+0644209003129	Keto Friendly Chocolate Chip Cookie Mix by Duncan Hines	517	13.3	55.0	26.7	ONB		60|1 container	10m7
+0647671310641	Mild Salsa by Garden Fresh Gourmet	33	0.0	10.0	0.0	ONB		30|2 tbsp	113p
+0640215001012	Organic Energy Sports Chews by Sharkies Inc.	311	0.0	80.0	0.0	ONB		45|	11i5
+0645175522942	Asian Style Instant Noodle by Ottogi	417	8.3	66.7	13.3	ONB		60|2.12 oz	11st
+0644404137049	Asadera, Queso Campesino, Whole Milk Cheese by Colorado Ranchers	357	21.4	0.0	28.6	ONB		28|	11v0
+0644209404001	Duncan Hines, Chocolate Cake & Frosting Mix, Chocolate Lover's by Duncan Hines	396	3.8	84.9	6.6	ONB		53|0.2 package	1238
+0648271103817	Top Country Farms, Oatmeal Soft Cookies by Top Country Farms	440	4.0	72.0	14.0	ONB		25|	12hd
+0644209425600	Mug Cakes Lemon Flavored Cake Mix With Vanilla Frosting by Duncan Hines	419	2.1	77.4	10.8	ONB		93|1 pouch	12kl
+0643843715399	Organic Protein Shake by Premier Protein	45	7.6	3.0	0.8	ONB		330|1 shake	12mt
+0643639161171	Michigan Berries Soda, Made With Pure Cane Sugar by Intrastate Distributors	46	0.0	10.8	0.0	ONB		240|	131d
+0640793048713	Acidulated Soft Candy Lollipop by Walnut Ridge Group	314	0.0	84.2	0.0	ONB		9.5|	131e
+0641548121736	Black Truffle Finishing Butter by Chef Shamy Gourmet	667	0.0	0.0	77.8	ONB		9|1 tbsp	134f
+0642998000329	Naturally Flavored Water Drink by True Drinks	0	0.0	0.0	0.0	ONB		296|1 bottle	1354
+0648172105590	Sauce by Cara Nonna	58	0.8	8.3	1.7	ONB		120|	13be
+0641548139137	Real Butter Cream Frosting by Chef Shamy Gourmet	442	0.8	68.5	20.4	ONB		26|2 tbsp	13mf
+0648570028309	Giant Jellies by Rita's Pure Earth Organics	350	0.0	85.0	0.0	ONB		40|	13pb
+0644225730177	Powercrunch Kids by Power Crunch	562	34.4	25.0	37.5	ONB		32|1 cookie	13vl
+0645136000496	Roasted Red Pepper Hummus & Crackers by Oregon Harvest	200	6.7	23.3	10.0	ONB		30|	14at
+0643130840230	Super Premium Ice Cream by Gino's East Of Chicago	241	3.5	27.6	12.6	ONB		87|	14g9
+0643174000553	Mashed Potatoes by Pineland Farms	136	2.1	15.7	7.9	ONB		140|0.666 cup	14i3
+0644216374540	Popped Water Lily Seeds - Truffle Tantra by Nature's Bakery	429	14.3	35.7	28.6	ONB		14|0.5 oz	1503
+0648570000237	Turkish Apricots by Rita's Pure Earth Organics	300	2.5	72.5	0.0	ONB		40|	151g
+0647671503104	The Fresh Hummus Co., Garlic and Chive Hummus by Garden Fresh Gourmet	250	5.4	14.3	19.6	ONB		56|	1554
+0647878246569	Apricot Halves in Heavy Syrup by California Healthy Harvest	95	0.0	22.2	0.0	ONB		126|	156f
+0640855046329	Candy by Queen City Candy	400	0.0	100.0	0.0	ONB		15|	15a0
+0643795544948	Donitas Flavored Wheat Snack by Totis	500	4.0	56.0	28.0	ONB		50|1 package	15na
+0645230055378	Smoked Sausage by Fud	268	8.9	5.4	21.4	ONB		56|	15s5
+0642998000237	Water Drink, Grape by True Drinks	0	0.0	0.0	0.0	ONB		296|1 bottle	15th
+0643700193612	Pure Vegetable Oil by Aramco Imports Inc.	800	0.0	0.0	93.3	ONB		15|	15u0
+0643843716853	Premier Protien Chocolate Brownie Bar by Premier Protein	390	33.9	33.9	17.0	ONB		59|1 bar	1680
+0643130840278	Premium Ice Cream by Gino's East Of Chicago	276	3.5	27.6	16.1	ONB		87|	168u
+0644209404728	Raisin Oatcup Mix, Raisin Oatcup by Duncan Hines	424	6.8	71.2	11.9	ONB		59|	16bl
+0648114220022	Pure Honey by Spring Valley Farms	300	0.0	81.0	0.0	ONB		21|	16iv
+0643843716846	Chocolate Brownie Creamy Layered Protein Bar by Premier Protein	390	33.9	33.9	17.0	ONB		59|1 bar	16iz
+0649632001087	Reichel, Dippin' Stix, Sliced Apple & Caramel by Dippin' Stix	128	1.3	29.5	1.3	ONB		78|	16nh
+0647878123303	Green Beans by California Healthy Harvest	21	0.8	3.3	0.0	ONB		120|	16og
+0646670511356	Quinoa Duo by Sprouts	85	1.4	11.3	3.5	ONB		142|0.5 package	16s1
+0643843715580	High Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	16vw
+0644209425563	Gooey Butterscotch Oatmeal Cookie, Butterscotch & Oatmeal by Duncan Hines	452	3.2	64.5	19.4	ONB		31|	16wn
+0648649250808	Uncured Prosciutto by Niman Ranch	179	28.6	0.0	10.7	ONB		28|	177x
+0640671889926	Eat This, Tomato Jalapeno Marmalade by R & M Trombley Enterprises	250	0.0	60.0	0.0	ONB		20|	178n
+0647466444155	Meringue Pie by Something Sweet	288	1.7	47.5	10.2	ONB		118|	178s
+0640445002827	Chocolate Chip Brioche Tressee by Brioche Pasquier	378	8.9	48.9	15.6	ONB		45|	17g5
+0645230021519	Chicken Franks by Fud	239	11.9	3.0	17.9	ONB		67|2 link	17g6
+0647669063108	Corn Bread by Nikola's Biscotti & European Specialties Inc.	352	5.5	45.0	16.5	ONB		91|	17i2
+0644209404100	Duncan Hines, Perfect Size, Lemon Bliss Cake & Frosting Mix, Lemon, Lemon by Duncan Hines	396	1.9	86.8	5.7	ONB		53|	17jy
+0641227321013	Applewood Smoked Uncured Bacon by Pederson's	318	18.2	9.1	18.2	ONB		11|1 cooked	17m8
+0649632001230	Dippin' Stix, Sliced Apples, Peanut Butter & Chocolate by Dippin' Stix	256	7.7	19.2	16.7	ONB		78|	17qc
+0643843715597	Banana and Cream by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	17u8
+0647312009125	Fusion Flavors, Bourbon Molasses Seasoning Blend by Kitchen Fusions Llc	261	0.0	87.0	0.0	ONB		1.1|	17zp
+0644225730146	Power Crunch Key Lime Pie by Power Crunch	550	32.5	25.0	35.0	ONB		40|	18a4
+0647049111115	Chai by Morning Glory Chai Seattle	26	0.0	7.9	0.0	ONB		113.5|	18dm
+0648570011967	Organic Cranberries by Rita's Pure Earth Organics	333	0.0	83.3	0.0	ONB		42|	18io
+0648114190066	All Natural Strawberry Preserves by Spring Valley Farms	167	0.0	38.9	0.0	ONB		18|	18p2
+0647671503609	Organic Southwestern Salsa by Garden Fresh Gourmet	18	0.0	7.1	0.0	ONB		28|	18p7
+0643130400052	Sausage Chicago Tavern-style Thin Crust Pizza, Sausage by Gino's East Of Chicago	220	12.7	18.6	10.2	ONB		118|0.167 pizza	18pz
+0648505560034	Organic Pesto by Lucini	500	6.0	12.0	48.0	ONB		50|0.25 cup	18qb
+0647671000016	Salsa by Garden Fresh Gourmet	33	0.0	6.7	0.0	ONB		30|	18ym
+0641520004132	Old Fashioned Soft Mint by Scripture Candy	375	0.0	100.0	0.0	ONB		16|3 piece	192o
+0648967242813	Halloumi Cheese by Shepherds Of Cyprus	393	25.0	0.0	32.1	ONB		28|	192p
+0640344011425	Pico De Guaco by Nature's Kitchen	56	0.0	7.4	3.7	ONB		27|2 tbsp	198u
+0649632001148	Sweet Gala Apples & Caramel by Dippin' Stix	128	1.3	29.5	0.6	ONB		78|	19me
+0643639670017	Soda by Intrastate Distributors	46	0.0	11.7	0.0	ONB		240|	19mq
+0648570018713	Organic Energy Mix by Rita's Pure Earth Organics	484	12.5	50.0	28.1	ONB		32|	19pr
+0647671501995	Spicy Cilantro Hummus, Spicy Cilantro by Garden Fresh Gourmet	250	3.6	14.3	17.9	ONB		28|	19wl
+0648705000248	Oleico by Coral Internacional	800	0.0	0.0	93.3	ONB		15|1 tbsp	19xp
+0645230057983	Cotija Mexican Style Grated Cheese by Fud	357	21.4	7.1	25.0	ONB		28|0.25 cup	1a1p
+0645230370013	Fud, Bologna by Fud	312	9.4	6.2	25.0	ONB		32|	1a45
+0646670540226	Cut & Peeled Baby Carrots by Sprouts	35	1.2	8.2	0.0	ONB		85|3 oz	1a7k
+0640410513952	Dip & Spread by La Terra Fina	300	6.7	6.7	26.7	ONB		30|2 tbsp	1a94
+0648371660050	Mini Cheeseburger Flame Broiled Beef Fatty With Cheese on a Bun by Maple View Farms	258	12.5	27.3	9.4	ONB		128|	1akv
+0644209425556	Confetti Sugar Cookie Gooey, Confetti Sugar Cookie by Duncan Hines	452	3.2	61.3	19.4	ONB		31|	1amf
+0649815000012	Natural Chewing Gum, Tangerine by Verve	357	0.0	71.4	0.0	ONB		1.4|	1aus
+0642526681822	Country House, White Sesame Crackers, Chia + Flaxseed by Country House	500	13.3	40.0	33.3	ONB		30|	1b74
+0644209414925	Duncan Hines, Decadent Bar Mix, Cranberry Orange, Cranberry Orange by Duncan Hines	379	3.5	86.2	3.5	ONB		29|	1bh1
+0645230055200	Chicken Franks Pork Added by Fud	239	13.4	3.0	19.4	ONB		67|	1bix
+0643700134790	Grape Leaves by Aramco Imports Inc.	62	0.0	12.5	0.0	ONB		8|	1bot
+0640855046220	Sour Neon Worms by Queen City Candy	310	7.1	71.4	0.0	ONB		42|	1bqd
+0644209303601	Pancake Mix by Duncan Hines	400	6.7	71.7	11.7	ONB		60|	1bsn
+0643174000546	Cheddar Mashed Potatoes by Pineland Farms	143	2.1	15.7	7.9	ONB		140|0.666 cup	1cgm
+0641520051938	Scripture Candy, John 3:16 Heart Pop & Bookmark Set Candy, Cherry Pop! by Scripture Candy	400	0.0	100.0	0.0	ONB		20|	1cia
+0644209420193	Simple Mornings Premium Muffin Mix Triple Chocolate Chunk by Duncan Hines	419	7.0	69.8	14.0	ONB		43|	1csp
+0643392501504	Baking Chunks by Scharffen Berger Chocolate Maker	467	6.7	53.3	33.3	ONB		15|	1d1r
+0643843716884	Chocolate Caramel by Premier Protein	390	33.9	33.9	17.0	ONB		59|1 bar	1d26
+0643130310016	Gino's East of Chicago, Golden Crispy Thin Crust Pepperoni Pizza by Gino's East Of Chicago	264	12.4	21.5	14.0	ONB		121|	1d3c
+0644209404056	Duncan Hines, Perfect Size, Golden Cake Mix & Chocolate Fudge Frosting Mix, Golden Fudge by Duncan Hines	396	1.9	86.8	5.7	ONB		53|	1dds
+0647671120035	Mild All Natural Guacamole by Garden Fresh Gourmet	125	3.6	7.1	10.7	ONB		28|	1dfi
+0640855046190	Sweet Treats Circus Peanuts by Queen City Candy	395	0.0	100.0	0.0	ONB		38|	1dme
+0644209413300	Duncan Hines, Decadent Cake Mix, Triple Chocolate by Duncan Hines	400	6.0	78.0	9.0	ONB		50|	1e03
+0644216122622	Hatch Pure Green Chile Medium by Nature's Bakery	42	1.7	10.0	0.0	ONB		60|0.25 cup	1e2s
+0642998000343	Naturally Flavored Water Drink by True Drinks	0	0.0	0.0	0.0	ONB		296|1 bottle	1354
+0641548556026	European Style Whipped Butter by Chef Shamy Gourmet	743	0.0	0.0	85.7	ONB		7|	1e5q
+0643843000013	High Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1e79
+0647671504088	Mild Avocado Verde Salsa by Garden Fresh Gourmet	100	3.3	13.3	3.3	ONB		30|2 tbsp	1ebc
+0644225767395	Chocolate Lava Protein Snack by Power Crunch	547	31.2	28.1	34.4	ONB		32|	1ekj
+0643392500798	Scharffen Berger, Dark Chocolate With Roasted Cacao Nibs by Scharffen Berger Chocolate Maker	512	9.3	48.8	39.5	ONB		43|	1epp
+0648436300600	Aloe Vera Drink With Pulp Pineapple Flavor by Paldo	42	0.0	10.6	0.0	ONB		180|6.08 oz	1ey6
+0645230055767	Sour Cream by Fud	200	3.3	6.7	20.0	ONB		30|2 tbsp	1eyd
+0648436300044	Soo Jeong Gwa, Sweet Cinnamon by Paldo	55	0.0	13.4	0.0	ONB		238|	1f04
+0648036002287	Beef Steak by Rancher's	321	28.6	28.6	10.7	ONB		28|	1f9a
+0649241929130	French Style Organic Yogurt Meyer Lemon by Himala Salt	88	3.5	10.6	3.5	ONB		170|	1fdz
+0643130101218	Spinach Thin Crust Pizza by Gino's East Of Chicago	88	7.1	1.8	6.2	ONB		113|	1fl8
+0648649060254	Bratwurst by Niman Ranch	286	16.7	2.4	22.6	ONB		84|	1flf
+0645136000175	Roasted Red Pepper Hummus by Oregon Harvest	200	6.7	20.0	10.0	ONB		30|	1fn8
+0644209414918	Duncan Hines, Amaretto Brownie Mix by Duncan Hines	387	3.2	80.6	6.5	ONB		31|	1fnl
+0648172105644	Cara Nonna, Artichokes Bruschetta by Cara Nonna	371	2.1	3.2	35.7	ONB		28|	1fym
+0644209411603	Duncan Hines, Signature Cake Mix, German Chocolate by Duncan Hines	410	2.6	76.9	10.3	ONB		39|	1g9s
+0644209404940	Candy Coated Chocolates Chocolate Cake Mix With Chocolate Candy Pieces by Duncan Hines	414	5.7	75.7	11.4	ONB		70|	1gfa
+0648114220039	Honey With Comb by Spring Valley Farms	300	0.0	81.0	0.0	ONB		21|	1gpr
+0644225730153	Kids Strawberry Shortcake Protein Snack by Power Crunch	562	34.4	21.9	37.5	ONB		32|1 cookie	1grj
+0643700174741	Corn Oil by Aramco Imports Inc.	857	0.0	0.0	100.0	ONB		14|	1gsz
+0649369230019	Drum Rock Products, Spicey Fry Mix by Drum Rock Specialty Co. Inc.	333	7.4	74.1	1.9	ONB		27|	1gtc
+0643213000056	Chicken Strips by E.J. Farms	244	12.2	15.6	15.6	ONB		90|	1gwp
+0647613009879	Flavored Sparkling Soda, Blood Orange Gingerbread by Geyer Freres	39	0.0	9.4	0.0	ONB		360|	1h11
+0644225770081	Power Crunch by Power Crunch	517	34.5	25.9	36.2	ONB		58|1 cookie	1h4e
+0648436300617	Paldo, Aloe Born Drink, Guava by Paldo	42	0.0	9.4	0.0	ONB		180|6.08 fl oz	1h5i
+0646345331746	Whole Almonds by South Georgia Pecan	575	21.4	21.4	50.0	ONB		28|1 oz	1hry
+0648194500298	The Jam Shoppe, Jam, Spiced Peach Butter by The Jam Shoppe	125	0.0	31.2	0.0	ONB		16|	1hs8
+0646670310256	Organic Refried Beans by Sprouts	77	4.6	13.8	0.0	ONB		130|0.5 cup	1hzl
+0643843715238	Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1iah
+0643843716396	Peach Protein Drinks, Peach by Premier Protein	18	4.0	0.4	0.0	ONB		500|16.9 oz	1ixn
+0648194500816	The Jam Shoppe, Blackberry Jam by The Jam Shoppe	156	0.0	37.5	0.0	ONB		16|	1j1o
+0646232236215	Fresh Frozen Vannamei White Shrimp-iqf by Ocean King International	107	20.5	0.9	1.8	ONB		112|4 oz	1jaj
+0643700187161	Turkish Nougat With Almonds by Aramco Imports Inc.	413	4.0	84.0	6.8	ONB		100|	1jdf
+0644209303625	Cinnamon Roll Pancake Mix by Duncan Hines	431	5.6	72.2	15.3	ONB		72|	1jep
+0645230057488	Jalepeño Quesadilla Cheese Blend by Fud	393	25.0	0.0	32.1	ONB		28|0.25 cup	1jmc
+0643130370294	Spinach & Mushroom Pizza by Gino's East Of Chicago	232	9.9	23.9	10.6	ONB		142|	1jnu
+0645288002065	Earth & Vine, Jam, Raspberry, Jalapeno by Earth & Vine Provisions	211	0.0	47.4	0.0	ONB		19|	1jz9
+0648172105576	Sauce by Cara Nonna	58	0.8	8.3	1.7	ONB		120|	13be
+0645433011027	Margarita's Tortilla Factory, Organic Whole Wheat Tortilla, Burrito Grande by Margarita's Gourmet Flour Tortillas	244	7.3	42.7	4.9	ONB		82|	1k3b
+0644225770074	Protein Energy Bar by Power Crunch	517	34.5	25.9	36.2	ONB		58|	1kbs
+0649815000531	Sugar-free Gum, Bubblegum by Verve	357	0.0	71.4	0.0	ONB		1.4|	1ked
+0647671310030	Margaritaville Salsa by Garden Fresh Gourmet	33	0.0	10.0	0.0	ONB		30|2 tbsp	1l64
+0647671503234	Tzatziki Dip by Garden Fresh Gourmet	107	3.6	3.6	7.1	ONB		28|	1lpc
+0646345331029	Whole Almonds by South Georgia Pecan	575	21.4	21.4	50.0	ONB		28|1 oz	1hry
+0643843000624	High Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1e79
+0647671502367	Hummus by Garden Fresh Gourmet	250	7.1	14.3	21.4	ONB		28|	w6e
+0644225770166	Protein Energy Bar by Power Crunch	517	34.5	25.9	36.2	ONB		58|	1kbs
+0644209425228	Brownie Mix by Duncan Hines	419	3.2	80.6	9.7	ONB		31|0.062 package	zut
+0647671501940	Spicy Cilantro Hummus, Spicy Cilantro by Garden Fresh Gourmet	250	3.6	14.3	17.9	ONB		28|	19wl
+0643843714118	High Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	16vw
+0643843000662	High Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1e79
+0644209397204	Original Syrup by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	ki8
+0647669255237	Muffins by Nikola's Biscotti & European Specialties Inc.	345	4.4	45.1	17.7	ONB		113|	yae
+0644225730078	Protein Energy Bar by Power Crunch	517	34.5	25.9	36.2	ONB		58|	1kbs
+0645230011541	Chicken Franks by Fud	239	11.9	3.0	17.9	ONB		67|2 link	17g6
+0643843714200	High Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	16vw
+0645230011527	Chicken Franks Pork Added by Fud	239	13.4	3.0	19.4	ONB		67|	1bix
+0643843715979	Pumpkin Spice Protein Shake by Premier Protein	46	8.7	0.9	0.9	ONB		345|1 shake	xuo
+0643843000594	High Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1e79
+0647671000139	Jack's Special Salsa by Garden Fresh Gourmet	33	0.0	6.7	0.0	ONB		30|2 tbsp	n1n
+0643843715313	Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1iah
+0644225770050	Power Crunch by Power Crunch	517	34.5	25.9	36.2	ONB		58|1 cookie	1h4e
+0644225703164	Power Crunch by Power Crunch	517	34.5	25.9	36.2	ONB		58|1 cookie	1h4e
+0643843000600	High Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1e79
+0644209311323	Chewy Fudge Brownie Mix by Duncan Hines	423	3.9	84.6	5.8	ONB	premium	26|0.05 package	l64
+0648172105651	Sauce by Cara Nonna	58	0.8	8.3	1.7	ONB		120|	13be
+0643130820133	Super Premium Ice Cream by Gino's East Of Chicago	241	3.5	27.6	12.6	ONB		87|	14g9
+0643843780014	High Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	16vw
+0647671500660	Hummus by Garden Fresh Gourmet	250	7.1	14.3	21.4	ONB		28|	w6e
+0643843999706	High Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1e79
+0644225727160	Protein Energy Bar by Power Crunch	517	34.5	25.9	36.2	ONB		58|	1kbs
+0644225730269	Protein Energy Bar by Power Crunch	517	34.5	25.9	36.2	ONB		58|	1kbs
+0640344012781	Hot Salsa by Nature's Kitchen	26	0.0	0.0	0.0	ONB		19|	znm
+0643843000532	High Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1e79
+0644209303632	Pancake Mix by Duncan Hines	400	6.7	71.7	11.7	ONB		60|	1bsn
+0644225762390	Chocolate Lava Protein Snack by Power Crunch	547	31.2	28.1	34.4	ONB		32|	1ekj
+0644225722707	Protein Energy Bar by Power Crunch	517	34.5	25.9	36.2	ONB		58|	1kbs
+0645230011251	Chicken Franks by Fud	239	11.9	3.0	17.9	ONB		67|2 link	17g6
+0648570015354	Organic Energy Mix by Rita's Pure Earth Organics	484	12.5	50.0	28.1	ONB		32|	19pr
+0644225722202	Protein Energy Bar by Power Crunch	517	34.5	25.9	36.2	ONB		58|	1kbs
+0643843000570	High Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1e79
+0645230056733	Original Cooked Ham by Fud	108	13.5	5.4	2.7	ONB		37|1 slice	oso
+0643843999720	Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1iah
+0647671503616	Jack's Special Salsa by Garden Fresh Gourmet	33	0.0	6.7	0.0	ONB		30|2 tbsp	n1n
+0644225730108	Powercrunch Kids by Power Crunch	562	34.4	25.0	37.5	ONB		32|1 cookie	13vl
+0644225723803	Protein Energy Bar by Power Crunch	517	34.5	25.9	36.2	ONB		58|	1kbs
+0644209001255	Original Syrup by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	ki8
+0647086001448	Grass Fed Ground Beef by Nature's Reserve	152	20.5	0.0	7.1	ONB		112|4 oz	o7z
+0648036002263	Beef Steak by Rancher's	321	28.6	28.6	10.7	ONB		28|	1f9a
+0645230011084	Chicken Franks by Fud	239	11.9	3.0	17.9	ONB		67|2 link	17g6
+0647854728027	Organic Fruit Concentrate by Dr. Smoothie Enterprises	173	1.3	42.7	0.0	ONB		75|	xcw
+0647671502343	Hummus by Garden Fresh Gourmet	250	7.1	14.3	21.4	ONB		28|	w6e
+0644209425525	Red Velvet Cake Mix by Duncan Hines	395	4.7	81.4	4.7	ONB		43|0.1 package	q34
+0644209397167	Original Syrup by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	ki8
+0644209404490	Buttermilk Pancake Mix by Duncan Hines	437	5.6	71.8	15.5	ONB		71|1 cup	y2u
+0643795549332	Totis by Totis	520	6.7	56.0	29.3	ONB		75|1 package	nlx
+0644225722288	Protein Energy Bar by Power Crunch	517	34.5	25.9	36.2	ONB		58|	1kbs
+0643843715405	Organic Protein Shake by Premier Protein	45	7.6	3.0	0.8	ONB		330|1 shake	12mt
+0648570023946	Turkish Apricots by Rita's Pure Earth Organics	300	2.5	72.5	0.0	ONB		40|	151g
+0645136000540	Roasted Red Pepper Hummus by Oregon Harvest	200	6.7	20.0	10.0	ONB		30|	1fn8
+0643843715191	Protein Bar by Premier Protein	403	41.7	34.7	11.1	ONB		72|	1iah
+0643843714132	High Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	16vw
+0645230008411	Chicken Franks Pork Added by Fud	239	13.4	3.0	19.4	ONB		67|	1bix
+0644216123025	Raspberry Fig Bar by Nature's Bakery	393	3.6	71.4	8.9	ONB	stone ground whole wheat	28|1 bar	jbp
+0649632001315	Sweet Gala Apples & Caramel by Dippin' Stix	128	1.3	29.5	0.6	ONB		78|	19me
+0643843717010	Vanilla High Protein Shake by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	lyo
+0643843717041	Vanilla High Protein Shake by Premier Protein	48	9.1	1.2	0.9	ONB		330|1 shake	lyo
+0644209397181	Original Syrup by Duncan Hines	367	0.0	90.0	0.0	ONB		30|2 tbsp	ki8
+0643843717836	Strawberries & Cream High Protein Shake by Premier Protein	48	9.1	1.5	0.9	ONB		330|1 shake	o41

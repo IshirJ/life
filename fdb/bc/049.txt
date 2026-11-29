@@ -1,0 +1,428 @@
+0490710802627	Roasted Chickpea Snack by Simply Balanced	464	17.9	57.1	21.4	ONB		28|0.25 cup	1mgj
+0490710808711	Simply Balanced, Nut Clusters by Simply Balanced	500	17.9	50.0	28.6	ONB		28|0.25 cup	1mof
+0492180200705	Mini Bundt Cakes by Target Corporation	409	4.5	64.8	14.8	ONB		88|1 bundt	1mp7
+0490711801162	Diced Pears Bartlett Pears Packed in Light Syrup by Market Pantry	62	0.0	15.0	0.0	ONB		113|1 cup	1mun
+0492860300602	Chicken Pesto Sandwich by Archer Farms	245	13.2	19.6	12.2	ONB		204|1 sandwich	1n4k
+0490710650112	Simply Balanced, Organic Spinach Corn Tortilla Chips by Simply Balanced	500	7.1	53.6	28.6	ONB		28|1 oz	1n5k
+0492701400829	Organic Pineapple Chunk by Simply Balanced	57	0.7	13.6	0.0	ONB		140|1 cup	1n6l
+0492311600923	Dark Chocolate With Cinnamon Hot Cocoa by Market Pantry	400	6.7	76.7	11.7	ONB		30|2 tbsp	1nac
+0492120800637	Olive Oil Mayonnaise Dressing by Justin's	400	0.0	6.7	40.0	ONB		15|1 tbsp	1nv8
+0492610210632	Mulling Spices by Market Pantry	250	0.0	75.0	0.0	ONB		4|1 tsp	1od1
+0490710400687	Pumpkin Corn Tortilla Chips by Simply Balanced	500	7.1	57.1	28.6	ONB		28|1 oz	1ot4
+0490550301182	Peppermint Candy Canes by Market Pantry	385	0.0	100.0	0.0	ONB		13|1 piece	1pja
+0490710808452	Simply Trail Mix by Simply Balanced	464	14.3	50.0	28.6	ONB		28|1 pouch	1pu1
+0492841106438	Pepper Jack Cheese by Market Pantry	357	25.0	0.0	28.6	ONB		28|1 oz	1q1e
+0490710610932	Sea Salt Popcorn by Simply Balanced	429	10.7	60.7	17.9	ONB		28|28 g	1qx2
+0492311009603	Concentrated Coffee Creamer by Market Pantry	500	0.0	60.0	30.0	ONB		5|1 tsp	1r2y
+0492031401718	Organic Juice by Simply Balanced	29	0.0	7.5	0.0	ONB		240|8 fl oz	1rb4
+0490711803043	Mixed Fruit Snack by Market Pantry	304	4.3	73.9	0.0	ONB		23|1 pouch	1rgk
+0490719501156	Merry & Bright Indulgent Snack Mix by Market Pantry	548	16.1	38.7	38.7	ONB		31|0.25 cup	1rii
+0492180230016	Chocolate Cream Pie, Chocolate Cream by Target Corporation	425	4.7	37.7	29.2	ONB		106|0.125 pie	1rti
+0492180100548	Candy Cookies by Target Corporation	417	5.6	66.7	16.7	ONB		36|1 cookie	1sqx
+0492180500089	Chewy Granola Bars by Target Corporation	333	6.7	60.0	10.0	ONB		30|1 bar	1svl
+0492032201041	Unsweetened Sparkling Water by Simply Balanced	0	0.0	0.0	0.0	ONB		355|1 can	1szb
+0492841108104	Market Pantry, Finely Shredded Pizza Blend Cheddar & Monterey Jack Cheese by Market Pantry	429	28.6	7.1	32.1	ONB		28|0.25 cup	1tpi
+0490712009086	Soft Baked Breakfast Bars by Simply Balanced	324	2.7	67.6	8.1	ONB		37|1 bar	1u7d
+0492860500019	Chocolate Chunk Cookie by Archer Farms	464	3.6	60.7	25.0	ONB		28|0.333 cookie	1ukt
+0490710802887	Lightly Salted Roasted Almonds by Simply Balanced	615	19.2	19.2	53.8	ONB		26|1 pouch	1ul7
+0492310003206	Crispy Toasted Flakes Cereal by Market Pantry	357	7.1	85.7	0.0	ONB		28|1 cup	1v9z
+0492610211295	Flax Seed by Market Pantry	571	28.6	28.6	28.6	ONB		3.5|1 tsp	1w05
+0492120202752	Concord Grape Fruit Spread by Justin's	211	0.0	52.6	0.0	ONB		19|1 tbsp	1w0g
+0492180500584	Cranberry Orange Mini Muffins by Target Corporation	482	5.4	51.8	26.8	ONB		56|2 muffin	1won
+0492841106643	Market Pantry, Medium Cheddar Shredded Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	1wu9
+0498981844001	Candy by Charms Llc.	375	2.5	80.0	7.5	ONB		40|6 piece	1x48
+0492880701694	Ice Cream Bites by Simply Balanced	410	7.7	29.5	30.8	ONB		78|2 piece	1xch
+0492841106322	Market Pantry, Shredded Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	1xwc
+0490711801179	Pineapple Tidbits in Lightly Sweetened Pineapple Juice by Market Pantry	62	0.0	15.9	0.0	ONB		113|1 cup	1y5d
+0492610203627	Everyday Seasoning by Market Pantry	200	0.0	40.0	0.0	ONB		2.5|1 tsp	1y7v
+0492120205241	Vanilla Almond Butter, Vanilla by Justin's	562	15.6	34.4	43.8	ONB		32|2 tbsp	1ysr
+0490719501743	Indulgent Snack Mix by Market Pantry	500	7.9	55.3	29.0	ONB		38|0.25 cup	1zvw
+0492031401442	Organic Juice Beverage From Concentrate by Simply Balanced	29	0.0	7.5	0.0	ONB		240|8 fl oz	1zyc
+0490719502320	Holiday Drizzle Caramel Corn Clusters by Market Pantry	500	5.6	72.2	22.2	ONB		36|0.666 cup	20bw
+0492032201065	Unsweetened Sparkling Water by Simply Balanced	0	0.0	0.0	0.0	ONB		355|1 can	1szb
+0492710202483	Half&half Premium Tea & Lemonade by Xingtea	33	0.0	8.3	0.0	ONB		240|8 oz	20hh
+0492840301025	Cage Free Fresh Eggs by Simply Balanced	140	12.0	0.0	10.0	ONB		50|1 egg	20zl
+0492311300595	Organic Peanut Butter Poppers by Market Pantry	407	7.4	77.8	7.4	ONB		27|1 cup	21b0
+0492123802423	Market Pantry, Corn & Rice Rotini Pasta Blend by Simply Balanced	357	5.4	80.4	1.8	ONB		56|56 g	21we
+0492841107084	Mexican-style Shredded Cheese by Market Pantry	393	21.4	3.6	32.1	ONB		28|0.25 cup	22kw
+0490225156611	Nice!, Caffeine-free Soda, Lemon Lime by Nice!	39	0.0	10.4	0.0	ONB		355|355 ml	1uyt
+0492610127411	White Hot Dog Buns by Market Pantry	279	9.3	58.1	2.3	ONB		43|1 bun	23ib
+0492841016539	Lowfat Yogurt Pouches by Market Pantry	90	5.0	15.0	1.5	ONB		100|1 pouch	258n
+0490711803012	Mixed Fruit, Fruit-flavored Snacks by Market Pantry	304	4.3	73.9	0.0	ONB		23|1 pouch	25ep
+0490712007891	Organic Fruit & Grains Bars by Simply Balanced	351	2.7	67.6	8.1	ONB		37|1 abr	25j9
+0490711801919	Mandarin Oranges by Market Pantry	62	0.0	15.0	0.0	ONB		113|1 cup	25m3
+0492860300329	Sliced Apples With Peanut Butter by Archer Farms	193	6.1	18.2	13.8	ONB		181|181 g	25nc
+0490711801148	Diced Peaches Yellow Cling Peaches in Light Syrup by Market Pantry	62	0.0	15.0	0.0	ONB		113|1 cup	25q7
+0490550207842	Peppermint Starlight Mints Hard Candy by Market Pantry	400	0.0	100.0	0.0	ONB		15|3 piece	2631
+0492031600135	Organic Fruit & Vegetable Juice Beverage Blend by Simply Balanced	25	0.0	6.0	0.0	ONB		200|1 box	26il
+0492860300053	Cobb Salad by Archer Farms	141	7.8	2.4	11.2	ONB		206|1 salad	26k9
+0492841106551	Mild Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.063 pkg	274s
+0492841002426	Blended Greek Nonfat Yogurt by Market Pantry	93	8.7	11.3	1.7	ONB		150|1 container	27h2
+0492681205070	Bacon Cheddar Stuffed Pork Chops by Archer Farms	171	20.7	1.4	8.6	ONB		140|5 oz	27s0
+0490719504232	Peppermint Pretzel Rods by Market Pantry	464	7.1	71.4	17.9	ONB		28|1 pretzel	27w6
+0490711801933	Diced Pears by Market Pantry	44	0.0	11.5	0.0	ONB		113|1 cup	28fl
+0492841109286	Chipotle Cheddar Cheese With Chipotle Peppers by Market Pantry	393	25.0	3.6	32.1	ONB		28|1 oz	297u
+0492311600930	Hazelnut Hot Cocoa by Market Pantry	400	3.3	86.7	6.7	ONB		30|2 heaping	29a3
+0492610502461	Market Pantry, Semi-sweet Chocolate Morsels by Market Pantry	467	6.7	66.7	26.7	ONB		15|30 piece	2ag2
+0492701400867	Organic Strawberry & Banana Fruit Blend by Simply Balanced	57	0.7	13.6	0.0	ONB		140|1 cup	2ak3
+0492610300586	Nonstick Butter Naturally Flavored Cooking Spray by Market Pantry	0	0.0	0.0	0.0	ONB		0.2|0.333 sec	2aua
+0492860300145	Chicken Caesar Pasta Salad by Archer Farms	229	8.2	23.5	11.8	ONB		170|0.5 package	2bd4
+0492860300251	Fruit & Cheese Snack Box by Archer Farms	401	8.4	40.8	23.2	ONB		142|1 package	2bm4
+0490550234411	Peach Rings Gummi Candy by Market Pantry	326	4.7	79.1	0.0	ONB		43|5 piece	2c0m
+0492610900205	Ice Cream Cups by Market Pantry	444	0.0	88.9	0.0	ONB		4.5|1 cup	2c46
+0492031306150	Truvia, Naturally Sweetened Drink Mix, Tangerine Mango by Simply Balanced	333	0.0	66.7	0.0	ONB		4.5|0.5 packet	2cd2
+0492120800040	Creamy Caesar Dressing by Justin's	567	3.3	3.3	63.3	ONB		30|2 tbsp	2cna
+0492610602352	Simply Balanced, Flour Blend by Market Pantry	333	3.3	80.0	0.0	ONB		30|0.25 cup	2cwr
+0490710808605	Smoke-flavored Cashews by Simply Balanced	581	16.1	29.0	48.4	ONB		31|0.25 cup	2czv
+0492716500392	Starbucks, Frappuccino, Chilled Coffee Drink, S'mores by Starbucks	71	2.2	12.9	1.1	ONB		411|1 bottle	2ddn
+0492701400850	Organic Blackberries by Simply Balanced	64	1.4	15.7	0.0	ONB		140|1 cup	2dki
+0492610702229	Strawberry Slices Freeze Dried Fruit by Market Pantry	393	7.1	85.7	0.0	ONB		28|0.5 package	2dtw
+0490550301151	Peppermint Candy Canes by Market Pantry	385	0.0	100.0	0.0	ONB		13|1 piece	1pja
+0492123404078	Simply Balanced, Sweet Oinon Quinoa & Whole Wheat Orzo by Simply Balanced	348	13.0	67.4	3.3	ONB		46|46 g	2f8d
+0498981773004	Bite Size Candies by Charms Llc.	400	0.0	92.5	3.8	ONB		40|1.4 oz	2fco
+0492180230047	Key Lime Pie, Key Lime by Target Corporation	321	5.7	44.3	14.2	ONB		106|106 g	2hj9
+0490710808520	Oatmeal Raisin Cookie Snack Bites by Simply Balanced	467	6.7	63.3	20.0	ONB		30|5 piece	2hnu
+0492031401688	Organic Fruit Punch by Simply Balanced	29	0.0	7.5	0.0	ONB		240|8 fl oz	2i3r
+0492180100104	Strawberry Lemonade Frosted Sugar Cookies by Target Corporation	421	2.6	65.8	15.8	ONB		38|1 cookie	2i53
+0492610205881	Onion Salt by Market Pantry	0	0.0	0.0	0.0	ONB		3|1 tsp	2ipl
+0492180200620	New York-style Cheesecake by Target Corporation	283	4.0	34.3	14.1	ONB		99|1 slice	2khd
+0490710802054	Spicy Bloody Mary Trail Mix by Simply Balanced	531	15.6	46.9	31.2	ONB		32|0.333 cup	2m0f
+0492180200729	Mini Bundt Cakes by Target Corporation	409	4.5	64.8	14.8	ONB		88|1 bundt	1mp7
+0492311400394	Steel Cut Oats by Market Pantry	375	12.5	70.0	6.2	ONB		40|0.25 cup	2mhc
+0490710605112	Organic Corn Tortilla Chips by Simply Balanced	500	7.1	53.6	28.6	ONB		28|1 oz	2mrc
+0492841108081	White Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|1 oz	2oap
+0492032201089	Unsweetened Sparkling Water by Simply Balanced	0	0.0	0.0	0.0	ONB		355|1 can	1szb
+0498981598003	Tiny, Tangy Crunchy Candy by Charms Llc.	400	0.0	93.3	0.0	ONB		15|1 tbsp	2p83
+0492841108746	Market Pantry, Finely Shredded Parmesan Cheese by Market Pantry	400	40.0	20.0	30.0	ONB		5|2 tsp	2qck
+0492840400803	100% Orange Juice by Simply Balanced	46	0.8	10.8	0.0	ONB		240|8 fl oz	2qml
+0492120402718	Redhot Buffalo Wings Sauce by Justin's	0	0.0	0.0	0.0	ONB		15|1 tbsp	2s5v
+0492180100579	Salted Caramel Cookie Tray With a Fudge Dipped Cookie Center by Target Corporation	531	3.1	62.5	28.1	ONB		32|32 g	2tcx
+0490719501170	Snack Bites by Market Pantry	452	3.2	74.2	16.1	ONB		31|6 piece	2tdj
+0490550301250	Fruit Candy Canes, Fruit Candy by Market Pantry	385	0.0	100.0	0.0	ONB		13|1 piece	2thx
+0492610205591	Garlic Salt by Market Pantry	0	0.0	0.0	0.0	ONB		3|1 tsp	2u5l
+0492311303589	Double Chocolate Chunk, Granola by Market Pantry	442	9.3	72.1	11.6	ONB		43|1 pouch	2uid
+0492880701724	Ice Cream Bites by Simply Balanced	410	7.7	29.5	30.8	ONB		78|2 piece	1xch
+0492163500662	Green Bean Casserole by Simply Balanced	164	1.8	11.8	11.8	ONB		110|0.5 cup	2v1b
+0492610300579	Nonstick Canola Cooking Spray by Market Pantry	0	0.0	0.0	0.0	ONB		0.2|0.333 sec	2v2w
+0490710400700	Caramel Apple Snack Bites by Simply Balanced	500	7.1	60.7	28.6	ONB		28|4 piece	2vcw
+0498981262003	Candy Coated Milk Caramels by Charms Llc.	390	0.0	92.7	3.7	ONB		41|28 piece	2vom
+0492841106414	Low-moisture Part-skim Mozzarella Cheese by Market Pantry	321	25.0	3.6	21.4	ONB		28|1 oz	2w3u
+0492120204244	Creamy Peanut Butter by Justin's	594	21.9	21.9	46.9	ONB		32|2 tbsp	2w4j
+0492860300732	Turkey, Ham & Bacon Club Sandwich by Archer Farms	264	14.9	19.9	13.9	ONB		201|1 sandwich	2w80
+0492180200736	Mini Bundt Cakes by Target Corporation	409	4.5	64.8	14.8	ONB		88|1 bundt	1mp7
+0492311300502	Honey Nut Hoops Lightly Sweetened Oat Cereal Touched With Honey by Market Pantry	393	7.1	82.1	3.6	ONB		28|0.75 cup	2x6m
+0492841112323	Market Pantry, Mexican-style Shredded Cheese by Market Pantry	393	21.4	3.6	32.1	ONB		28|0.25 cup	2x8n
+0492860100325	Potato Chips by Archer Farms	488	7.0	60.5	25.6	ONB		43|1 package	2xcn
+0492610602314	Coconut Flour by Market Pantry	462	15.4	61.5	15.4	ONB		13|2 tbsp	2xrl
+0492841108371	Market Pantry, Shredded Colby Jack Cheese by Market Pantry	321	28.6	3.6	21.4	ONB		28|0.25 cup	2xud
+0490712007464	Strawberry Soft Baked Breakfast Bars by Simply Balanced	324	2.7	67.6	8.1	ONB		37|1 bar	2y9w
+0490719502115	Caramel Corn Clusters by Market Pantry	441	5.9	73.5	14.7	ONB		34|34 g	2yd8
+0492120802020	Blush Wine Vinaigrette Dressing by Justin's	400	0.0	46.7	23.3	ONB		30|2 tbsp	2yl0
+0490719501750	Gingerbread Almonds by Market Pantry	558	11.6	46.5	39.5	ONB		43|0.25 cup	2zk0
+0490710606201	Sour Cream & Onion Potato Chips by Simply Balanced	536	7.1	57.1	32.1	ONB		28|28 g	30wy
+0492310002773	Market Pantry, Whole Grain Cereal, Toasted Oats by Market Pantry	400	13.3	73.3	6.7	ONB		30|30 g	31ch
+0492841106582	Swiss Cheese by Market Pantry	357	28.6	3.6	28.6	ONB		28|1 oz	31hb
+0490711802510	Mixed Berry Fruit-flavored Snacks by Market Pantry	304	4.3	73.9	0.0	ONB		23|1 pouch	31qn
+0492120401544	Jalapeno Tomato Ketchup by Justin's	118	0.0	29.4	0.0	ONB		17|1 tbsp	326c
+0490550215205	Sour Cherry Bites Chewy Candy by Market Pantry	350	0.0	87.5	0.0	ONB		40|20 piece	32qf
+0492311303862	Granola by Market Pantry	418	7.3	74.6	10.9	ONB		55|0.667 cup	33jy
+0492180200637	Cheesecake by Target Corporation	273	4.0	35.4	13.1	ONB		99|1 slice	33p8
+0492610212117	Mediterranean Sea Salt Grinder by Market Pantry	0	0.0	0.0	0.0	ONB		1.3|0.25 tsp	33ul
+0490710800951	Bunny Bait Trail Mix by Simply Balanced	511	11.1	55.6	28.9	ONB		45|0.333 cup	34j4
+0490719502313	Cinnamon Pecan Caramel Corn Clusters by Market Pantry	438	6.2	75.0	12.5	ONB		32|0.666 cup	35aj
+0492880700482	Peanut Butter Caramel Ice Cream by Simply Balanced	281	3.4	31.5	15.7	ONB		89|0.5 cup	35hj
+0492841106650	Market Pantry, Sharp Shredded Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	36e8
+0490719501637	Indulgent Snack Mix by Market Pantry	500	7.9	55.3	29.0	ONB		38|0.25 cup	1zvw
+0498981788008	Red Hots, Candy, Cinnamon by Charms Llc.	400	0.0	100.0	0.0	ONB		15|24 piece	36wp
+0492610205386	Chili Powder by Market Pantry	333	0.0	66.7	0.0	ONB		3|1 tsp	36x8
+0490712007471	Apple Cinnamon Soft Baked Breakfast Bars by Simply Balanced	324	2.7	67.6	8.1	ONB		37|1 bar	36xd
+0490710808742	Nut Clusters Vanilla by Simply Balanced	500	17.9	50.0	32.1	ONB		28|0.25 cup	37f8
+0490719502344	Holiday Drizzle Pretzel Rods by Market Pantry	500	7.1	67.9	21.4	ONB		28|1 pretzel	37t8
+0490710808780	Teriyaki Beef Jerky, Smoke by Simply Balanced	250	46.4	17.9	3.6	ONB		28|1 oz	38dr
+0490710811308	Antioxidant Fruit, Nut & Chocolate Berry Trail Mix by Simply Balanced	444	8.3	58.3	22.2	ONB		36|0.25 cup	39g9
+0492180100531	Gingerbread Mini Frosted Sugar Cookies by Target Corporation	433	3.3	70.0	13.3	ONB		30|2 cookie	39yb
+0492120400417	Mustard Spicy With Cayenne Pepper by Justin's	100	0.0	20.0	0.0	ONB		5|1 tsp	3a56
+0492841109903	Market Pantry, Mac & Cheese Blend by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	3ad2
+0490710808575	Unsalted Raw Almonds by Simply Balanced	577	19.2	23.1	50.0	ONB		26|1 pouch	3afm
+0492860300619	Club Sandwich by Archer Farms	243	14.0	20.2	12.3	ONB		292|1 sandwich	3b2s
+0492180117072	Chocolate Chip Cookies by Target Corporation	385	3.9	57.7	17.3	ONB		26|1 cookie	3b47
+0492610504090	Dark Chocolate Chunks by Market Pantry	533	6.7	46.7	40.0	ONB		15|1 tbsp	3bf8
+0490719500371	Jingle Blend Indulgent Trail Mix by Market Pantry	536	12.5	44.6	37.5	ONB		56|1 package	3c8n
+0492681200273	Beef Sirloin by Archer Farms	134	21.4	0.9	4.5	ONB		112|4 oz	3dkk
+0492163402829	Organic Shredded White Meat Chicken by Simply Balanced	153	28.2	1.2	3.5	ONB		85|3 oz	3e7h
+0490719502610	Toffee Crunch Pretzel Rods by Market Pantry	464	7.1	71.4	17.9	ONB		28|1 pretzel	3f71
+0490710819885	Extra Butter Microwave Popcorn by Simply Balanced	529	8.8	52.9	32.4	ONB		34|34 g	3f7i
+0490710811315	Trail Mix, Omega-3 Walnut, Unsalted by Simply Balanced	548	16.1	32.3	45.2	ONB		31|0.25 cup	3fhj
+0492120202769	Strawberry Fruit Spread by Justin's	237	0.0	57.9	0.0	ONB		19|1 tbsp	3fj4
+0490710808964	Lightly Salted Roasted Cashews by Simply Balanced	577	15.4	30.8	50.0	ONB		26|1 pouch	3fso
+0490710400076	Pumpkin Spice Snack Bites by Simply Balanced	467	10.0	60.0	20.0	ONB		30|5 piece	3fxb
+0492841106384	Market Pantry, Taco Blend Finely Shredded Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	3g40
+0492700600374	Bacon Wrapped Smokies With Cheese by Archer Farms	341	15.3	2.4	30.6	ONB		85|5 piece	3g4t
+0492841106803	Market Pantry, Shredded Mild Cheddar Cheese by Market Pantry	321	25.0	3.6	21.4	ONB		28|0.25 cup	3gl8
+0490711803173	Fruit-flavored Snacks, 6% Apple Juice Concentrate by Market Pantry	333	6.7	73.3	0.0	ONB		30|14 piece	3hxt
+0492860100349	Potato Chips by Archer Farms	488	7.0	60.5	25.6	ONB		43|1 package	2xcn
+0492031601262	Organic Juice Blend by Simply Balanced	45	0.0	12.0	0.0	ONB		200|1 box	3isl
+0492860300046	Chicken Caesar Salad by Archer Farms	130	11.9	3.4	7.9	ONB		177|1 salad	3jh0
+0492841106353	Shredded Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	3jjx
+0492310003299	Toasted Oats by Market Pantry	400	10.0	80.0	5.0	ONB		30|1 cup	3klc
+0492180200279	Tiramisu Jar Cake by Target Corporation	272	3.7	26.5	16.9	ONB		136|1 jar	3l2z
+0492610602321	Blanched Almond Flour by Market Pantry	600	20.0	20.0	53.3	ONB		15|2 tbsp	3lh4
+0492841106315	Market Pantry, Mexican-style Shredded Cheese by Market Pantry	393	21.4	3.6	32.1	ONB		28|0.25 cup	2x8n
+0490710603750	Organic White Cheddar Popcorn by Simply Balanced	536	10.7	53.6	32.1	ONB		28|28 g	3mnt
+0490710808469	Cashew Cranberry Almond Trail Mix by Simply Balanced	500	10.7	46.4	32.1	ONB		28|1 pouch	3mt0
+0492841106308	Market Pantry, Finely Shredded Mild Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	3n1n
+0492311009597	Coffee Creamer by Market Pantry	500	0.0	60.0	30.0	ONB		5|1 squeeze	3n2j
+0492180120614	Jack-o'-lantern Cookies by Target Corporation	486	5.7	62.9	22.9	ONB		35|2 cookie	3n9o
+0492120202776	Organic Raspberry Fruit Spread by Justin's	237	0.0	57.9	0.0	ONB		19|1 tbsp	3o3q
+0490711801131	Cherry Mixed Fruit by Market Pantry	62	0.0	15.0	0.0	ONB		113|1 cup	3odo
+0492120804727	Balsamic Vinaigrette by Justin's	333	0.0	6.7	33.3	ONB		30|2 tbsp	3oo7
+0492310001233	Market Pantry, Frosted Shredded Wheat Cereal by Market Pantry	382	9.1	81.8	1.8	ONB		55|1 cup	3owc
+0492180200712	Red Velvet Mini Bundt Cakes With Real Cream Cheese Filling by Target Corporation	427	3.7	59.8	19.5	ONB		82|1 bundt	3p4y
+0490710606492	Rosemary Kettle Cooked Potato Chips by Simply Balanced	500	7.1	60.7	25.0	ONB		28|28 g	3pfd
+0492163500679	Cranberry Sauce by Simply Balanced	186	0.0	47.1	0.0	ONB		70|0.25 cup	3pr5
+0492610405069	Organic Pancake & Waffle Mix by Market Pantry	370	10.9	67.4	5.4	ONB		46|0.3 cup	3qpp
+0492031301278	Liquid Water Enhancer by Simply Balanced	250	0.0	50.0	0.0	ONB		2|0.5 tsp	3qw6
+0492180100562	Sugar Cookies by Target Corporation	464	3.6	71.4	17.9	ONB		28|1 cookie	3rc5
+0492841106636	Market Pantry, Finely Shredded Mozzarella & Parmesan Cheese by Market Pantry	321	32.1	3.6	21.4	ONB		28|0.25 cup	3rqi
+0490710802542	Cashews, Cranberry & Almond by Simply Balanced	483	13.8	48.3	31.0	ONB		29|0.25 cup	3sqz
+0492122200039	Thin & Crispy Pizza Crust by Market Pantry	311	2.2	60.0	6.7	ONB		45|0.125 crust	3tle
+0492860100332	Potato Chips by Archer Farms	488	7.0	60.5	25.6	ONB		43|1 package	2xcn
+0492310300152	100% Pure Maple Syrup by Market Pantry	333	0.0	88.3	0.0	ONB		60|0.25 cup	3ubx
+0490712007495	Blueberry Soft Baked Breakfast Bars by Simply Balanced	324	2.7	67.6	8.1	ONB		37|1 bar	3v6t
+0492610211288	Chia Seed by Market Pantry	556	22.2	44.4	22.2	ONB		4.5|1 tsp	3v7b
+0490000066951	Soda by Jalancina	50	0.0	13.6	0.0	ONB		360|12 oz	3vfb
+0492032201072	Unsweetened Sparkling Water by Simply Balanced	0	0.0	0.0	0.0	ONB		355|1 can	1szb
+0492180515496	Berry Crunch Granola With Cranberries, Blueberries & Currants, Berry Crunch Granola by Target Corporation	455	7.3	63.6	20.0	ONB		55|0.333 cup	3vrn
+0492841106810	Market Pantry, Mexican-style Shredded Cheese by Market Pantry	393	21.4	3.6	32.1	ONB		28|0.25 cup	2x8n
+0492180200644	New York-style Cheesecake by Target Corporation	283	4.0	34.3	14.1	ONB		99|1 slice	2khd
+0490719502252	Peppermint Almonds by Market Pantry	579	10.5	44.7	42.1	ONB		38|0.25 cup	3yaa
+0492841112330	Market Pantry, Mexican-style Shredded Cheese Blend by Market Pantry	321	28.6	3.6	21.4	ONB		28|0.25 cup	3z2s
+0492122613716	Market Pantry, Picante Sauce, Mild by Market Pantry	33	0.0	6.7	0.0	ONB		30|2 tbsp	3zf3
+0492180120621	Halloween Cookie Tray by Target Corporation	455	4.5	72.7	18.2	ONB		22|1 cookie	3zns
+0490719501446	Turtle Snack Bites by Market Pantry	514	5.7	54.3	34.3	ONB		35|3 piece	40ab
+0490710808551	Balsamic Vinegar & Sea Salt Cashews by Simply Balanced	581	16.1	29.0	48.4	ONB		31|0.25 cup	40iz
+0492841112309	Market Pantry, Sharp Shredded Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	36e8
+0492610212100	Himalayan Pink Salt by Market Pantry	0	0.0	0.0	0.0	ONB		1.1|0.25 tsp	40yo
+0492880701816	Triple Chocolate Ice Cream With a Fudge Swirl Between Chocolate-flavored Wafers Sandwiches by Simply Balanced	266	4.7	45.3	7.8	ONB		64|1 sandwich	41an
+0490550301267	Cherry Candy Canes, Cherry by Market Pantry	385	0.0	100.0	0.0	ONB		13|1 piece	43gg
+0490710808506	Protein Trail Mix by Simply Balanced	500	28.6	35.7	28.6	ONB		28|0.25 cup	44kd
+0492880700499	Ice Cream by Simply Balanced	258	3.4	32.6	13.5	ONB		89|0.5 cup	44lk
+0492180230030	Coconut Cream Pie, Coconut Cream by Target Corporation	269	3.5	27.6	15.9	ONB		145|0.125 pie	44vg
+0490710801040	Yellow Kernels Popping Corn by Simply Balanced	371	11.4	74.3	4.3	ONB		35|35 g	44yr
+0492180500027	Cinnamon Rolls With Cream Cheese Icing by Target Corporation	345	5.3	48.7	15.0	ONB		113|1 roll	459o
+0492701400843	Wild Blueberries by Simply Balanced	57	0.0	13.6	0.0	ONB		140|1 cup	45s3
+0490710606331	Organic Potato Chips by Simply Balanced	536	7.1	57.1	32.1	ONB		28|28 g	46bs
+0490719502214	Deluxe Roasted Mixed Nuts With Sea Salt, With Almonds, Cashews, Brazil Nuts, Hazelnuts & Pecans by Market Pantry	607	17.9	21.4	57.1	ONB		28|28 g	46g8
+0492841102133	Market Pantry, Shredded Gouda Cheese by Market Pantry	357	25.0	3.6	28.6	ONB		28|0.25 cup	46mc
+0492841106339	Market Pantry, Low-moisture Part-skim Shredded Mozzarella Cheese by Market Pantry	321	25.0	3.6	21.4	ONB		28|0.25 cup	473h
+0492121401635	Market Pantry, Swift Mac, Macaroni & Cheese Cups by Market Pantry	379	12.1	69.0	6.9	ONB		58|1 cup	47ry
+0492100501387	Market Pantry, Dino Shaped Chicken Nuggets by Market Pantry	286	15.6	14.3	18.2	ONB		77|4 piece	4969
+0492180100500	Cake Bites by Target Corporation	429	3.6	60.7	21.4	ONB		28|2 cookie	49jz
+0492841106681	Market Pantry, Low Moisture Part-skim Mozzarella Shredded Cheese by Market Pantry	321	25.0	3.6	21.4	ONB		28|0.25 cup	49lw
+0492180200675	Chocolate Cake With Frosting, Chocolate by Target Corporation	430	3.8	63.3	17.7	ONB		79|0.067 cake	49v3
+0490711811543	Mixed Berry Fruit-flavored Snacks by Market Pantry	304	4.3	73.9	0.0	ONB		23|1 pouch	31qn
+0492880701762	Fat Free Fudge Bars by Simply Balanced	95	4.0	20.3	0.0	ONB		74|2 bar	4a4c
+0492610504083	Semi-sweet Chocolate Chips by Market Pantry	533	6.7	60.0	33.3	ONB		15|1 tbsp	4auj
+0492841112972	Market Pantry, Shredded Sharp Cheddar Cheese by Market Pantry	321	25.0	3.6	21.4	ONB		28|0.25 cup	4bl0
+0490710808896	Caramel Cashew Trail Mix by Simply Balanced	500	10.7	53.6	28.6	ONB		28|1 pouch	4cbw
+0490550301243	Hot Cocoa Candy Canes, Hot Cocoa by Market Pantry	385	0.0	100.0	0.0	ONB		13|3 piece	4cuf
+0492120203704	No Stir Almond Butter by Justin's	594	18.8	21.9	50.0	ONB		32|2 tbsp	4cx2
+0492180117065	Chocolate Candy Cookies by Target Corporation	385	3.9	57.7	17.3	ONB		26|1 cookie	4d5r
+0492841106377	Shredded Colby Jack Cheese by Market Pantry	393	21.4	3.6	32.1	ONB		28|0.25 cup	4dub
+0492311402978	Simply Balanced, Organic Instant Oatmeal, Maple Brown Sugar by Market Pantry	375	7.5	72.5	5.0	ONB		40|1 packet	4dvs
+0490719501484	Market Pantry, Festive Shapes Fruit Snacks, Mixed Fruit by Market Pantry	323	6.5	74.2	0.0	ONB		31|11 piece	4dyc
+0492311014805	Light Roast Instant Coffee by Market Pantry	419	16.1	67.7	9.7	ONB		31|1 packet	4ena
+0492716507131	Starbucks, Doubleshot Energy, Energy Coffee Beverage by Starbucks	47	0.0	7.7	0.6	ONB		443|15 oz	4eog
+0492163500631	Mashed Potatoes by Simply Balanced	186	1.4	19.3	11.4	ONB		140|0.5 cup	4eq1
+0490719501620	Roasted Jumbo Cashews With Sea Salt by Market Pantry	571	16.1	28.6	48.2	ONB		56|1 package	4eve
+0492860300541	Caesar Chicken Salad by Archer Farms	177	7.4	7.1	13.1	ONB		283|1 container	4f0n
+0492031601255	100% Juice by Simply Balanced	50	0.0	12.5	0.0	ONB		200|1 box	4f2e
+0490711802107	Organic Fruit Pouches by Market Pantry	67	0.0	16.7	0.0	ONB		90|1 pouch	4fa2
+0492610205485	Crystallized Ginger by Market Pantry	429	0.0	85.7	0.0	ONB		3.5|1 tsp	4fhw
+0490000044836	Tomato Jam by Jalancina	267	0.0	66.7	0.0	ONB		15|1 tbsp	4flw
+0490711803999	Organic Fruit Pouches by Market Pantry	67	0.0	16.7	0.0	ONB		90|1 pouch	4fa2
+0492841106360	Low-moisture Part-skim Mozzarella Shredded Cheese by Market Pantry	321	25.0	3.6	21.4	ONB		28|0.25 cup	4g56
+0490550313437	Target Corporation, Mini Candy Canes, Peppermint by Market Pantry	385	0.0	100.0	0.0	ONB		13|3 piece	4gdp
+0492860300244	Buffalo-style Chicken Wrap by Archer Farms	180	8.8	19.4	6.7	ONB		283|1 wrap	4gu0
+0492180200651	Triple Chocolate Cheesecake by Target Corporation	292	5.3	38.0	14.2	ONB		113|1 slice	4hz2
+0492610203054	Chili Powder by Market Pantry	333	0.0	66.7	0.0	ONB		3|1 tsp	36x8
+0492031404924	Salted Caramel Apple Cider by Simply Balanced	46	0.0	12.1	0.0	ONB		240|8 fl oz	4ijw
+0490712007884	Organic Fruit & Grain Bars by Simply Balanced	351	2.7	67.6	8.1	ONB		37|1 bar	4iy8
+0492716500385	Frappuccino Chilled Coffee Drink by Starbucks	73	2.4	13.1	1.1	ONB		411|1 bottle	4jr4
+0492880700512	Frozen Yogurt by Simply Balanced	200	3.1	36.9	4.6	ONB		65|0.5 cup	4k3o
+0492840400674	Orange Peach Mango Juice by Simply Balanced	50	0.4	12.1	0.0	ONB		240|8 fl oz	4kc9
+0490711801117	Mandarin Oranges Cups of Whole Fruit Segments Packed in Light Syrup by Market Pantry	62	0.0	15.0	0.0	ONB		113|1 cup	4kf3
+0490711801155	Diced Peaches by Market Pantry	24	0.0	5.7	0.0	ONB		106|1 cup	4kxx
+0492700600398	Puff Pastry Wrapped Mini Uncured Beef Hot Dogs by Archer Farms	324	8.1	21.6	23.0	ONB		74|3 piece	4lhn
+0490719501415	Dark Chocolate Sea Salt Caramel Snack Bites by Market Pantry	481	7.4	51.8	33.3	ONB		27|3 piece	4m93
+0492120805632	Honey Mustard Lite Dressing by Justin's	233	0.0	23.3	13.3	ONB		30|2 tbsp	4n22
+0492120403210	Barbecue Sauce by Justin's	189	0.0	46.0	0.0	ONB		37|2 tbsp	4n5y
+0492180230023	Lemon Meringue Pie, Lemon Meringue by Target Corporation	233	1.7	35.0	9.2	ONB		120|120 g	4nji
+0492120401827	Yellow Mustard by Justin's	0	0.0	0.0	0.0	ONB		5|1 tsp	4nst
+0492860500125	Cinnamon Graham Crispy Treat by Archer Farms	450	2.5	90.0	10.0	ONB		40|1.4 oz	4nul
+0490710802658	Roasted Chickpea Snack by Simply Balanced	464	17.9	57.1	21.4	ONB		28|0.25 cup	1mgj
+0490711802305	Mixed Berry Fruit-flavored Snacks by Market Pantry	304	4.3	73.9	0.0	ONB		23|1 pouch	31qn
+0492180112336	Frosted Sugar Cookies by Target Corporation	421	2.6	68.4	15.8	ONB		38|1 cookie	4p5o
+0492841106544	Medium Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.063 pkg	4pa0
+0490550215199	Crunchy & Chewy Gummies Candy by Market Pantry	375	0.0	92.5	0.0	ONB		40|17 piece	4pms
+0492031601279	100% Organic Juice by Simply Balanced	45	0.0	12.0	0.0	ONB		200|1 box	4qrc
+0492841106346	Market Pantry, Colby Jack Shredded Cheese by Market Pantry	393	21.4	3.6	32.1	ONB		28|0.25 cup	4qxk
+0490711801124	Mandarin Oranges by Market Pantry	62	0.0	15.0	0.0	ONB		113|1 cup	25m3
+0492860300558	Cobb Salad With Chicken & Bacon by Archer Farms	171	8.9	3.8	12.3	ONB		292|1 container	4rci
+0490711811574	Mixed Fruit, Fruit-flavored Snacks by Market Pantry	304	4.3	73.9	0.0	ONB		23|1 pouch	25ep
+0492031301254	Liquid Water Enhancer by Simply Balanced	250	0.0	50.0	0.0	ONB		2|0.5 tsp	3qw6
+0492120803300	Light Mayonnaise by Justin's	233	0.0	6.7	23.3	ONB		15|1 tbsp	4s0v
+0490719502221	Roasted Pistachios With Sea Salt by Market Pantry	571	21.4	28.6	42.9	ONB		28|28 g	4syw
+0492860300381	Thai-style Chicken Wrap by Archer Farms	235	9.7	23.9	10.5	ONB		247|1 wrap	4t5e
+0492841106513	Medium Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.063 pkg	4pa0
+0490710807899	Microwave Kettle Corn Popcorn by Simply Balanced	500	8.8	52.9	29.4	ONB		34|34 g	4ten
+0490710808988	Unsalted Raw Mixed Nuts by Simply Balanced	577	19.2	23.1	50.0	ONB		26|1 pouch	4tkg
+0492180200255	Carrot Cream Cheese, Jar Cake With Walnuts & Raisins by Target Corporation	354	3.4	45.6	17.7	ONB		147|1 jar	4twb
+0492120206859	Hazelnut Butter Blend, Chocolate by Justin's	562	12.5	37.5	43.8	ONB		32|32 g	3y6f
+0492841016508	Lowfat Yogurt by Market Pantry	90	5.0	15.0	1.5	ONB		100|1 pouch	4vdw
+0492880701786	Vanilla Ice Cream Cone Topped With Chocolate-flavored Coating, Peanuts and Mini Sundae Cone Pieces by Simply Balanced	333	4.6	37.9	19.5	ONB		87|2 cone	4vgt
+0492032201058	Unsweetened Sparkling Water by Simply Balanced	0	0.0	0.0	0.0	ONB		355|1 can	1szb
+0490710808513	Chocolate Peanut Pretzel Snack Bites by Simply Balanced	500	12.5	53.1	28.1	ONB		32|4 piece	4vz3
+0492701400836	Organic Mango Chunks by Simply Balanced	64	0.7	17.1	0.0	ONB		140|1 cup	4w2d
+0492311300601	Lightly Sweetened Cereal by Market Pantry	367	6.7	83.3	1.7	ONB		30|1 cup	4wqc
+0492841108548	Mozzarella Cheese by Market Pantry	321	25.0	3.6	32.1	ONB		28|28 g	4yd6
+0492610300463	Nonstick Coconut Oil Cooking Spray by Market Pantry	0	0.0	0.0	0.0	ONB		0.2|0.333 sec	4yjw
+0492031600210	Iced Pops by Simply Balanced	47	0.0	11.6	0.0	ONB		43|1 pop	4zgw
+0490710907681	Cookies by Simply Balanced	486	5.7	65.7	25.7	ONB		35|2 cookie	4zrm
+0492311024033	Apple Cider by Market Pantry	389	0.0	94.4	0.0	ONB		18|18 g	501u
+0497514117025	Hills Bros, Cappuccino Drink Mix, English Toffee by Hills Bros.	444	7.4	70.4	16.7	ONB		27|27 g	1tnp
+0492860500033	Monster Cookie, Monster by Archer Farms	464	7.1	57.1	21.4	ONB		28|0.333 cookie	518r
+0492860100301	Traditional Potato Chips by Archer Farms	512	7.0	58.1	27.9	ONB		43|1 package	51yd
+0492180200668	Vanilla Cake With Vanilla Bean Frosting by Target Corporation	422	2.4	62.6	18.1	ONB		83|0.063 cake	52ep
+0492840400681	Orange Strawberry Banana Juice by Simply Balanced	50	0.4	12.5	0.0	ONB		240|8 fl oz	52fe
+0492180200262	Chocolate Peanut Butter Jar Cake by Target Corporation	327	4.9	30.2	21.0	ONB		162|1 jar	53q1
+0492841109804	Pepper Jack Cheese by Market Pantry	357	25.0	0.0	28.6	ONB		28|1 oz	1q1e
+0492123006364	Sliced Bamboo Shoots by Simply Balanced	53	3.5	9.4	0.0	ONB		85|3 oz	54eg
+0492840400988	100% Orange Juice by Simply Balanced	46	0.8	10.8	0.0	ONB		240|8 fl oz	2qml
+0492123404108	Simply Balanced, Garlic and Chive Farro & Whole Wheat Orzo by Simply Balanced	326	13.0	69.6	0.0	ONB		46|46 g	54zs
+0492163301085	Thai Sweet Chili Hummus by Simply Balanced	214	3.6	17.9	14.3	ONB		28|2 tbsp	55r9
+0492860300572	Apple Walnut Salad With Chicken by Archer Farms	169	5.5	13.3	10.2	ONB		255|1 container	55tj
+0492841109897	Market Pantry, Triple Cheddar Shredded Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	5681
+0490710907704	Cookies With Quinoa by Simply Balanced	514	8.6	57.1	28.6	ONB		35|2 cookie	56h6
+0492880701748	Sundae Cones by Simply Balanced	322	4.6	40.2	16.1	ONB		87|1 cone	56j0
+0490710400953	Caramel Corn With Apple Slices by Simply Balanced	467	6.7	83.3	13.3	ONB		30|0.666 cup	56mf
+0490710400892	Pumpkin Spice Glazed Pecans by Simply Balanced	621	6.9	34.5	51.7	ONB		29|0.25 cup	56rx
+0492311300618	Frosty Flakes by Market Pantry	379	3.5	89.7	0.0	ONB		29|0.75 cup	57oo
+0490710819892	Butter Microwave Popcorn by Simply Balanced	529	8.8	52.9	29.4	ONB		34|34 g	57r7
+0492880701717	Ice Cream Bites by Simply Balanced	410	7.7	29.5	30.8	ONB		78|2 piece	1xch
+0492123802430	Market Pantry, Elbow, Corn & Rice Pasta Blend by Simply Balanced	357	5.4	80.4	1.8	ONB		56|0.5 cup	582y
+0492123404092	Simply Balanced, Herb Medley Bulgur & Whole Wheat Orzo by Simply Balanced	333	12.5	70.8	1.0	ONB		48|48 g	5846
+0492610208738	Himalayan Pink Salt by Market Pantry	0	0.0	0.0	0.0	ONB		1.1|0.25 tsp	40yo
+0490719501026	Deluxe Roasted Mixed Nuts by Market Pantry	607	17.9	19.6	57.1	ONB		56|1 package	5alz
+0490710808612	Honey Barbecue Seasoned Cashews by Simply Balanced	581	16.1	29.0	48.4	ONB		31|0.25 cup	5b1t
+0492610205379	Celery Salt by Market Pantry	0	0.0	0.0	0.0	ONB		3|1 tsp	5bxv
+0492841106674	Market Pantry, Italian-style Finely Shredded Cheese by Market Pantry	321	25.0	3.6	21.4	ONB		28|0.25 cup	5c1v
+0492122613730	Market Pantry, Picante Sauce, Hot by Market Pantry	33	0.0	6.7	0.0	ONB		30|2 tbsp	5c6y
+0492841109835	Natural Cheese Parmesan by Market Pantry	393	32.1	3.6	25.0	ONB		28|28 g	5cb5
+0492860300077	Chicken Caesar Wrap by Archer Farms	259	11.4	21.2	14.1	ONB		255|1 wrap	5cgc
+0492841112316	Market Pantry, Reduced Fat Shredded Mozzarella Cheese by Market Pantry	250	28.6	3.6	14.3	ONB		28|0.25 cup	5cju
+0492311009610	Coffee Creamer by Market Pantry	500	0.0	60.0	30.0	ONB		5|1 squeeze	3n2j
+0492120804222	Annie's Naturals, Organic Cowgirl Ranch Dressing by Justin's	367	3.3	10.0	36.7	ONB		30|2 tbsp	5ddv
+0492860500026	Sugar Cookie by Archer Farms	424	4.7	60.0	17.6	ONB		85|1 cookie	5dm4
+0492180100517	Sugar Cookies by Target Corporation	464	3.6	71.4	17.9	ONB		28|1 cookie	3rc5
+0492701100767	Italian-style Lasagna With Meat Sauce by Simply Balanced	130	7.4	15.4	4.7	ONB		215|1 cup	5ew8
+0490710606348	Organic Potato Chips, Barbecue by Simply Balanced	536	7.1	57.1	32.1	ONB		28|28 g	5fm7
+0492716500859	Chilled Coffee Drink by Starbucks	71	2.2	12.9	1.1	ONB		411|1 bottle	5fyf
+0492180101286	Chocolate Chip Mini Cookies, Chocolate Chip by Target Corporation	438	3.1	62.5	18.8	ONB		32|3 cookie	5g9s
+0498981725003	Soft & Chewy Candy, Waterlemon by Charms Llc.	375	0.0	92.5	0.0	ONB		40|11 piece	5gq9
+0498981606005	Tangy Candy by Charms Llc.	400	0.0	86.7	0.0	ONB		15|13 piece	5hu5
+0492120204251	Extra Crunchy Peanut Butter by Justin's	562	21.9	18.8	46.9	ONB		32|2 tbsp	5ibw
+0490550309102	Peppermint Candy Cones by Market Pantry	357	0.0	100.0	0.0	ONB		14|1 piece	5jqw
+0492311402961	Simply Balanced, Organic Instant Oatmeal, Apple Cinnamon by Market Pantry	375	10.0	75.0	3.8	ONB		40|1 packet	5juj
+0490550209587	Cinnamon Imperials Candy by Market Pantry	389	0.0	94.4	0.0	ONB		18|44 piece	5k21
+0492880701809	Peanut Butter Ice Cream With a Layer of Caramel and Peanuts Covered in a Chocolate-flavored Coating Candy Bars, Ice Cream by Simply Balanced	388	6.7	32.8	26.9	ONB		134|3 bar	5klu
+0492860500149	Chocolate Mint Chip Cookie by Archer Farms	464	3.6	64.3	21.4	ONB		28|0.333 cookie	5kvf
+0492701400874	Organic Cherries & Berries Fruit Blend by Simply Balanced	50	0.7	12.1	0.0	ONB		140|1 cup	5mag
+0490712007877	Organic Fruit & Grain Bars by Simply Balanced	351	2.7	67.6	8.1	ONB		37|1 bar	4iy8
+0490550301168	Peppermint Candy Canes, Peppermint by Market Pantry	385	0.0	100.0	0.0	ONB		13|1 piece	5niv
+0492860500132	S'mores Crispy Treat by Archer Farms	450	2.5	90.0	10.0	ONB		40|1.4 oz	5nnb
+0490711803166	Mixed Fruit-flavored Snacks by Market Pantry	333	3.3	73.3	0.0	ONB		30|14 piece	5oow
+0492311303893	Granola With Marshmallow Pieces & Chocolate Chunks by Market Pantry	436	9.1	74.6	12.7	ONB		55|0.667 cup	5oqd
+0490550301175	Peppermint Candy Canes, Peppermint by Market Pantry	385	0.0	100.0	0.0	ONB		13|1 piece	5niv
+0490710400908	Pumpkin Spice Glazed Pepitas by Simply Balanced	531	21.9	34.4	37.5	ONB		32|0.25 cup	5pnr
+0492840400698	Organic Juice From Concentrate, Pineapple Orange by Simply Balanced	50	0.4	12.9	0.0	ONB		240|8 fl oz	5q6y
+0492681200204	Chicken Breast Strips by Archer Farms	107	19.6	0.9	2.2	ONB		112|4 oz	5rl2
+0492610700584	Red Seedless Grapes Freeze Dried Fruit by Market Pantry	393	3.6	92.9	0.0	ONB		56|1 package	5smb
+0492120404354	Sauce by Justin's	118	0.0	23.5	0.0	ONB		17|1 tbsp	5sr5
+0490710606515	Kettle Cooked Potato Chips by Simply Balanced	500	7.1	60.7	25.0	ONB		28|28 g	5td9
+0492180500072	Oats and Chocolate Chewy Granola Bars by Target Corporation	367	6.7	56.7	15.0	ONB		30|1 bar	5tf0
+0492122613723	Market Pantry, Medium Picante Sauce by Market Pantry	33	0.0	6.7	0.0	ONB		30|2 tbsp	5tze
+0490710802672	Roasted Chickpea Snack by Simply Balanced	464	17.9	57.1	21.4	ONB		28|0.25 cup	1mgj
+0490710819908	Microwave Popcorn by Simply Balanced	441	11.8	82.4	7.3	ONB		34|34 g	5uxb
+0490550237771	Peppermint Starlight Mints Hard Candy by Market Pantry	400	0.0	100.0	0.0	ONB		15|3 piece	2631
+0490710808698	Nut & Fruit Clusters by Simply Balanced	464	14.3	53.6	28.6	ONB		28|0.25 cup	5xaa
+0492123802843	Simply Balanced, Multigrain Fusilli Pasta With Quinoa by Simply Balanced	357	7.1	80.4	1.8	ONB		56|56 g	5xh7
+0492880701823	Mint Ice Cream With Chocolate-flavored Chips Between Chocolate Chip Cookies Sandwiches by Simply Balanced	312	4.2	42.7	14.6	ONB		96|1 sandwich	5y43
+0492180500591	Chocolate Chip Mini Muffins by Target Corporation	482	5.4	51.8	28.6	ONB		56|2 muffin	5yg5
+0492610300562	Nonstick Olive Oil Cooking Spray by Market Pantry	0	0.0	0.0	0.0	ONB		0.2|0.333 sec	n2m
+0492716507124	Doubleshot Energy Coffee Beverage by Starbucks	45	2.3	7.5	0.6	ONB		443|15 oz	uyh
+0492860300336	Celery & Carrots by Archer Farms	92	0.6	5.5	7.4	ONB		163|1 package	vdy
+0492880701779	Ice Cream Bars by Simply Balanced	263	4.2	30.5	14.7	ONB		95|1 bar	vta
+0490711811536	Fruit-flavored Snacks by Market Pantry	304	0.0	73.9	0.0	ONB		23|1 pouch	vyo
+0490710808940	Unsalted Omega-3 Walnut Trail Mix by Simply Balanced	536	14.3	32.1	42.9	ONB		28|1 pouch	wm9
+0497514111023	Cappuccino Drink Mix by Hills Bros	417	0.0	66.7	16.7	ONB		12|2 tbsp	wts
+0492860300060	Chef Salad by Archer Farms	118	7.3	3.2	9.1	ONB		220|1 salad	x0l
+0492841106629	Market Pantry, Shredded Cheddar Jack Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	y30
+0498981726000	Soft & Chewy Candy by Charms Llc.	357	0.0	85.7	0.0	ONB		42|7 piece	y35
+0492716500842	Starbucks, Frappuccino, Chilled Coffee Drink , Mocha by Starbucks	63	2.2	11.4	1.1	ONB		411|1 bottle	yrn
+0490710808483	Peanut Butter Monster Trail Mix by Simply Balanced	514	14.3	48.6	31.4	ONB		35|1 pouch	yyx
+0490719501286	Rudolph's Mix, Indulgent Snack Mix by Market Pantry	482	7.1	67.9	23.2	ONB		56|1 package	10iy
+0490710606430	Sea Salt & Cracked Pepper Kettle Cooked Potato Chips by Simply Balanced	500	7.1	60.7	25.0	ONB		28|	10np
+0492180100555	Mint Chip Frosted Sugar Cookies by Target Corporation	421	2.6	71.0	15.8	ONB		38|1 cookie	11b1
+0492700000198	Moroccan Inspired Quinoa & Kale Blend by Archer Farms	99	2.8	15.5	4.2	ONB		142|0.5 pkg	11rh
+0490550237733	Cinnamon Bears Chewy Candy by Market Pantry	326	0.0	83.7	0.0	ONB		43|5 piece	11yi
+0490710807318	Monster Trail Mix by Simply Balanced	486	11.4	54.3	25.7	ONB		35|1 pouch	12cx
+0492123802850	Simply Balanced, Organic Brown Rice Spaghetti Pasta by Simply Balanced	339	7.1	73.2	2.7	ONB		56|0.167 pkg	13c1
+0492610602345	Whole Wheat Flour by Market Pantry	343	14.3	71.4	1.4	ONB		35|0.25 cup	14el
+0492310003282	Lightly Sweetened Corn & Whole Wheat Flake Cereal Clusters, Honey & Oat, Almonds by Market Pantry	400	6.7	80.0	5.0	ONB		30|0.75 cup	14if
+0492880700505	Simply Balanced, Fruit Juice Bar, Mango by Simply Balanced	119	0.0	31.0	0.0	ONB		84|1 bar	14pm
+0490711803036	Fruit-flavored Snacks by Market Pantry	304	0.0	73.9	0.0	ONB		23|1 pouch	vyo
+0492841112347	Market Pantry, Finely Shredded Cheddar Jack Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	15yo
+0492180200699	Cookies & Creme Cake, Cookies & Creme by Target Corporation	387	4.0	54.7	16.0	ONB		75|0.071 cake	17t5
+0492710201332	Organic Peach Tea by Xingtea	20	0.0	4.9	0.0	ONB		507|1.06 pt	180i
+0492860300565	Chef Salad by Archer Farms	118	7.3	3.2	9.1	ONB		220|1 salad	x0l
+0492311402985	Simply Balanced, Organic Instant Oatmeal, Triple Berry by Market Pantry	375	10.0	75.0	3.8	ONB		40|1 packet	19cb
+0492123802447	Market Pantry, Spaghetti by Simply Balanced	357	5.4	80.4	1.8	ONB		56|2 oz	19tf
+0492123400063	Organic Quinoa by Simply Balanced	356	13.3	60.0	5.6	ONB		45|0.25 cup	1a1z
+0492841016522	1.5% Milkfat Lowfat Yogurt Pouches by Market Pantry	90	5.0	15.0	1.5	ONB		100|1 pouch	1aav
+0492180200682	Red Velvet Cake With Real Cream Cheese Frosting by Target Corporation	429	3.9	54.6	22.1	ONB		77|0.067 cake	1b57
+0492841109910	Market Pantry, Shredded Mozzarella & Provolone Cheese by Market Pantry	321	28.6	3.6	25.0	ONB		28|0.25 cup	1blf
+0492123404085	Simply Balanced, Soy Ginger Farro & Whole Wheat Orzo by Simply Balanced	326	13.0	67.4	1.1	ONB		46|	1cce
+0492841106537	Monterey Jack Cheese by Market Pantry	357	25.0	0.0	28.6	ONB		28|0.063 pkg	1cij
+0492122200015	Pizza Sauce With Organic Tomato, Basil & Parsley, Pizza Sauce by Market Pantry	56	1.6	8.1	2.4	ONB		62|0.25 cup	1cur
+0492841106421	Colby Jack Cheese by Market Pantry	393	21.4	3.6	32.1	ONB		28|1 oz	1d2p
+0492123802416	Market Pantry, Corn & Rice Penne Pasta Blend by Simply Balanced	357	5.4	80.4	1.8	ONB		56|	1dbb
+0490719501910	White Chocolate Peppermint, Caramel Corn Clusters by Market Pantry	500	6.2	65.6	21.9	ONB		32|0.67 cup	1dno
+0492681200211	Teriyaki Beef Sirloin Strips by Archer Farms	143	18.8	6.2	4.0	ONB		112|4 oz	1f5l
+0490719502603	White Drizzle Pretzel Rods by Market Pantry	464	7.1	71.4	17.9	ONB		28|1 pretzel	1fa6
+0490710400960	Pumpkin Spice Caramel Corn by Simply Balanced	483	6.9	79.3	13.8	ONB		29|0.667 cup	1flb
+0492841106827	Market Pantry, Shredded Mozzarella Cheese by Market Pantry	250	28.6	3.6	14.3	ONB		28|0.25 cup	1fpe
+0490710808759	Original Grass-fed Beef Jerky by Simply Balanced	250	46.4	17.9	3.6	ONB		28|1 oz	1frv
+0492311303138	Apple Cider Granola by Market Pantry	436	9.1	72.7	12.7	ONB		55|0.67 cup	1fsm
+0492700000143	Roasted Sweet Potato, Kale & Cranberry by Archer Farms	106	2.4	21.2	2.4	ONB		85|0.5 cup	1fyb
+0492610203672	Steak Seasoning Spice Blend by Market Pantry	250	0.0	50.0	0.0	ONB		2|1 tsp	1g2j
+0490550311679	Target, Candy Canes, Hot Cocoa by Market Pantry	357	0.0	100.0	0.0	ONB		14|1 piece	1gq5
+0492710201349	Organic Half Tea & Half Lemonade by Xingtea	20	0.0	4.9	0.0	ONB		507|1.06 pt	1gyw
+0492710202469	Green Tea and Ginseng by Xingtea	25	0.0	6.7	0.0	ONB		240|8 oz	1hv1
+0492610127404	White Hamburger Buns by Market Pantry	279	9.3	58.1	2.3	ONB		43|1 bun	1i9s
+0492841106575	Sharp Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|1 oz	1kgd
+0492610301590	Nonstick Baking Cooking Spray by Market Pantry	0	0.0	0.0	0.0	ONB		0.2|0.333 sec	1khx
+0492120402961	Harissa Mild Moroccan Red Pepper Sauce by Justin's	67	0.0	6.7	3.3	ONB		15|1 tbsp	1l3a
+0492311014812	Instant Coffee by Market Pantry	419	12.9	71.0	6.5	ONB		31|1 packet	1lip
+0492841106445	Monterey Jack Cheese by Market Pantry	357	25.0	0.0	28.6	ONB		28|0.063 pkg	1cij
+0492841108333	Sharp Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|1 oz	1kgd
+0492312101757	Chunk Light Tuna In Water by StarKist	95	23.0	0.0	0.7	ONB	pouch	74|2.6 oz	jd9
+0490711802299	Fruit-flavored Snacks by Market Pantry	304	0.0	73.9	0.0	ONB		23|1 pouch	vyo
+0492715501345	Energy Drink by Rockstar	53	0.0	13.3	0.0	ONB		473|	s6c
+0490711803029	Fruit-flavored Snacks by Market Pantry	304	0.0	73.9	0.0	ONB		23|1 pouch	vyo
+0492841106469	Sharp Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|1 oz	1kgd
+0490711802848	Fruit-flavored Snacks by Market Pantry	304	0.0	73.9	0.0	ONB		23|1 pouch	vyo
+0492841106698	Market Pantry, Finely Shredded Cheddar Jack Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|0.25 cup	15yo
+0498981712003	Soft & Chewy Candy by Charms Llc.	357	0.0	85.7	0.0	ONB		42|7 piece	y35
+0492841106506	Sharp Cheddar Cheese by Market Pantry	393	25.0	3.6	32.1	ONB		28|1 oz	1kgd
+0497514113027	Cappuccino Drink Mix by Hills Bros	417	0.0	66.7	16.7	ONB		12|2 tbsp	wts

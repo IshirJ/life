@@ -1,0 +1,11 @@
+0945027848030	Spring Roll Skin by Panda Brand	329	8.0	72.0	0.8	ONB		85|85 g	1tqs
+0949227288450	Merrilily Garden, Dill Pickles, Sweet & Crunchy by Merrilily Gardens	117	0.0	33.3	0.0	ONB		30|2 tbsp	2ema
+0945027848023	Spring Roll Skin by Panda Brand	329	8.0	72.0	0.8	ONB		85|85 g	1tqs
+0949227288528	Merrilily Gardens, Hot & Crunchy Dill Pickle by Merrilily Gardens	117	0.0	30.0	0.0	ONB		30|2 tbsp	3t79
+0942497093076	Weis, Greek Nonfat Yogurt, Plain by Weis	53	10.0	4.0	0.0	ONB		150|150 g	427h
+0942321080005	Wish-bone, Balsamic Italian Vinaigrette Dressing by Wish-Bone	233	0.0	13.3	20.0	ONB		30|2 tbsp	4hf3
+0949227288214	Merrilily Gardens, Kicken Dill Beans by Merrilily Gardens	33	0.0	6.7	0.0	ONB		30|2 bean	4qh2
+0941868200341	Gusto, Pufuleti Salted Corn Puffs by Gusto	464	7.1	67.9	21.4	ONB		28|1 oz	4u67
+0942100060051	Pomegranate Fruit Paste by Rutherford & Meyer	367	0.0	73.3	6.7	ONB		6|6 g	5r31
+0947761442284	Feta Cheese by Lipari	286	17.9	3.6	21.4	ONB		28|1 oz	19wu
+0942497038251	Weis, Classic Bagels, Onion by Weis	246	8.8	54.4	0.0	ONB		57|2 oz	1d1v

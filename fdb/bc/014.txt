@@ -1,0 +1,14 @@
+0142153973791	Lemonade by Stewart Bros.	38	0.0	9.8	0.0	ONB		236|8 oz	2dgf
+0146258351034	Lesley Elizabeth Inc., Pepper & Garlic Seasoned Sea Salt by Lesley Elizabeth Inc.	0	0.0	0.0	0.0	ONB		0.9|0.25 tsp	2yvi
+0142486605130	Chocolate Chip Granola Bar by Grab 1	323	6.5	61.3	9.7	ONB		31|1 bar	3zad
+0146258100038	Lesley Elizabeth Inc., Sundried Tomato Oil by Lesley Elizabeth Inc.	800	0.0	0.0	93.3	ONB		15|1 tbsp	41g2
+0146258142045	Oil by Lesley Elizabeth Inc.	867	0.0	0.0	93.3	ONB		15|1 tbsp	4256
+0142921787858	Amazonas, Golden Ground Palillo Turmeric by Amazonas	0	0.0	0.0	0.0	ONB		0.8|0.25 tsp	49k9
+0146258100021	Basil & Garlic Oil by Lesley Elizabeth Inc.	733	0.0	6.7	80.0	ONB		15|1 tbsp	4dq0
+0142486201752	Protein Bar by Grab 1	404	21.3	55.3	10.6	ONB		47|1 bar	5bwu
+0146258300032	Lemony Dill Seasoning by Lesley Elizabeth Inc.	312	0.0	62.5	0.0	ONB		1.6|1 tsp	5rkg
+0146258100014	Lesley Elizabeth Inc., Mediterranean Herb Oil by Lesley Elizabeth Inc.	733	0.0	6.7	80.0	ONB		15|1 tbsp	5rnk
+0145897852346	Guava & Cheese Pie by Mily's Crackers	397	4.0	55.6	17.5	ONB		126|0.25 pie	wol
+0142486201608	Nutrition Bar by Grab 1	415	21.3	61.7	9.6	ONB		47|1.75 oz	wrj
+0141331026182	Jasmine White Rice by Goya	356	6.7	77.8	0.0	ONB		45|0.25 cup	1cg8
+0142486201592	Nutrition Bar by Grab 1	415	21.3	61.7	9.6	ONB		47|1.75 oz	wrj
