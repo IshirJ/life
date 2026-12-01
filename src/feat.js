@@ -217,7 +217,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('[data-caf],[data-cafundo],[data-wakeup],[data-wakesave],[data-wakeclear],[data-crowd],[data-crowdset],[data-kbview],[data-kbmv]');if(!b)return;
   e.stopImmediatePropagation();e.preventDefault();const d=b.dataset,keep=()=>{const y=SC.scrollTop;render(false);SC.scrollTop=y};
   if(d.caf){const[n,mg]=d.caf.split('|');cafLog().push({id:uid(),at:Date.now(),mg:+mg,name:n});save();tick();keep();toast(`${n} logged · ${mg} mg`);return}
-  if(d.cafundo!==undefined){const L=cafLog();L.sort((a,b)=>a.at-b.at);const x=L.pop();save();keep();if(x)toast(`Removed ${x.name}`);return}
+  if(d.cafundo!==undefined){const L=cafLog();L.sort((a,b)=>a.at-b.at);const x=L.pop();save();keep();if(x)toastAct(`Removed ${x.name}`.slice(0,60),'Undo',()=>{cafLog().push(x);save();tick();keep()});return}
   if(d.wakeup!==undefined){const h=new Date().getHours();if(d.wakeup==='edit'||wakeToday()||h<3||h>=14){wakeAsk();return}
     wakeLog()[today()]=nowT();save();keep();toast(`Woke at ${fmtT(nowT())} — today’s windows updated`);return}
   if(d.wakesave!==undefined){const v=(($('#wkT')||{}).value||'').trim();if(!/^\d{1,2}:\d{2}$/.test(v)){toast('Pick a time');return}

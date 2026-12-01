@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=241';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=242';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -6085,7 +6085,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('[data-caf],[data-cafundo],[data-wakeup],[data-wakesave],[data-wakeclear],[data-crowd],[data-crowdset],[data-kbview],[data-kbmv]');if(!b)return;
   e.stopImmediatePropagation();e.preventDefault();const d=b.dataset,keep=()=>{const y=SC.scrollTop;render(false);SC.scrollTop=y};
   if(d.caf){const[n,mg]=d.caf.split('|');cafLog().push({id:uid(),at:Date.now(),mg:+mg,name:n});save();tick();keep();toast(`${n} logged · ${mg} mg`);return}
-  if(d.cafundo!==undefined){const L=cafLog();L.sort((a,b)=>a.at-b.at);const x=L.pop();save();keep();if(x)toast(`Removed ${x.name}`);return}
+  if(d.cafundo!==undefined){const L=cafLog();L.sort((a,b)=>a.at-b.at);const x=L.pop();save();keep();if(x)toastAct(`Removed ${x.name}`.slice(0,60),'Undo',()=>{cafLog().push(x);save();tick();keep()});return}
   if(d.wakeup!==undefined){const h=new Date().getHours();if(d.wakeup==='edit'||wakeToday()||h<3||h>=14){wakeAsk();return}
     wakeLog()[today()]=nowT();save();keep();toast(`Woke at ${fmtT(nowT())} — today’s windows updated`);return}
   if(d.wakesave!==undefined){const v=(($('#wkT')||{}).value||'').trim();if(!/^\d{1,2}:\d{2}$/.test(v)){toast('Pick a time');return}
@@ -7492,6 +7492,16 @@ li.row.lvr:not(.rmd) .lvt{margin-top:4px}
 .hicog svg{width:17px;height:17px}
 .hring>span svg.i,.hico svg.i{width:18px;height:18px}
 .hsugg .chip svg.i{width:15px;height:15px;vertical-align:-3px}
+</style>`);
+
+/* v242: UX pass from Laws of UX / NN/g: 44px touch targets, undo on caffeine removal */
+document.head.insertAdjacentHTML('beforeend',`<style id="ux5">
+button.bkx,button.link,button.chip,button.ad-pill,button.rowbtn,button.wk-nav,button.x,button.ib,
+button[data-jd],button[data-jrg],button[data-calf],button[data-calview],button[data-hadd],button[data-jg],button[data-jmet],button[data-goto],button[data-bk],button[data-wakeup],button[data-focus]{min-height:44px;min-width:44px;touch-action:manipulation}
+button[data-jrg]{padding-left:10px;padding-right:10px}
+.blk.wide,input#quickAdd,#sheet input[type=text],#sheet input[type=search]{min-height:44px}
+#clearSamples,.qbar input,.qbar button{min-height:44px}
+.toast.act button{min-height:44px;min-width:56px}
 </style>`);
 
 /* ===================== boot ===================== */
