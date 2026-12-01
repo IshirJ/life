@@ -212,11 +212,8 @@ html:root[data-skin="signal"] .sprig{display:none}
 /* reminders: urgency is one colour at four weights */
 html:root[data-skin="signal"] ul.rml>li.row.rmd{border-radius:var(--r-l);background:var(--surface)!important;border:0!important;box-shadow:none!important}
 html:root[data-skin="signal"] .rm-b{border-radius:50%;width:40px;height:40px;background:var(--surface2)!important;color:var(--muted)!important;border:0!important;box-shadow:none!important}
-html:root[data-skin="signal"] .lv-Urgent .rm-b{background:var(--accent)!important;color:var(--accent-ink)!important}
-html:root[data-skin="signal"] .lv-High .rm-b{background:transparent!important;color:var(--accent)!important;box-shadow:inset 0 0 0 2px var(--accent)!important}
 html:root[data-skin="signal"] .lv-Normal .rm-b{color:var(--ink)!important}
 html:root[data-skin="signal"] .rm-m b{font:650 12px var(--sgf);letter-spacing:0;text-transform:none;color:var(--muted)!important}
-html:root[data-skin="signal"] .lv-Urgent .rm-m b,html:root[data-skin="signal"] .lv-High .rm-m b{color:var(--accent)!important}
 html:root[data-skin="signal"] .imp-tag{border-radius:999px;font-family:var(--sgf);text-transform:none;letter-spacing:0}
 
 /* deadlines */
@@ -478,13 +475,19 @@ html:root[data-skin="signal"] ul.rml>li.rmd .chk{order:-1;flex:none;margin:0}
 html:root[data-skin="signal"] ul.rml>li.rmd .chk i{width:26px;height:26px}
 html:root[data-skin="signal"] ul.rml>li.rmd .rowbtn{flex:1;min-width:0;text-align:left}
 html:root[data-skin="signal"] ul.rml>li.rmd .rt{display:block;font:600 15.5px/1.3 var(--sgf);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-html:root[data-skin="signal"] ul.rml>li.rmd.lv-Urgent .rt::before{content:"!! ";color:var(--accent);font-weight:700}
-html:root[data-skin="signal"] ul.rml>li.rmd.lv-High .rt::before{content:"! ";color:var(--accent);font-weight:700}
+html:root[data-skin="signal"] ul.rml>li.rmd.lv-Urgent{background:linear-gradient(90deg,rgb(255 77 61 / .2),rgb(255 77 61 / .05) 65%,transparent)!important;box-shadow:inset 4px 0 0 #FF4D3D!important}
+html:root[data-skin="signal"] ul.rml>li.rmd.lv-Urgent .rt{color:#FF8577}
+html:root[data-skin="signal"] ul.rml>li.rmd.lv-High{box-shadow:inset 3px 0 0 #F2A33A!important}
+html:root[data-skin="signal"] ul.rml>li.rmd.lv-Low{box-shadow:inset 3px 0 0 #8C9BB4!important}
+html:root[data-skin="signal"] ul.rml>li.rmd.lv-Low .rt{opacity:.75}
+html:root[data-skin="signal"] ul.rml>li.rmd .rm-m b.lvt{color:var(--imp)!important;font-weight:700}
+html:root[data-skin="signal"] ul.rml>li.rmd.lv-Urgent .rm-m b.lvt{color:#fff!important;background:#FF4D3D;padding:0 8px;border-radius:999px}
 html:root[data-skin="signal"] ul.rml>li.rmd .rm-m{display:flex;gap:8px;margin-top:2px;font:500 13px var(--sgf)}
 html:root[data-skin="signal"] ul.rml>li.rmd .rm-m b{font:500 13px var(--sgf);color:var(--muted)!important}
 html:root[data-skin="signal"] ul.rml>li.rmd .rm-m span{color:var(--muted)}
 html:root[data-skin="signal"] ul.rml>li.rmd .rm-m span.late{color:var(--accent)}
-html:root[data-skin="signal"] ul.rml>li.rmd.lv-Urgent .chk i,html:root[data-skin="signal"] ul.rml>li.rmd.lv-High .chk i{border-color:var(--accent)}
+html:root[data-skin="signal"] ul.rml>li.rmd.lvr .chk i{border-color:var(--imp)}
+html:root[data-skin="signal"] ul.rml>li.rmd.lv-Normal .chk i{border-color:color-mix(in srgb,var(--ink) 40%,transparent)}
 
 /* --- deadlines: an even two-up grid --- */
 html:root[data-skin="signal"] .dls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -1785,8 +1788,8 @@ details.sec>summary{list-style:none;cursor:pointer}details.sec>summary::-webkit-
 <div id="menuLayer"></div>
 
 <script async src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js" integrity="sha384-czaB7zH9slIhvFgUxhO8sSnYf4cnCeV2N3zOvDnNKFzRKu5AwqDKEZlCLsaQkoop" crossorigin="anonymous"></script>
-<script defer src="app1.js?v=239"></script>
-<script defer src="app2.js?v=239"></script>
+<script defer src="app1.js?v=240"></script>
+<script defer src="app2.js?v=240"></script>
 
 <script>
 if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(reg=>{

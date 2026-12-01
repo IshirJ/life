@@ -227,7 +227,7 @@ document.addEventListener('click',e=>{
   if(d.crowdset){const[id,v]=d.crowdset.split('|');crowdLog().push({id:uid(),place:id,at:Date.now(),v:+v});if(crowdLog().length>400)db.crowd=crowdLog().slice(-400);save();closeSheet();keep();toast('Thanks — noted');return}
   if(d.kbview!==undefined){JB_BOARD=d.kbview==='1';try{localStorage.setItem('lifeJobBoard',JB_BOARD?'1':'0')}catch(x){}keep();return}
   if(d.kbmv){const[id,dir]=d.kbmv.split('|'),j=find(id);if(!j)return;const order=JCOLS.map(c=>c[0]),i=Math.max(0,order.indexOf(j.stage||'Applied')),n=order[Math.max(0,Math.min(order.length-1,i+ +dir))];
-    if(n!==j.stage){j.stage=n;(j.history=j.history||[]).push({stage:n,date:today()});j.manualAt=new Date().toISOString();delete j.sample;save();if(n==='Offer'){tick();toast('Offer! 🎉')}keep()}return}
+    if(n!==j.stage){j.stage=n;(j.history=j.history||[]).push({stage:n,date:today()});j.manualAt=new Date().toISOString();delete j.sample;save();if(n==='Offer'){tick();toast('Offer recorded')}keep()}return}
 },true);
 if(!P.bus)P.bus='<rect x="4" y="4" width="16" height="14" rx="3"/><path d="M4 11h16M8 18v2M16 18v2"/><circle cx="8" cy="14.5" r=".8"/><circle cx="16" cy="14.5" r=".8"/>';
 

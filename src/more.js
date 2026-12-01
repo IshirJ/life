@@ -24,7 +24,7 @@ const monthKey=d=>d.slice(0,7);
 const _subOfM=subOf;subOf=function(e){
   if(e.type==='expense')return[catEmoji(e.cat||'Other')+' '+(e.cat||'Other'),e.date&&dayDiff(e.date)?fmtDate(e.date):''].filter(Boolean).join(' · ');
   if(e.type==='trip')return[e.place,e.date?`${fmtDate(e.date)}${e.end?' – '+fmtDate(e.end):''}`:''].filter(Boolean).join(' · ');
-  if(e.type==='task'&&e.block)return[_subOfM(e),`🗓 ${fmtDate(e.block.date)} ${fmtT(e.block.start)}`].filter(Boolean).join(' · ');
+  if(e.type==='task'&&e.block)return[_subOfM(e),`Planned ${fmtDate(e.block.date)} ${fmtT(e.block.start)}`].filter(Boolean).join(' · ');
   return _subOfM(e)};
 const _metaOfM=metaOf;metaOf=function(e){
   if(e.type==='expense')return[money(num(e.amount)),''];
@@ -60,31 +60,31 @@ function parseQuick(raw){
   const pM=low.match(/(\d+(?:\.\d+)?)\s*g?\s*(?:of\s+)?protein\b|\bprotein\s+(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)\s*p\b/),kM=low.match(/(\d+(?:\.\d+)?)\s*(?:kcal|cal|calories)\b/);
   if(pM||kM){const p=pM?+(pM[1]||pM[2]||pM[3]):0,k=kM?+kM[1]:Math.round(p*4);
     const name=cap(s.replace(/(\d+(?:\.\d+)?)\s*g?\s*(?:of\s+)?protein\b|\bprotein\s+\d+(?:\.\d+)?|(\d+(?:\.\d+)?)\s*p\b|(\d+(?:\.\d+)?)\s*(?:kcal|cal|calories)\b|^(?:log|ate|had)\s+/gi,'').replace(/\s{2,}/g,' ').trim())||(kM?'Quick add':'Protein');
-    return mk(`🍽 ${name} · ${fmtN(k)} kcal${p?` · ${p} g protein`:''}${!kM&&p?' (4 kcal/g)':''}`,()=>addEntry({type:'food',title:name,kcal:k,protein:p,fat:0,carbs:0,meal:mealNow(),date:today()}),'food')}
+    return mk(`Food · ${name} · ${fmtN(k)} kcal${p?` · ${p} g protein`:''}${!kM&&p?' (4 kcal/g)':''}`,()=>addEntry({type:'food',title:name,kcal:k,protein:p,fat:0,carbs:0,meal:mealNow(),date:today()}),'food')}
   /* weight: "weight 172.4", "172.4 lb", "weighed 171" */
-  if((m=low.match(/^(?:weight|weigh(?:ed)?|wt)\s*(\d{2,3}(?:\.\d)?)\s*(?:lb|lbs)?$/))||(m=low.match(/^(\d{2,3}(?:\.\d)?)\s*(?:lb|lbs)$/)))return mk(`⚖️ Weigh-in ${m[1]} lb`,()=>addEntry({type:'weight',value:+m[1],date:today()}),'weight');
+  if((m=low.match(/^(?:weight|weigh(?:ed)?|wt)\s*(\d{2,3}(?:\.\d)?)\s*(?:lb|lbs)?$/))||(m=low.match(/^(\d{2,3}(?:\.\d)?)\s*(?:lb|lbs)$/)))return mk(`Weigh-in · ${m[1]} lb`,()=>addEntry({type:'weight',value:+m[1],date:today()}),'weight');
   /* focus: "focus 50 problem set", "pomodoro", "study 25" */
   if((m=low.match(/^(?:focus|pomodoro|study|deep work)\b\s*(\d+)?\s*(?:m|min|mins|minutes)?\s*(.*)$/))){const min=m[1]?+m[1]:null,label=cap(s.split(/\s+/).slice(m[1]?2:1).join(' ').replace(/^(m|min|mins|minutes)\s*/i,''))||'Focus';
     return mk(`⏱ Start ${min?min+' min ':''}focus${label!=='Focus'?' · '+label:''}`,()=>{if(FOCUS()){toast('A focus session is already running');return null}const p=PS();const cfg=min?{...p,mode:'single',single:min}:p;db.focusNow={id:uid(),started:Date.now(),label,ref:'',mode:cfg.mode,cfg,phase:'focus',round:1,pStart:Date.now(),paused:null,focusMs:0,done:0};save();pushSchedule(true);setTimeout(openFocusRun,250);return null},'focus')}
   /* workout: "workout 45 push day", "ran 30 min" */
   if((m=low.match(/^(?:workout|gym|lift|ran|run|walked|walk|swim|bike|played)\b\s*(\d+)?\s*(?:m|min|mins|minutes)?\s*(.*)$/))&&!/^(?:run|walk)\s+(?:to|the)\b/.test(low)){const min=m[1]?+m[1]:'';const title=cap(m[2]||s.split(' ')[0]);
-    return mk(`🏋️ Workout${min?' · '+min+' min':''} · ${title}`,()=>addEntry({type:'workout',title,minutes:min,date:today()}),'workout')}
+    return mk(`Workout${min?' · '+min+' min':''} · ${title}`,()=>addEntry({type:'workout',title,minutes:min,date:today()}),'workout')}
   /* habits: "water", "creatine" — ticks a habit you track */
   const hb=habits().find(h=>low===h.name.toLowerCase()||low===('+'+h.name.toLowerCase())||low.replace(/^(?:had|took|did)\s+/,'')===h.name.toLowerCase());
-  if(hb)return mk(`${hb.icon||'✓'} ${hb.name} +1`,()=>{const L=hlog(),td=today();L[td]=L[td]||{};L[td][hb.id]=Math.min(hb.target,(L[td][hb.id]||0)+1);save();return null},'habit');
+  if(hb)return mk(`Habit · ${hb.name} +1`,()=>{const L=hlog(),td=today();L[td]=L[td]||{};L[td][hb.id]=Math.min(hb.target,(L[td][hb.id]||0)+1);save();return null},'habit');
   /* reminder: "remind me to call mom at 6pm" */
-  if((m=s.match(/^remind(?:\s+me)?(?:\s+to)?\s+(.+)$/i))){const w=parseWhen(m[1]);return mk(`🔔 Reminder · ${cap(w.rest)} · ${w.date?relDue(w.date):'today'}${w.time?' '+fmtT(w.time):''}`,()=>addEntry({type:'reminder',title:cap(w.rest),due:w.date||today(),time:w.time||'09:00'}),'reminder')}
+  if((m=s.match(/^remind(?:\s+me)?(?:\s+to)?\s+(.+)$/i))){const w=parseWhen(m[1]);return mk(`Reminder · ${cap(w.rest)} · ${w.date?relDue(w.date):'today'}${w.time?' '+fmtT(w.time):''}`,()=>addEntry({type:'reminder',title:cap(w.rest),due:w.date||today(),time:w.time||'09:00'}),'reminder')}
   /* task: "task email Bansal fri", "todo ...", "add task: ..." */
   if((m=s.match(/^(?:add\s+)?(?:task|todo|to-do|to do)\s*:?\s+(.+)$/i))){const w=parseWhen(m[1]),pri=/!$|\burgent\b/i.test(w.rest)?'High':'Normal';const title=cap(w.rest.replace(/!$|\burgent\b/i,'').trim());
-    return mk(`☑️ Task · ${title}${w.date?' · due '+relDue(w.date):''}`,()=>addEntry({type:'task',title,due:w.date,priority:pri}),'task')}
+    return mk(`Task · ${title}${w.date?' · due '+relDue(w.date):''}`,()=>addEntry({type:'task',title,due:w.date,priority:pri}),'task')}
   /* ideas / notes / journal */
-  if((m=s.match(/^(?:idea|ideas)\s*:?\s+(.+)$/i)))return mk(`💡 Idea · ${m[1]}`,()=>addEntry({type:'idea',title:cap(m[1]).slice(0,120),notes:m[1].length>120?m[1]:''}),'idea');
-  if((m=s.match(/^(?:note|journal)\s*:?\s+(.+)$/i)))return mk(`📝 Note · ${m[1].slice(0,60)}`,()=>addEntry({type:'note',title:cap(m[1]).split(/[.!?]/)[0].slice(0,80),notes:m[1]}),'note');
-  if(/^https?:\/\//i.test(s))return mk(`🔗 Saved link to Ideas`,()=>addEntry({type:'idea',title:s.replace(/^https?:\/\/(www\.)?/,'').slice(0,90),notes:s,tag:'Link'}),'idea');
-  return mk(`📥 Scrap · ${s.slice(0,60)}`,()=>addEntry({type:'scrap',notes:s}),'scrap');
+  if((m=s.match(/^(?:idea|ideas)\s*:?\s+(.+)$/i)))return mk(`Idea · ${m[1]}`,()=>addEntry({type:'idea',title:cap(m[1]).slice(0,120),notes:m[1].length>120?m[1]:''}),'idea');
+  if((m=s.match(/^(?:note|journal)\s*:?\s+(.+)$/i)))return mk(`Note · ${m[1].slice(0,60)}`,()=>addEntry({type:'note',title:cap(m[1]).split(/[.!?]/)[0].slice(0,80),notes:m[1]}),'note');
+  if(/^https?:\/\//i.test(s))return mk(`Link · saved to Ideas`,()=>addEntry({type:'idea',title:s.replace(/^https?:\/\/(www\.)?/,'').slice(0,90),notes:s,tag:'Link'}),'idea');
+  return mk(`Scrap · ${s.slice(0,60)}`,()=>addEntry({type:'scrap',notes:s}),'scrap');
 }
 function addEntry(o){const e={id:uid(),created:Date.now(),...o};db.entries.push(e);save();return e.id}
-function runQuick(text,quiet){const q=parseQuick(text);if(!q)return null;const id=q.run();DATA_VER++;render(false);if(!quiet){tick();toast(`Added: ${q.label.replace(/^\S+\s/,'')}`)}return q}
+function runQuick(text,quiet){const q=parseQuick(text);if(!q)return null;const id=q.run();DATA_VER++;render(false);if(!quiet){tick();toast(`Added: ${q.label}`)}return q}
 function quickBar(id='qc'){return`<form class="qbar" data-qform="${esc(id)}" autocomplete="off"><span class="qbi">${ic('bolt')}</span><input id="${esc(id)}" enterkeyhint="done" placeholder="40g protein · task email Bansal fri · spent 12 coffee" aria-label="Quick add"><button type="submit" aria-label="Add">${ic('plus')}</button><div class="qprev" id="${id}Prev"></div></form>`}
 document.addEventListener('input',e=>{const f=e.target.closest&&e.target.closest('[data-qform]');if(!f||e.target.tagName!=='INPUT')return;const pv=f.querySelector('.qprev'),q=parseQuick(e.target.value);pv.textContent=q?q.label:'';f.classList.toggle('has',!!q)});
 document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closest('[data-qform]');if(!f)return;e.preventDefault();const inp=f.querySelector('input');if(!inp.value.trim())return;runQuick(inp.value);inp.value='';f.querySelector('.qprev').textContent='';f.classList.remove('has');if(!wrap.hidden&&f.closest('#sheetBody'))closeSheet()},true);
@@ -344,7 +344,7 @@ const _calCardM=calCard;calCard=function(){const h=_calCardM();if(calView()!=='d
   document.addEventListener('touchmove',e=>{if(dr)e.preventDefault()},{passive:false});
 })();
 /* a blocked task's detail gets an "Unschedule" button */
-const _openDetailB=openDetail;openDetail=function(id){_openDetailB(id);const e=find(id);if(!e||e.type!=='task'||!e.block)return;const a=$('#sheetBody .sh-actions');if(a)a.insertAdjacentHTML('beforebegin',`<p class="small">🗓 Planned ${esc(fmtLong(e.block.date))}, ${fmtT(e.block.start)}–${fmtT(e.block.end)} <button class="link" data-unblock="${esc(e.id)}">Unschedule</button></p>`)};
+const _openDetailB=openDetail;openDetail=function(id){_openDetailB(id);const e=find(id);if(!e||e.type!=='task'||!e.block)return;const a=$('#sheetBody .sh-actions');if(a)a.insertAdjacentHTML('beforebegin',`<p class="small">Planned ${esc(fmtLong(e.block.date))}, ${fmtT(e.block.start)}–${fmtT(e.block.end)} <button class="link" data-unblock="${esc(e.id)}">Unschedule</button></p>`)};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-unblock]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();const t=find(b.dataset.unblock);delete t.block;save();closeSheet();render(false)},true);
 
 /* ======================================================================
@@ -361,7 +361,7 @@ function cardsView(){
   let h=chipsSub('mind')+heroBanner('Flashcards',`${due.length}`,`card${due.length===1?'':'s'} due today · ${cs.length} total`,decks.slice(0,3).map(d=>[d,dueCards(d).length+' due']),'#FFD27A',
     `<div class="hero-actions"><button class="pill light" data-study=""${due.length?'':' disabled'}>${ic('cards')}Study ${due.length||''}</button><button class="pill glassy" id="cardNew">${ic('plus')}New card</button></div>`);
   if(decks.length)h+=section('Decks',`<div class="decks">${decks.map(d=>{const n=cs.filter(c=>(c.deck||'General')===d).length,du=dueCards(d).length;return`<button class="deck card-s" data-study="${esc(d)}"><b>${esc(d)}</b><small>${n} card${n===1?'':'s'} · ${du} due</small></button>`}).join('')}</div>`);
-  h+=section('All cards',cs.length?`<ul class="list card-s">${cs.slice().reverse().slice(0,60).map(c=>`<li class="row"><span class="ico k-cards">${ic('cards')}</span><button class="rowbtn" data-cardedit="${esc(c.id)}"><span class="rt">${c.img?'🖼 ':''}${esc(c.front||'(picture)')}</span><span class="rs">${esc(c.deck||'General')} · next ${c.due<=today()?'today':esc(fmtDate(c.due))}</span></button></li>`).join('')}</ul>`:emptyBox('Make cards here, or lasso something in a notebook and tap “Flashcard”.'));
+  h+=section('All cards',cs.length?`<ul class="list card-s">${cs.slice().reverse().slice(0,60).map(c=>`<li class="row"><span class="ico k-cards">${ic('cards')}</span><button class="rowbtn" data-cardedit="${esc(c.id)}"><span class="rt">${c.img?'(picture) ':''}${esc(c.front||'(picture)')}</span><span class="rs">${esc(c.deck||'General')} · next ${c.due<=today()?'today':esc(fmtDate(c.due))}</span></button></li>`).join('')}</ul>`:emptyBox('Make cards here, or lasso something in a notebook and tap “Flashcard”.'));
   return h}
 function openCardForm(pre={}){const c=pre.id?CARDS().find(x=>x.id===pre.id):null,v=c||pre,decks=[...new Set(CARDS().map(x=>x.deck||'General'))];
   openSheet(`${sheetHead(c?'Edit <em>card</em>':'New <em>card</em>')}
@@ -419,7 +419,7 @@ document.addEventListener('submit',e=>{const f=e.target;if(f.dataset.itadd){e.pr
   if(f.dataset.pkadd){e.preventDefault();const t=find(f.dataset.pkadd),fd=new FormData(f);t.pack=t.pack||[];t.pack.push({id:uid(),text:String(fd.get('text')).trim(),done:false});save();openTrip(t.id)}},true);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-itdel],[data-pk],[data-pkdef]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();
   if(b.dataset.itdel){const[id,x]=b.dataset.itdel.split('|'),t=find(id);t.itin=t.itin.filter(i=>i.id!==x);save();openTrip(id);return}
-  if(b.dataset.pk){const[id,x]=b.dataset.pk.split('|'),t=find(id),p=t.pack.find(i=>i.id===x);p.done=!p.done;save();openTrip(id);if(p.done&&t.pack.every(i=>i.done)){tick();toast('All packed ✈️')}return}
+  if(b.dataset.pk){const[id,x]=b.dataset.pk.split('|'),t=find(id),p=t.pack.find(i=>i.id===x);p.done=!p.done;save();openTrip(id);if(p.done&&t.pack.every(i=>i.done)){tick();toast('All packed')}return}
   if(b.dataset.pkdef){const t=find(b.dataset.pkdef);t.pack=PACK.map(x=>({id:uid(),text:x,done:false}));save();openTrip(t.id)}},true);
 
 /* ======================================================================
@@ -470,7 +470,7 @@ async function openSyncStatus(){
   NAV_DIR=1;openSheet(`${sheetHead('Sync <em>status</em>','conn')}<div id="ssOut"><p class="hint">Checking…</p></div>`);
   const local=db.entries.filter(e=>!e.sample).length,tombs=Object.keys(db.tomb||{}).length;let srv=null,err='';
   try{srv=await api('/sync/status')}catch(e){err=e.message}
-  const row=(ok,l,v)=>`<div class="trow" style="cursor:default"><span>${ok===null?'':ok?'✅ ':'⚠️ '}${l}<small>${v}</small></span></div>`;
+  const row=(ok,l,v)=>`<div class="trow" style="cursor:default"><span>${ok===null?'':ok?ic('ok2')+' ':ic('warn2')+' '}${l}<small>${v}</small></span></div>`;
   const el=$('#ssOut');if(!el)return;
   el.innerHTML=row(syncAllowed(),'This device',!syncAllowed()?(LOCK&&LOCK.key?'Sync is off because a passcode is on':SYNC.syncOn===false?'Sync is switched off':'Not connected to a server'):`ID ${esc(DEVICE)} · version ${SYNCST.ver||'—'} · ${local} entries${tombs?` · ${tombs} deleted`:''}`)
     +row(LIVE.state==='live',`Live link`,LIVE.state==='live'?`Connected · ${LIVE.devices||1} device${(LIVE.devices||1)===1?'':'s'} online · changes arrive instantly`:LIVE.state==='connecting'?'Connecting…':'Not connected (checks every 20 s instead)')

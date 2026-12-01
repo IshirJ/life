@@ -141,12 +141,12 @@ function buildSchedule(){
     if(n.reminders)of('reminder').filter(e=>!e.done&&e.due===d).forEach(e=>add('r:'+e.id,atLocal(d,e.time||'09:00'),e.title,'Reminder'));
     /* urgent reminders/tasks nag through the day (8 AM - 2 AM) until done: High every 90 min, Medium every 3 h */
     if(i<2&&n.urgent)of('reminder').concat(of('task')).filter(x=>!x.done&&+x.urg>=2&&x.due&&x.due<=d).forEach(x=>{const step=+x.urg===3?90:180;
-      for(let m=8*60;m<26*60;m+=step){const t=atMin(d,m);add(`u:${x.id}:${d}:${m}`,t,(+x.urg===3?'🔴 ':'')+x.title,+x.urg===3?'High urgency · still not done':'Still to do')}});
+      for(let m=8*60;m<26*60;m+=step){const t=atMin(d,m);add(`u:${x.id}:${d}:${m}`,t,(+x.urg===3?'Urgent: ':'')+x.title,+x.urg===3?'High urgency · still not done':'Still to do')}});
     /* habit check-ins (8 AM - 2 AM): water ~every 50 min, creatine & vitamins every 3 h - they stop once ticked for the day */
     if(i<2&&n.habits&&typeof habits==='function')habits().forEach(h=>{const nm=(h.name||'').toLowerCase();
       const step=/water|hydrat/.test(nm)?50:/creatine|vitamin|supplement|multivit|omega|fish oil/.test(nm)?180:0;if(!step)return;
       if(typeof hCount==='function'&&hCount(h,d)>=(h.target||1))return;
-      for(let m=8*60;m<26*60;m+=step){const t=atMin(d,m);add(`h:${h.id}:${d}:${m}`,t,/water|hydrat/.test(nm)?'Drink some water 💧':`Take your ${h.name}`,/water/.test(nm)?'Tap to log it in Life.':'Tick it off in Life when done.',APP_URL+'#today')}});
+      for(let m=8*60;m<26*60;m+=step){const t=atMin(d,m);add(`h:${h.id}:${d}:${m}`,t,/water|hydrat/.test(nm)?'Drink some water':`Take your ${h.name}`,/water/.test(nm)?'Tap to log it in Life.':'Tick it off in Life when done.',APP_URL+'#today')}});
     if(n.digestOn){const due=[...of('task').filter(e=>!e.done&&e.due&&(e.due===d||(i===0&&e.due<d))),...extOn(d).filter(e=>e.allDay&&e.date===d&&!isExtDone(e))];
       if(due.length)add('dg:'+d,atLocal(d,n.digest),`${due.length} task${due.length>1?'s':''} due${i===0&&due.some(e=>e.due<d)?' or late':''}`,due.slice(0,3).map(e=>e.title).join(' · '))}
     if(n.classes){of('class').filter(e=>(e.days||[]).includes(wd)&&e.start).forEach(e=>add(`c:${e.id}:${d}`,new Date(atLocal(d,e.start)-6e5),e.title,`Starts ${fmtT(e.start)}${e.place?' · '+e.place:''}`));
@@ -623,7 +623,7 @@ function openCals(){
 function openMail(){
   const s=SV.status&&SV.status.connections||{};
   NAV_DIR=1;openSheet(`${sheetHead('<em>Email</em>','conn')}${needSrv()}
-    ${trow('id="mailOn"',!!SYNC.mailOn,'Show unread mail on Today','Up to 6 newest unread, tap ✓ to turn one into a task')}
+    ${trow('id="mailOn"',!!SYNC.mailOn,'Show unread mail on Today','Up to 6 newest unread, tap Task to turn one into a task')}
     <div class="set-grp">Outlook</div>
     <p class="small">One-time setup: register a free app in Microsoft Entra (Azure) as described in the <a href="${GH}worker/README.md#outlook" target="_blank" rel="noopener">guide</a>, then paste its ID and secret here.</p>
     <label class="fld" for="msId"><span>Application (client) ID</span><input id="msId" autocomplete="off" placeholder="${s.outlookMail?'saved':'xxxxxxxx-xxxx-…'}"></label>
@@ -1145,17 +1145,19 @@ function habitSection(){
   const hs=habits(),td=today();
   if(!hs.length)return section('<em>Habits</em>',`<div class="card-s rvcard"><p class="small" style="margin:0 0 10px">Track small daily things in one tap. Pick as many as you like.</p>${habitChips(6)}<button class="link" id="hEdit2" style="margin-top:10px">${ic('plus')}More habits or your own</button></div>`);
   return section('<em>Habits</em>',`<div class="habits">${hs.map(h=>{const c=hCount(h,td),p=Math.min(1,c/h.target),s=hStreak(h);
-    return`<button class="habit${p>=1?' on':''}" data-habit="${esc(h.id)}" aria-label="${esc(h.name)}, ${c} of ${h.target}"><span class="hring" style="--p:${(p*100).toFixed(0)}%"><span>${esc(h.icon||'✓')}</span></span><b>${esc(h.name)}</b><small>${h.target>1?`${c}/${h.target}`:p>=1?'Done':'Tap when done'}${s>1?` · 🔥${s}`:''}</small></button>`}).join('')}<button class="habit hmore" id="hEdit" aria-label="Add or edit habits"><span class="hring" style="--p:0%"><span>${ic('plus')}</span></span><b>Add</b><small>More habits</small></button></div>`,`<button class="link" id="hEdit2">${ic('edit')}Edit</button>`);
+    return`<button class="habit${p>=1?' on':''}" data-habit="${esc(h.id)}" aria-label="${esc(h.name)}, ${c} of ${h.target}"><span class="hring" style="--p:${(p*100).toFixed(0)}%"><span>${hIco(h)}</span></span><b>${esc(h.name)}</b><small>${h.target>1?`${c}/${h.target}`:p>=1?'Done':'Tap when done'}${s>1?` · ${s}-day streak`:''}</small></button>`}).join('')}<button class="habit hmore" id="hEdit" aria-label="Add or edit habits"><span class="hring" style="--p:0%"><span>${ic('plus')}</span></span><b>Add</b><small>More habits</small></button></div>`,`<button class="link" id="hEdit2">${ic('edit')}Edit</button>`);
 }
-const HABIT_SUGG=[['💧','Water',8],['💊','Creatine',1],['😴','Sleep 7h+',1],['📚','Read',1],['🚶','10k steps',1],['🏋️','Gym',1],['🧘','Meditate',1],['🤸','Stretch',1],['📝','Journal',1],['🥦','Veggies',3],['🚫','No sugar',1],['💊','Vitamins',1],['🦷','Floss',1],['📵','No phone in bed',1],['🌅','Up by 8',1],['🧠','Study 1h',1]];
+const HABIT_SUGG=[['i:droplet','Water',8],['i:pill','Creatine',1],['i:bed','Sleep 7h+',1],['i:book2','Read',1],['i:footprints','10k steps',1],['i:dumbbell','Gym',1],['i:flower','Meditate',1],['i:activity','Stretch',1],['i:pen','Journal',1],['i:salad','Veggies',3],['i:x2','No sugar',1],['i:pill','Vitamins',1],['i:sparkle','Floss',1],['i:smartphone','No phone in bed',1],['i:sunrise','Up by 8',1],['i:idea','Study 1h',1]];
+const HICONS=['droplet','pill','bed','book2','footprints','dumbbell','flower','activity','pen','salad','x2','sparkle','smartphone','sunrise','idea','coffee','music','money','star','flame'];
+function hIco(h){const v=String(h&&h.icon||'');const n=v.startsWith('i:')?v.slice(2):(typeof EMO!=='undefined'&&EMO[v])||'hdot';return`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${P[n]||P.hdot||''}</svg>`}
 function habitChips(max){const have=new Set(habits().map(h=>h.name.toLowerCase()));const l=HABIT_SUGG.filter(([,n])=>!have.has(n.toLowerCase())).slice(0,max||99);
-  return l.length?`<div class="hsugg">${l.map(([e,n,t])=>`<button class="chip" data-hadd="${esc(e)}|${esc(n)}|${t}">${e} ${esc(n)}${t>1?` <small>${t}×</small>`:''}</button>`).join('')}</div>`:''}
+  return l.length?`<div class="hsugg">${l.map(([e,n,t])=>`<button class="chip" data-hadd="${esc(e)}|${esc(n)}|${t}">${hIco({icon:e})} ${esc(n)}${t>1?` <small>${t}×</small>`:''}</button>`).join('')}</div>`:''}
 function openHabits(){
   const body=`${sheetHead('<em>Habits</em>')}
-    ${habits().map(h=>`<div class="trow hrow" style="cursor:default"><span class="hico">${esc(h.icon||'✓')}</span><span class="hmain"><b>${esc(h.name)}</b><small>${h.target}× a day · 🔥 ${hStreak(h)} day streak</small></span><button class="link" data-hdel="${esc(h.id)}">Remove</button></div>`).join('')||'<p class="hint">No habits yet.</p>'}
+    ${habits().map(h=>`<div class="trow hrow" style="cursor:default"><span class="hico">${hIco(h)}</span><span class="hmain"><b>${esc(h.name)}</b><small>${h.target}× a day · ${hStreak(h)}-day streak</small></span><button class="link" data-hdel="${esc(h.id)}">Remove</button></div>`).join('')||'<p class="hint">No habits yet.</p>'}
     ${habitChips()?`<div class="set-grp">Quick add</div>${habitChips()}`:''}
     <div class="set-grp">Your own</div>
-    <div class="qa" style="grid-template-columns:72px minmax(0,1fr) 90px"><label class="fld" for="hIco"><span>Emoji</span><input id="hIco" maxlength="4" placeholder="💧"></label><label class="fld" for="hName"><span>Name</span><input id="hName" placeholder="e.g. Stretch"></label><label class="fld" for="hT"><span>Times/day</span><input id="hT" type="number" inputmode="numeric" value="1"></label></div>
+    <div class="qa" style="grid-template-columns:minmax(0,1fr) 90px"><div class="fld hicop"><span>Icon</span><input type="hidden" id="hIco" value="i:droplet"><div class="hicog">${HICONS.map((n,i)=>`<button type="button" data-hico="${n}" aria-label="${n}" aria-pressed="${!i}"><svg class="i" viewBox="0 0 24 24">${P[n]||''}</svg></button>`).join('')}</div></div><label class="fld" for="hName"><span>Name</span><input id="hName" placeholder="e.g. Stretch"></label><label class="fld" for="hT"><span>Times/day</span><input id="hT" type="number" inputmode="numeric" value="1"></label></div>
     <div class="sh-actions" style="margin-top:0"><button class="primary" id="hSave" style="flex:1">Add habit</button></div>
     <p class="small">Tap a habit on Today to count it. Tapping a finished habit resets that day.</p>`;
   if(!wrap.hidden&&wrap.classList.contains('open')&&$('#sheetBody #hSave'))$('#sheetBody').innerHTML=body;else openSheet(body);
@@ -1204,7 +1206,7 @@ document.addEventListener('click',e=>{
   if(d.habit){const h=habits().find(x=>x.id===d.habit),td=today(),L=hlog();L[td]=L[td]||{};const c=hCount(h,td);L[td][h.id]=c>=h.target?0:c+1;save();render(false);if(L[td][h.id]>=h.target){tick();const n=$(`[data-habit="${esc(h.id)}"]`);if(n)anim(n,{scale:[.85,1]},{spring:true,k:500,d:12})}return}
   if(d.hadd){const[icon,name,t]=d.hadd.split('|');habits().push({id:uid(),icon,name,target:+t||1});save();render(false);if($('#sheetBody #hSave'))openHabits();toast(`${icon} ${name} added`);return}
   if(d.hdel){db.habits=habits().filter(x=>x.id!==d.hdel);save();render(false);openHabits();return}
-  if(d.jstage){const[id,s]=d.jstage.split('|'),j=find(id);if(j.stage!==s){j.stage=s;(j.history=j.history||[]).push({stage:s,date:today()});if(s==='Applied'&&!j.date)j.date=today();delete j.sample;save();render(false);if(s==='Offer'){tick();toast('Offer! 🎉')}}openJob(id);return}
+  if(d.jstage){const[id,s]=d.jstage.split('|'),j=find(id);if(j.stage!==s){j.stage=s;(j.history=j.history||[]).push({stage:s,date:today()});if(s==='Applied'&&!j.date)j.date=today();delete j.sample;save();render(false);if(s==='Offer'){tick();toast('Offer recorded')}}openJob(id);return}
   if(d.mailjob){const m=(MAILC.items||[]).find(x=>x.id===d.mailjob);if(m){const co=(m.from||'').replace(/<.*>/,'').replace(/["']/g,'').trim()||'Company';db.entries.push({id:uid(),type:'job',title:co,role:m.subject||'',stage:'Applied',date:today(),link:m.link||'',history:[{stage:'Applied',date:today()}],created:Date.now()});save();render(false);toast('Added to job applications')}return}
   switch(b.id){
     case'fcGo':startFocus();return;
@@ -1218,7 +1220,7 @@ document.addEventListener('click',e=>{
     case'fcLog':case'fcLog3':openFocusLog();return;
     case'fcLog2':hideFocus();setTimeout(openFocusLog,250);return;
     case'hEdit':case'hEdit2':openHabits();return;
-    case'hSave':{const name=$('#hName').value.trim();if(!name){toast('Name the habit');return}habits().push({id:uid(),icon:$('#hIco').value.trim()||'✓',name,target:Math.max(1,Math.min(20,num($('#hT').value)||1))});save();render(false);openHabits();return}
+    case'hSave':{const name=$('#hName').value.trim();if(!name){toast('Name the habit');return}habits().push({id:uid(),icon:$('#hIco').value.trim()||'i:hdot',name,target:Math.max(1,Math.min(20,num($('#hT').value)||1))});save();render(false);openHabits();return}
   }
 },true);
 /* keep the pill and phases moving even when the big timer is hidden */
@@ -1230,9 +1232,9 @@ setInterval(()=>{const f=FOCUS();if(!f){pill();return}if(!$('#fcView')||$('#fcVi
 /* ===================== diagnostics: one screen that shows what each connection returns ===================== */
 async function openDiag(){
   NAV_DIR=1;openSheet(`${sheetHead('Connection <em>check</em>','conn')}<div id="diagOut"><p class="hint">Checking your server…</p></div>`);
-  const out=[],row=(name,ok,detail)=>out.push(`<div class="trow" style="cursor:default;align-items:flex-start"><span>${ok?'✅':'⚠️'} ${esc(name)}<small style="white-space:normal;word-break:break-word">${detail}</small></span></div>`);
+  const out=[],row=(name,ok,detail)=>out.push(`<div class="trow" style="cursor:default;align-items:flex-start"><span>${ok?ic('ok2'):ic('warn2')} ${esc(name)}<small style="white-space:normal;word-break:break-word">${detail}</small></span></div>`);
   const t=async(fn)=>{try{return{v:await fn()}}catch(e){return{e:e.message||String(e)}}};
-  const paint=()=>{const el=$('#diagOut');if(el)el.innerHTML=out.join('')+'<p class="small">Screenshot this screen and send it to Claude if something shows ⚠️.</p>'};
+  const paint=()=>{const el=$('#diagOut');if(el)el.innerHTML=out.join('')+'<p class="small">Screenshot this screen and send it to Claude if something shows a warning.</p>'};
   if(!syncOn()){row('Server',false,'Not connected. Paste your server address in Connections.');return paint()}
   const st=await t(()=>api('/status'));
   if(st.e){row('Server',false,'Can’t reach it: '+esc(st.e));return paint()}
