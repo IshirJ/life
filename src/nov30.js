@@ -1,7 +1,4 @@
-/* ===================== Nov 30: liquid glass, the + sheet, urgency colours, caffeine + sleep, own icons =====================
-   1. Liquid glass (WebGL): the dock, the + button and the top bar get a real glass edge drawn on the graphics card:
-      the rim bends light like a lens, splits it into a thin rainbow fringe, and a highlight follows your finger / scroll.
-      The middle stays clear so the normal blur behind it shows. Settings → Appearance → Liquid glass turns it off.
+/* ===================== Nov 30: the + sheet, urgency colours, caffeine + sleep, own icons =====================
    2. The + sheet: what you add most (and most recently) comes first, right where the thumb rests; the rest is grouped
       and colour-coded by area.
    3. Reminders: four levels with one colour scale (cool = can wait, warm = act). Urgent is the loudest thing on screen.
@@ -216,94 +213,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-cafdd],[da
 /* habits: icon picker */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-hico]');if(!b)return;e.preventDefault();const w=b.closest('.hicop');w.querySelector('#hIco').value='i:'+b.dataset.hico;w.querySelectorAll('[data-hico]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))},true);
 
-/* ---------------------------------------------------------------- 1. liquid glass */
-const LG={ctxs:[],light:{x:innerWidth*.25,y:innerHeight*.35},tgt:{x:innerWidth*.25,y:innerHeight*.35},until:0,raf:0,t0:performance.now(),bg:[.1,.1,.1],acc:[.94,.43,.27],dark:1,scroll:0};
-const lgOn=()=>db.settings.lglass!==false&&!!window.WebGLRenderingContext;
-const LG_FS=`precision highp float;
-uniform vec2 uRes;uniform float uRad;uniform vec2 uLight;uniform float uT;uniform float uS;uniform vec3 uBg;uniform vec3 uAcc;uniform float uDark;uniform float uDpr;uniform vec2 uOff;uniform vec2 uVp;
-float sdRB(vec2 p,vec2 b,float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}
-vec3 env(vec2 sp){vec2 u=sp/uVp;float s=uS*.0012;
-  vec3 c=uBg*(uDark>.5?1.6:.97)+vec3(uDark>.5?.05:0.);
-  vec2 a=vec2(.25+.12*sin(uT*.21+s*3.),.3-mod(s,1.4)+.2);vec2 b=vec2(.8+.1*cos(uT*.17),.75-mod(s*.7,1.5)+.3);vec2 g=vec2(.55,.1+mod(s*1.3,1.6));
-  c+=uAcc*.65*exp(-7.*dot(u-a,u-a));c+=vec3(.35,.62,1.)*.38*exp(-9.*dot(u-b,u-b));c+=vec3(.55,1.,.7)*.28*exp(-10.*dot(u-g,u-g));
-  c+=(uDark>.5?.07:-.05)*(.5+.5*sin(u.x*18.+u.y*7.-s*25.));
-  return c;}
-void main(){vec2 fc=vec2(gl_FragCoord.x,uRes.y*uDpr-gl_FragCoord.y)/uDpr;vec2 h=uRes*.5;vec2 p=fc-h;
-  float d=sdRB(p,h,uRad);if(d>1.){gl_FragColor=vec4(0.);return;}
-  float bw=min(18.,min(uRes.x,uRes.y)*.4);float e=clamp(-d/bw,0.,1.);float hh=sqrt(max(0.,1.-(1.-e)*(1.-e)));
-  vec2 ep=vec2(.75,0.);vec2 n=vec2(sdRB(p+ep.xy,h,uRad)-sdRB(p-ep.xy,h,uRad),sdRB(p+ep.yx,h,uRad)-sdRB(p-ep.yx,h,uRad));n=n/(length(n)+1e-5);
-  float bend=1.-hh;vec2 sp=fc+uOff;float k=bw*2.2*bend;
-  vec3 col=vec3(env(sp-n*k).r,env(sp-n*k*1.22).g,env(sp-n*k*1.45).b);
-  vec2 L2=uLight-sp;vec3 N=normalize(vec3(n*bend*1.8,max(hh,.15)));vec3 Ld=normalize(vec3(L2,180.));
-  float spec=pow(max(dot(reflect(-Ld,N),vec3(0.,0.,1.)),0.),22.);
-  float near=exp(-length(L2)/(uVp.x*.9));
-  float line=smoothstep(1.8,0.,abs(d+1.1));
-  vec3 rb=.55+.45*cos(atan(n.y,n.x)*1.+uT*.25+vec3(0.,2.1,4.2));
-  float rim=pow(1.-e,1.4);
-  float a=rim*.62+line*.45;
-  vec3 o=col*rim*.95+rb*line*.5*(.5+near)+vec3(1.)*spec*(.75*rim+.2)*(.45+near);
-  float sh=.05*hh*(.5+.5*sin((sp.x-sp.y)*.018+uT*.6+uS*.01));o+=vec3(sh);
-  a=clamp(max(a+spec*.55*(.45+near),sh),0.,.92);
-  float aa=clamp(.5-d,0.,1.);gl_FragColor=vec4(o*aa,a*aa);}`;
-const LG_VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
-function lgColor(v){const pr=document.createElement('i');pr.style.cssText=`position:absolute;color:${v};display:none`;document.body.appendChild(pr);const c=getComputedStyle(pr).color;pr.remove();const m=c.match(/[\d.]+/g)||[0,0,0];return[+m[0]/255,+m[1]/255,+m[2]/255]}
-function lgTheme(){try{LG.bg=lgColor('var(--bg)');LG.acc=lgColor('var(--accent)');LG.dark=(LG.bg[0]+LG.bg[1]+LG.bg[2])/3<.5?1:0}catch(e){}}
-function lgMake(host,rad){
-  const cv=document.createElement('canvas');cv.className='lgc';cv.setAttribute('aria-hidden','true');
-  const gl=cv.getContext('webgl',{premultipliedAlpha:true,alpha:true,antialias:false,preserveDrawingBuffer:false});if(!gl)return null;
-  const sh=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(x));return x};
-  const pg=gl.createProgram();gl.attachShader(pg,sh(gl.VERTEX_SHADER,LG_VS));gl.attachShader(pg,sh(gl.FRAGMENT_SHADER,LG_FS));gl.linkProgram(pg);if(!gl.getProgramParameter(pg,gl.LINK_STATUS))throw new Error('link');
-  gl.useProgram(pg);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
-  const loc=gl.getAttribLocation(pg,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
-  const U={};['uRes','uRad','uLight','uT','uS','uBg','uAcc','uDark','uDpr','uOff','uVp'].forEach(k=>U[k]=gl.getUniformLocation(pg,k));
-  gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
-  host.prepend(cv);host.classList.add('lg-host');
-  return{host,cv,gl,U,rad,w:0,h:0}}
-function lgHosts(){return[['.dock .tabs',r=>r.height/2],['#fab',r=>r.width/2],['#top .top-in, #top>.bar, #top',r=>Math.min(r.height/2,parseFloat(getComputedStyle(document.querySelector('#top .top-in, #top>.bar, #top')).borderTopLeftRadius)||28)]]}
-function lgEnsure(){
-  if(!lgOn()){LG.ctxs.forEach(c=>{try{c.cv.remove();c.host.classList.remove('lg-host')}catch(e){}});LG.ctxs=[];document.documentElement.classList.remove('lg');return}
-  document.documentElement.classList.add('lg');
-  LG.ctxs=LG.ctxs.filter(c=>c.host.isConnected&&c.cv.isConnected);
-  for(const[sel,radF]of lgHosts()){const host=document.querySelector(sel);if(!host||LG.ctxs.some(c=>c.host===host))continue;
-    const r=host.getBoundingClientRect();if(r.width<20||r.height<20)continue;
-    try{const c=lgMake(host,radF);if(c)LG.ctxs.push(c)}catch(e){console.warn('glass',e);db.settings.lglass=false;return}}
-  lgKick(900)}
-function lgDraw(){
-  const now=performance.now(),t=(now-LG.t0)/1000,dpr=Math.min(2,devicePixelRatio||1);
-  LG.light.x+=(LG.tgt.x-LG.light.x)*.14;LG.light.y+=(LG.tgt.y-LG.light.y)*.14;
-  for(const c of LG.ctxs){const r=c.host.getBoundingClientRect();if(!r.width)continue;
-    const W=Math.round(r.width*dpr),H=Math.round(r.height*dpr);if(c.cv.width!==W||c.cv.height!==H){c.cv.width=W;c.cv.height=H}
-    const gl=c.gl,U=c.U;gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
-    gl.uniform2f(U.uRes,r.width,r.height);gl.uniform1f(U.uRad,Math.min(c.rad(r),r.height/2,r.width/2));gl.uniform2f(U.uLight,LG.light.x,LG.light.y);
-    gl.uniform1f(U.uT,noMotion()?0:t);gl.uniform1f(U.uS,LG.scroll);gl.uniform3fv(U.uBg,LG.bg);gl.uniform3fv(U.uAcc,LG.acc);gl.uniform1f(U.uDark,LG.dark);
-    gl.uniform1f(U.uDpr,dpr);gl.uniform2f(U.uOff,r.left,r.top);gl.uniform2f(U.uVp,innerWidth,innerHeight);gl.drawArrays(gl.TRIANGLES,0,3)}}
-function lgLoop(){LG.raf=0;if(!LG.ctxs.length||document.hidden)return;lgDraw();if(performance.now()<LG.until&&!noMotion())LG.raf=requestAnimationFrame(lgLoop)}
-function lgKick(ms){LG.until=Math.max(LG.until,performance.now()+(ms||1200));if(!LG.raf)LG.raf=requestAnimationFrame(lgLoop)}
-addEventListener('pointerdown',e=>{LG.tgt={x:e.clientX,y:e.clientY};lgKick(1600)},{passive:true,capture:true});
-addEventListener('pointermove',e=>{if(e.buttons||e.pointerType==='mouse'){LG.tgt={x:e.clientX,y:e.clientY};lgKick(900)}},{passive:true,capture:true});
-try{SC.addEventListener('scroll',()=>{LG.scroll=SC.scrollTop;LG.tgt={x:innerWidth*(.2+.6*((SC.scrollTop/700)%1)),y:innerHeight*.55};lgKick(700)},{passive:true})}catch(e){}
-addEventListener('resize',()=>{lgEnsure();lgKick(400)});
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)lgKick(800)});
-/* a slow light sweep now and then, so the glass is alive without running all the time */
-setInterval(()=>{if(document.hidden||noMotion()||!LG.ctxs.length)return;LG.tgt={x:innerWidth*(Math.random()<.5?-.1:1.1),y:innerHeight*(.3+Math.random()*.5)};lgKick(2200)},9000);
-{const _r30=render;render=function(){const r=_r30.apply(this,arguments);try{lgEnsure()}catch(e){}return r}}
-{const _al30=applyLook;applyLook=function(){const r=_al30.apply(this,arguments);setTimeout(()=>{lgTheme();lgEnsure();lgKick(600)},60);return r}}
-afterSplash(()=>setTimeout(()=>{lgTheme();lgEnsure()},300));
-/* Settings → Appearance: Liquid glass on/off */
-{const _lp30=lookPanel;lookPanel=function(){let h=_lp30.apply(this,arguments);const on=db.settings.lglass!==false;
-  const seg=`<div class="lookset"><span class="cap">Liquid glass</span><div class="seg2"><button data-look="lglass" data-val="1" aria-pressed="${on}">On</button><button data-look="lglass" data-val="0" aria-pressed="${!on}">Off</button></div><p class="hint" style="margin:8px 0 0">Real glass edges drawn on the graphics card: they bend light like a lens and follow your finger. Off uses plain blur.</p></div>`;
-  return h.replace('<p class="hint">Changes apply instantly behind this panel.</p>','<p class="hint">Changes apply instantly behind this panel.</p>'+seg)}}
-{const _sl30=setLook;setLook=function(key,val){if(key==='lglass'){db.settings.lglass=val==='1';save();lgEnsure();document.querySelectorAll('[data-look="lglass"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.val===val)));return}return _sl30.apply(this,arguments)}}
-
 (document.body||document.head).insertAdjacentHTML('beforeend',`<style id="nov30">
-/* liquid glass */
-.lg-host{isolation:isolate}
-#fab.lg-host{position:relative}
-.lgc{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;pointer-events:none;z-index:0}
-#fab.lg-host>svg{position:relative;z-index:1}
-.tabs.lg-host>.lgc{z-index:0}
-html.lg .tabs{box-shadow:0 14px 34px rgb(0 0 0 / .28)!important}
-html.lg .fab{box-shadow:0 12px 28px color-mix(in srgb,var(--accent) 45%,transparent)!important}
 /* the + sheet */
 .sheet.ad-sheet{max-height:min(70dvh,640px)!important}
 .ad-cap{font:800 12px var(--ui);color:var(--muted);margin:2px 2px 8px}
