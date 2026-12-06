@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=242';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=243';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -7503,6 +7503,7 @@ button[data-jrg]{padding-left:10px;padding-right:10px}
 #clearSamples,.qbar input,.qbar button{min-height:44px}
 .toast.act button{min-height:44px;min-width:56px}
 </style>`);
+{const _os5=openSettings;openSettings=function(){const r=_os5.apply(this,arguments);const g=document.querySelector('.sheet .set-grp');if(g&&!document.getElementById('tryNext'))g.insertAdjacentHTML('beforebegin','<a id="tryNext" href="next/" style="display:flex;align-items:center;justify-content:center;min-height:48px;margin:0 0 14px;border-radius:var(--r-m);background:var(--accent);color:#fff;font-weight:700;text-decoration:none">Try the new design</a>');return r}}
 
 /* ===================== boot ===================== */
 load();try{if(!LOCKED_BLOB&&typeof syncBase==='function')syncBase()}catch(e){}

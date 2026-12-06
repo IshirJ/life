@@ -7,3 +7,4 @@ button[data-jrg]{padding-left:10px;padding-right:10px}
 #clearSamples,.qbar input,.qbar button{min-height:44px}
 .toast.act button{min-height:44px;min-width:56px}
 </style>`);
+{const _os5=openSettings;openSettings=function(){const r=_os5.apply(this,arguments);const g=document.querySelector('.sheet .set-grp');if(g&&!document.getElementById('tryNext'))g.insertAdjacentHTML('beforebegin','<a id="tryNext" href="next/" style="display:flex;align-items:center;justify-content:center;min-height:48px;margin:0 0 14px;border-radius:14px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none">Try the new design</a>');return r}}
