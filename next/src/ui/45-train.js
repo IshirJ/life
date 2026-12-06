@@ -1,0 +1,88 @@
+/* Life (new shell) · Body: training (templates, live workout, exercise history, recovery, injuries) and weight (trend, goal, cut scorecard) */
+'use strict';
+function recentF(){const seen=new Set(),out=[];for(const e of of('food').sort((a,b)=>(b.created||0)-(a.created||0))){const k=(e.title||'').toLowerCase();if(!k||seen.has(k)||e.src==='mf')continue;seen.add(k);
+  out.push(e.per100?{name:e.title,per100:e.per100,grams:num(e.grams)||100,src:'Recent',fid:e.fid,mic:e.mic}:{name:e.title,k:num(e.kcal),p:num(e.protein),f:num(e.fat),c:num(e.carbs),src:'Recent'});if(out.length>=14)break}return out}
+recentFoods=recentF;
+
+/* ---------- training ---------- */
+let WKS=LS.get('lifeNext.wk',null);                          /* a workout in progress survives a reload */
+const wkKeep=()=>LS.set('lifeNext.wk',WKS);
+function trainView(){const rc=recovery(),g=jGym(),J=JRN(),wo=of('workout').sort(byDateDesc).slice(0,12),T=tpls(),inj=of('injury').filter(e=>e.status!=='Healed');
+  let h=`<section class="hero ${rc.tone==='go'?'':rc.tone==='rest'?'sun':'calm'}"><span class="mark" aria-hidden="true"></span><div class="eyebrow">${rc.tone==='rest'?'Recovery':'Today'}</div><h2>${esc(rc.verdict.split(' — ')[0])}</h2><p>${esc(rc.verdict.split(' — ')[1]||(rc.R?`Readiness ${rc.R.score}/100.`:'Based on what you trained in the last six days.'))}</p>
+    <div class="acts"><button class="btn sm" data-act="wk.start">${ic('play','sm')}${WKS?'Resume workout':'Start workout'}</button><button class="btn sm ghost" data-act="add" data-type="workout" data-quick="1">Quick log</button></div></section>`;
+  h+=`<div class="tiles t3" style="margin-top:8px"><div class="tile stat"><b class="num">${g.now}<small>/${J.gymDays}</small></b><span>this week</span></div><div class="tile stat"><b class="num">${g.streak}</b><span>weeks on target</span></div><div class="tile stat"><b class="num">${of('workout').filter(e=>e.date&&dayDiff(e.date)>-30).length}</b><span>last 30 days</span></div></div>`;
+  h+=sec('Muscle recovery',`<div class="panel recov">${rc.groups.map(x=>`<div class="gauge"><div class="gl"><span>${esc(x.label)}</span><b>${x.pct>=.95?'Ready':Math.round(x.pct*100)+'%'}</b></div>${meter(x.pct,x.pct>=.95?'var(--green)':x.pct>=.7?'var(--sun)':'var(--d-caf)')}</div>`).join('')}</div>`);
+  h+=sec('Templates',T.length?`<ul class="rows">${T.map(t=>`<li class="row">${glyph('workout')}<button class="main" data-act="wk.start" data-tpl="${esc(t.id)}"><span class="rt">${esc(t.name)}</span><span class="rs">${esc(t.ex.map(x=>x.name).slice(0,4).join(', '))}</span></button><button class="ib" data-act="tpl.del" data-id="${esc(t.id)}" aria-label="Delete template ${esc(t.name)}">${ic('trash','sm')}</button></li>`).join('')}</ul>`:`<p class="small muted">Finish a workout and choose "Save as template" to reuse it.</p>`);
+  h+=sec('Recent',wo.length?eList(wo):empty('No workouts yet','Start one above. Each set you log builds your exercise history and personal bests.'),`<button class="link" data-act="ex.progress">Progress</button>`);
+  h+=sec('Injuries',inj.length?eList(inj):`<p class="small muted">None active.</p>`,`<button class="link" data-act="add" data-type="injury">${ic('plus','sm')}Log</button>`);
+  return h}
+ACT['tpl.del']=b=>{const a=tpls(),i=a.findIndex(x=>x.id===b.dataset.id);if(i<0)return;const t=a[i];a.splice(i,1);commit();say('Template deleted',()=>{tpls().splice(i,0,t);commit()})};
+function wkNew(tplId,entryId){const e=entryId?find(entryId):null,t=tplId?tpls().find(x=>x.id===tplId):null;
+  if(e)return{id:e.id,title:e.title||'Workout',date:e.date||today(),minutes:e.minutes||'',notes:e.notes||'',ex:JSON.parse(JSON.stringify(e.ex||[])).map(x=>({name:x.name,sets:(x.sets||[]).map(s=>({r:s.r,w:s.w,done:true}))}))};
+  return{id:null,title:t?t.name:'Workout',date:today(),minutes:'',notes:'',started:Date.now(),ex:(t?t.ex:[]).map(x=>{const ls=lastSets(x.name);return{name:x.name,sets:Array.from({length:Math.max(1,num(x.sets)||3)},(_,i)=>({r:x.reps||'',w:ls&&ls[Math.min(i,ls.length-1)]?ls[Math.min(i,ls.length-1)].w:(x.weight||''),done:false}))}})}}
+function wkBody(){const W=WKS;return`<div class="grid2"><label class="fld"><span>Name</span><input data-wk="title" value="${esc(W.title)}"></label><label class="fld"><span>Date</span><input type="date" data-wk="date" value="${esc(W.date)}"></label></div>
+  ${W.ex.map((x,xi)=>{const ls=lastSets(x.name);return`<div class="panel wkx"><div class="sec-h"><h2>${esc(x.name)}</h2><button class="ib" data-act="wk.xdel" data-x="${xi}" aria-label="Remove ${esc(x.name)}">${ic('trash','sm')}</button></div>${ls?`<p class="small" style="margin:-4px 0 8px">Last time: ${ls.map(s=>`${s.w||0}×${s.r}`).join(', ')}</p>`:''}
+    ${x.sets.map((s,si)=>`<div class="setrow"><span class="num">${si+1}</span><input type="number" inputmode="decimal" step="any" placeholder="lb" value="${esc(s.w)}" data-wkset="${xi}.${si}.w" aria-label="Set ${si+1} weight"><span>×</span><input type="number" inputmode="numeric" placeholder="reps" value="${esc(s.r)}" data-wkset="${xi}.${si}.r" aria-label="Set ${si+1} reps"><button class="chk${s.done?' on':''}" data-act="wk.sdone" data-x="${xi}" data-s="${si}" aria-label="Set ${si+1} done"><i><svg viewBox="0 0 16 16"><path d="M3.5 8.500l3 3 6-7"/></svg></i></button></div>`).join('')}
+    <div class="btnrow"><button class="btn sm soft" data-act="wk.sadd" data-x="${xi}">${ic('plus','sm')}Set</button>${x.sets.length>1?`<button class="btn sm sec" data-act="wk.srem" data-x="${xi}">Remove last</button>`:''}</div></div>`}).join('')}
+  <button class="btn sec wide" data-act="ex.pick">${ic('plus')}Add exercise</button>
+  <div class="grid2" style="margin-top:16px"><label class="fld"><span>Minutes${W.started?' (auto if blank)':''}</span><input type="number" inputmode="numeric" data-wk="minutes" value="${esc(W.minutes)}"></label><label class="fld"><span>Notes</span><input data-wk="notes" value="${esc(W.notes)}"></label></div>
+  <button class="btn sec wide" data-act="wk.tpl">Save as template</button>`}
+function wkRe(){wkKeep();const s=topSheet();if(s&&s.dataset.sheet==='wk')setSheet(wkBody())}
+function wkOpen(){const s=sheet({title:WKS.id?'Edit workout':'Workout',full:true,id:'wk',body:wkBody(),foot:`${WKS.id?'':`<button class="btn danger" style="flex:0 0 auto" data-act="wk.discard" aria-label="Discard workout">${ic('trash')}</button>`}<button class="btn" data-act="wk.finish">${WKS.id?'Save':'Finish workout'}</button>`});
+  s.addEventListener('input',e=>{const t=e.target;if(t.dataset.wk){WKS[t.dataset.wk]=t.value;wkKeep()}else if(t.dataset.wkset){const[x,si,k]=t.dataset.wkset.split('.');WKS.ex[+x].sets[+si][k]=t.value;wkKeep()}})}
+ACT['wk.start']=b=>{closeAll();if(b&&b.dataset.tpl){WKS=wkNew(b.dataset.tpl)}else if(!WKS)WKS=wkNew();wkKeep();wkOpen()};
+ACT['wk.edit']=b=>{closeAll();WKS=wkNew(null,b.dataset.id);wkOpen()};
+ACT['wk.sdone']=b=>{const s=WKS.ex[+b.dataset.x].sets[+b.dataset.s];s.done=!s.done;b.classList.toggle('on',s.done);wkKeep();haptic()};
+ACT['wk.sadd']=b=>{const x=WKS.ex[+b.dataset.x],l=x.sets[x.sets.length-1]||{r:'',w:''};x.sets.push({r:l.r,w:l.w,done:false});wkRe()};
+ACT['wk.srem']=b=>{WKS.ex[+b.dataset.x].sets.pop();wkRe()};
+ACT['wk.xdel']=b=>{const i=+b.dataset.x,x=WKS.ex[i];WKS.ex.splice(i,1);wkRe();say(`${x.name} removed`,()=>{WKS.ex.splice(i,0,x);wkRe()})};
+ACT['wk.discard']=()=>{const old=WKS;WKS=null;wkKeep();closeTop();refresh();say('Workout discarded',()=>{WKS=old;wkKeep();refresh()})};
+ACT['wk.tpl']=()=>{const ex=WKS.ex.filter(x=>x.name);if(!ex.length){say('Add an exercise first');return}const t={id:uid(),name:(WKS.title||'Workout').trim(),ex:ex.map(x=>({name:x.name,sets:x.sets.length,reps:x.sets[0]?x.sets[0].r:'',weight:x.sets[0]?x.sets[0].w:''}))};tpls().push(t);save();say('Saved as a template')};
+ACT['wk.finish']=()=>{const W=WKS,ex=W.ex.filter(x=>x.name.trim());if(!ex.length&&!num(W.minutes)){say('Add an exercise or minutes first');return}
+  const mins=num(W.minutes)||(W.started?Math.max(1,Math.round((Date.now()-W.started)/6e4)):'');
+  const o={title:(W.title||'Workout').trim(),date:W.date||today(),minutes:mins,notes:(W.notes||'').trim(),ex:ex.map(x=>({name:x.name.trim(),sets:x.sets.filter(s=>num(s.r)>0||num(s.w)>0).map(s=>({r:num(s.r),w:num(s.w)}))}))};
+  const prs=[],hist=exHistory();for(const x of o.ex){const h=hist[x.name.toLowerCase()],prev=h?Math.max(...h.pts.filter(p=>p.id!==W.id).map(p=>p.est),0):0,b=Math.max(0,...x.sets.map(s=>e1rm(s.w,s.r)));if(prev&&b>prev+.01)prs.push(x.name)}
+  let id=W.id;if(id)Object.assign(find(id),o);else{id=uid();db.entries.push({id,type:'workout',created:Date.now(),...o})}
+  WKS=null;wkKeep();closeTop();commit();haptic();say(prs.length?`New best: ${prs.slice(0,2).join(', ')}`:'Workout saved',W.id?null:()=>delEntry(id,true))};
+/* exercise picker: your own history first, then the 870-exercise library from the classic app */
+const EXQ={q:'',g:''};
+function exList(){const q=EXQ.q.trim().toLowerCase(),mine=Object.values(exHistory()).map(h=>h.name);let lib=(EXDB||[]).filter(x=>(!EXQ.g||exGroupOf(x)===EXQ.g));
+  let names=q?[...new Set([...mine.filter(n=>n.toLowerCase().includes(q)),...lib.filter(x=>x.name.toLowerCase().includes(q)).map(x=>x.name)])]:EXQ.g?lib.map(x=>x.name):[...new Set([...mine,...EXPOP])];
+  names=names.slice(0,40);
+  return`<ul class="rows tight">${q&&!names.some(n=>n.toLowerCase()===q)?`<li class="row"><button class="main" data-act="ex.add" data-n="${esc(cap1(EXQ.q.trim()))}"><span class="rt">Add "${esc(cap1(EXQ.q.trim()))}"</span><span class="rs">Your own exercise</span></button>${ic('plus','chev')}</li>`:''}${names.map(n=>{const ls=lastSets(n);return`<li class="row"><button class="main" data-act="ex.add" data-n="${esc(n)}"><span class="rt">${esc(n)}</span>${ls?`<span class="rs">Last: ${ls.map(s=>`${s.w||0}×${s.r}`).join(', ')}</span>`:''}</button>${ic('plus','chev')}</li>`}).join('')}</ul>`}
+ACT['ex.pick']=()=>{EXQ.q='';EXQ.g='';loadExDB().then(()=>{const l=qs('#exL');if(l)l.innerHTML=exList()}).catch(()=>{});
+  const s=sheet({title:'Add exercise',full:true,id:'ex',body:`<div class="srch">${ic('search')}<input id="exQ" type="search" placeholder="Search exercises" autocomplete="off" aria-label="Search exercises"></div><div class="chips" style="margin:10px -20px 12px;padding:0 20px">${EXGROUPS.map(([k,l])=>`<button class="chip" data-act="ex.g" data-g="${k}" aria-pressed="${k===EXQ.g}">${l}</button>`).join('')}</div><div id="exL">${exList()}</div>`});
+  qs('#exQ',s).addEventListener('input',e=>{EXQ.q=e.target.value;qs('#exL').innerHTML=exList()})};
+ACT['ex.g']=b=>{EXQ.g=b.dataset.g;qsa('[data-act="ex.g"]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.g===EXQ.g));qs('#exL').innerHTML=exList()};
+ACT['ex.add']=b=>{const n=b.dataset.n,ls=lastSets(n);WKS.ex.push({name:n,sets:(ls||[{r:'',w:''},{r:'',w:''},{r:'',w:''}]).map(s=>({r:s.r,w:s.w,done:false}))});closeTop();wkRe()};
+ACT['ex.progress']=()=>{const H=Object.values(exHistory()).sort((a,b)=>b.pts.length-a.pts.length);
+  sheet({title:'Exercise progress',full:true,body:H.length?H.slice(0,30).map(h=>{const best=Math.max(...h.pts.map(p=>p.est)),last=h.pts[h.pts.length-1];return`<div class="panel" style="margin-bottom:8px"><div class="in-main"><div class="stat"><b class="num">${Math.round(best)}<small>lb est. 1-rep max</small></b><span>${esc(h.name)} · ${plural(h.pts.length,'session')}</span></div><span class="tag${last.est>=best-.01&&h.pts.length>1?' green':''}">${last.est>=best-.01&&h.pts.length>1?'Best':esc(fmtDate(last.date))}</span></div>${h.pts.length>1?lineChart(h.pts.map((p,i)=>({x:i,y:p.est})),{h:70,c:'var(--d-body)'}):''}</div>`}).join(''):empty('No history yet','Log sets with weight and reps and each exercise gets a strength trend here.')})};
+
+/* ---------- injuries: page with a daily pain log ---------- */
+PAGES.injury=id=>{const e=find(id);if(!e)return pageTop('Injury','','',true)+empty('Not found','This entry was deleted.');const L=injLogs(e.id),cur=L.length?num(L[0].pain):num(e.pain);
+  let h=pageTop(esc(e.title||'Injury'),'Injury',`<button class="ib solid" data-act="e.edit" data-id="${esc(e.id)}" aria-label="Edit">${ic('edit')}</button>`,true);
+  h+=`<div class="panel"><div class="in-main"><div class="stat big"><b class="num">${cur}<small>/10 pain</small></b><span>${esc(e.status||'Active')}${e.date?' · since '+esc(fmtDate(e.date)):''}</span></div>${ring(cur/10,64,8,'',cur>=6?'var(--red)':cur>=3?'var(--sun)':'var(--green)')}</div>${L.length>1?lineChart(L.slice().reverse().map((x,i)=>({x:i,y:num(x.pain)})),{h:70,c:'var(--d-caf)',ymin:0,ymax:10}):''}</div>`;
+  h+=`<form class="panel" data-form="inj.log" data-id="${esc(e.id)}" style="margin-top:8px"><div class="sec-h"><h2>Log today</h2></div><label class="fld"><span>Pain 0 to 10</span><input name="pain" type="range" min="0" max="10" step="1" value="${cur}" style="padding:0"></label><label class="fld"><span>Notes, medication</span><input name="notes" placeholder="e.g. ibuprofen 400 mg, iced 15 min" autocomplete="off"></label><button class="btn wide">Save log</button></form>`;
+  if(e.notes)h+=sec('Notes',`<div class="panel"><p style="white-space:pre-wrap;font-size:15px">${esc(e.notes)}</p></div>`);
+  h+=sec('History',L.length?`<ul class="rows tight">${L.slice(0,40).map(x=>`<li class="row"><span class="main"><span class="rt">${num(x.pain)}/10${x.notes?' · '+esc(x.notes):''}</span><span class="rs">${esc(fmtLong(x.at.slice(0,10)))} ${esc(fmtT(x.at.slice(11,16)))}${(x.meds||[]).length?' · '+esc(x.meds.map(m=>m.name+(m.dose?' '+m.dose:'')).join(', ')):''}</span></span><button class="ib" data-act="inj.del" data-id="${esc(x.id)}" aria-label="Delete log">${ic('trash','sm')}</button></li>`).join('')}</ul>`:`<p class="small muted">No logs yet.</p>`);
+  return h};
+ACT['e.edit']=b=>openForm(null,b.dataset.id);
+ACT['form:inj.log']=f=>{const d=new Date(),o={id:uid(),inj:f.dataset.id,at:`${today()}T${pad(d.getHours())}:${pad(d.getMinutes())}`,pain:num(f.pain.value),notes:(f.notes.value||'').trim(),meds:[]};injlog().push(o);const e=find(f.dataset.id);if(e)e.pain=o.pain;commit();say('Logged',()=>{db.injlog=injlog().filter(x=>x.id!==o.id);commit()})};
+ACT['inj.del']=b=>{const a=injlog(),i=a.findIndex(x=>x.id===b.dataset.id);if(i<0)return;const o=a[i];a.splice(i,1);commit();say('Log deleted',()=>{injlog().push(o);commit()})};
+
+/* ---------- weight ---------- */
+function weightView(){const ws=weights(),tr=trendSeries(ws),last=tr[tr.length-1],rate=tr.length?trendRate(tr):null,J=JRN(),S=db.settings,goal=num(S.goalWeight)||jGoal(),start=num(J.startW)||(tr[0]?tr[0].t:0);
+  if(!ws.length)return empty('No weigh-ins yet','Log your weight most mornings. Life smooths the daily noise into a trend and estimates how many calories you burn.',`<button class="btn sm" data-act="add" data-type="weight">Log weight</button>`);
+  const p=start&&goal&&start!==goal?clamp((start-last.t)/(start-goal),0,1):0,toGo=last?last.t-goal:0,eta=rate&&Math.sign(rate)===-Math.sign(toGo)&&Math.abs(rate)>.05?Math.ceil(Math.abs(toGo/rate)):null;
+  const cut=tr.slice(-90),t0=new Date(cut[0].date+'T00:00').getTime();
+  let h=`<div class="panel"><div class="in-main"><div class="stat big"><b class="num">${last.t.toFixed(1)}<small>lb trend</small></b><span>Scale said ${num(ws[ws.length-1].value).toFixed(1)} on ${esc(fmtDate(ws[ws.length-1].date))}${rate!=null?` · ${rate>0?'+':''}${rate.toFixed(2)} lb/wk`:''}</span></div><button class="btn sm" data-act="add" data-type="weight">${ic('plus','sm')}Log</button></div>
+    ${cut.length>1?lineChart(cut.map(x=>({x:(new Date(x.date+'T00:00').getTime()-t0)/864e5,y:x.t})),{h:130,c:'var(--d-body)',marks:goal?[{y:goal,c:'var(--sun)'}]:[],ymin:Math.min(goal||1e9,...cut.map(x=>x.t))-1,ymax:Math.max(...cut.map(x=>x.t))+1}):''}
+    ${goal?`<div style="margin-top:12px">${gauge(`${start?start.toFixed(0)+' → ':''}${goal.toFixed(0)} lb goal`,`${Math.round(p*100)}%`,p,'var(--sun)')}<p class="small" style="margin-top:8px">${Math.abs(toGo)<.5?'You are at your goal.':`${Math.abs(toGo).toFixed(1)} lb to go${eta?` · about ${eta} week${eta===1?'':'s'} at this pace`:rate!=null?' · the trend is flat or moving away right now':''}.`}</p></div>`:`<p class="small" style="margin-top:8px">Set a goal weight in Daily targets to see progress.</p>`}</div>`;
+  /* cut scorecard: last 28 days, one square per day, darker = more targets hit */
+  const days=[];for(let i=27;i>=0;i--){const d=addDays(-i);days.push({d,s:jScore(jDay(d))})}
+  h+=sec('Last 4 weeks',`<div class="panel"><div class="px">${days.map(x=>`<i class="s${x.s}" title="${esc(fmtDate(x.d))}"></i>`).join('')}</div><p class="small" style="margin-top:8px">Each square is a day: calories near target, protein, steps and training. Darker means more of them hit. ${days.filter(x=>x.s>=3).length} strong days.</p></div>`);
+  const W=jWaist().slice().sort((a,b)=>a.date.localeCompare(b.date)),wl=W[W.length-1];
+  h+=sec('Waist',`<form class="panel btnrow" data-form="waist" style="align-items:center"><div class="stat" style="flex:2"><b class="num">${wl?num(wl.in).toFixed(1):'—'}<small>in</small></b><span>${wl?esc(fmtDate(wl.date))+(W.length>1?` · ${(num(wl.in)-num(W[0].in)>0?'+':'')}${(num(wl.in)-num(W[0].in)).toFixed(1)} since ${esc(fmtDate(W[0].date))}`:''):'Not measured yet'}</span></div><input class="inp" name="v" type="number" inputmode="decimal" step="any" placeholder="in" style="flex:1" aria-label="Waist in inches"><button class="btn" style="flex:0 0 auto">Save</button></form>`);
+  h+=sec('Weigh-ins',eList(ws.slice().reverse().slice(0,30),{lead:'',sub:''}));
+  return h}
+ACT['form:waist']=f=>{const v=num(f.v.value);if(!(v>10&&v<80)){f.v.focus();return}const L=jWaist(),ex=L.find(x=>x.date===today());if(ex)ex.in=v;else L.push({id:uid(),date:today(),in:v});commit();say(`Waist ${v.toFixed(1)} in saved`)};
