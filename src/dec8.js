@@ -59,8 +59,8 @@ function hAuto(){
 /* ---------------------------------------------------------------- the scene: clouds, moon, stars, and a sun that keeps time */
 function d8SkyBg(g){return`linear-gradient(180deg,#15111b 0%,#231422 ${(30-14*g).toFixed(0)}%,#4a1f2d ${(56-22*g).toFixed(0)}%,#8f3a2c ${(78-20*g).toFixed(0)}%,#d36a34 ${(94-14*g).toFixed(0)}%,#f0a258 ${(108-10*g).toFixed(0)}%)`}
 function d8Extras(k){const s=sgSky(),r=sgRnd(k.length*37+5);
-  const band=(w)=>`<svg viewBox="0 0 ${w} 20" width="${w}" height="20"><rect x="${(w*.18).toFixed(0)}" y="0" width="${(w*.5).toFixed(0)}" height="7" rx="3.5"/><rect x="0" y="7" width="${w}" height="7" rx="3.5"/><rect x="${(w*.3).toFixed(0)}" y="14" width="${(w*.56).toFixed(0)}" height="6" rx="3"/></svg>`;
-  const cl=[[8,96,120,.2,120],[52,58,170,.16,160],[70,128,96,.24,100]].map(([x,y,w,o,dur],i)=>`<i class="sgc c${i}" style="left:${x}%;top:calc(var(--tb,62px) + ${y}px);opacity:${o};animation-duration:${dur}s">${band(w)}</i>`).join('');
+  const tile=(seed,f1,f2,cut)=>`url(data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='640' height='170'><filter id='c' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='${f1} ${f2}' numOctaves='4' seed='${seed}' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 .72  0 0 0 0 .56  0 0 0 ${cut[0]} ${cut[1]}'/></filter><rect width='640' height='170' filter='url(#c)'/></svg>`).replace(/'/g,'%27').replace(/\(/g,'%28').replace(/\)/g,'%29')})`;
+  const cl=`<i class="sgc c0" style="background-image:${tile(7,'.0062','.021',[3.1,-1.55])}"></i><i class="sgc c1" style="background-image:${tile(23,'.0094','.03',[3.4,-1.82])}"></i>`;
   const st=!s.day?`<svg class="sgst2" viewBox="0 0 ${SG_W} ${SG_H}" preserveAspectRatio="xMidYMid slice">${[0,1].map(g=>`<g class="g${g}">${[...Array(9)].map(()=>`<circle cx="${(r()*SG_W).toFixed(1)}" cy="${(r()*70+4).toFixed(1)}" r="${(r()*.7+.3).toFixed(2)}"/>`).join('')}</g>`).join('')}</svg>`:'';
   const moon=!s.day&&k==='today'?`<svg class="sgmoon" viewBox="0 0 24 24"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z"/></svg>`:'';
   return`<div class="sgx2">${st}${moon}${cl}</div>`}
@@ -79,7 +79,7 @@ setInterval(()=>{try{if(!skinOn()||document.hidden)return;const sc=document.quer
 /* arriving on a tab: the sun comes up from behind the ridges, the land settles, the page follows. Transform and opacity only. */
 let D8_INTRO=false;
 sgArrive=function(v,from,delay,light){if(noMotion())return;const A=(n,k,o)=>{try{return n&&n.animate(k,o)}catch(e){return null}},OUT='cubic-bezier(.22,.8,.24,1)',d0=delay||0,big=D8_INTRO;
-  const sc=v.querySelector('.sgscene');
+  const sc=D8_FLOOD?null:v.querySelector('.sgscene');
   if(sc){const rise=big?150:64,dur=big?1500:820;
     ['.sgsun','.sgglow'].forEach(q=>{const n=sc.querySelector(q);if(!n)return;const sx=n.style.getPropertyValue('--sx')||'0px',sv=n.style.getPropertyValue('--sv')||'0px';
       A(n,[{transform:`translate3d(${sx},calc(${sv} + ${rise}px),0)`,opacity:q==='.sgglow'?0:1},{transform:`translate3d(${sx},${sv},0)`,opacity:1}],{duration:dur,delay:d0,easing:OUT,fill:'backwards'})});
@@ -90,24 +90,20 @@ sgArrive=function(v,from,delay,light){if(noMotion())return;const A=(n,k,o)=>{try
   rest.forEach((n,i)=>A(n,[{opacity:0,transform:'translate3d(0,18px,0)'},{opacity:1,transform:'none'}],{duration:440,delay:d0+(big?420:90)+i*40,easing:OUT,fill:'backwards'}));
   v.querySelectorAll('.sgring .a').forEach(c=>{const da=c.getAttribute('stroke-dasharray');A(c,[{strokeDasharray:'0 200'},{strokeDasharray:da}],{duration:900,delay:d0+320,easing:OUT,fill:'backwards'})});
   v.querySelectorAll('.sgbar i').forEach(b=>A(b,[{transform:'scaleX(0)'},{transform:'none'}],{duration:700,delay:d0+360,easing:OUT,fill:'backwards'}))};
-/* the opening is the same sunrise, slower, under a cover that fades. Nothing sits on top of the scene, so nothing has to hand over. */
+/* the opening: the orange disc floods the screen, then pulls back and becomes the sun. The ridges wait below the
+   frame until it has landed and only then rise in front of it, so the disc never has to jump behind anything. */
+let D8_FLOOD=false;
+const sgRunFlood=sgRun;
 sgRun=function(preview){
   if(document.getElementById('ix3')||document.getElementById('sgx'))return;
-  const R=document.documentElement,el=document.createElement('div');el.id='sgx';el.setAttribute('aria-hidden','true');el.innerHTML='<div class="cv"></div>';
-  document.body.appendChild(el);{const b0=document.getElementById('boot0');if(b0)b0.remove()}
-  R.classList.remove('ix-on','ix-run');window.__ixLive=true;
-  try{splashBg.style.display='none';splash.style.display='none'}catch(e){}
-  if(!preview){SC.style.opacity='1';SC.style.transition='none'}
-  const done=()=>{if(!el.isConnected||window.__ixHold)return;el.remove();R.classList.remove('ix-run');window.__ixLive=false;
-    if(window.__ixPend){window.__ixPend=false;setTimeout(()=>render(false),60)}
-    const h=document.getElementById('hi');if(h){h.style.transition='';h.style.opacity='';h.style.visibility=''}
-    if(!preview){SC.style.transition='';setTimeout(endSplash,200)}};
-  requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!el.isConnected)return;
-    try{el.firstChild.animate([{opacity:1},{opacity:0}],{duration:620,delay:60,easing:'ease-out',fill:'forwards'})}catch(e){el.firstChild.style.opacity='0'}
-    try{const pane=document.querySelector('#view .pane');if(pane){D8_INTRO=true;sgArrive(pane,null,60,true);D8_INTRO=false}}catch(e){D8_INTRO=false}
-    setTimeout(done,760)}));
-  setTimeout(()=>{if(el.isConnected)done()},3200)};
-
+  const sc=document.querySelector('#view .sgscene'),T3=1780,T4=2480,RISE=760,A=(n,k,o)=>{try{return n&&n.animate(k,o)}catch(e){return null}};
+  D8_FLOOD=true;const r=sgRunFlood.apply(this,arguments);
+  if(sc&&document.getElementById('sgx')){const tot=T4+RISE,o=T4/tot;
+    [...sc.querySelectorAll('.sgr,.sghaze,.sgwater')].forEach((n,i)=>A(n,[{transform:'translate3d(0,240px,0)',offset:0},{transform:'translate3d(0,240px,0)',offset:o,easing:'cubic-bezier(.22,.8,.24,1)'},{transform:'none',offset:1}],{duration:tot+i*70,fill:'backwards'}));
+    A(sc.querySelector('.sgglow'),[{opacity:0,offset:0},{opacity:0,offset:o},{opacity:1,offset:1}],{duration:tot+200,fill:'backwards'});
+    A(sc.querySelector('.sgx2'),[{opacity:0,offset:0},{opacity:0,offset:o},{opacity:1,offset:1}],{duration:tot+400,fill:'backwards'})}
+  setTimeout(()=>{D8_FLOOD=false},T4+400);
+  return r};
 /* ---------------------------------------------------------------- styles */
 (document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dec8">
 @font-face{font-family:"Doto8";src:url(data:font/woff2;base64,${D8_FONT}) format("woff2");font-weight:900;font-display:swap}
@@ -140,15 +136,14 @@ sgRun=function(preview){
 
 /* scene extras */
 ${D8} .sgx2{position:absolute;inset:0;pointer-events:none}
-${D8} .sgc{position:absolute;display:block;line-height:0;animation:d8drift 120s ease-in-out infinite alternate;will-change:transform}
-${D8} .sgc svg{display:block;fill:#F2A77C}
-${D8} .sgc.c1{animation-direction:alternate-reverse}
+${D8} .sgc{position:absolute;left:0;top:calc(var(--tb,62px) - 6px);width:1280px;height:170px;background-size:640px 170px;background-repeat:repeat-x;opacity:.5;animation:d8drift 150s linear infinite;will-change:transform;-webkit-mask:linear-gradient(180deg,transparent,#000 22%,#000 62%,transparent);mask:linear-gradient(180deg,transparent,#000 22%,#000 62%,transparent)}
+${D8} .sgc.c1{top:calc(var(--tb,62px) + 44px);opacity:.34;animation-duration:95s}
 ${D8} .sgst2{position:absolute;inset:0;width:100%;height:100%;fill:#F5F3EE}
 ${D8} .sgst2 g{animation:d8tw 5.5s ease-in-out infinite alternate}
 ${D8} .sgst2 g.g1{animation-duration:7.5s;animation-delay:-3s}
 ${D8} .sgmoon{position:absolute;right:26px;top:calc(var(--tb,62px) + 18px);width:26px;height:26px;fill:#EFE3D0;opacity:.9}
 ${D8} .sgsun,${D8} .sgglow{transition:transform 1.6s cubic-bezier(.22,.8,.24,1)}
-@keyframes d8drift{from{transform:translate3d(-26px,0,0)}to{transform:translate3d(30px,0,0)}}
+@keyframes d8drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-640px,0,0)}}
 @keyframes d8tw{from{opacity:.25}to{opacity:.9}}
 ${D8}[data-motion="off"] :is(.sgc,.sgst2 g){animation:none}
 @media (prefers-reduced-motion:reduce){${D8} :is(.sgc,.sgst2 g){animation:none}}

@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=244';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=245';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -7566,8 +7566,8 @@ function hAuto(){
 /* ---------------------------------------------------------------- the scene: clouds, moon, stars, and a sun that keeps time */
 function d8SkyBg(g){return`linear-gradient(180deg,#15111b 0%,#231422 ${(30-14*g).toFixed(0)}%,#4a1f2d ${(56-22*g).toFixed(0)}%,#8f3a2c ${(78-20*g).toFixed(0)}%,#d36a34 ${(94-14*g).toFixed(0)}%,#f0a258 ${(108-10*g).toFixed(0)}%)`}
 function d8Extras(k){const s=sgSky(),r=sgRnd(k.length*37+5);
-  const band=(w)=>`<svg viewBox="0 0 ${w} 20" width="${w}" height="20"><rect x="${(w*.18).toFixed(0)}" y="0" width="${(w*.5).toFixed(0)}" height="7" rx="3.5"/><rect x="0" y="7" width="${w}" height="7" rx="3.5"/><rect x="${(w*.3).toFixed(0)}" y="14" width="${(w*.56).toFixed(0)}" height="6" rx="3"/></svg>`;
-  const cl=[[8,96,120,.2,120],[52,58,170,.16,160],[70,128,96,.24,100]].map(([x,y,w,o,dur],i)=>`<i class="sgc c${i}" style="left:${x}%;top:calc(var(--tb,62px) + ${y}px);opacity:${o};animation-duration:${dur}s">${band(w)}</i>`).join('');
+  const tile=(seed,f1,f2,cut)=>`url(data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='640' height='170'><filter id='c' x='0' y='0' width='100%' height='100%'><feTurbulence type='fractalNoise' baseFrequency='${f1} ${f2}' numOctaves='4' seed='${seed}' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 .72  0 0 0 0 .56  0 0 0 ${cut[0]} ${cut[1]}'/></filter><rect width='640' height='170' filter='url(#c)'/></svg>`).replace(/'/g,'%27').replace(/\(/g,'%28').replace(/\)/g,'%29')})`;
+  const cl=`<i class="sgc c0" style="background-image:${tile(7,'.0062','.021',[3.1,-1.55])}"></i><i class="sgc c1" style="background-image:${tile(23,'.0094','.03',[3.4,-1.82])}"></i>`;
   const st=!s.day?`<svg class="sgst2" viewBox="0 0 ${SG_W} ${SG_H}" preserveAspectRatio="xMidYMid slice">${[0,1].map(g=>`<g class="g${g}">${[...Array(9)].map(()=>`<circle cx="${(r()*SG_W).toFixed(1)}" cy="${(r()*70+4).toFixed(1)}" r="${(r()*.7+.3).toFixed(2)}"/>`).join('')}</g>`).join('')}</svg>`:'';
   const moon=!s.day&&k==='today'?`<svg class="sgmoon" viewBox="0 0 24 24"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z"/></svg>`:'';
   return`<div class="sgx2">${st}${moon}${cl}</div>`}
@@ -7586,7 +7586,7 @@ setInterval(()=>{try{if(!skinOn()||document.hidden)return;const sc=document.quer
 /* arriving on a tab: the sun comes up from behind the ridges, the land settles, the page follows. Transform and opacity only. */
 let D8_INTRO=false;
 sgArrive=function(v,from,delay,light){if(noMotion())return;const A=(n,k,o)=>{try{return n&&n.animate(k,o)}catch(e){return null}},OUT='cubic-bezier(.22,.8,.24,1)',d0=delay||0,big=D8_INTRO;
-  const sc=v.querySelector('.sgscene');
+  const sc=D8_FLOOD?null:v.querySelector('.sgscene');
   if(sc){const rise=big?150:64,dur=big?1500:820;
     ['.sgsun','.sgglow'].forEach(q=>{const n=sc.querySelector(q);if(!n)return;const sx=n.style.getPropertyValue('--sx')||'0px',sv=n.style.getPropertyValue('--sv')||'0px';
       A(n,[{transform:`translate3d(${sx},calc(${sv} + ${rise}px),0)`,opacity:q==='.sgglow'?0:1},{transform:`translate3d(${sx},${sv},0)`,opacity:1}],{duration:dur,delay:d0,easing:OUT,fill:'backwards'})});
@@ -7597,24 +7597,20 @@ sgArrive=function(v,from,delay,light){if(noMotion())return;const A=(n,k,o)=>{try
   rest.forEach((n,i)=>A(n,[{opacity:0,transform:'translate3d(0,18px,0)'},{opacity:1,transform:'none'}],{duration:440,delay:d0+(big?420:90)+i*40,easing:OUT,fill:'backwards'}));
   v.querySelectorAll('.sgring .a').forEach(c=>{const da=c.getAttribute('stroke-dasharray');A(c,[{strokeDasharray:'0 200'},{strokeDasharray:da}],{duration:900,delay:d0+320,easing:OUT,fill:'backwards'})});
   v.querySelectorAll('.sgbar i').forEach(b=>A(b,[{transform:'scaleX(0)'},{transform:'none'}],{duration:700,delay:d0+360,easing:OUT,fill:'backwards'}))};
-/* the opening is the same sunrise, slower, under a cover that fades. Nothing sits on top of the scene, so nothing has to hand over. */
+/* the opening: the orange disc floods the screen, then pulls back and becomes the sun. The ridges wait below the
+   frame until it has landed and only then rise in front of it, so the disc never has to jump behind anything. */
+let D8_FLOOD=false;
+const sgRunFlood=sgRun;
 sgRun=function(preview){
   if(document.getElementById('ix3')||document.getElementById('sgx'))return;
-  const R=document.documentElement,el=document.createElement('div');el.id='sgx';el.setAttribute('aria-hidden','true');el.innerHTML='<div class="cv"></div>';
-  document.body.appendChild(el);{const b0=document.getElementById('boot0');if(b0)b0.remove()}
-  R.classList.remove('ix-on','ix-run');window.__ixLive=true;
-  try{splashBg.style.display='none';splash.style.display='none'}catch(e){}
-  if(!preview){SC.style.opacity='1';SC.style.transition='none'}
-  const done=()=>{if(!el.isConnected||window.__ixHold)return;el.remove();R.classList.remove('ix-run');window.__ixLive=false;
-    if(window.__ixPend){window.__ixPend=false;setTimeout(()=>render(false),60)}
-    const h=document.getElementById('hi');if(h){h.style.transition='';h.style.opacity='';h.style.visibility=''}
-    if(!preview){SC.style.transition='';setTimeout(endSplash,200)}};
-  requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!el.isConnected)return;
-    try{el.firstChild.animate([{opacity:1},{opacity:0}],{duration:620,delay:60,easing:'ease-out',fill:'forwards'})}catch(e){el.firstChild.style.opacity='0'}
-    try{const pane=document.querySelector('#view .pane');if(pane){D8_INTRO=true;sgArrive(pane,null,60,true);D8_INTRO=false}}catch(e){D8_INTRO=false}
-    setTimeout(done,760)}));
-  setTimeout(()=>{if(el.isConnected)done()},3200)};
-
+  const sc=document.querySelector('#view .sgscene'),T3=1780,T4=2480,RISE=760,A=(n,k,o)=>{try{return n&&n.animate(k,o)}catch(e){return null}};
+  D8_FLOOD=true;const r=sgRunFlood.apply(this,arguments);
+  if(sc&&document.getElementById('sgx')){const tot=T4+RISE,o=T4/tot;
+    [...sc.querySelectorAll('.sgr,.sghaze,.sgwater')].forEach((n,i)=>A(n,[{transform:'translate3d(0,240px,0)',offset:0},{transform:'translate3d(0,240px,0)',offset:o,easing:'cubic-bezier(.22,.8,.24,1)'},{transform:'none',offset:1}],{duration:tot+i*70,fill:'backwards'}));
+    A(sc.querySelector('.sgglow'),[{opacity:0,offset:0},{opacity:0,offset:o},{opacity:1,offset:1}],{duration:tot+200,fill:'backwards'});
+    A(sc.querySelector('.sgx2'),[{opacity:0,offset:0},{opacity:0,offset:o},{opacity:1,offset:1}],{duration:tot+400,fill:'backwards'})}
+  setTimeout(()=>{D8_FLOOD=false},T4+400);
+  return r};
 /* ---------------------------------------------------------------- styles */
 (document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dec8">
 @font-face{font-family:"Doto8";src:url(data:font/woff2;base64,${D8_FONT}) format("woff2");font-weight:900;font-display:swap}
@@ -7647,15 +7643,14 @@ sgRun=function(preview){
 
 /* scene extras */
 ${D8} .sgx2{position:absolute;inset:0;pointer-events:none}
-${D8} .sgc{position:absolute;display:block;line-height:0;animation:d8drift 120s ease-in-out infinite alternate;will-change:transform}
-${D8} .sgc svg{display:block;fill:#F2A77C}
-${D8} .sgc.c1{animation-direction:alternate-reverse}
+${D8} .sgc{position:absolute;left:0;top:calc(var(--tb,62px) - 6px);width:1280px;height:170px;background-size:640px 170px;background-repeat:repeat-x;opacity:.5;animation:d8drift 150s linear infinite;will-change:transform;-webkit-mask:linear-gradient(180deg,transparent,#000 22%,#000 62%,transparent);mask:linear-gradient(180deg,transparent,#000 22%,#000 62%,transparent)}
+${D8} .sgc.c1{top:calc(var(--tb,62px) + 44px);opacity:.34;animation-duration:95s}
 ${D8} .sgst2{position:absolute;inset:0;width:100%;height:100%;fill:#F5F3EE}
 ${D8} .sgst2 g{animation:d8tw 5.5s ease-in-out infinite alternate}
 ${D8} .sgst2 g.g1{animation-duration:7.5s;animation-delay:-3s}
 ${D8} .sgmoon{position:absolute;right:26px;top:calc(var(--tb,62px) + 18px);width:26px;height:26px;fill:#EFE3D0;opacity:.9}
 ${D8} .sgsun,${D8} .sgglow{transition:transform 1.6s cubic-bezier(.22,.8,.24,1)}
-@keyframes d8drift{from{transform:translate3d(-26px,0,0)}to{transform:translate3d(30px,0,0)}}
+@keyframes d8drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-640px,0,0)}}
 @keyframes d8tw{from{opacity:.25}to{opacity:.9}}
 ${D8}[data-motion="off"] :is(.sgc,.sgst2 g){animation:none}
 @media (prefers-reduced-motion:reduce){${D8} :is(.sgc,.sgst2 g){animation:none}}
@@ -7690,6 +7685,73 @@ ${D8} .mgrid .mc .dots i.due{background:var(--accent)}
 ${D8} .mgrid .mc.today,${D8} .wk-head .wd.today{box-shadow:0 1px 2px rgb(0 0 0 / .35),0 8px 14px -8px rgb(0 0 0 / .7)}
 ${D8} .mgrid .mc.out b{opacity:.45}
 </style>`);
+
+/* Designs: complete looks layered on the Signal structure. Each design is one file in src/designs/ that registers itself in
+   DESIGNS and injects CSS scoped to html:root[data-skin="signal"][data-design="<id>"]. The choice is kept on this phone only. */
+const DESIGNS={signal:{name:'Signal',note:'Dusk ridgeline, orange sun',sw:['#161616','#232323','#FF5A1F','#F5F3EE']}};
+function DZ(){let id='signal';try{id=localStorage.getItem('lifeDesign')||'signal'}catch(e){}return DESIGNS[id]?id:'signal'}
+function dzSel(id){return`html:root[data-skin="signal"][data-design="${id}"]`}
+function dzApply(){const id=DZ(),R=document.documentElement;R.dataset.design=id;
+  try{const m=document.querySelector('meta[name="theme-color"]'),c=DESIGNS[id].chrome;if(m&&c&&skinOn())m.content=c}catch(e){}}
+function dzSet(id){if(!DESIGNS[id])return;try{localStorage.setItem('lifeDesign',id)}catch(e){}
+  try{if(!skinOn())setLook('skin','signal')}catch(e){}
+  dzApply();for(const k in VIEWS)delete VIEWS[k];try{render(false)}catch(e){console.error(e)}}
+/* the headline block every scene carries: the date on Today, the tab title elsewhere */
+function dzHead(k){
+  if(k==='today'){const d=new Date();let due=0;try{due=db.entries.filter(e=>(e.type==='task'||e.type==='reminder')&&!e.done&&e.due&&dayDiff(e.due)<=0).length}catch(e){}
+    return`<header class="sgh"><span class="sgl"><i>${esc(d.toLocaleDateString('en-US',{weekday:'long'}))}</i></span><span class="sgl sg2"><i>${d.getDate()} ${esc(d.toLocaleDateString('en-US',{month:'long'}))}</i></span></header>`
+      +(due?`<button class="sgpill" data-goto="mind:reminder"><b>${due}</b>due today</button>`:'')}
+  return`<header class="sgh"><span class="sgl"><i>${esc(TABS[k].title)}</i></span></header>`}
+/* wrap a design's own backdrop in the frame the rest of the skin expects */
+function dzScene(k,inner){return`<div class="sgscene dz" data-k="${k}">${inner||''}<div class="sghd">${dzHead(k)}</div></div><div class="sgcap"><i></i></div>`}
+{const _s=sgScene;sgScene=function(k){const d=DESIGNS[DZ()];if(d&&d.scene){try{const h=d.scene(k);if(h)return h}catch(e){console.error(e)}}return _s.apply(this,arguments)}}
+/* a design's opening: the engine owns the bookkeeping, the design owns the picture.
+   intro(el, api) draws into the full-screen overlay `el` and returns how long it runs, in ms.
+   api: {W,H,A(node,keyframes,opts),reveal(delay) = bring the page in underneath,preview} */
+function dzIntro(preview,fn){
+  if(document.getElementById('ix3')||document.getElementById('sgx'))return;
+  const R=document.documentElement,el=document.createElement('div');el.id='sgx';el.className='dzx';el.setAttribute('aria-hidden','true');
+  document.body.appendChild(el);{const b0=document.getElementById('boot0');if(b0)b0.remove()}
+  R.classList.remove('ix-on','ix-run');window.__ixLive=true;
+  try{splashBg.style.display='none';splash.style.display='none'}catch(e){}
+  if(!preview){SC.style.opacity='1';SC.style.transition='none'}
+  let fin=false;const done=()=>{if(fin||window.__ixHold)return;fin=true;el.remove();R.classList.remove('ix-run');window.__ixLive=false;
+    if(window.__ixPend){window.__ixPend=false;setTimeout(()=>render(false),60)}
+    const h=document.getElementById('hi');if(h){h.style.transition='';h.style.opacity='';h.style.visibility=''}
+    if(!preview){SC.style.transition='';setTimeout(endSplash,200)}};
+  const A=(n,k,o)=>{try{return n&&n.animate(k,o)}catch(e){return null}};
+  const api={W:innerWidth,H:innerHeight,A,preview,reveal:(delay)=>{try{const p=document.querySelector('#view .pane');if(p)sgArrive(p,null,delay||0,true)}catch(e){}}};
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{let ms=1200;try{ms=Math.max(300,Math.min(4000,+fn(el,api)||1200))}catch(e){console.error(e);ms=0}setTimeout(done,ms)}));
+  setTimeout(done,5200)}
+{const _r=sgRun;sgRun=function(preview){const d=DESIGNS[DZ()];if(d&&d.intro)return dzIntro(preview,d.intro);return _r.apply(this,arguments)}}
+/* the picker */
+function openDesigns(){const cur=DZ();NAV_DIR=1;
+  openSheet(`${sheetHead('<em>Design</em>')}<p class="small" style="margin:0 2px 12px;color:var(--muted)">Each one changes colours, type, surfaces, the backdrop and the opening. Your data and where things are stay the same.</p>
+    <div class="dzl">${Object.entries(DESIGNS).map(([id,d])=>`<button class="dzr" data-dz="${id}" aria-pressed="${id===cur}"><span class="dzs" style="background:${d.sw[0]}"><i style="background:${d.sw[1]}"></i><i style="background:${d.sw[2]}"></i><i style="background:${d.sw[3]}"></i></span><span class="dzn"><b>${esc(d.name)}</b><small>${esc(d.note||'')}</small></span><span class="dzc">${id===cur?'On':''}</span></button>`).join('')}</div>
+    <div class="sh-actions"><button class="secondary" data-introplay style="flex:1">Play the opening</button></div>`)}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-dz],[data-dzopen]');if(!b)return;e.preventDefault();
+  if(b.dataset.dzopen!=null){openDesigns();return}
+  dzSet(b.dataset.dz);openDesigns();toast(`${DESIGNS[DZ()].name} is on`)});
+{const _os=openSettings;openSettings=function(){const r=_os.apply(this,arguments);try{const g=document.querySelector('.sheet .set-grp');if(g&&!document.getElementById('dzOpen'))g.insertAdjacentHTML('beforebegin',`<button id="dzOpen" class="dzo" data-dzopen><span><b>Design</b><small>${esc(DESIGNS[DZ()].name)} · ${Object.keys(DESIGNS).length} to choose from</small></span>${ic('chev','i chev r')}</button>`)}catch(e){}return r}}
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dzcss">
+.dzl{display:grid;gap:8px}
+.dzr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;min-height:68px;padding:8px 16px 8px 8px;border-radius:var(--r-m);background:var(--surface2);text-align:left;color:var(--ink)}
+.dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--accent)}
+.dzs{width:74px;height:52px;border-radius:var(--r-s);display:flex;align-items:flex-end;gap:5px;padding:8px;box-shadow:inset 0 0 0 1px rgb(128 128 128 / .25)}
+.dzs i{flex:1;height:100%;border-radius:5px}.dzs i:nth-child(2){height:62%}.dzs i:nth-child(3){height:34%}
+.dzn{display:grid;min-width:0}.dzn b{font:600 16px var(--ui)}.dzn small{font:500 13px var(--ui);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dzc{font:600 13px var(--ui);color:var(--accent)}
+.dzo{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:60px;margin:0 0 14px;padding:10px 16px;border-radius:var(--r-m);background:var(--surface2);color:var(--ink);text-align:left}
+.dzo span{display:grid}.dzo b{font:600 16px var(--ui)}.dzo small{font:500 13px var(--ui);color:var(--muted)}
+#sgx.dzx{position:fixed;inset:0;z-index:2147483500;overflow:hidden;pointer-events:none;contain:strict}
+html:root[data-skin="signal"] .sgscene.dz{background:var(--bg)}
+</style>`);
+try{const m=/[#&]design=([a-z0-9-]+)/.exec(location.hash);if(m&&DESIGNS[m[1]])localStorage.setItem('lifeDesign',m[1])}catch(e){}
+dzApply();
+
+/* after every design has registered: honour a #design= link and apply the saved choice */
+try{const m=/[#&]design=([a-z0-9-]+)/.exec(location.hash);if(m&&DESIGNS[m[1]])localStorage.setItem('lifeDesign',m[1])}catch(e){}
+dzApply();
 
 /* ===================== boot ===================== */
 load();try{if(!LOCKED_BLOB&&typeof syncBase==='function')syncBase()}catch(e){}
