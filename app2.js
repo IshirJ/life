@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=245';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=246';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -7748,6 +7748,2752 @@ html:root[data-skin="signal"] .sgscene.dz{background:var(--bg)}
 </style>`);
 try{const m=/[#&]design=([a-z0-9-]+)/.exec(location.hash);if(m&&DESIGNS[m[1]])localStorage.setItem('lifeDesign',m[1])}catch(e){}
 dzApply();
+
+/* design: aurora */
+{const S=dzSel('aurora')+'[data-design]';
+DESIGNS.aurora={name:'Aurora',note:'Deep navy, teal, yellow and coral blocks',chrome:'#0E1433',sw:['#0E1433','#45D9C8','#FFD54A','#FF7D6E'],
+  scene(k){let h='';const bk=(c,st)=>`<i class="aurora-bk ${c}" style="${st}"></i>`;
+    if(k==='plan'){const t=(new Date().getDay()+6)%7;h=`<div class="aurora-rg">${[...Array(7)].map((_,i)=>`<i class="${i===t?'t':i<t?'p':''}"></i>`).join('')}</div>`}
+    else if(k==='work')h=bk('b','right:24px;bottom:106px;width:176px;height:54px;transform:rotate(-5deg)')+bk('a','right:58px;bottom:46px;width:196px;height:54px;transform:rotate(3deg)');
+    else if(k==='health')h=`<i class="aurora-dc"></i>`;
+    else if(k==='mind')h=bk('a s','right:36px;bottom:112px;width:58px;height:58px;transform:rotate(-8deg)')+bk('b s','right:112px;bottom:58px;width:58px;height:58px;transform:rotate(5deg)')+bk('c s','right:22px;bottom:44px;width:58px;height:58px;transform:rotate(-3deg)');
+    else h=bk('a','right:44px;bottom:112px;width:172px;height:58px;transform:rotate(-6deg)')+bk('b','right:20px;bottom:44px;width:150px;height:58px;transform:rotate(4deg)');
+    return dzScene(k,`<div class="aurora-bd aurora-${k}" aria-hidden="true"><div class="aurora-gr"></div>${h}</div>`)},
+  intro(el,api){const W=api.W,H=api.H,A=api.A,OUT='cubic-bezier(.2,.8,.2,1)',cols=4,rows=4,g=10,s=Math.floor((W-48-(cols-1)*g)/cols),x0=Math.round((W-(cols*s+(cols-1)*g))/2),y0=Math.round(H/2-(rows*s+(rows-1)*g)/2);
+    let q='';for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)q+=`<i class="aurora-xq" style="left:${x0+c*(s+g)}px;top:${y0+r*(s+g)}px;width:${s}px;height:${s}px"></i>`;
+    const card=(cl,c,r)=>`<i class="aurora-xb ${cl}" style="left:${x0+c*(s+g)}px;top:${y0+r*(s+g)+Math.round(s*.12)}px;width:${2*s+g}px;height:${Math.round(s*.76)}px"></i>`;
+    el.innerHTML=`<div class="aurora-xs">${q}${card('a',0,1)}${card('b',2,2)}</div>`;
+    const st=el.querySelector('.aurora-xs'),T=1320;
+    [...el.querySelectorAll('.aurora-xq')].forEach((n,i)=>A(n,[{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:360,delay:40+(i%cols+Math.floor(i/cols))*45,easing:OUT,fill:'both'}));
+    A(el.querySelector('.aurora-xb.a'),[{opacity:0,transform:'translateY(36px) rotate(-11deg)'},{opacity:1,transform:'rotate(-5deg)'}],{duration:520,delay:480,easing:OUT,fill:'both'});
+    A(el.querySelector('.aurora-xb.b'),[{opacity:0,transform:'translateY(36px) rotate(10deg)'},{opacity:1,transform:'rotate(4deg)'}],{duration:520,delay:640,easing:OUT,fill:'both'});
+    setTimeout(()=>{if(!el.isConnected)return;el.style.background='transparent';
+      A(st,[{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale(1.16)'}],{duration:520,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'});
+      api.reveal(80)},T);
+    return T+560}
+};
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-aurora">
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Red+Hat+Text:wght@400;500;600;700&display=swap');
+${S}{
+  --bg:#0E1433; --surface:#182052; --surface2:#232C68; --line:rgb(170 185 255 / .13); --ink:#F4F5FF; --ink2:#DADDF5; --muted:#B1B8E0;
+  --accent:#FFD54A; --accent-ink:#0D1440;
+  --paper:#45D9C8; --paper-ink:#0D1440; --paper-sub:#1A2A5C; --paper-2:rgb(13 20 64 / .13); --paper-line:rgb(13 20 64 / .18);
+  --ptile:#0E1433; --ptile-ink:#F4F5FF; --ptile-sub:#B1B8E0;
+  --bar:#1A2358; --bar-ink:#ABB3DE; --late:#FF9483; --soon:#FFD54A; --good:#45D9C8;
+  --sgf:'Red Hat Text',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue',system-ui,'Segoe UI',Roboto,sans-serif; --dz-disp:'Red Hat Display',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue',system-ui,'Segoe UI',Roboto,sans-serif;
+  --r-xl:24px; --r-l:20px; --r-m:14px; --r-s:12px; --r-xs:8px;
+  --dz-page:#0E1433; --dz-cover:#0E1433; --dz-cap-edge:inset 0 1px 0 rgb(170 185 255 / .12); --dz-grab:rgb(200 210 255 / .3);
+  --dz-teal:#45D9C8; --dz-yellow:#FFD54A; --dz-coral:#FF7D6E;
+  --dz-b1:linear-gradient(135deg,#3FD8C7 0%,#F1E25E 100%); --dz-b2:linear-gradient(135deg,#FFD54A 0%,#FF7D6E 100%);
+  --dz-hw:700; --dz-hls:-.035em; --dz-hd:#F4F5FF; --dz-hd2:#B1B8E0; --dz-h2w:700; --dz-h2ls:-.025em; --dz-nw:700; --dz-nls:-.03em;
+  --dz-ib:#182052; --dz-ib-ink:#F4F5FF; --dz-ib-edge:inset 0 1px 0 rgb(200 210 255 / .14);
+  --dz-av:#45D9C8; --dz-av-ink:#0D1440; --dz-pill:#182052; --dz-pill-ink:#F4F5FF;
+  --dz-edge:inset 0 1px 0 rgb(200 210 255 / .10),0 1px 2px rgb(4 8 30 / .4),0 16px 26px -20px rgb(4 8 30 / .9);
+  --dz-sheet:#141B47; --dz-sheet-sh:inset 0 1px 0 rgb(200 210 255 / .14),0 -24px 60px rgb(4 8 30 / .6); --dz-sheet-grab:rgb(200 210 255 / .3);
+  --dz-big:var(--dz-b1); --dz-big-sh:inset 0 1px 0 rgb(255 255 255 / .35),0 1px 2px rgb(4 8 30 / .4),0 16px 26px -20px rgb(4 8 30 / .9);
+  --dz-kc:var(--dz-b2); --dz-kc-sub:rgb(13 20 64 / .82); --dz-kc-track:rgb(13 20 64 / .18);
+  --dz-bar-sh:inset 0 1px 0 rgb(200 210 255 / .16),0 2px 4px rgb(4 8 30 / .4),0 14px 30px rgb(4 8 30 / .6);
+  --dz-ind:#45D9C8; --dz-ind-ink:#0D1440; --dz-ind-sh:inset 0 1px 0 rgb(255 255 255 / .35);
+  --dz-fab:#FFD54A; --dz-fab-ink:#0D1440; --dz-fab-sh:inset 0 1px 0 rgb(255 255 255 / .55),0 2px 4px rgb(4 8 30 / .4),0 12px 26px rgb(4 8 30 / .6);
+  --dz-key:linear-gradient(180deg,#2B3579,#232C68); --dz-key-sh:inset 0 1px 0 rgb(200 210 255 / .16),inset 0 0 0 1px rgb(200 210 255 / .06),0 1px 2px rgb(4 8 30 / .5),0 12px 20px -14px rgb(4 8 30 / .9);
+  --dz-toast:#F4F5FF; --dz-toast-ink:#0D1440;
+  --dz-c1:#FFD54A; --dz-c2:#FF9483; --dz-k1:#45D9C8; --dz-k2:#FF9483; --dz-k3:#FFD54A;
+  color-scheme:dark;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:var(--surface); --pf2:var(--surface); --pin:var(--surface2); --pin2:var(--surface2); --pedge:transparent; --pedge2:transparent;
+  --sh0:var(--dz-page); --sh1:var(--dz-page); --sh2:var(--dz-page); --sh3:var(--dz-page);
+  --spring:cubic-bezier(.2,.8,.2,1); --out:cubic-bezier(.2,.8,.2,1);
+  --glass-blur:0; --glass-tint:100;
+}
+/* ---------- page, cover, first paint ---------- */
+${S},${S} body{background:var(--dz-page)!important}
+${S} #boot0{background:var(--dz-page)!important;color:var(--dz-page)!important}
+${S} #splashBg,${S} #ix3.ix5{background:var(--dz-page)!important}
+${S} body::before{background:transparent!important}
+${S} #sgx.dzx{background:var(--dz-cover)}
+${S} .sgscene.dz{background:var(--dz-page)}
+${S} .sgcap{background:var(--dz-page);box-shadow:var(--dz-cap-edge)}
+${S} .sgcap i{background:var(--dz-grab)}
+${S}.sg-over .top{background:var(--dz-page)!important}
+${S}.sg-over body::after{background:var(--dz-page)}
+
+/* ---------- type ---------- */
+${S} .sgl>i{font-weight:var(--dz-hw);letter-spacing:var(--dz-hls)}
+${S} .sghd .sgl>i{color:var(--dz-hd);text-shadow:none;line-height:1.04}
+${S} .sghd .sgl.sg2>i{color:var(--dz-hd2)}
+${S} h2,${S} :is(#top,#view) h2{font-weight:var(--dz-h2w);letter-spacing:var(--dz-h2ls)}
+${S} h3,${S} #sheetBody h3{font-weight:var(--dz-h2w);letter-spacing:var(--dz-h2ls)}
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:var(--dz-nw)!important;letter-spacing:var(--dz-nls)!important}
+${S} #view .sgt.big .n,${S} #view .sgt.kc .n{font-family:var(--sgf)!important;font-weight:var(--dz-nw)!important;letter-spacing:var(--dz-nls)!important}
+${S} :is(.av,.badge,.sgpill b,.caf-gh,.lvt,.cg-as,.toast.act button),${S} li.row.rmd .rm-m b.lvt,${S} .hero .fd-head b,${S} .hero .fdv b{font-weight:600!important}
+${S} .cg-m text,${S} .cg-tl{font-weight:600}
+
+/* ---------- top bar ---------- */
+${S}:not(.sg-over) #top .ib{background:var(--dz-ib);color:var(--dz-ib-ink);box-shadow:var(--dz-ib-edge)!important}
+${S}:not(.sg-over) #top .av{background:var(--dz-av);color:var(--dz-av-ink)}
+${S} .av{background:var(--dz-av);color:var(--dz-av-ink)}
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:var(--dz-hd)!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:var(--dz-hd2)!important}
+${S}.sg-over #top .hello h1,${S}.sg-over #top .hello h1 em{color:var(--dz-hd)!important}
+${S}.sg-over #top .hello .cap,${S}.sg-over #top .hello h1 .hl1{color:var(--dz-hd2)!important}
+${S} .badge{background:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 3px var(--dz-page)}
+${S} .sgpill{background:var(--dz-pill);color:var(--dz-pill-ink);box-shadow:var(--dz-edge)}
+${S} .sgpill b{background:var(--accent);color:var(--accent-ink)}
+
+/* ---------- depth: surface step, hairline, top highlight, soft layered shadow ---------- */
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${S} .sgt:not(.big):not(.kc),${S} .chip:not(.on),${S} .link,${S} .ib{box-shadow:var(--dz-edge)!important}
+${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.row,.empty,.tcard){box-shadow:none!important}
+${S} .sheet{background:var(--dz-sheet)!important;box-shadow:var(--dz-sheet-sh)}
+${S} .grab{background:var(--dz-sheet-grab)}
+${S} .wk.card-s{background:var(--surface)!important;box-shadow:var(--dz-edge)!important}
+${S} .mgrid .mc.today,${S} .wk-head .wd.today{box-shadow:none}
+
+/* ---------- Today's tiles ---------- */
+${S} .sgt.big{background:var(--dz-big);box-shadow:var(--dz-big-sh)}
+${S} .sgt.kc{background:var(--dz-kc);color:var(--accent-ink);box-shadow:var(--dz-big-sh)}
+${S} .sgt.kc .l{color:var(--dz-kc-sub)}
+${S} .sgt.kc .sgbar{background:var(--dz-kc-track)}
+${S} .sgt.kc .sgbar i{background:var(--accent-ink)}
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero{box-shadow:var(--dz-big-sh)}
+${S} .hero .pill.light,${S} .hero .pill.light *{color:var(--accent-ink)!important}
+${S} .fdw-d.on{color:var(--accent-ink)!important}
+${S} .sgbento .sgacts .pill.glassy{box-shadow:var(--dz-edge)!important}
+
+/* ---------- tab bar and + ---------- */
+${S} .tabs{background:var(--bar);box-shadow:var(--dz-bar-sh)!important}
+${S} .tabs .ind,${S} .tabs .ind.lens{background:var(--dz-ind);box-shadow:var(--dz-ind-sh)}
+${S} .tabs button{color:var(--bar-ink)}
+${S} .tabs button.on,${S} .tabs button.under{color:var(--dz-ind-ink)!important}
+${S} .tabs.lensing button.on{color:var(--bar-ink)!important}
+${S} .tabs .ind.lens .lmag,${S} .tabs .ind.lens .lmag *{color:var(--dz-ind-ink)!important}
+${S} .fab{background:var(--dz-fab)!important;color:var(--dz-fab-ink);box-shadow:var(--dz-fab-sh)}
+${S} .fab svg{stroke:currentColor}
+${S} .fab:active{transform:scale(.94)}
+
+/* ---------- sheets, the + sheet, forms ---------- */
+${S} .ad-big{background:var(--dz-key);box-shadow:var(--dz-key-sh)}
+${S} .ad-pill{background:var(--dz-key);box-shadow:var(--dz-key-sh)}
+${S} .ad-big:active,${S} .ad-pill:active{box-shadow:var(--dz-edge)}
+${S} .ad-h i{background:var(--muted)}
+${S} input:focus,${S} textarea:focus{box-shadow:inset 0 0 0 2px var(--accent)}
+${S} .toast{background:var(--dz-toast)!important;color:var(--dz-toast-ink)!important;border:0;border-radius:999px;font:600 14px var(--sgf);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 1px 2px rgb(0 0 0 / .3),0 14px 30px -10px rgb(0 0 0 / .55)}
+${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--accent)}
+
+/* ---------- caffeine and calendar colours, from this palette ---------- */
+${S} .cg-l{stroke:var(--dz-c1)}${S} .cg-l.hot{stroke:var(--late)}${S} .cg-wired{fill:var(--late)}
+${S} .cg-dot{fill:var(--dz-c1)}
+${S} .cg-m.rdy path{stroke:var(--good)}${S} .cg-m.rdy text{fill:var(--good)}
+${S} .cg-m.bed path{stroke:var(--dz-c2)}${S} .cg-m.bed text{fill:var(--dz-c2)}
+${S} .cg-z circle{fill:var(--dz-c2)}${S} .cg-z svg path{fill:var(--surface)}
+${S} .cg-as{color:var(--dz-c2)}
+${S} .caf-di{background:color-mix(in srgb,var(--dz-c1) 18%,transparent);color:var(--dz-c1)}
+${S} .caf-rc svg{color:var(--dz-c1)}
+${S} .caf-l button[aria-pressed="true"]{background:color-mix(in srgb,var(--dz-c1) 14%,transparent)}
+${S} .k-class{--c1:var(--dz-k1)}${S} .k-meeting{--c1:var(--dz-k2)}${S} .k-block{--c1:var(--dz-k3)}
+${S} .cal-f button i.k-class{background:var(--dz-k1)!important}${S} .cal-f button i.k-meeting{background:var(--dz-k2)!important}
+${S} .wd i.has{background:var(--accent);color:var(--accent-ink)}
+${S} .hicog button[aria-pressed="true"]{color:var(--accent-ink)}
+${S} .lvpick .sw-Urgent[aria-pressed="true"]{color:#fff}
+${S} .jbar>i{background:var(--accent)}
+${S} .a3d svg.f{filter:none}
+${S} .wk .blk small{color:var(--ink2)}
+${S} .wk-head .wd.on span{color:inherit;opacity:.72}
+${S} #tryNext,${S} #tryNext *{color:var(--accent-ink)!important}
+
+${S} .ilq{background:var(--surface2)!important;color:var(--ink)!important}
+${S} #view .wk .blk small{color:var(--ink)}
+${S} .lvpick .sw-Urgent{--lc:var(--late)}
+${S} .lvpick .sw-Urgent[aria-pressed="true"]{background:var(--late);color:#1A0503}
+${S} ul.rml>li.rmd.lv-Urgent .rm-m b.lvt,${S} li.row.rmd.lv-Urgent .rm-m b.lvt{color:#1A0503!important}
+
+/* ---------- aurora: deep navy, a few blocks of teal, yellow and coral ---------- */
+${S} body :is(.sgl>i,h2,h2 *,h3,h3 *,.sgt .n,.hero .big,.wnum,.stat .v,.dl .cd-l span,.wk-top b,.ts-c b,.sgt .l),${S} #view .sgt.big .n,${S} #view .sgt.kc .n{font-family:var(--dz-disp)!important}
+${S} .sghd .sgl>i{font-size:clamp(38px,12vw,50px)}
+/* the colour blocks: the big tile, the accent tile and each tab's slab. Everything on them is navy. */
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero{background:var(--dz-b1)!important}
+${S} .hero .pill.light,${S} .hero[class*=" h-"]:not(.h-today) .pill.light{background:#0D1440!important;color:#F4F5FF!important}
+${S} .hero .pill.light *{color:#F4F5FF!important}
+${S} .hero .pill.glassy{background:rgb(13 20 64 / .13)!important}
+${S} .sgwk .bar{border-radius:var(--r-xs);background:rgb(13 20 64 / .16)}
+${S} .sgwk .d.on .bar{background:#0D1440}
+${S} .sgring circle{stroke:rgb(13 20 64 / .18)}
+${S} .sgring .a{stroke:#0D1440}
+${S} .sgt .sgbar{height:6px}
+${S} .sgt.pr .sgbar i{background:var(--dz-teal)}
+${S} .sgt:not(.kc):not(.pr) .sgbar i{background:var(--dz-yellow)}
+${S} .dl-bar i{background:var(--dz-teal)!important}
+${S} .dls .dl:nth-child(2n) .dl-bar i{background:var(--dz-coral)!important}
+/* controls: the chosen one is teal, the action is yellow */
+${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .jg-chips .chip[aria-pressed="true"]{background:var(--dz-teal)!important;color:#0D1440!important}
+${S} .chip.on .ico{background:rgb(13 20 64 / .16);color:#0D1440}
+${S} .seg2 button[aria-pressed="true"]{background:var(--dz-teal);color:#0D1440}
+${S} .sgbento .sgacts .pill.light{background:var(--accent)!important;color:var(--accent-ink)!important}
+${S} .folder.on,${S} #view .folder.on,${S} #view .folder.card-s.on{background:var(--dz-b2)!important;color:#0D1440!important}
+${S} #view .folder.on b,${S} #view .folder.on .cap,${S} #view .folder.on span{color:#0D1440!important}
+${S} #view .folder.on .ico{background:rgb(13 20 64 / .16)!important;color:#0D1440!important}
+${S} .chk i{border-radius:var(--r-xs)}
+${S} .chk.on i{background:var(--dz-teal);border-color:var(--dz-teal);color:#0D1440}
+${S} .qbi,${S} .mot .mi{color:var(--accent)}
+${S} .qbar button{background:var(--accent);color:var(--accent-ink)}
+${S} .jw-in button{background:var(--accent);color:var(--accent-ink)}
+/* the + sheet: three flat fills in turn */
+${S} .ad-big .ad-i{background:var(--dz-teal);color:#0D1440;box-shadow:inset 0 1px 0 rgb(255 255 255 / .35)}
+${S} .ad-big:nth-child(3n+2) .ad-i{background:var(--dz-yellow)}
+${S} .ad-big:nth-child(3n+3) .ad-i{background:var(--dz-coral)}
+${S} .ad-pill .ad-i{background:var(--bg);color:var(--dz-teal);box-shadow:inset 0 1px 2px rgb(4 8 30 / .6)}
+/* calendar: every day is a ring */
+${S} .mgrid{gap:2px}
+${S} .mgrid .mc{padding:3px 0 0;gap:3px;background:transparent!important;box-shadow:none!important;aspect-ratio:1/1.1}
+${S} .mgrid .mc b.num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:14px;box-shadow:inset 0 0 0 1.5px rgb(170 185 255 / .2);color:var(--ink)}
+${S} .mgrid .mc:has(.dots i) b.num{box-shadow:inset 0 0 0 2px var(--dz-teal)}
+${S} .mgrid .mc:has(.dots i.due) b.num{box-shadow:inset 0 0 0 2px var(--dz-coral)}
+${S} .mgrid .mc.today b.num{background:var(--accent);color:var(--accent-ink);box-shadow:none}
+${S} .mgrid .mc.on b.num{background:var(--ink);color:var(--bg);box-shadow:none}
+${S} .mgrid .mc.on.today b.num{background:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--accent)}
+${S} .mgrid .mc .dots i{width:4px;height:4px}
+${S} .wk-head .wd{background:transparent!important;box-shadow:none!important;color:var(--ink)}
+${S} .wk-head .wd b.num{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:14px;box-shadow:inset 0 0 0 1.5px rgb(170 185 255 / .2);color:var(--ink)}
+${S} .wk-head .wd.today b.num,${S} .wk-head .wd.on.today b.num{background:var(--accent);color:var(--accent-ink);box-shadow:none}
+${S} .wk-head .wd.on:not(.today) b.num{background:var(--ink);color:var(--bg);box-shadow:none}
+${S} .wk-head .wd.on span{color:var(--ink);opacity:1}
+${S} .wk-head .wd i.has{background:var(--dz-coral);color:#0D1440}
+${S} .wk-nav{border-radius:50%;background:var(--surface2)}
+${S} .nowline,${S} .nowline::before{background:var(--dz-coral)}
+
+/* ---------- backdrop: a board of squares with a few colour blocks on it ---------- */
+${S} .aurora-bd{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+${S} .aurora-gr{position:absolute;left:-40px;right:-40px;top:-30px;bottom:-30px;transform:rotate(-7deg);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='68'%3E%3Crect x='4' y='4' width='60' height='60' rx='14' fill='%23131A44'/%3E%3C/svg%3E") 0 0/68px 68px}
+${S} .aurora-bk{position:absolute;display:block;border-radius:var(--r-m);box-shadow:inset 0 1px 0 rgb(255 255 255 / .35),0 14px 22px -14px rgb(4 8 30 / .8)}
+${S} .aurora-bk.a{background:var(--dz-b1)}
+${S} .aurora-bk.b{background:var(--dz-b2)}
+${S} .aurora-bk.c{background:var(--dz-coral)}
+${S} .aurora-bk::after{content:"";position:absolute;right:14px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:var(--r-xs);background:rgb(255 255 255 / .34)}
+${S} .aurora-bk.s::after{display:none}
+${S} .aurora-rg{position:absolute;left:20px;right:20px;bottom:58px;display:flex;justify-content:space-between}
+${S} .aurora-rg i{display:block;width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 2px rgb(170 185 255 / .28)}
+${S} .aurora-rg i.p{box-shadow:inset 0 0 0 2px #45D9C8}
+${S} .aurora-rg i.t{background:#FFD54A;box-shadow:0 0 0 3px #0E1433,0 0 0 5px #FFD54A}
+${S} .aurora-dc{position:absolute;right:26px;bottom:52px;width:132px;height:132px;border-radius:50%;background:var(--dz-b1);box-shadow:inset 0 1px 0 rgb(255 255 255 / .35),0 0 0 10px #0E1433,0 0 0 12px rgb(170 185 255 / .2)}
+${S} .aurora-dc::after{content:"";position:absolute;right:-12px;top:10px;width:26px;height:26px;border-radius:50%;background:#FF7D6E;box-shadow:0 0 0 4px #0E1433}
+
+/* ---------- opening: the board is laid out, two blocks land on it, then you pass through ---------- */
+${S} .aurora-xs{position:absolute;inset:0;background:#0E1433;will-change:transform,opacity}
+${S} .aurora-xq{position:absolute;border-radius:var(--r-l);background:#182052;opacity:0}
+${S} .aurora-xb{position:absolute;border-radius:var(--r-l);opacity:0;box-shadow:inset 0 1px 0 rgb(255 255 255 / .35),0 18px 28px -16px rgb(4 8 30 / .9)}
+${S} .aurora-xb.a{background:linear-gradient(135deg,#3FD8C7 0%,#F1E25E 100%)}
+${S} .aurora-xb.b{background:linear-gradient(135deg,#FFD54A 0%,#FF7D6E 100%)}
+${S} .aurora-xb::after{content:"";position:absolute;right:16px;top:50%;width:24px;height:24px;margin-top:-12px;border-radius:var(--r-xs);background:rgb(255 255 255 / .36)}
+</style>`);}
+
+/* design: citrus
+   Warm off-white page, white rounded cards, soft orange, a dark bar. Rounded friendly type.
+   The backdrop is a fan of segments: on Today it fills as the day goes by, on the other tabs it is the week with today lit. */
+{
+const CT_O='#F58B4C',CT_INK='#1F1B17';
+/* n rounded segments on the top half of a circle; state(i) -> 'on' | 'was' | '' */
+function ctFan(cx,cy,r,n,w,h,state){let s='';const span=184,a0=-90-span/2;
+  for(let i=0;i<n;i++){const a=a0+span*(i+.5)/n,st=state(i);
+    s+=`<rect class="${st}" x="${(-w/2).toFixed(1)}" y="${(-r-h/2).toFixed(1)}" width="${w}" height="${h}" rx="${(w*.36).toFixed(1)}" transform="translate(${cx} ${cy}) rotate(${(a+90).toFixed(2)})"/>`}
+  return s}
+function ctScene(k){const H=k==='today'?300:232,d=new Date();
+  if(k==='today'){const h=d.getHours()+d.getMinutes()/60,n=11,f=Math.max(1,Math.min(n,Math.ceil((h-6)/17*n)));
+    return`<svg class="citrus-fan" viewBox="0 0 390 ${H}" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">${ctFan(274,246,94,n,26,46,i=>i<f-1?'was':i===f-1?'on':'')}</svg>`}
+  const wd=(d.getDay()+6)%7,pos={plan:[288,178,70],work:[300,180,74],health:[280,176,68],mind:[296,180,72]}[k]||[288,178,70];
+  return`<svg class="citrus-fan" viewBox="0 0 390 ${H}" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">${ctFan(pos[0],pos[1],pos[2],7,30,38,i=>i<wd?'was':i===wd?'on':'')}</svg>`}
+
+DESIGNS.citrus={
+  name:'Citrus',note:'Warm paper, soft orange',chrome:'#F5F1EB',
+  sw:['#F5F1EB','#FFFFFF',CT_O,CT_INK],
+  scene(k){return dzScene(k,ctScene(k))},
+  /* the opening: the fan deals itself out one segment at a time on the warm page, then the page lifts away like a card */
+  intro(el,api){const W=api.W,H=api.H,A=api.A,OUT='cubic-bezier(.2,.8,.2,1)',n=11,r=Math.min(118,W*.3),cx=W/2,cy=H*.5+20,span=196;
+    let h='<div class="citrus-ic">';
+    for(let i=0;i<n;i++){const a=-span/2+span*(i+.5)/n;h+=`<i class="citrus-is${i<7?' on':''}" data-a="${a.toFixed(2)}" style="left:${cx-16}px;top:${cy-27}px"></i>`}
+    h+=`<b class="citrus-iw" style="top:${cy+18}px">Life</b></div>`;el.innerHTML=h;el.style.background='transparent';
+    const c=el.firstChild;
+    [...c.querySelectorAll('.citrus-is')].forEach((s,i)=>{const t=`rotate(${s.dataset.a}deg) translateY(${-r}px)`;
+      A(s,[{opacity:0,transform:`rotate(${s.dataset.a}deg) translateY(${-r+26}px) scale(.6)`},{opacity:1,transform:t+' scale(1)'}],{duration:420,delay:120+i*62,easing:OUT,fill:'both'})});
+    A(c.querySelector('.citrus-iw'),[{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:460,delay:520,easing:OUT,fill:'both'});
+    const T=1380;api.reveal(T+60);
+    A(c,[{transform:'none'},{transform:'translateY(-102%)'}],{duration:560,delay:T,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'});
+    return T+580}
+};
+const S=dzSel('citrus')+'[data-design]';
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-citrus">
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap");
+${S}{
+  --bg:#F5F1EB; --surface:#FFFFFF; --surface2:#F3EEE7; --line:rgb(60 40 20 / .10); --ink:#1F1B17; --ink2:#3A342E; --muted:#6A6259;
+  --accent:#B5450E; --accent-ink:#FFFFFF;
+  --paper:#231F1B; --paper-ink:#FBF7F1; --paper-sub:#C9C0B5; --paper-2:#3A342E; --paper-line:rgb(255 255 255 / .12);
+  --ptile:#F5F1EB; --ptile-ink:#1F1B17; --ptile-sub:#6A6259;
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --bar:#211D19; --bar-ink:#BDB4A9; --late:#B3341A; --soon:#8A5600; --good:#1F6F40;
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:#FFFFFF; --pf2:#FFFFFF; --pin:#F3EEE7; --pin2:#F3EEE7; --pedge:transparent; --pedge2:transparent;
+  --sh0:#F5F1EB; --sh1:#F5F1EB; --sh2:#F5F1EB; --sh3:#F5F1EB;
+  --sgf:'Outfit',ui-rounded,'SF Pro Rounded',-apple-system,BlinkMacSystemFont,system-ui,'Segoe UI',Roboto,sans-serif;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  --citrus-o:#F58B4C; --citrus-oi:#2B1506; --citrus-p:#FCE5D4;
+  --citrus-card:inset 0 0 0 1px rgb(70 45 20 / .06),0 1px 2px rgb(70 45 20 / .05),0 12px 24px -16px rgb(70 45 20 / .22);
+  --citrus-up:inset 0 0 0 1px rgb(70 45 20 / .07),0 1px 2px rgb(70 45 20 / .08),0 10px 18px -12px rgb(70 45 20 / .28);
+  color-scheme:light;
+}
+${S},${S} body{background:#F5F1EB!important}
+${S} body::before{display:none!important}
+${S} #sgx.dzx{background:#F5F1EB}
+
+/* ---- type ---- */
+${S} body{letter-spacing:0}
+${S} .sghd .sgl>i{font-weight:500;font-size:clamp(38px,12vw,50px);line-height:1.04;letter-spacing:-.025em;color:#1F1B17;text-shadow:none}
+${S} .sghd .sgl.sg2>i{color:#6A6259}
+${S} h2,${S} #view h2,${S} #top h2{font-weight:500;font-size:22px;letter-spacing:-.015em}
+${S} h3,${S} #sheetBody h3{font-weight:500;font-size:26px;letter-spacing:-.02em}
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:500!important;letter-spacing:-.02em!important}
+${S} #view .sgt.big .n,${S} #view .sgt.kc .n{font-family:var(--sgf)!important;font-weight:500!important;letter-spacing:-.03em!important}
+${S} #view .sgt.big .n{font-size:48px!important}
+${S} #view .sgt.big:not(.wk) .n{font-size:54px!important}
+${S} #view .sgt.kc .n{font-size:30px;line-height:1}
+${S} .rt,${S} ul.rml>li.rmd .rt{font-weight:500}
+${S} .primary,${S} .secondary,${S} .pill,${S} .chip,${S} .seg2 button{font-weight:500}
+${S} .av{font-weight:600}
+
+/* ---- top bar ---- */
+${S} .ib,${S}:not(.sg-over) #top .ib{background:#FFFFFF;color:#1F1B17;box-shadow:var(--citrus-up)!important}
+${S} .av,${S}:not(.sg-over) #top .av{background:#231F1B;color:#FBF7F1}
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:#1F1B17!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:#6A6259!important}
+${S} .badge,${S}:not(.sg-over) #top .badge{background:#F58B4C;color:#2B1506;font-weight:600;box-shadow:0 0 0 3px #F5F1EB}
+${S}.sg-over .top{background:#F5F1EB!important;box-shadow:inset 0 -1px 0 rgb(70 45 20 / .08)}
+${S}.sg-over body::after{background:#F5F1EB}
+
+/* ---- the scene: the fan ---- */
+${S} .sgscene.dz{background:#EDE4D8}
+${S} .citrus-fan{position:absolute;left:0;right:0;bottom:0;width:100%;height:300px;display:block}
+${S} .sgscene.dz:not([data-k="today"]) .citrus-fan{height:232px}
+${S} .citrus-fan rect{fill:#DDD0C0}
+${S} .citrus-fan rect.was{fill:#F6B48C}
+${S} .citrus-fan rect.on{fill:#F58B4C}
+${S} .sgpill{background:#FFFFFF;color:#1F1B17;box-shadow:var(--citrus-up);font-weight:500}
+${S} .sgpill b{background:#231F1B;color:#FBF7F1;font-weight:600}
+${S} .sgcap{background:#F5F1EB;box-shadow:0 -10px 24px -14px rgb(70 45 20 / .25)}
+${S} .sgcap i{background:rgb(60 40 20 / .2)}
+@supports (animation-timeline:scroll()){
+  ${S} .citrus-fan{animation:sgp22 linear both;animation-timeline:--sg;animation-range:0 460px}
+}
+${S}[data-motion="off"] .citrus-fan{animation:none}
+@media (prefers-reduced-motion:reduce){${S} .citrus-fan{animation:none}}
+
+/* ---- surfaces: white on warm paper, a hairline and a soft warm shadow ---- */
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${S} .sgt:not(.big):not(.kc),${S} .chip:not(.on),${S} .link{box-shadow:var(--citrus-card)!important}
+${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.row,.empty,.tcard){box-shadow:none!important}
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero{box-shadow:0 1px 2px rgb(70 45 20 / .1),0 16px 28px -18px rgb(70 45 20 / .45)!important}
+${S} .hero .pill.light,${S} .hero[class*=" h-"]:not(.h-today) .pill.light{background:#F58B4C!important;color:#2B1506!important}
+${S} .hero .pill.light *{color:#2B1506!important}
+${S} .hero,${S} .hero[class*=" h-"]{--late:#FFB199}
+
+/* ---- Today's tiles ---- */
+${S} .sgt.big{background:#FCE5D4;color:#1F1B17;box-shadow:inset 0 0 0 1px rgb(150 80 30 / .10),0 1px 2px rgb(70 45 20 / .05),0 12px 24px -16px rgb(120 60 20 / .3)!important;
+  --muted:#6B5B4D;--ink:#1F1B17;--ink2:#1F1B17;--paper-ink:#1F1B17;--paper-sub:#6B5B4D;--paper-2:#F3CDB2;--paper-line:rgb(120 60 20 / .16)}
+${S} .sgt.big .l,${S} #view .sgt.big .v small{color:#6B5B4D;opacity:1}
+${S} .sgt.big .v{color:#4A3B2E}
+${S} .sgwk .bar{background:#F1CBB0}
+${S} .sgwk .d.on .bar{background:#F58B4C}
+${S} .sgwk .lb{color:#6B5B4D}
+${S} .sgwk .d.on .lb{color:#1F1B17}
+${S} .sgring circle{stroke:#F1CBB0}
+${S} .sgring .a{stroke:#F58B4C}
+${S} .sgt.kc{background:#F58B4C;color:#2B1506;box-shadow:inset 0 1px 0 rgb(255 255 255 / .3),0 1px 2px rgb(120 60 20 / .12),0 12px 22px -14px rgb(190 90 30 / .55)}
+${S} .sgt.kc .l{color:#2B1506}
+${S} .sgt.kc .sgbar{background:rgb(43 21 6 / .18)}
+${S} .sgt.kc .sgbar i{background:#2B1506}
+${S} .sgbar{background:#EDE6DC}
+${S} .sgbar i{background:#231F1B}
+${S} .sgbento .sgacts .pill.light{background:#231F1B!important;color:#FBF7F1!important}
+${S} .sgbento .sgacts .pill.glassy{background:#FFFFFF!important;color:#1F1B17!important;box-shadow:var(--citrus-card)!important}
+
+/* ---- the dark bar and the + button ---- */
+${S} .tabs{background:#211D19;box-shadow:inset 0 1px 0 rgb(255 255 255 / .07),0 2px 4px rgb(50 30 10 / .14),0 18px 30px -14px rgb(50 30 10 / .5)!important}
+${S} .tabs .ind,${S} .tabs .ind.lens{background:#F58B4C;border-radius:var(--r-m);box-shadow:inset 0 1px 0 rgb(255 255 255 / .3)}
+${S} .tabs button{color:#BDB4A9;font-weight:500}
+${S} .tabs button.on,${S} .tabs button.under{color:#2B1506!important}
+${S} .tabs.lensing button.on{color:#BDB4A9!important}
+${S} .tabs .ind.lens .lmag,${S} .tabs .ind.lens .lmag *{color:#2B1506!important}
+${S} .fab{background:#F58B4C!important;color:#2B1506;box-shadow:inset 0 1px 0 rgb(255 255 255 / .35),0 2px 4px rgb(120 60 20 / .16),0 16px 26px -12px rgb(190 90 30 / .6)}
+${S} .fab svg{color:#2B1506;stroke:#2B1506}
+
+/* ---- controls ---- */
+${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .jg-chips .chip[aria-pressed="true"]{background:#231F1B!important;color:#FBF7F1!important}
+${S} .chip.on .ico{background:#3A342E;color:#FBF7F1}
+${S} .ico{background:#F3EEE7;color:#1F1B17}
+${S} .seg2{background:#E9E1D6;box-shadow:inset 0 1px 2px rgb(70 45 20 / .08)}
+${S} #view .card-s .seg2,${S} .sheet .seg2{background:#EDE6DC}
+${S} .seg2 button{color:#5E564D}
+${S} .seg2 button[aria-pressed="true"]{background:#FFFFFF;color:#1F1B17;box-shadow:0 1px 2px rgb(70 45 20 / .12),0 4px 10px -4px rgb(70 45 20 / .2)}
+${S} .primary{background:#231F1B;color:#FBF7F1;box-shadow:0 1px 2px rgb(50 30 10 / .2),0 12px 20px -12px rgb(50 30 10 / .5)}
+${S} .secondary{background:#FFFFFF;color:#1F1B17;box-shadow:var(--citrus-up)}
+${S} #view .card-s .secondary{background:#F3EEE7;box-shadow:none}
+${S} :is(.primary,.secondary,.pill,.link):disabled,${S} .jg-row .primary:disabled{background:#E9E1D6!important;color:#6A6259!important;box-shadow:none!important}
+${S} input,${S} textarea,${S} select{background:#FFFFFF;color:#1F1B17;box-shadow:inset 0 0 0 1px rgb(70 45 20 / .12)}
+${S} select{background-color:#FFFFFF!important;box-shadow:inset 0 0 0 1px rgb(70 45 20 / .12)!important}
+${S} #view .card-s :is(input,textarea,select){background:#F3EEE7;background-color:#F3EEE7!important}
+${S} input:focus,${S} textarea:focus{box-shadow:inset 0 0 0 2px #1F1B17}
+${S} input::placeholder,${S} textarea::placeholder{color:#7A7167;opacity:1}
+${S} .cal-f button{min-height:44px}
+${S} .wk-nav{width:44px;height:44px;background:#F3EEE7}
+${S} .chk i{border-color:rgb(31 27 23 / .38)}
+${S} .chk.on i{background:#F58B4C;border-color:#F58B4C;color:#2B1506}
+${S} .glet{color:#B5450E!important}
+${S} .mot .mi{background:#FCE5D4;color:#B5450E}
+${S} .banner button{background:#F3EEE7;color:#1F1B17}
+${S} .dl-bar{background:#EDE6DC}
+${S} .dl-bar i{background:#F58B4C!important}
+${S} #view .habit .hring{background:radial-gradient(closest-side,#fff 80%,transparent 81% 100%),conic-gradient(#F58B4C var(--p),#EDE6DC 0)}
+${S} .tip{background:#231F1B;color:#FBF7F1}
+${S} ul.rml>li.rmd.lv-Urgent .rt,${S} li.row.rmd.lv-Urgent .rt{color:#A32612}
+${S} ul.rml>li.rmd.lv-Urgent{background:linear-gradient(90deg,rgb(214 62 40 / .13),rgb(214 62 40 / .03) 65%,transparent)!important;box-shadow:inset 4px 0 0 #D63E28!important}
+${S} ul.rml>li.rmd.lv-Urgent .rm-m b.lvt{background:#C2331E}
+${S} .lv-High{--imp:#8A5600}${S} .lv-Low{--imp:#56637A}
+${S} ul.rml>li.rmd.lv-High{box-shadow:inset 3px 0 0 #E0962E!important}
+
+/* ---- sheets ---- */
+${S} .wrap .scrim{background:rgb(40 26 12 / .4)}
+${S} .sheet{background:#F7F3EE;box-shadow:0 -1px 0 rgb(255 255 255 / .8),0 -18px 40px -20px rgb(50 30 10 / .35);--surface2:#FFFFFF}
+${S} .grab{background:rgb(60 40 20 / .2)}
+${S} .x{background:#FFFFFF;color:#1F1B17;box-shadow:var(--citrus-up)}
+${S} .sheet .navrow,${S} .dzr,${S} .dzo{background:#FFFFFF}
+${S} .sheet .navrow+.navrow{box-shadow:inset 0 1px 0 rgb(70 45 20 / .09)}
+${S} .sheet .navrow .ico{background:#FCE5D4;color:#9A3C0C}
+${S} .sheet .navrow .t small,${S} .sheet small,${S} #view small{opacity:1}
+${S} .sheet .navrow:active{background:#F3EEE7}
+${S} .dzr,${S} .dzo{box-shadow:var(--citrus-card)}
+${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px #F58B4C,0 10px 18px -12px rgb(190 90 30 / .4)}
+${S} .sheet .chip:not(.on):not([aria-pressed="true"]){background:#FFFFFF;box-shadow:var(--citrus-card)!important}
+${S} .sheet .ghost,${S} .sheet [data-introplay]{background:#FFFFFF;color:#1F1B17;box-shadow:var(--citrus-card)}
+${S} .qbar{background:#FFFFFF;box-shadow:inset 0 0 0 1px rgb(70 45 20 / .12)}
+${S} .qbar input{box-shadow:none;background:transparent}
+${S} .qbar button{background:#231F1B;color:#FBF7F1}
+${S} .qbi{color:#B5450E}
+/* the + sheet: white keys, peach icon wells */
+${S} .ad-big{background:#FFFFFF;box-shadow:inset 0 0 0 1px rgb(70 45 20 / .07),0 1px 2px rgb(70 45 20 / .08),0 12px 20px -14px rgb(70 45 20 / .35)}
+${S} .ad-big .ad-i{background:#FCE5D4;color:#9A3C0C;box-shadow:inset 0 0 0 1px rgb(150 80 30 / .10)}
+${S} .ad-pill{background:#FFFFFF;box-shadow:inset 0 0 0 1px rgb(70 45 20 / .07),0 1px 2px rgb(70 45 20 / .08),0 8px 14px -10px rgb(70 45 20 / .3)}
+${S} .ad-pill .ad-i{background:#FCE5D4;color:#9A3C0C;box-shadow:none}
+${S} .ad-h i{background:#F58B4C}
+${S} .ad-big:active,${S} .ad-pill:active{box-shadow:inset 0 0 0 1px rgb(70 45 20 / .10)}
+/* caffeine */
+${S} .caf-di{background:#FCE5D4;color:#9A3C0C}
+${S} .caf-l button[aria-pressed="true"]{background:#FCE5D4}
+${S} .caf-rc svg{color:#B5450E}
+${S} .caf-er input{background:#F3EEE7}
+${S} .cg-l,${S} .cg-l.hot{stroke:#E8742F}
+${S} .cg-dot{fill:#E8742F;stroke:#fff}
+${S} .cg-wired{fill:#E8742F}
+${S} .cg-m.rdy path{stroke:#1F6F40}${S} .cg-m.rdy text{fill:#1F6F40}
+${S} .cg-m.bed path{stroke:#4B4640}${S} .cg-m.bed text{fill:#4B4640}${S} .cg-z circle{fill:#231F1B}${S} .cg-z svg path{fill:#FBF7F1}
+${S} .cg-as{color:#4B4640}
+${S} .hicog button[aria-pressed="true"]{background:#F58B4C;color:#2B1506}
+${S} .lvpick .sw-Low{--lc:#56637A}${S} .lvpick .sw-High{--lc:#8A5600}${S} .lvpick .sw-Urgent{--lc:#B3341A}
+${S} .lvpick .sw-Urgent[aria-pressed="true"]{background:#C2331E;color:#fff}
+
+/* ---- calendar ---- */
+${S} .wk.card-s{background:#FFFFFF;box-shadow:var(--citrus-card)!important}
+${S} .wk .blk{background:#FCE5D4!important;border-left-color:#F58B4C;color:#1F1B17!important}
+${S} .mgrid .mc .dots i{background:#A69B8E}
+${S} .mgrid .mc .dots i.due{background:#E8742F}
+${S} .mc.on,${S} .wd.on{background:#231F1B;color:#FBF7F1}
+${S} .mc.on .dots i:not(.due){background:#BDB4A9}
+${S} .mc.on.today b,${S} .wd.on.today b{color:#FBF7F1}
+${S} .wd.on span{color:#C9C0B5}
+${S} .mc.today:not(.on) b,${S} .wd.today:not(.on) b{color:#B5450E}
+${S} .mgrid .mc.today,${S} .wk-head .wd.today{box-shadow:0 1px 2px rgb(50 30 10 / .2),0 8px 14px -8px rgb(50 30 10 / .45)}
+${S} .wk .wcol.on{background:rgb(245 139 76 / .09)!important}
+${S} .wd i.has{background:#F58B4C;color:#2B1506}
+
+/* ---- toast ---- */
+${S} .toast{background:#231F1B;color:#FBF7F1;box-shadow:0 2px 4px rgb(50 30 10 / .16),0 16px 28px -12px rgb(50 30 10 / .5)}
+${S} .toast.act button{background:rgb(255 255 255 / .14)}
+
+/* ---- the opening ---- */
+${S} .citrus-ic{position:absolute;inset:0;background:#F5F1EB;will-change:transform}
+${S} .citrus-is{position:absolute;width:32px;height:54px;border-radius:var(--r-s);background:#DDD0C0;opacity:0;will-change:transform,opacity}
+${S} .citrus-is.on{background:#F58B4C}
+${S} .citrus-iw{position:absolute;left:0;right:0;text-align:center;font:500 40px/1 var(--sgf);letter-spacing:-.03em;color:#1F1B17;opacity:0}
+/* ---- sizes: nothing you tap is under 44px ---- */
+${S} .mgrid{gap:2px}
+${S} .mgrid .mc{aspect-ratio:auto;min-height:46px}
+${S} .mgrid .mc.out{opacity:1}
+${S} .mgrid .mc.out b{opacity:1;color:#7A7167}
+${S} .mgrid .mc.out .dots{opacity:.55}
+${S} .cw-more{min-height:44px}
+${S} .seg2 button{height:44px}
+${S} .qbar button{min-width:44px;min-height:44px}
+${S} .ilq{position:relative;height:36px;background:#F3EEE7;color:#1F1B17;font-weight:600;box-shadow:inset 0 0 0 1px rgb(70 45 20 / .08)}
+${S} .ilq::after{content:"";position:absolute;inset:-5px -2px}
+${S} #tryNext{background:#231F1B!important;color:#FBF7F1!important;font-weight:600!important}
+${S} .cw-b{background:rgb(60 40 20 / .08)!important}
+</style>`);
+}
+
+/* design: ember
+   Pure black, charcoal cards, one hot orange. Compact semi-condensed headlines and numerals.
+   The backdrop is a street plan with a route across it; on Today the route is the day and the marker is now. */
+{
+const EM_ROUTES={
+  today:[[28,238],[118,238],[158,198],[246,198],[286,158],[354,158]],
+  plan:[[28,186],[96,186],[96,128],[204,128],[244,168],[356,168]],
+  work:[[30,116],[110,116],[160,166],[250,166],[290,126],[358,126]],
+  health:[[28,176],[90,176],[130,136],[196,136],[236,176],[300,176],[330,146],[360,146]],
+  mind:[[32,130],[132,130],[172,170],[262,170],[262,112],[356,112]]};
+const emLen=p=>{let L=0;for(let i=1;i<p.length;i++)L+=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);return L};
+/* the part of a polyline up to fraction t, and the point it ends on */
+function emCut(p,t){const L=emLen(p)*Math.max(0,Math.min(1,t));let acc=0;const out=[p[0]];
+  for(let i=1;i<p.length;i++){const d=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);
+    if(acc+d>=L){const f=d?(L-acc)/d:0;out.push([p[i-1][0]+(p[i][0]-p[i-1][0])*f,p[i-1][1]+(p[i][1]-p[i-1][1])*f]);return out}
+    out.push(p[i]);acc+=d}
+  return out}
+const emPts=p=>p.map(q=>q[0].toFixed(1)+','+q[1].toFixed(1)).join(' ');
+function emStreets(seed,H){const r=sgRnd(seed);let s='';
+  for(let i=0;i<5;i++){const y=(28+i*(H-40)/4.4+r()*14).toFixed(0);s+=`<path d="M-10 ${y}H400"/>`}
+  for(let i=0;i<6;i++){const x=(22+i*68+r()*22).toFixed(0);s+=`<path d="M${x} -10V${H+10}"/>`}
+  for(let i=0;i<3;i++){const x=(r()*300-40).toFixed(0),w=(H+40).toFixed(0);s+=`<path d="M${x} ${H+20}l${w} -${w}"/>`}
+  for(let i=0;i<2;i++){const x=(80+r()*260).toFixed(0),w=(H+40).toFixed(0);s+=`<path d="M${x} -20l${w} ${w}"/>`}
+  return s}
+function emScene(k){const H=k==='today'?300:232,p=EM_ROUTES[k]||EM_ROUTES.plan;
+  let t=1;if(k==='today'){const d=new Date(),h=d.getHours()+d.getMinutes()/60;t=Math.max(.06,Math.min(.97,(h-6)/17))}
+  else if(k==='plan'){t=(((new Date().getDay()+6)%7)+.5)/7}
+  const done=emCut(p,t),at=done[done.length-1],a=p[0],z=p[p.length-1];
+  return`<svg class="ember-map" viewBox="0 0 390 ${H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g class="ember-st">${emStreets(k.length*29+k.charCodeAt(0),H)}</g>
+    <g class="ember-rt"><polyline class="b" points="${emPts(p)}"/><polyline class="a" points="${emPts(done)}"/>
+      <circle class="n0" cx="${a[0]}" cy="${a[1]}" r="5"/><circle class="n1" cx="${z[0]}" cy="${z[1]}" r="5"/>
+      ${t<1?`<circle class="r" cx="${at[0].toFixed(1)}" cy="${at[1].toFixed(1)}" r="12"/><circle class="m" cx="${at[0].toFixed(1)}" cy="${at[1].toFixed(1)}" r="6"/>`:`<circle class="m" cx="${z[0]}" cy="${z[1]}" r="6"/>`}</g></svg>`}
+
+DESIGNS.ember={
+  name:'Ember',note:'Black, charcoal, hot orange',chrome:'#000000',
+  sw:['#000000','#1D1D1D','#FF4D12','#F4F4F2'],
+  scene(k){return dzScene(k,emScene(k))},
+  /* the opening: a route is drawn across a black screen, stop by stop, then the screen clears */
+  intro(el,api){const W=api.W,H=api.H,A=api.A,OUT='cubic-bezier(.2,.8,.2,1)';
+    const sx=W/390,oy=H*.5-200,P=EM_ROUTES.today.map(q=>[q[0]*sx,q[1]+oy]);
+    let h='<div class="ember-ig"></div>',segs=[];
+    for(let i=1;i<P.length;i++){const dx=P[i][0]-P[i-1][0],dy=P[i][1]-P[i-1][1],len=Math.hypot(dx,dy),ang=Math.atan2(dy,dx)*180/Math.PI;
+      segs.push({len,ang});h+=`<i class="ember-is" style="left:${P[i-1][0].toFixed(1)}px;top:${(P[i-1][1]-1.5).toFixed(1)}px;width:${(len+1.5).toFixed(1)}px;transform:rotate(${ang.toFixed(2)}deg) scaleX(0)"></i>`}
+    const a=P[0],z=P[P.length-1];
+    h+=`<i class="ember-in a" style="left:${a[0]-7}px;top:${a[1]-7}px"></i><i class="ember-in z" style="left:${z[0]-9}px;top:${z[1]-9}px"></i><b class="ember-iw" style="left:${a[0]-7}px;top:${a[1]-74}px">Life</b>`;
+    el.innerHTML=h;
+    const tot=segs.reduce((s,x)=>s+x.len,0),DRAW=980,T0=260;let t=T0;
+    A(el.querySelector('.ember-ig'),[{opacity:0},{opacity:1}],{duration:500,easing:'ease-out',fill:'both'});
+    A(el.querySelector('.ember-in.a'),[{opacity:0,transform:'scale(.4)'},{opacity:1,transform:'none'}],{duration:260,delay:60,easing:OUT,fill:'both'});
+    A(el.querySelector('.ember-iw'),[{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:420,delay:140,easing:OUT,fill:'both'});
+    [...el.querySelectorAll('.ember-is')].forEach((n,i)=>{const d=DRAW*segs[i].len/tot,r=`rotate(${segs[i].ang.toFixed(2)}deg)`;
+      A(n,[{transform:r+' scaleX(0)'},{transform:r+' scaleX(1)'}],{duration:d,delay:t,easing:'linear',fill:'both'});t+=d});
+    A(el.querySelector('.ember-in.z'),[{opacity:0,transform:'scale(.4)'},{opacity:1,transform:'none'}],{duration:260,delay:t-40,easing:OUT,fill:'both'});
+    const OUT_AT=t+300;
+    api.reveal(OUT_AT-80);
+    A(el,[{opacity:1},{opacity:0}],{duration:380,delay:OUT_AT,easing:'ease-out',fill:'forwards'});
+    return OUT_AT+380}
+};
+const S=dzSel('ember')+'[data-design]';
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-ember">
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&display=swap");
+${S}{
+  --bg:#000000; --surface:#121212; --surface2:#1E1E1E; --line:rgb(255 255 255 / .09); --ink:#F4F4F2; --ink2:#DADAD7; --muted:#A6A6A3;
+  --accent:#FF4D12; --accent-ink:#0A0A0A;
+  --paper:#171717; --paper-ink:#F4F4F2; --paper-sub:#A9A9A6; --paper-2:#2A2A2A; --paper-line:rgb(255 255 255 / .10);
+  --ptile:#000000; --ptile-ink:#F4F4F2; --ptile-sub:#A6A6A3;
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --bar:#101010; --bar-ink:#9C9C99; --late:#FF8A66; --soon:#FFB36B; --good:#8FD6A0;
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:#121212; --pf2:#121212; --pin:#1E1E1E; --pin2:#1E1E1E; --pedge:transparent; --pedge2:transparent;
+  --sh0:#000; --sh1:#000; --sh2:#000; --sh3:#000;
+  --ember-d:'Barlow Semi Condensed','SF Pro Display',-apple-system,BlinkMacSystemFont,'Inter',system-ui,'Segoe UI',Roboto,sans-serif;
+  --ember-hl:inset 0 1px 0 rgb(255 255 255 / .07),inset 0 0 0 1px rgb(255 255 255 / .06);
+  --ember-up:inset 0 1px 0 rgb(255 255 255 / .09),inset 0 0 0 1px rgb(255 255 255 / .06),0 1px 2px rgb(0 0 0 / .5),0 14px 24px -16px rgb(0 0 0 / .9);
+  color-scheme:dark;
+}
+${S},${S} body{background:#000!important}
+${S} #sgx.dzx{background:#000}
+${S} body::before{display:none!important}
+
+/* ---- type: the system face for reading, a semi-condensed face for headlines and every number ---- */
+${S} .sghd .sgl>i,${S} h2,${S} #view h2,${S} #top h2,${S} h3,${S} #sheetBody h3,${S} .sheet h3 em,
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small,.caf-st b,.wk-top b){font-family:var(--ember-d)!important}
+${S} .sghd .sgl>i{font-weight:500;font-size:clamp(44px,13.8vw,58px);line-height:.98;letter-spacing:-.012em;color:#F4F4F2;text-shadow:none}
+${S} .sghd .sgl.sg2>i{color:#FF4D12}
+${S} h2,${S} #view h2,${S} #top h2{font-weight:500;font-size:24px;letter-spacing:0;line-height:1.15}
+${S} h3,${S} #sheetBody h3{font-weight:500;font-size:28px;letter-spacing:0}
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small,.caf-st b){font-weight:500!important;letter-spacing:0!important}
+${S} #view .sgt.big .n,${S} #view .sgt.kc .n{font-family:var(--ember-d)!important;font-weight:500!important;letter-spacing:-.01em!important}
+${S} #view .sgt.big .n{font-size:52px!important}
+${S} #view .sgt.big:not(.wk) .n{font-size:58px!important}
+${S} #view .sgt.kc .n{font-size:32px;line-height:1}
+${S} .sgt .n{font-size:28px}
+${S} .sgt.s .n{font-size:25px}
+${S} .rt,${S} ul.rml>li.rmd .rt{font-weight:560}
+${S} .wk-top b{font-weight:500;font-size:21px}
+
+/* ---- top bar ---- */
+${S}:not(.sg-over) #top .ib{background:#141414;color:#F4F4F2;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)!important}
+${S} .ib{background:#141414;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)!important}
+${S} .av,${S}:not(.sg-over) #top .av{background:#F4F4F2;color:#0A0A0A;font-weight:600}
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:#F4F4F2!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:#A6A6A3!important}
+${S} .badge{background:#FF4D12;color:#0A0A0A;font-weight:700;box-shadow:0 0 0 3px #000}
+${S}:not(.sg-over) #top .badge{box-shadow:0 0 0 3px #000}
+${S}.sg-over .top{background:#000!important;box-shadow:inset 0 -1px 0 rgb(255 255 255 / .07)}
+${S}.sg-over body::after{background:#000}
+
+/* ---- the scene: street plan and route ---- */
+${S} .sgscene.dz{background:#000}
+${S} .ember-map{position:absolute;left:0;right:0;bottom:0;width:100%;height:300px;display:block}
+${S} .sgscene.dz:not([data-k="today"]) .ember-map{height:232px}
+${S} .ember-st{fill:none;stroke:#fff;stroke-opacity:.075;stroke-width:1;vector-effect:non-scaling-stroke}
+${S} .ember-rt polyline{fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+${S} .ember-rt .b{stroke:#333332}
+${S} .ember-rt .a{stroke:#FF4D12}
+${S} .ember-rt .n0{fill:#000;stroke:#FF4D12;stroke-width:2.5}
+${S} .ember-rt .n1{fill:#000;stroke:#6E6E6B;stroke-width:2.5}
+${S} .ember-rt .m{fill:#FF4D12;stroke:#000;stroke-width:3}
+${S} .ember-rt .r{fill:none;stroke:#FF4D12;stroke-opacity:.38;stroke-width:1.5}
+${S} .sgpill{background:#161616;color:#F4F4F2;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .09);font-weight:560}
+${S} .sgpill b{background:#FF4D12;color:#0A0A0A;font-weight:700}
+${S} .sgcap{background:#000;box-shadow:inset 0 1px 0 rgb(255 255 255 / .12)}
+${S} .sgcap i{background:rgb(255 255 255 / .22)}
+@supports (animation-timeline:scroll()){
+  ${S} .ember-st{animation:sgp22 linear both;animation-timeline:--sg;animation-range:0 460px}
+  ${S} .ember-rt{animation:sgp10 linear both;animation-timeline:--sg;animation-range:0 460px}
+}
+${S}[data-motion="off"] :is(.ember-st,.ember-rt){animation:none}
+@media (prefers-reduced-motion:reduce){${S} :is(.ember-st,.ember-rt){animation:none}}
+
+/* ---- surfaces: charcoal steps, a hairline, a lit top edge ---- */
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${S} .sgt:not(.big):not(.kc),${S} .chip:not(.on),${S} .link{box-shadow:var(--ember-hl)!important}
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero{box-shadow:var(--ember-hl)!important}
+${S} .hero .pill.light,${S} .hero .pill.light *{color:#0A0A0A!important}
+
+/* ---- Today's tiles ---- */
+${S} .sgt{background:#121212}
+${S} .sgt.big{background:#171717;color:#F4F4F2;box-shadow:var(--ember-up)!important}
+${S} #view .sgt.big .v small{color:#A9A9A6;opacity:1}
+${S} .sgwk .bar{background:#2E2E2E}
+${S} .sgwk .d.on .bar{background:#FF4D12}
+${S} .sgwk .lb{color:#A9A9A6}
+${S} .sgwk .d.on .lb{color:#F4F4F2}
+${S} .sgring circle{stroke:#2E2E2E}
+${S} .sgring .a{stroke:#FF4D12}
+${S} .sgt.kc{background:#FF4D12;color:#0A0A0A;box-shadow:inset 0 1px 0 rgb(255 255 255 / .28),0 1px 2px rgb(0 0 0 / .5),0 14px 24px -16px rgb(0 0 0 / .9)}
+${S} .sgt.kc .l{color:rgb(10 10 10 / .86)}
+${S} .sgt.kc .sgbar{background:rgb(0 0 0 / .2)}
+${S} .sgt.kc .sgbar i{background:#0A0A0A}
+${S} .sgbar{background:#2A2A2A}
+${S} .sgbento .sgacts .pill.light{background:#F4F4F2!important;color:#0A0A0A!important}
+${S} .sgbento .sgacts .pill.glassy{background:#121212!important;color:#F4F4F2!important;box-shadow:var(--ember-hl)!important}
+
+/* ---- the bar and the + button ---- */
+${S} .tabs{background:#101010;box-shadow:inset 0 1px 0 rgb(255 255 255 / .08),inset 0 0 0 1px rgb(255 255 255 / .08),0 1px 2px rgb(0 0 0 / .6),0 18px 30px -12px rgb(0 0 0 / .95)!important}
+${S} .tabs .ind,${S} .tabs .ind.lens{background:#262626;box-shadow:inset 0 1px 0 rgb(255 255 255 / .10)}
+${S} .tabs button{color:#9C9C99}
+${S} .tabs button.on,${S} .tabs button.under{color:#FF6A36!important}
+${S} .tabs.lensing button.on{color:#9C9C99!important}
+${S} .tabs .ind.lens .lmag,${S} .tabs .ind.lens .lmag *{color:#FF6A36!important}
+${S} .fab{background:#FF4D12!important;color:#0A0A0A;box-shadow:inset 0 1px 0 rgb(255 255 255 / .32),0 1px 2px rgb(0 0 0 / .6),0 16px 26px -12px rgb(0 0 0 / .95)}
+${S} .fab svg{color:#0A0A0A;stroke:#0A0A0A}
+
+/* ---- controls ---- */
+${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .jg-chips .chip[aria-pressed="true"]{background:#F4F4F2!important;color:#0A0A0A!important}
+${S} .seg2{background:#101010;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)}
+${S} #view .card-s .seg2,${S} .sheet .seg2{background:#000}
+${S} .seg2 button{color:#A6A6A3}
+${S} .seg2 button[aria-pressed="true"]{background:#F4F4F2;color:#0A0A0A}
+${S} .primary{background:#FF4D12;color:#0A0A0A;font-weight:600;box-shadow:inset 0 1px 0 rgb(255 255 255 / .3)}
+${S} .secondary{background:#1E1E1E;color:#F4F4F2;box-shadow:var(--ember-hl)}
+${S} input,${S} textarea,${S} select{background:#1A1A1A;color:#F4F4F2;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)}
+${S} select{background-color:#1A1A1A!important;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)!important}
+${S} input:focus,${S} textarea:focus{box-shadow:inset 0 0 0 2px #FF4D12}
+${S} input::placeholder,${S} textarea::placeholder{color:#8C8C89;opacity:1}
+${S} .cal-f button{min-height:44px}
+${S} .wk-nav{width:44px;height:44px;background:#1E1E1E;box-shadow:var(--ember-hl)}
+${S} .chk.on i{background:#FF4D12;border-color:#FF4D12;color:#0A0A0A}
+${S} .glet{color:#FF8A66!important}
+
+/* ---- sheets ---- */
+${S} .wrap .scrim{background:rgb(0 0 0 / .72)}
+${S} .sheet{background:#0E0E0E;box-shadow:inset 0 1px 0 rgb(255 255 255 / .12),inset 0 0 0 1px rgb(255 255 255 / .05)}
+${S} .grab{background:rgb(255 255 255 / .22)}
+${S} .x{background:#1E1E1E;box-shadow:var(--ember-hl)}
+${S} .sheet .navrow,${S} .dzr,${S} .dzo{background:#191919}
+${S} .dzr,${S} .dzo{box-shadow:var(--ember-hl)}
+${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px #FF4D12}
+${S} .sheet .navrow .ico{background:#000;color:#F4F4F2}
+${S} .qbar{background:#1A1A1A;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)}
+${S} .qbar input{box-shadow:none;background:transparent}
+${S} .qbar button{background:#F4F4F2;color:#0A0A0A}
+/* the + sheet: charcoal keys, every icon in the one orange */
+${S} .ad-big{background:linear-gradient(180deg,#232323,#1A1A1A 70%);box-shadow:var(--ember-up)}
+${S} .ad-big .ad-i{background:#000;color:#FF4D12;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .10)}
+${S} .ad-pill{background:linear-gradient(180deg,#212121,#1A1A1A);box-shadow:inset 0 1px 0 rgb(255 255 255 / .09),inset 0 0 0 1px rgb(255 255 255 / .06),0 1px 2px rgb(0 0 0 / .5)}
+${S} .ad-pill .ad-i{background:#000;color:#FF4D12;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)}
+${S} .ad-h i{background:#FF4D12}
+${S} .ad-big:active,${S} .ad-pill:active{box-shadow:inset 0 0 0 1px rgb(255 255 255 / .06)}
+/* caffeine */
+${S} .caf-di{background:#000;color:#FF4D12;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)}
+${S} .caf-l,${S} .caf-er,${S} .caf-dd{background:#191919}
+${S} .caf-l button[aria-pressed="true"]{background:#262626}
+${S} .caf-rc svg{color:#FF4D12}
+${S} .cg-l,${S} .cg-l.hot{stroke:#FF4D12}
+${S} .cg-dot{fill:#FF4D12;stroke:#121212}
+${S} .cg-wired{fill:#FF4D12}
+${S} .cg-m.bed path{stroke:#C9C9C6}${S} .cg-m.bed text{fill:#C9C9C6}${S} .cg-z circle{fill:#C9C9C6}${S} .cg-z svg path{fill:#0A0A0A}
+${S} .cg-as{color:#C9C9C6}
+
+/* ---- calendar ---- */
+${S} .wk.card-s{background:#121212;box-shadow:var(--ember-up)!important}
+${S} .wk .blk{background:#242424!important;border-left-color:#8C8C89;color:#F4F4F2!important}
+${S} .wk .blk.k-task,${S} .wk .blk.due,${S} .wk .blk.k-due{border-left-color:#FF4D12}
+${S} .mgrid .mc .dots i{background:#8C8C89}
+${S} .mgrid .mc .dots i.due{background:#FF4D12}
+${S} .mc.on,${S} .wd.on{background:#F4F4F2;color:#0A0A0A}
+${S} .mc.on .dots i:not(.due){background:#55554F}
+${S} .mc.on.today b,${S} .wd.on.today b{color:#0A0A0A}
+${S} .wd.on span{color:#55554F}
+${S} .mc.today:not(.on) b,${S} .wd.today:not(.on) b{color:#FF6A36}
+${S} .wk .wcol.on{background:rgb(255 255 255 / .045)!important}
+${S} .wd i.has{background:#FF4D12;color:#0A0A0A}
+
+/* ---- toast ---- */
+${S} .toast,${S} .tip{background:#F4F4F2;color:#0A0A0A;box-shadow:0 1px 2px rgb(0 0 0 / .5),0 16px 28px -12px rgb(0 0 0 / .9)}
+
+/* ---- the opening ---- */
+${S} .ember-ig{position:absolute;inset:0;opacity:0;background-image:linear-gradient(rgb(255 255 255 / .06) 1px,transparent 1px),linear-gradient(90deg,rgb(255 255 255 / .06) 1px,transparent 1px);background-size:78px 78px;background-position:22px 30px}
+${S} .ember-is{position:absolute;height:3px;border-radius:999px;background:#FF4D12;transform-origin:1.5px 50%;will-change:transform}
+${S} .ember-in{position:absolute;width:14px;height:14px;border-radius:50%;background:#000;box-shadow:inset 0 0 0 3px #FF4D12;opacity:0}
+${S} .ember-in.z{width:18px;height:18px;background:#FF4D12;box-shadow:0 0 0 3px #000}
+${S} .ember-iw{position:absolute;font:500 44px/1 var(--ember-d);letter-spacing:-.01em;color:#F4F4F2;opacity:0}
+/* ---- sizes: nothing you tap is under 44px ---- */
+${S} .mgrid{gap:2px}
+${S} .mgrid .mc{aspect-ratio:auto;min-height:46px}
+${S} .mgrid .mc.out{opacity:1}
+${S} .mgrid .mc.out b{opacity:1;color:#8E8E8B}
+${S} .mgrid .mc.out .dots{opacity:.55}
+${S} .cw-more{min-height:44px}
+${S} .seg2 button{height:44px}
+${S} .qbar button{min-width:44px;min-height:44px}
+${S} .ilq{position:relative;height:36px;background:#1E1E1E;color:#F4F4F2;font-weight:600;box-shadow:var(--ember-hl)}
+${S} .ilq::after{content:"";position:absolute;inset:-5px -2px}
+${S} #tryNext{background:#FF4D12!important;color:#0A0A0A!important;font-weight:600!important}
+${S} #view .tchip{box-shadow:inset 0 1px 0 rgb(255 255 255 / .06)!important}
+${S} .cw-b{background:rgb(255 255 255 / .08)!important}
+</style>`);
+}
+
+/* design: forest */
+{const S=dzSel('forest')+'[data-design]';
+DESIGNS.forest={name:'Forest',note:'Black cards on pale mint, capsule bars',chrome:'#CFE6D4',sw:['#CFE6D4','#0E1210','#74D69A','#D2B062'],
+  scene(k){const C=['#7F9E6C','#A9C6D6','#74D69A','#D2B062'],r=sgRnd({today:7,plan:19,work:31,health:43,mind:59}[k]||7);let h='';
+    const cap=(th,f,c)=>`<i style="height:${th}%"><b style="height:${f}%;background:${c}"></b></i>`;
+    if(k==='plan'){const t=(new Date().getDay()+6)%7;h=`<div class="forest-caps">${[...Array(7)].map((_,i)=>cap(i===t?100:72+((i*37)%24),i===t?78:28+r()*44,i===t?C[2]:C[[0,1,3][i%3]])).join('')}</div>`}
+    else if(k==='work'){h=`<div class="forest-rows">${[[82,C[1]],[58,C[2]],[70,C[3]],[36,C[0]]].map(([w,c])=>`<i><b style="width:${w}%;background:${c}"></b></i>`).join('')}</div>`}
+    else if(k==='health'){const R=54,L=2*Math.PI*R,seg=(a,b,c)=>`<circle cx="75" cy="75" r="${R}" fill="none" stroke="${c}" stroke-width="13" stroke-linecap="round" stroke-dasharray="${(L*(b-a)).toFixed(1)} ${L.toFixed(1)}" transform="rotate(${(a*360-90).toFixed(0)} 75 75)"/>`;
+      h=`<svg class="forest-dn" viewBox="0 0 150 150"><circle cx="75" cy="75" r="75" fill="#0E1210"/><circle cx="75" cy="75" r="${R}" fill="none" stroke="#1C2420" stroke-width="13"/>${seg(.04,.36,C[3])}${seg(.44,.66,C[1])}${seg(.74,.94,C[0])}<circle cx="75" cy="75" r="33" fill="${C[2]}"/></svg>`}
+    else if(k==='mind'){h=`<div class="forest-tags">${[[[64,C[1]],[44,'#0E1210'],[82,C[0]]],[[52,C[3]],[96,'#0E1210'],[40,C[2]]],[[88,C[2]],[56,C[1]]]].map(row=>`<span>${row.map(([w,c])=>`<i style="width:${w}px;background:${c}"></i>`).join('')}</span>`).join('')}</div>`}
+    else h=`<div class="forest-caps">${[[78,52,C[0]],[92,66,C[1]],[100,84,C[2]],[86,48,C[3]],[70,38,C[0]]].map(a=>cap(a[0],a[1],a[2])).join('')}</div>`;
+    return dzScene(k,`<div class="forest-bd forest-${k}" aria-hidden="true">${h}</div>`)},
+  intro(el,api){const W=api.W,H=api.H,A=api.A,h1=Math.ceil(H/2),OUT='cubic-bezier(.2,.8,.2,1)',IO='cubic-bezier(.7,0,.2,1)',R=66,L=2*Math.PI*R;
+    const pic=`<div class="forest-xp" style="width:${W}px;height:${H}px"><i class="forest-xd"></i><svg class="forest-xr" viewBox="0 0 160 160"><circle cx="80" cy="80" r="${R}" fill="none" stroke="#1C2420" stroke-width="12"/><circle cx="80" cy="80" r="${R}" fill="none" stroke="#D2B062" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(L*.3).toFixed(0)} ${L.toFixed(0)}" transform="rotate(-70 80 80)"/><circle cx="80" cy="80" r="${R}" fill="none" stroke="#A9C6D6" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(L*.2).toFixed(0)} ${L.toFixed(0)}" transform="rotate(70 80 80)"/></svg><i class="forest-xg"></i><i class="forest-xt t1"></i><i class="forest-xt t2"></i><i class="forest-xt t3"></i></div>`;
+    el.innerHTML=`<div class="forest-xh a" style="height:${h1}px">${pic}</div><div class="forest-xh b" style="top:${h1}px;height:${H-h1}px"><div style="position:absolute;left:0;top:${-h1}px">${pic}</div></div>`;
+    const all=s=>[...el.querySelectorAll(s)],T=1280;
+    all('.forest-xd').forEach(n=>A(n,[{opacity:0,transform:'scale(.72)'},{opacity:1,transform:'none'}],{duration:460,delay:60,easing:OUT,fill:'both'}));
+    all('.forest-xr').forEach(n=>A(n,[{opacity:0,transform:'rotate(-90deg)'},{opacity:1,transform:'none'}],{duration:620,delay:260,easing:OUT,fill:'both'}));
+    all('.forest-xg').forEach(n=>A(n,[{transform:'scale(0)'},{transform:'scale(1)'}],{duration:460,delay:380,easing:OUT,fill:'both'}));
+    [['.t1','26px,22px'],['.t2','-24px,4px'],['.t3','22px,-18px']].forEach(([s,f],i)=>all('.forest-xt'+s).forEach(n=>A(n,[{opacity:0,transform:`translate(${f})`},{opacity:1,transform:'none'}],{duration:420,delay:600+i*90,easing:OUT,fill:'both'})));
+    setTimeout(()=>{if(!el.isConnected)return;el.style.background='transparent';
+      A(el.querySelector('.forest-xh.a'),[{transform:'none'},{transform:'translateY(-101%)'}],{duration:620,easing:IO,fill:'forwards'});
+      A(el.querySelector('.forest-xh.b'),[{transform:'none'},{transform:'translateY(101%)'}],{duration:620,easing:IO,fill:'forwards'});
+      api.reveal(120)},T);
+    return T+660}
+};
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-forest">
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap');
+${S}{
+  /* cards, bars and sheets are black; these are the colours for what sits on them. The mint page has its own set below. */
+  --bg:#060908; --surface:#0E1210; --surface2:#1C2420; --line:rgb(255 255 255 / .09); --ink:#EEF5EF; --ink2:#D6E1D9; --muted:#A8B7AD;
+  --accent:#74D69A; --accent-ink:#06140C;
+  --paper:#F5FAF6; --paper-ink:#0C1410; --paper-sub:#44574C; --paper-2:#DDEBE0; --paper-line:rgb(12 20 16 / .10);
+  --ptile:#0E1210; --ptile-ink:#EEF5EF; --ptile-sub:#A8B7AD;
+  --bar:#0E1210; --bar-ink:#A0B1A6; --late:#FF9A7E; --soon:#F0C36B; --good:#74D69A;
+  --sgf:'Nunito',ui-rounded,'SF Pro Rounded',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue',system-ui,'Segoe UI',Roboto,sans-serif; --dz-disp:'Quicksand',ui-rounded,'SF Pro Rounded',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue',system-ui,'Segoe UI',Roboto,sans-serif;
+  --r-xl:32px; --r-l:28px; --r-m:18px; --r-s:14px; --r-xs:10px;
+  --dz-page:#CFE6D4; --dz-cover:#CFE6D4; --dz-cap-edge:none; --dz-grab:rgb(12 20 16 / .22);
+  --dz-pink:#0C1410; --dz-pink2:#1E2A23; --dz-pmuted:#3C4F44;
+  --dz-sage:#7F9E6C; --dz-blue:#A9C6D6; --dz-ochre:#D2B062;
+  --dz-hw:700; --dz-hls:-.035em; --dz-hd:#0C1410; --dz-hd2:#3C4F44; --dz-h2w:700; --dz-h2ls:-.025em; --dz-nw:700; --dz-nls:-.03em;
+  --dz-ib:#0E1210; --dz-ib-ink:#EEF5EF; --dz-ib-edge:inset 0 1px 0 rgb(255 255 255 / .08),0 1px 2px rgb(12 20 16 / .2),0 10px 18px -10px rgb(12 20 16 / .45);
+  --dz-av:#7F9E6C; --dz-av-ink:#0C1410; --dz-pill:#0E1210; --dz-pill-ink:#EEF5EF;
+  --dz-edge:inset 0 1px 0 rgb(255 255 255 / .07),0 1px 2px rgb(12 20 16 / .18),0 16px 28px -20px rgb(12 20 16 / .6);
+  --dz-sheet:#0E1210; --dz-sheet-sh:inset 0 1px 0 rgb(255 255 255 / .09),0 -18px 50px rgb(6 12 9 / .4); --dz-sheet-grab:rgb(255 255 255 / .24);
+  --dz-big:#F5FAF6; --dz-big-sh:inset 0 1px 0 #FFFFFF,0 1px 2px rgb(12 20 16 / .10),0 16px 28px -20px rgb(12 20 16 / .45);
+  --dz-kc:var(--accent); --dz-kc-sub:rgb(6 20 12 / .8); --dz-kc-track:rgb(6 20 12 / .16);
+  --dz-bar-sh:inset 0 1px 0 rgb(255 255 255 / .09),0 2px 4px rgb(12 20 16 / .2),0 18px 30px -14px rgb(12 20 16 / .55);
+  --dz-ind:#74D69A; --dz-ind-ink:#06140C; --dz-ind-sh:none;
+  --dz-fab:#74D69A; --dz-fab-ink:#06140C; --dz-fab-sh:inset 0 0 0 5px #0E1210,0 2px 4px rgb(12 20 16 / .2),0 18px 30px -14px rgb(12 20 16 / .55);
+  --dz-key:linear-gradient(180deg,#262F2B,#1C2420); --dz-key-sh:inset 0 1px 0 rgb(255 255 255 / .11),inset 0 0 0 1px rgb(255 255 255 / .05),0 1px 2px rgb(0 0 0 / .4),0 12px 20px -14px rgb(0 0 0 / .8);
+  --dz-toast:#0E1210; --dz-toast-ink:#EEF5EF;
+  --dz-c1:#D2B062; --dz-c2:#A9C6D6; --dz-k1:#A9C6D6; --dz-k2:#D2B062; --dz-k3:#7F9E6C;
+  color-scheme:dark;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:var(--surface); --pf2:var(--surface); --pin:var(--surface2); --pin2:var(--surface2); --pedge:transparent; --pedge2:transparent;
+  --sh0:var(--dz-page); --sh1:var(--dz-page); --sh2:var(--dz-page); --sh3:var(--dz-page);
+  --spring:cubic-bezier(.2,.8,.2,1); --out:cubic-bezier(.2,.8,.2,1);
+  --glass-blur:0; --glass-tint:100;
+}
+/* ---------- page, cover, first paint ---------- */
+${S},${S} body{background:var(--dz-page)!important}
+${S} #boot0{background:var(--dz-page)!important;color:var(--dz-page)!important}
+${S} #splashBg,${S} #ix3.ix5{background:var(--dz-page)!important}
+${S} body::before{background:transparent!important}
+${S} #sgx.dzx{background:var(--dz-cover)}
+${S} .sgscene.dz{background:var(--dz-page)}
+${S} .sgcap{background:var(--dz-page);box-shadow:var(--dz-cap-edge)}
+${S} .sgcap i{background:var(--dz-grab)}
+${S}.sg-over .top{background:var(--dz-page)!important}
+${S}.sg-over body::after{background:var(--dz-page)}
+
+/* ---------- type ---------- */
+${S} .sgl>i{font-weight:var(--dz-hw);letter-spacing:var(--dz-hls)}
+${S} .sghd .sgl>i{color:var(--dz-hd);text-shadow:none;line-height:1.04}
+${S} .sghd .sgl.sg2>i{color:var(--dz-hd2)}
+${S} h2,${S} :is(#top,#view) h2{font-weight:var(--dz-h2w);letter-spacing:var(--dz-h2ls)}
+${S} h3,${S} #sheetBody h3{font-weight:var(--dz-h2w);letter-spacing:var(--dz-h2ls)}
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:var(--dz-nw)!important;letter-spacing:var(--dz-nls)!important}
+${S} #view .sgt.big .n,${S} #view .sgt.kc .n{font-family:var(--sgf)!important;font-weight:var(--dz-nw)!important;letter-spacing:var(--dz-nls)!important}
+${S} :is(.av,.badge,.sgpill b,.caf-gh,.lvt,.cg-as,.toast.act button),${S} li.row.rmd .rm-m b.lvt,${S} .hero .fd-head b,${S} .hero .fdv b{font-weight:600!important}
+${S} .cg-m text,${S} .cg-tl{font-weight:600}
+
+/* ---------- top bar ---------- */
+${S}:not(.sg-over) #top .ib{background:var(--dz-ib);color:var(--dz-ib-ink);box-shadow:var(--dz-ib-edge)!important}
+${S}:not(.sg-over) #top .av{background:var(--dz-av);color:var(--dz-av-ink)}
+${S} .av{background:var(--dz-av);color:var(--dz-av-ink)}
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:var(--dz-hd)!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:var(--dz-hd2)!important}
+${S}.sg-over #top .hello h1,${S}.sg-over #top .hello h1 em{color:var(--dz-hd)!important}
+${S}.sg-over #top .hello .cap,${S}.sg-over #top .hello h1 .hl1{color:var(--dz-hd2)!important}
+${S} .badge{background:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 3px var(--dz-page)}
+${S} .sgpill{background:var(--dz-pill);color:var(--dz-pill-ink);box-shadow:var(--dz-edge)}
+${S} .sgpill b{background:var(--accent);color:var(--accent-ink)}
+
+/* ---------- depth: surface step, hairline, top highlight, soft layered shadow ---------- */
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${S} .sgt:not(.big):not(.kc),${S} .chip:not(.on),${S} .link,${S} .ib{box-shadow:var(--dz-edge)!important}
+${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.row,.empty,.tcard){box-shadow:none!important}
+${S} .sheet{background:var(--dz-sheet)!important;box-shadow:var(--dz-sheet-sh)}
+${S} .grab{background:var(--dz-sheet-grab)}
+${S} .wk.card-s{background:var(--surface)!important;box-shadow:var(--dz-edge)!important}
+${S} .mgrid .mc.today,${S} .wk-head .wd.today{box-shadow:none}
+
+/* ---------- Today's tiles ---------- */
+${S} .sgt.big{background:var(--dz-big);box-shadow:var(--dz-big-sh)}
+${S} .sgt.kc{background:var(--dz-kc);color:var(--accent-ink);box-shadow:var(--dz-big-sh)}
+${S} .sgt.kc .l{color:var(--dz-kc-sub)}
+${S} .sgt.kc .sgbar{background:var(--dz-kc-track)}
+${S} .sgt.kc .sgbar i{background:var(--accent-ink)}
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero{box-shadow:var(--dz-big-sh)}
+${S} .hero .pill.light,${S} .hero .pill.light *{color:var(--accent-ink)!important}
+${S} .fdw-d.on{color:var(--accent-ink)!important}
+${S} .sgbento .sgacts .pill.glassy{box-shadow:var(--dz-edge)!important}
+
+/* ---------- tab bar and + ---------- */
+${S} .tabs{background:var(--bar);box-shadow:var(--dz-bar-sh)!important}
+${S} .tabs .ind,${S} .tabs .ind.lens{background:var(--dz-ind);box-shadow:var(--dz-ind-sh)}
+${S} .tabs button{color:var(--bar-ink)}
+${S} .tabs button.on,${S} .tabs button.under{color:var(--dz-ind-ink)!important}
+${S} .tabs.lensing button.on{color:var(--bar-ink)!important}
+${S} .tabs .ind.lens .lmag,${S} .tabs .ind.lens .lmag *{color:var(--dz-ind-ink)!important}
+${S} .fab{background:var(--dz-fab)!important;color:var(--dz-fab-ink);box-shadow:var(--dz-fab-sh)}
+${S} .fab svg{stroke:currentColor}
+${S} .fab:active{transform:scale(.94)}
+
+/* ---------- sheets, the + sheet, forms ---------- */
+${S} .ad-big{background:var(--dz-key);box-shadow:var(--dz-key-sh)}
+${S} .ad-pill{background:var(--dz-key);box-shadow:var(--dz-key-sh)}
+${S} .ad-big:active,${S} .ad-pill:active{box-shadow:var(--dz-edge)}
+${S} .ad-h i{background:var(--muted)}
+${S} input:focus,${S} textarea:focus{box-shadow:inset 0 0 0 2px var(--accent)}
+${S} .toast{background:var(--dz-toast)!important;color:var(--dz-toast-ink)!important;border:0;border-radius:999px;font:600 14px var(--sgf);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 1px 2px rgb(0 0 0 / .3),0 14px 30px -10px rgb(0 0 0 / .55)}
+${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--accent)}
+
+/* ---------- caffeine and calendar colours, from this palette ---------- */
+${S} .cg-l{stroke:var(--dz-c1)}${S} .cg-l.hot{stroke:var(--late)}${S} .cg-wired{fill:var(--late)}
+${S} .cg-dot{fill:var(--dz-c1)}
+${S} .cg-m.rdy path{stroke:var(--good)}${S} .cg-m.rdy text{fill:var(--good)}
+${S} .cg-m.bed path{stroke:var(--dz-c2)}${S} .cg-m.bed text{fill:var(--dz-c2)}
+${S} .cg-z circle{fill:var(--dz-c2)}${S} .cg-z svg path{fill:var(--surface)}
+${S} .cg-as{color:var(--dz-c2)}
+${S} .caf-di{background:color-mix(in srgb,var(--dz-c1) 18%,transparent);color:var(--dz-c1)}
+${S} .caf-rc svg{color:var(--dz-c1)}
+${S} .caf-l button[aria-pressed="true"]{background:color-mix(in srgb,var(--dz-c1) 14%,transparent)}
+${S} .k-class{--c1:var(--dz-k1)}${S} .k-meeting{--c1:var(--dz-k2)}${S} .k-block{--c1:var(--dz-k3)}
+${S} .cal-f button i.k-class{background:var(--dz-k1)!important}${S} .cal-f button i.k-meeting{background:var(--dz-k2)!important}
+${S} .wd i.has{background:var(--accent);color:var(--accent-ink)}
+${S} .hicog button[aria-pressed="true"]{color:var(--accent-ink)}
+${S} .lvpick .sw-Urgent[aria-pressed="true"]{color:#fff}
+${S} .jbar>i{background:var(--accent)}
+${S} .a3d svg.f{filter:none}
+${S} .wk .blk small{color:var(--ink2)}
+${S} .wk-head .wd.on span{color:inherit;opacity:.72}
+${S} #tryNext,${S} #tryNext *{color:var(--accent-ink)!important}
+
+${S} .ilq{background:var(--surface2)!important;color:var(--ink)!important}
+${S} #view .wk .blk small{color:var(--ink)}
+${S} .lvpick .sw-Urgent{--lc:var(--late)}
+${S} .lvpick .sw-Urgent[aria-pressed="true"]{background:var(--late);color:#1A0503}
+${S} ul.rml>li.rmd.lv-Urgent .rm-m b.lvt,${S} li.row.rmd.lv-Urgent .rm-m b.lvt{color:#1A0503!important}
+
+/* ---------- forest: black cards on a pale mint page ---------- */
+/* text that sits straight on the page reads in dark ink */
+${S} :is(.sec-h,.sghd,#top .hello,.tli>.tm,.pane>p,.pane>.small,.pane>.cap,.pane>.hint,.sec>p,.sec>.small,.sec>.cap,.sec>.hint,.sec>h3,.sec>h4,.pane>h3,.pane>h4){--ink:var(--dz-pink);--ink2:var(--dz-pink2);--muted:var(--dz-pmuted);--line:rgb(12 20 16 / .14);--late:#9C2F17;--soon:#7A4F00;--good:#1D6541;color:var(--dz-pink)}
+${S} .sec-h :is(.link,.chip,.seg2,.ib,button){--ink:#EEF5EF;--ink2:#D6E1D9;--muted:#A8B7AD;--line:rgb(255 255 255 / .09)}
+${S} .sec-h>small,${S} .sec-h>span,${S} .sec-h h2 small{color:var(--dz-pmuted)}
+${S} body{color:var(--dz-pink);font-weight:600}
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,.sgt:not(.big):not(.kc),.chip,.link,.seg2,.folder,.day,.tilt,.qbar),${S} .sheet,${S} .tabs,${S} .toast{color:var(--ink)}
+/* type: rounded display face for headlines and numbers */
+${S} body :is(.sgl>i,h2,h2 *,h3,h3 *,.sgt .n,.hero .big,.wnum,.stat .v,.dl .cd-l span,.wk-top b,.ts-c b),${S} #view .sgt.big .n,${S} #view .sgt.kc .n,${S} .forest-xn{font-family:var(--dz-disp)!important}
+${S} .sghd .sgl>i{font-size:clamp(38px,12vw,50px)}
+/* the top bar on mint */
+${S}.sg-over #top .ib,${S} #top .ib{background:var(--dz-ib);color:var(--dz-ib-ink)}
+${S} .banner{color:var(--ink)}
+/* chips, pills, segmented: black capsules; the chosen one is green */
+${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .jg-chips .chip[aria-pressed="true"]{background:var(--accent)!important;color:var(--accent-ink)!important}
+${S} .chip.on .ico{background:rgb(6 20 12 / .16);color:var(--accent-ink)}
+${S} .seg2{background:var(--surface);box-shadow:var(--dz-edge)}
+${S} #view .card-s .seg2,${S} .sheet .seg2{background:var(--surface2);box-shadow:none}
+${S} .seg2 button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+${S} .cal-f button{background:var(--surface);color:var(--ink);box-shadow:var(--dz-edge)}
+${S} .sgbento .sgacts .pill.light{background:var(--surface)!important;color:var(--ink)!important;box-shadow:var(--dz-edge)}
+${S} .sgbento .sgacts .pill.light svg{color:var(--accent)}
+${S} .folder.on,${S} #view .folder.on,${S} #view .folder.card-s.on{background:var(--accent)!important;color:var(--accent-ink)!important}
+${S} #view .folder.on b,${S} #view .folder.on .cap,${S} #view .folder.on span{color:var(--accent-ink)!important}
+${S} #view .folder.on .ico{background:rgb(6 20 12 / .16)!important;color:var(--accent-ink)!important}
+${S} .chk.on i{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+/* capsule bars in sage, dusty blue, green and ochre */
+${S} .sgwk .bar{border-radius:999px;background:var(--paper-2);width:72%}
+${S} .sgwk .d:nth-child(4n+1) .bar{background:var(--dz-sage)}
+${S} .sgwk .d:nth-child(4n+2) .bar{background:var(--dz-blue)}
+${S} .sgwk .d:nth-child(4n+3) .bar{background:var(--dz-ochre)}
+${S} .sgwk .d:nth-child(4n+4) .bar{background:#9DB4A4}
+${S} .sgwk .d.on .bar{background:#0E1210}
+${S} .sgt .sgbar{height:8px}
+${S} .sgt.pr .sgbar i{background:var(--dz-ochre)}
+${S} .sgt:not(.kc):not(.pr) .sgbar i{background:var(--dz-blue)}
+${S} .dl-bar{height:6px}
+${S} .dl-bar i{background:var(--dz-ochre)!important}
+${S} .dls .dl:nth-child(3n+2) .dl-bar i{background:var(--dz-blue)!important}
+${S} .dls .dl:nth-child(3n+3) .dl-bar i{background:var(--dz-sage)!important}
+${S} .sgring .a{stroke:#0E1210}
+/* the + sheet: one capsule colour per key */
+${S} .ad-big .ad-i{border-radius:50%;background:var(--dz-sage);color:#0C1410;box-shadow:inset 0 1px 0 rgb(255 255 255 / .3)}
+${S} .ad-big:nth-child(4n+2) .ad-i{background:var(--dz-blue)}
+${S} .ad-big:nth-child(4n+3) .ad-i{background:var(--accent)}
+${S} .ad-big:nth-child(4n+4) .ad-i{background:var(--dz-ochre)}
+${S} .ad-pill .ad-i{background:var(--bg);color:var(--accent);box-shadow:inset 0 1px 2px rgb(0 0 0 / .5)}
+${S} .qbi,${S} .mot .mi{color:var(--accent)}
+${S} .qbar button{background:var(--accent);color:var(--accent-ink)}
+${S} .jw-in button{background:var(--accent);color:var(--accent-ink)}
+/* calendar */
+${S} .mgrid .mc.on,${S} .wk-head .wd.on{background:var(--accent);color:var(--accent-ink)}
+${S} .mgrid .mc.on b,${S} .wk-head .wd.on b,${S} .mgrid .mc.on.today b,${S} .wk-head .wd.on.today b{color:var(--accent-ink)}
+${S} .mgrid .mc.on .dots i{background:var(--accent-ink)}
+${S} .wk-head .wd.on i.has{background:var(--accent-ink);color:var(--accent)}
+${S} .wk .blk{border-radius:var(--r-xs)}
+${S} .nowline,${S} .nowline::before{background:var(--dz-ochre)}
+${S} .wk-nav{border-radius:50%;background:var(--surface2)}
+
+/* ---------- backdrop: capsules on mint ---------- */
+${S} .forest-bd{position:absolute;inset:0;pointer-events:none}
+${S} .forest-caps{position:absolute;right:20px;bottom:50px;height:128px;display:flex;align-items:flex-end;gap:9px}
+${S} .forest-caps i{position:relative;display:block;width:34px;border-radius:999px;background:#0E1210;box-shadow:0 1px 2px rgb(12 20 16 / .2),0 14px 22px -14px rgb(12 20 16 / .5)}
+${S} .forest-caps i b{position:absolute;left:4px;right:4px;bottom:4px;border-radius:999px}
+${S} .forest-caps i b::after{content:"";position:absolute;left:50%;top:9px;width:8px;height:2px;margin-left:-4px;border-radius:2px;background:rgb(12 20 16 / .55)}
+${S} .forest-plan .forest-caps{left:20px;right:20px;height:104px;gap:0;justify-content:space-between}
+${S} .forest-plan .forest-caps i{width:30px}
+${S} .forest-rows{position:absolute;left:20px;right:20px;bottom:50px;display:grid;gap:8px}
+${S} .forest-rows i{position:relative;display:block;height:22px;border-radius:999px;background:#0E1210}
+${S} .forest-rows i b{position:absolute;left:3px;top:3px;bottom:3px;border-radius:999px}
+${S} .forest-dn{position:absolute;right:22px;bottom:42px;width:150px;height:150px}
+${S} .forest-tags{position:absolute;right:20px;bottom:52px;display:grid;gap:8px;justify-items:end}
+${S} .forest-tags span{display:flex;gap:8px}
+${S} .forest-tags i{display:block;height:26px;border-radius:999px}
+
+/* ---------- opening: a dial assembles, then the screen parts along its middle ---------- */
+${S} .forest-xh{position:absolute;left:0;right:0;top:0;overflow:hidden;background:#CFE6D4;will-change:transform}
+${S} .forest-xp{position:absolute;left:0;top:0}
+${S} .forest-xp>*{position:absolute;left:50%;top:50%}
+${S} .forest-xd{width:196px;height:196px;margin:-98px 0 0 -98px;border-radius:50%;background:#0E1210;opacity:0}
+${S} .forest-xr{width:160px;height:160px;margin:-80px 0 0 -80px;opacity:0}
+${S} .forest-xg{width:108px;height:108px;margin:-54px 0 0 -54px;border-radius:50%;background:#74D69A;transform:scale(0)}
+${S} .forest-xt{height:28px;border-radius:999px;opacity:0}
+${S} .forest-xt.t1{width:64px;margin:-128px 0 0 -148px;background:#7F9E6C}
+${S} .forest-xt.t2{width:52px;margin:-20px 0 0 112px;background:#A9C6D6}
+${S} .forest-xt.t3{width:72px;margin:96px 0 0 -136px;background:#D2B062}
+</style>`);}
+
+/* design: graphite
+   Warm mid-to-dark greys with a matte grain, raised keys and inset wells, one red-orange.
+   The backdrop is a selector dial: five detents for the five tabs, and the pointer sits on the one you are in. */
+{
+const GR_NOISE="url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.11'/%3E%3C/svg%3E\")";
+const GR_TABS=['today','plan','work','health','mind'],GR_DET=[-64,-32,0,32,64];
+/* the dial, drawn around 0,0 with radius R; ang = where the pointer rests */
+function grDial(R,ang,id){let t='';
+  for(let i=0;i<72;i++){const a=i*5,big=i%6===0;t+=`<path d="M0 ${-(R+(big?15:11))}V${-(R+5)}" transform="rotate(${a})"${big?' class="b"':''}/>`}
+  const det=GR_DET.map(a=>`<circle cx="0" cy="${-(R+24)}" r="${a===ang?3.4:2.4}" class="${a===ang?'on':''}" transform="rotate(${a})"/>`).join('');
+  return`<defs><linearGradient id="${id}a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#45433F"/><stop offset="1" stop-color="#2A2927"/></linearGradient>
+    <linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2A28"/><stop offset="1" stop-color="#3A3835"/></linearGradient>
+    <radialGradient id="${id}s" cx=".5" cy=".5" r=".5"><stop offset=".78" stop-color="#000" stop-opacity=".42"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+    <g class="graphite-tk">${t}</g><g class="graphite-dt">${det}</g>
+    <circle r="${R+26}" cy="14" fill="url(#${id}s)" transform="scale(1.12)"/>
+    <circle r="${R}" fill="url(#${id}a)"/><circle r="${R-.6}" class="graphite-rim"/>
+    <circle r="${R-13}" fill="url(#${id}b)"/><circle r="${R-26}" fill="url(#${id}a)"/><circle r="${R-26.6}" class="graphite-rim"/>
+    <g class="graphite-pt" style="--to:${ang}deg"><path d="M0 ${-(R-5)}V${-(R-23)}"/></g>`}
+function grScene(k){const H=k==='today'?300:232,ang=GR_DET[Math.max(0,GR_TABS.indexOf(k))],c=k==='today'?[306,226,92]:[314,186,68];
+  return`<i class="graphite-gn"></i><svg class="graphite-dial" viewBox="0 0 390 ${H}" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><g transform="translate(${c[0]} ${c[1]})">${grDial(c[2],ang,'grD'+k)}</g></svg>`}
+
+DESIGNS.graphite={
+  name:'Graphite',note:'Matte greys, red-orange',chrome:'#262523',
+  sw:['#262523','#3A3835','#FF5C35','#EFECE7'],
+  scene(k){return dzScene(k,grScene(k))},
+  /* the opening: a dial on a dark plate turns half a rotation and settles on its mark, the mark lights, the plate fades */
+  intro(el,api){const W=api.W,H=api.H,A=api.A,OUT='cubic-bezier(.16,.84,.24,1)',R=Math.min(104,W*.27);
+    const B=R+44;
+    el.innerHTML=`<i class="graphite-gn"></i><svg class="graphite-id" viewBox="${-B} ${-B} ${2*B} ${2*B}" style="width:${2*B}px;height:${2*B}px;margin:${-B}px 0 0 ${-B}px" aria-hidden="true"><g class="graphite-ig">${grDial(R,0,'grI')}</g></svg><b class="graphite-iw" style="top:calc(50% + ${B+14}px)">Life</b>`;
+    const g=el.querySelector('.graphite-ig'),pt=el.querySelector('.graphite-pt'),on=el.querySelector('.graphite-dt .on'),tk=el.querySelector('.graphite-tk');
+    pt.style.animation='none';
+    A(g,[{opacity:0,transform:'scale(.94)'},{opacity:1,transform:'none'}],{duration:420,easing:OUT,fill:'both'});
+    A(tk,[{transform:'rotate(-40deg)'},{transform:'none'}],{duration:1150,delay:80,easing:OUT,fill:'both'});
+    A(pt,[{transform:'rotate(-170deg)'},{transform:'rotate(0deg)'}],{duration:1050,delay:180,easing:OUT,fill:'both'});
+    A(pt,[{opacity:.35},{opacity:1}],{duration:260,delay:1130,easing:'ease-out',fill:'both'});
+    A(on,[{opacity:.2},{opacity:1}],{duration:260,delay:1180,easing:'ease-out',fill:'both'});
+    A(el.querySelector('.graphite-iw'),[{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:420,delay:760,easing:OUT,fill:'both'});
+    const T=1560;api.reveal(T-60);
+    A(el,[{opacity:1},{opacity:0}],{duration:400,delay:T,easing:'ease-out',fill:'forwards'});
+    return T+400}
+};
+const S=dzSel('graphite')+'[data-design]';
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-graphite">
+${S}{
+  --bg:#262523; --surface:#302F2C; --surface2:#3B3936; --line:rgb(255 255 255 / .09); --ink:#EFECE7; --ink2:#DAD6CF; --muted:#B9B4AC;
+  --accent:#FF5C35; --accent-ink:#190B05;
+  --paper:#CFCBC3; --paper-ink:#1B1A18; --paper-sub:#4A4743; --paper-2:#B9B5AD; --paper-line:rgb(0 0 0 / .14);
+  --ptile:#262523; --ptile-ink:#EFECE7; --ptile-sub:#B9B4AC;
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --bar:#1C1B19; --bar-ink:#A8A39B; --late:#FF9478; --soon:#F2B36B; --good:#93D2A4;
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:#302F2C; --pf2:#302F2C; --pin:#3B3936; --pin2:#3B3936; --pedge:transparent; --pedge2:transparent;
+  --sh0:#262523; --sh1:#262523; --sh2:#262523; --sh3:#262523;
+  --graphite-n:${GR_NOISE};
+  --graphite-up:inset 0 1px 0 rgb(255 255 255 / .09),inset 0 -1px 0 rgb(0 0 0 / .25),0 1px 2px rgb(0 0 0 / .3),0 12px 20px -14px rgb(0 0 0 / .65);
+  --graphite-key:inset 0 1px 0 rgb(255 255 255 / .12),inset 0 -1px 0 rgb(0 0 0 / .3),0 1px 2px rgb(0 0 0 / .35),0 8px 14px -10px rgb(0 0 0 / .6);
+  --graphite-well:inset 0 1px 3px rgb(0 0 0 / .55),inset 0 0 0 1px rgb(0 0 0 / .25),0 1px 0 rgb(255 255 255 / .06);
+  color-scheme:dark;
+}
+${S},${S} body{background:#262523 var(--graphite-n)!important}
+${S} #sgx.dzx{background:#201F1D}
+${S} body::before{display:none!important}
+
+/* ---- type ---- */
+${S} .sghd .sgl>i{font-weight:600;font-size:clamp(38px,12vw,50px);line-height:1.03;letter-spacing:-.035em;color:#EFECE7;text-shadow:none}
+${S} .sghd .sgl.sg2>i{color:#B9B4AC}
+${S} h2,${S} #view h2,${S} #top h2{font-weight:600;font-size:20px;letter-spacing:-.02em}
+${S} h3,${S} #sheetBody h3{font-weight:600;letter-spacing:-.025em}
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:600!important;letter-spacing:-.02em!important}
+
+/* ---- top bar ---- */
+${S} .ib,${S}:not(.sg-over) #top .ib{background:linear-gradient(180deg,#403E3A,#33312E);color:#EFECE7;box-shadow:var(--graphite-key)!important}
+${S} .av,${S}:not(.sg-over) #top .av{background:linear-gradient(180deg,#DAD6CE,#BFBBB3);color:#1B1A18;font-weight:700;box-shadow:inset 0 1px 0 rgb(255 255 255 / .5),0 1px 2px rgb(0 0 0 / .35),0 8px 14px -10px rgb(0 0 0 / .6)}
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:#EFECE7!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:#B9B4AC!important}
+${S} .badge,${S}:not(.sg-over) #top .badge{background:#FF5C35;color:#190B05;font-weight:700;box-shadow:0 0 0 3px #262523}
+${S}.sg-over .top{background:#262523 var(--graphite-n)!important;box-shadow:inset 0 -1px 0 rgb(0 0 0 / .35),0 1px 0 rgb(255 255 255 / .04)}
+${S}.sg-over body::after{background:#262523}
+
+/* ---- the scene: the selector dial ---- */
+${S} .sgscene.dz{background:#201F1D}
+${S} .graphite-gn{position:absolute;inset:0;background-image:var(--graphite-n);pointer-events:none}
+${S} .graphite-dial{position:absolute;left:0;right:0;bottom:0;width:100%;height:300px;display:block}
+${S} .sgscene.dz:not([data-k="today"]) .graphite-dial{height:232px}
+${S} .graphite-tk path{stroke:#5F5B55;stroke-width:1.5;stroke-linecap:round}
+${S} .graphite-tk path.b{stroke:#8C877F;stroke-width:2}
+${S} .graphite-dt circle{fill:#55514C}
+${S} .graphite-dt circle.on{fill:#FF5C35}
+${S} .graphite-rim{fill:none;stroke:#fff;stroke-opacity:.10;stroke-width:1}
+${S} .graphite-pt path{stroke:#FF5C35;stroke-width:4;stroke-linecap:round}
+${S} .graphite-pt{transform:rotate(var(--to));animation:graphite-turn .7s cubic-bezier(.16,.84,.24,1) both}
+@keyframes graphite-turn{from{transform:rotate(calc(var(--to) - 34deg))}to{transform:rotate(var(--to))}}
+${S}[data-motion="off"] .graphite-pt{animation:none}
+@media (prefers-reduced-motion:reduce){${S} .graphite-pt{animation:none}}
+${S} .sgpill{background:linear-gradient(180deg,#403E3A,#33312E);color:#EFECE7;box-shadow:var(--graphite-key)}
+${S} .sgpill b{background:#FF5C35;color:#190B05;font-weight:700}
+${S} .sgcap{background:#262523 var(--graphite-n);box-shadow:inset 0 1px 0 rgb(255 255 255 / .10),0 -12px 24px -12px rgb(0 0 0 / .6)}
+${S} .sgcap i{background:#161514;box-shadow:0 1px 0 rgb(255 255 255 / .08)}
+@supports (animation-timeline:scroll()){
+  ${S} .graphite-dial{animation:sgp22 linear both;animation-timeline:--sg;animation-range:0 460px}
+}
+${S}[data-motion="off"] .graphite-dial{animation:none}
+@media (prefers-reduced-motion:reduce){${S} .graphite-dial{animation:none}}
+
+/* ---- surfaces: matte plates that sit proud of the page ---- */
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${S} .sgt:not(.big):not(.kc){background:#302F2C var(--graphite-n)!important;box-shadow:var(--graphite-up)!important}
+${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.row,.empty,.tcard),${S} #view .sec[data-shade] .card-s :is(.card-s,.habit,.stat,.ts-tile,.hstat,.tchip){background:#3B3936!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .07)!important}
+${S} #view ul.rml>li.row.rmd{background:transparent!important}
+${S} .chip:not(.on),${S} .link{background:linear-gradient(180deg,#3D3B38,#32302D);box-shadow:var(--graphite-key)!important}
+${S} #view .card-s .chip:not(.on):not([aria-pressed="true"]),${S} .sheet .chip:not(.on):not([aria-pressed="true"]),${S} #view .card-s .link{background:linear-gradient(180deg,#484541,#3C3A36)}
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero{background:#CFCBC3 var(--graphite-n)!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .55),inset 0 -1px 0 rgb(0 0 0 / .18),0 1px 2px rgb(0 0 0 / .3),0 16px 26px -16px rgb(0 0 0 / .7)!important;--late:#A3300F}
+${S} .hero .pill.light,${S} .hero[class*=" h-"]:not(.h-today) .pill.light{background:#FF5C35!important;color:#190B05!important}
+${S} .hero .pill.light *{color:#190B05!important}
+
+/* ---- Today's tiles: one pale readout, one lit key ---- */
+${S} .sgt.big{background:#CFCBC3 var(--graphite-n);color:#1B1A18;box-shadow:inset 0 1px 0 rgb(255 255 255 / .55),inset 0 -1px 0 rgb(0 0 0 / .18),inset 0 0 0 1px rgb(0 0 0 / .06),0 1px 2px rgb(0 0 0 / .3),0 14px 22px -14px rgb(0 0 0 / .7)!important}
+${S} .sgt.big .l,${S} #view .sgt.big .v small{color:#4A4743;opacity:1}
+${S} .sgwk .bar{background:#B3AFA7;box-shadow:inset 0 1px 1px rgb(0 0 0 / .18)}
+${S} .sgwk .d.on .bar{background:#F04A22;box-shadow:none}
+${S} .sgwk .lb{color:#4A4743}
+${S} .sgwk .d.on .lb{color:#1B1A18}
+${S} .sgring circle{stroke:#B3AFA7}
+${S} .sgring .a{stroke:#F04A22}
+${S} .sgt.kc{background:linear-gradient(180deg,#FF6A45,#F04A22);color:#190B05;box-shadow:inset 0 1px 0 rgb(255 255 255 / .35),inset 0 -1px 0 rgb(0 0 0 / .2),0 1px 2px rgb(0 0 0 / .35),0 14px 22px -14px rgb(0 0 0 / .7)}
+${S} .sgt.kc .l{color:#190B05}
+${S} .sgt.kc .sgbar{background:rgb(25 11 5 / .24);box-shadow:inset 0 1px 1px rgb(0 0 0 / .2)}
+${S} .sgt.kc .sgbar i{background:#190B05}
+${S} .sgbar{background:#1C1B19;box-shadow:inset 0 1px 2px rgb(0 0 0 / .5),0 1px 0 rgb(255 255 255 / .05)}
+${S} .sgbar i{background:#EFECE7}
+${S} .sgbento .sgacts .pill.light{background:linear-gradient(180deg,#E3DFD8,#C8C4BC)!important;color:#1B1A18!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .6),0 1px 2px rgb(0 0 0 / .35),0 8px 14px -10px rgb(0 0 0 / .6)!important}
+${S} .sgbento .sgacts .pill.glassy{background:linear-gradient(180deg,#403E3A,#33312E)!important;color:#EFECE7!important;box-shadow:var(--graphite-key)!important}
+
+/* ---- the bar is a well, the selected tab a raised key with a lamp; the + is the one lit key ---- */
+${S} .tabs{background:#1C1B19;box-shadow:inset 0 2px 4px rgb(0 0 0 / .6),inset 0 0 0 1px rgb(0 0 0 / .4),0 1px 0 rgb(255 255 255 / .07),0 16px 26px -14px rgb(0 0 0 / .8)!important}
+${S} .tabs .ind,${S} .tabs .ind.lens{background:linear-gradient(180deg,#4A4743,#383633);box-shadow:inset 0 1px 0 rgb(255 255 255 / .14),inset 0 -1px 0 rgb(0 0 0 / .3),0 2px 4px rgb(0 0 0 / .5)}
+${S} .tabs button{color:#A8A39B}
+${S} .tabs button.on,${S} .tabs button.under{color:#EFECE7!important}
+${S} .tabs.lensing button.on{color:#A8A39B!important}
+${S} .tabs .ind.lens .lmag,${S} .tabs .ind.lens .lmag *{color:#EFECE7!important}
+${S} .fab{background:linear-gradient(180deg,#FF6A45,#EE4A22)!important;background-image:linear-gradient(180deg,#FF6A45,#EE4A22)!important;color:#190B05;box-shadow:inset 0 1px 0 rgb(255 255 255 / .38),inset 0 -2px 0 rgb(0 0 0 / .18),0 2px 3px rgb(0 0 0 / .45),0 16px 24px -12px rgb(0 0 0 / .8)}
+${S} .fab svg{color:#190B05;stroke:#190B05}
+
+/* ---- controls ---- */
+${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .jg-chips .chip[aria-pressed="true"]{background:linear-gradient(180deg,#E3DFD8,#C8C4BC)!important;color:#1B1A18!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .6),0 1px 2px rgb(0 0 0 / .35)}
+${S} .chip.on .ico{background:#1B1A18;color:#EFECE7}
+${S} .ico{background:#22211F;color:#EFECE7;box-shadow:inset 0 1px 2px rgb(0 0 0 / .5),0 1px 0 rgb(255 255 255 / .05)}
+${S} .seg2,${S} #view .card-s .seg2,${S} .sheet .seg2{background:#1C1B19;box-shadow:var(--graphite-well)}
+${S} .seg2 button{color:#B9B4AC}
+${S} .seg2 button[aria-pressed="true"]{background:linear-gradient(180deg,#4F4C48,#3D3B37);color:#EFECE7;box-shadow:inset 0 1px 0 rgb(255 255 255 / .14),inset 0 -1px 0 rgb(0 0 0 / .3),0 2px 4px rgb(0 0 0 / .5)}
+${S} .primary{background:linear-gradient(180deg,#FF6A45,#EE4A22);color:#190B05;font-weight:650;box-shadow:inset 0 1px 0 rgb(255 255 255 / .35),inset 0 -1px 0 rgb(0 0 0 / .2),0 1px 2px rgb(0 0 0 / .4),0 12px 18px -12px rgb(0 0 0 / .7)}
+${S} .secondary{background:linear-gradient(180deg,#47443F,#3A3835);color:#EFECE7;box-shadow:var(--graphite-key)}
+${S} :is(.primary,.secondary,.pill,.link):disabled,${S} .jg-row .primary:disabled{background:#33312E!important;color:#A8A39B!important;box-shadow:none!important}
+${S} input,${S} textarea,${S} select{background:#1F1E1C;color:#EFECE7;box-shadow:var(--graphite-well)}
+${S} select{background-color:#1F1E1C!important;box-shadow:var(--graphite-well)!important}
+${S} input:focus,${S} textarea:focus{box-shadow:inset 0 1px 3px rgb(0 0 0 / .55),inset 0 0 0 2px #FF5C35}
+${S} input::placeholder,${S} textarea::placeholder{color:#9A958D;opacity:1}
+${S} .cal-f button{min-height:44px}
+${S} .wk-nav{width:44px;height:44px;background:linear-gradient(180deg,#4A4743,#3C3A36);box-shadow:var(--graphite-key)}
+${S} .chk i{border-color:#8C877F;background:#1F1E1C;box-shadow:inset 0 1px 2px rgb(0 0 0 / .5)}
+${S} .chk.on i{background:#FF5C35;border-color:#FF5C35;color:#190B05;box-shadow:none}
+${S} .glet{color:#FF9478!important}
+${S} .mot .mi{background:#22211F;color:#FF7A57;box-shadow:inset 0 1px 2px rgb(0 0 0 / .5)}
+${S} .banner button{background:linear-gradient(180deg,#4A4743,#3C3A36);color:#EFECE7;box-shadow:var(--graphite-key)}
+${S} .dl-bar{background:#1C1B19;box-shadow:inset 0 1px 2px rgb(0 0 0 / .5)}
+${S} #view .habit .hring{background:radial-gradient(closest-side,#302F2C 80%,transparent 81% 100%),conic-gradient(#FF5C35 var(--p),#1C1B19 0)}
+${S} .tip{background:#E3DFD8;color:#1B1A18}
+${S} #view .folder.on,${S} #view .folder.card-s.on{background:linear-gradient(180deg,#E3DFD8,#C8C4BC)!important;color:#1B1A18!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .6),0 1px 2px rgb(0 0 0 / .35)!important}
+${S} #view .folder.on b,${S} #view .folder.on .cap,${S} #view .folder.on span{color:#1B1A18!important}
+${S} #view .folder.on .ico{background:#1B1A18!important;color:#EFECE7!important}
+${S} .lvpick .sw-Low{--lc:#A9B6CC}${S} .lvpick .sw-Urgent{--lc:#FF8A7D}${S} .lv-Low{--imp:#A9B6CC}
+
+/* ---- sheets ---- */
+${S} .wrap .scrim{background:rgb(12 11 10 / .66)}
+${S} .sheet{background:#2B2A27 var(--graphite-n);box-shadow:inset 0 1px 0 rgb(255 255 255 / .12),0 -18px 40px -18px rgb(0 0 0 / .7)}
+${S} .grab{background:#161514;box-shadow:0 1px 0 rgb(255 255 255 / .08)}
+${S} .x{background:linear-gradient(180deg,#4A4743,#3C3A36);box-shadow:var(--graphite-key)}
+${S} .sheet .navrow,${S} .dzr,${S} .dzo{background:#383633}
+${S} .sheet .navrow .ico{background:#22211F;color:#EFECE7}
+${S} .sheet .navrow:active{background:#42403C}
+${S} .dzr,${S} .dzo{box-shadow:var(--graphite-up)}
+${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px #FF5C35,0 12px 20px -14px rgb(0 0 0 / .65)}
+${S} .dzc{color:#FF8A6A}
+${S} .sheet .ghost,${S} .sheet [data-introplay]{background:linear-gradient(180deg,#47443F,#3A3835);box-shadow:var(--graphite-key)}
+${S} .qbar{background:#1F1E1C;box-shadow:var(--graphite-well)}
+${S} .qbar input{box-shadow:none;background:transparent}
+${S} .qbar button{background:linear-gradient(180deg,#E3DFD8,#C8C4BC);color:#1B1A18}
+${S} .qbi{color:#FF7A57}
+/* the + sheet: raised keys with a dark window for the icon */
+${S} .ad-big{background:linear-gradient(180deg,#484541,#383633 72%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .13),inset 0 -1px 0 rgb(0 0 0 / .3),0 1px 2px rgb(0 0 0 / .4),0 12px 18px -12px rgb(0 0 0 / .7)}
+${S} .ad-big .ad-i{background:#1F1E1C;color:#EFECE7;box-shadow:inset 0 1px 3px rgb(0 0 0 / .6),0 1px 0 rgb(255 255 255 / .07)}
+${S} .ad-pill{background:linear-gradient(180deg,#454340,#383633);box-shadow:var(--graphite-key)}
+${S} .ad-pill .ad-i{background:#1F1E1C;color:#EFECE7;box-shadow:inset 0 1px 2px rgb(0 0 0 / .55)}
+${S} .ad-h i{background:#FF5C35}
+${S} .ad-big:active,${S} .ad-pill:active{box-shadow:inset 0 1px 3px rgb(0 0 0 / .5)}
+/* caffeine */
+${S} .caf-di{background:#1F1E1C;color:#FF7A57;box-shadow:inset 0 1px 2px rgb(0 0 0 / .5)}
+${S} .caf-l,${S} .caf-er,${S} .caf-dd{background:#383633}
+${S} .caf-l button[aria-pressed="true"]{background:#46433F}
+${S} .caf-rc svg{color:#FF7A57}
+${S} .caf-er input{background:#1F1E1C}
+${S} .cg-l,${S} .cg-l.hot{stroke:#FF5C35}
+${S} .cg-dot{fill:#FF5C35;stroke:#302F2C}
+${S} .cg-wired{fill:#FF5C35}
+${S} .cg-m.bed path{stroke:#D5D0C8}${S} .cg-m.bed text{fill:#D5D0C8}${S} .cg-z circle{fill:#D5D0C8}${S} .cg-z svg path{fill:#1B1A18}
+${S} .cg-as{color:#D5D0C8}
+${S} .hicog button[aria-pressed="true"]{color:#190B05}
+
+/* ---- calendar ---- */
+${S} .wk.card-s{background:#302F2C var(--graphite-n)!important;box-shadow:var(--graphite-up)!important}
+${S} .wk .blk{background:#45423E!important;border-left-color:#A8A39B;color:#EFECE7!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .08)!important}
+${S} .mgrid .mc .dots i{background:#8C877F}
+${S} .mgrid .mc .dots i.due{background:#FF5C35}
+${S} .mc.on,${S} .wd.on{background:linear-gradient(180deg,#E3DFD8,#C8C4BC);color:#1B1A18}
+${S} .mc.on .dots i:not(.due){background:#5A5650}
+${S} .mc.on .dots i.due{background:#E0431D}
+${S} .mc.on.today b,${S} .wd.on.today b{color:#1B1A18}
+${S} .wd.on span{color:#4A4743}
+${S} .mc.today:not(.on) b,${S} .wd.today:not(.on) b{color:#FF8A6A}
+${S} .wk .wcol.on{background:rgb(0 0 0 / .16)!important}
+${S} .wd i.has{background:#FF5C35;color:#190B05}
+
+/* ---- toast ---- */
+${S} .toast{background:linear-gradient(180deg,#E3DFD8,#C8C4BC);color:#1B1A18;box-shadow:inset 0 1px 0 rgb(255 255 255 / .6),0 2px 4px rgb(0 0 0 / .4),0 16px 26px -12px rgb(0 0 0 / .8)}
+
+/* ---- the opening ---- */
+${S} .graphite-id{position:absolute;left:50%;top:50%;display:block;overflow:visible}
+${S} .graphite-id .graphite-ig,${S} .graphite-id .graphite-tk,${S} .graphite-id .graphite-pt,${S} .graphite-dial .graphite-pt{transform-origin:0 0}
+${S} .graphite-iw{position:absolute;left:0;right:0;text-align:center;font:600 30px/1 var(--sgf);letter-spacing:-.03em;color:#EFECE7;opacity:0}
+/* ---- sizes: nothing you tap is under 44px ---- */
+${S} .mgrid{gap:2px}
+${S} .mgrid .mc{aspect-ratio:auto;min-height:46px}
+${S} .mgrid .mc.out{opacity:1}
+${S} .mgrid .mc.out b{opacity:1;color:#A6A199}
+${S} .mgrid .mc.out .dots{opacity:.55}
+${S} .cw-more{min-height:44px}
+${S} .seg2 button{height:44px}
+${S} .qbar button{min-width:44px;min-height:44px}
+${S} .ilq{position:relative;height:36px;background:linear-gradient(180deg,#4A4743,#3C3A36);color:#EFECE7;font-weight:600;box-shadow:var(--graphite-key)}
+${S} .ilq::after{content:"";position:absolute;inset:-5px -2px}
+${S} #tryNext{background:linear-gradient(180deg,#FF6A45,#EE4A22)!important;color:#190B05!important;font-weight:600!important}
+${S} .cw-b{background:rgb(0 0 0 / .28)!important}
+</style>`);
+}
+
+/* design: mint
+   A pale sage page carrying flat black cards, with lime, lilac and orange used as solid blocks and every small control cut
+   at the corners instead of rounded. The backdrop is a chain of those cut blocks; nothing is shaded, depth comes from black on sage. */
+{
+const P=dzSel('mint')+'[data-design]';
+const mintHex=(cx,cy,r)=>{const w=r*.92,h=r;return[[cx,cy-h],[cx+w,cy-h*.5],[cx+w,cy+h*.5],[cx,cy+h],[cx-w,cy+h*.5],[cx-w,cy-h*.5]].map(p=>p.map(v=>v.toFixed(1)).join(',')).join(' ')};
+/* four blocks linked in a chain; each tab leads with a different colour */
+function mintBlocks(k,cls){
+  const o={today:0,plan:1,work:2,health:3,mind:1}[k]||0,C=['#A6E660','#B8B1F9','#F4A06B','#1E5A3C'],c=i=>C[(i+o)%4];
+  return`<svg class="mint-blk ${cls||''}" viewBox="0 0 200 220" aria-hidden="true">
+    <g class="mint-ln"><path d="M150 0 L150 34 L196 60"/><path d="M22 214 L22 176 L4 166"/></g>
+    <g class="mint-b b1"><polygon points="${mintHex(70,52,44)}" fill="${c(0)}" stroke="${c(0)}"/></g>
+    <g class="mint-b b2"><polygon points="${mintHex(146,96,40)}" fill="${c(1)}" stroke="${c(1)}"/></g>
+    <g class="mint-b b3"><polygon points="${mintHex(72,138,42)}" fill="${c(2)}" stroke="${c(2)}"/></g>
+    <g class="mint-b b4"><polygon points="${mintHex(142,176,32)}" fill="${c(3)}" stroke="${c(3)}"/></g>
+    <g class="mint-dot"><polygon points="${mintHex(182,28,9)}" fill="#0E1310"/><polygon points="${mintHex(18,104,6)}" fill="#E0703A"/></g>
+  </svg>`}
+DESIGNS.mint={
+  name:'Mint',note:'Sage page, black cards, lime, lilac and orange blocks',chrome:'#C6DCB4',
+  sw:['#C6DCB4','#0E1310','#A6E660','#B8B1F9'],
+  scene(k){return dzScene(k,mintBlocks(k))},
+  /* the opening: the four blocks drop into a chain one after another, hold, then the chain slides to its corner of the page */
+  intro(el,api){
+    const still=(typeof noMotion==='function'&&noMotion())||matchMedia('(prefers-reduced-motion:reduce)').matches,OUT='cubic-bezier(.2,.8,.2,1)';
+    const k=(typeof state!=='undefined'&&state.tab)||'today',d=new Date();
+    el.innerHTML=`<div class="mint-cv"></div><div class="mint-ix">${mintBlocks(k)}</div><div class="mint-tx"><span><i>${esc(d.toLocaleDateString('en-US',{weekday:'long'}))}</i></span></div>`;
+    const [cv,box,tx]=el.children;
+    if(still){api.reveal(0);api.A(el,[{opacity:1},{opacity:0}],{duration:280,delay:120,fill:'forwards'});return 420}
+    const Wd=Math.min(250,api.W-110),Hd=Wd*1.1,L=(api.W-Wd)/2,Tp=(api.H-Hd)/2-36;
+    box.style.cssText=`left:${L}px;top:${Tp}px;width:${Wd}px;height:${Hd}px`;
+    tx.style.cssText=`left:0;right:0;top:${Tp+Hd+22}px`;
+    const bs=[...box.querySelectorAll('.mint-b')],extra=[...box.querySelectorAll('.mint-ln,.mint-dot')];
+    bs.forEach((b,i)=>api.A(b,[{transform:'translateY(-46px)',opacity:0},{transform:'none',opacity:1}],{duration:420,delay:120+i*130,easing:OUT,fill:'backwards'}));
+    extra.forEach((n,i)=>api.A(n,[{opacity:0},{opacity:1}],{duration:300,delay:700+i*80,fill:'backwards'}));
+    api.A(tx.querySelector('i'),[{transform:'translateY(105%)'},{transform:'none'}],{duration:520,delay:520,easing:OUT,fill:'backwards'});
+    const T=1320,real=document.querySelector('#view .mint-blk'),rr=real&&real.getBoundingClientRect();let to='translateY(-30px) scale(.92)';
+    if(rr&&rr.width&&rr.top>0&&rr.bottom<api.H){const s=rr.width/Wd;to=`translate(${rr.left+rr.width/2-(L+Wd/2)}px,${rr.top+rr.height/2-(Tp+Hd/2)}px) scale(${s})`}
+    api.A(tx,[{opacity:1},{opacity:0}],{duration:200,delay:T-60,fill:'forwards'});
+    api.A(box,[{transform:'none'},{transform:to}],{duration:600,delay:T,easing:'cubic-bezier(.5,0,.15,1)',fill:'forwards'});
+    api.A(cv,[{opacity:1},{opacity:0}],{duration:400,delay:T+140,easing:'ease-out',fill:'forwards'});
+    api.A(box,[{opacity:1},{opacity:0}],{duration:140,delay:T+600,fill:'forwards'});
+    api.reveal(T+80);
+    return T+760}
+};
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-mint">
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap');
+${P}{
+  --bg:#C6DCB4; --surface:#0E1310; --surface2:#1C241E; --line:rgb(240 250 235 / .1); --ink:#F2F6EC; --ink2:#DCE3D5; --muted:#AEBAA8;
+  --accent:#A6E660; --accent-ink:#0E1310;
+  --paper:#0E1310; --paper-ink:#F2F6EC; --paper-sub:#AEBAA8; --paper-2:#1C241E; --paper-line:rgb(240 250 235 / .12);
+  --ptile:#1C241E; --ptile-ink:#F2F6EC; --ptile-sub:#AEBAA8;
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --bar:#0E1310; --bar-ink:#A3B09D; --late:#FF9D8C; --soon:#F4C06B; --good:#A6E660;
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:#0E1310; --pf2:#0E1310; --pin:#1C241E; --pin2:#1C241E; --pedge:transparent; --pedge2:transparent;
+  --sh0:#C6DCB4; --sh1:#C6DCB4; --sh2:#C6DCB4; --sh3:#C6DCB4;
+  --sgf:'Space Grotesk',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter',system-ui,'Segoe UI',Roboto,sans-serif;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  --mint-lime:#A6E660; --mint-lilac:#B8B1F9; --mint-orange:#F4A06B; --mint-black:#0E1310;
+  --mint-pi:#0E1A11; --mint-ps:#35453A;
+  --mint-c8:polygon(8px 0,calc(100% - 8px) 0,100% 8px,100% calc(100% - 8px),calc(100% - 8px) 100%,8px 100%,0 calc(100% - 8px),0 8px);
+  --mint-c12:polygon(12px 0,calc(100% - 12px) 0,100% 12px,100% calc(100% - 12px),calc(100% - 12px) 100%,12px 100%,0 calc(100% - 12px),0 12px);
+  --mint-c5:polygon(5px 0,calc(100% - 5px) 0,100% 5px,100% calc(100% - 5px),calc(100% - 5px) 100%,5px 100%,0 calc(100% - 5px),0 5px);
+  --mint-c16:polygon(16px 0,calc(100% - 16px) 0,100% 16px,100% calc(100% - 16px),calc(100% - 16px) 100%,16px 100%,0 calc(100% - 16px),0 16px);
+  --mint-edge:none;
+  --mint-ib:#0E1310; --mint-ib-ink:#F2F6EC; --mint-ib-sh:none; --mint-av:#A6E660; --mint-av-ink:#0E1310;
+  --mint-hd:#0E1A11; --mint-hd2:#3D523F; --mint-hd3:#35453A; --mint-on-sub:#2A3A22; --mint-solid:#A6E660; --mint-solid-ink:#0E1310;
+  --mint-page-ink:#0E1A11; --mint-page-sub:#35453A;
+  --mint-pill:#0E1310; --mint-pill-ink:#F2F6EC; --mint-pillb:#A6E660; --mint-pillb-ink:#0E1310;
+  --mint-bar-sh:none; --mint-ind:#A6E660; --mint-ind-ink:#0E1310; --mint-fab-sh:none;
+  --mint-kc:#B8B1F9; --mint-kc-ink:#0E1310; --mint-kc-sub:rgb(14 19 16 / .84); --mint-kc-track:rgb(14 19 16 / .16);
+  --mint-sheet:#0E1310; --mint-scrim:rgb(22 36 24 / .55); --mint-grab:rgb(240 250 235 / .28);
+  --mint-toast:#0E1310; --mint-toast-ink:#F2F6EC; --mint-toast-btn:rgb(240 250 235 / .14);
+  --mint-row:#1C241E; --mint-sel:#A6E660;
+  --mint-urgent:#FF7A66; --mint-urgent-text:#FF9D8C; --mint-urgent-on:#0E1310; --mint-high:#F4A06B; --mint-high-text:#F4B487; --mint-low:#B8B1F9; --mint-low-text:#C5BFFA;
+  --mint-caf:#F4A06B; --mint-caf-text:#F4B487;
+  --mint-shade:rgb(198 220 180 / .92);
+  color-scheme:dark;
+}
+/* ---- shared plumbing: every colour the Signal sheet hard-codes is re-pointed at this design's own values ---- */
+${P},${P} body{background:var(--bg)!important}
+${P} #boot0{background:var(--bg)!important;color:var(--bg)!important}
+${P} .sgscene.dz{background:var(--mint-scene,var(--bg))}
+${P} #top .ib,${P}:not(.sg-over) #top .ib{background:var(--mint-ib)!important;color:var(--mint-ib-ink)!important;box-shadow:var(--mint-ib-sh)!important}
+${P} #top .av,${P}:not(.sg-over) #top .av{background:var(--mint-av);color:var(--mint-av-ink);box-shadow:var(--mint-ib-sh)}
+${P}:not(.sg-over) #top .hello h1,${P}:not(.sg-over) #top .hello h1 em{color:var(--mint-hd)!important}
+${P}:not(.sg-over) #top .hello .cap,${P}:not(.sg-over) #top .hello h1 .hl1{color:var(--mint-hd3,var(--mint-hd2))!important}
+${P}.sg-over #top .hello h1,${P}.sg-over #top .hello h1 em{color:var(--mint-page-ink,var(--ink))!important}
+${P}.sg-over #top .hello .cap,${P}.sg-over #top .hello h1 .hl1{color:var(--mint-page-sub,var(--muted))!important}
+${P} .sghd .sgl>i{color:var(--mint-hd);text-shadow:none}
+${P} .sghd .sgl.sg2>i{color:var(--mint-hd2)}
+${P} .sgpill{background:var(--mint-pill);color:var(--mint-pill-ink);height:44px;-webkit-backdrop-filter:none;backdrop-filter:none}
+${P} .sgpill b{background:var(--mint-pillb);color:var(--mint-pillb-ink)}
+${P} .badge{background:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 2px var(--bg)!important}
+${P} .tabs{background:var(--bar);box-shadow:var(--mint-bar-sh)!important}
+${P} .tabs .ind,${P} .tabs .ind.lens{background:var(--mint-ind);box-shadow:var(--mint-ind-sh,none)}
+${P} .tabs button{color:var(--bar-ink)}
+${P} .tabs button.on,${P} .tabs button.under{color:var(--mint-ind-ink)!important}
+${P} .tabs.lensing button.on{color:var(--bar-ink)!important}
+${P} .tabs .ind.lens .lmag,${P} .tabs .ind.lens .lmag *{color:var(--mint-ind-ink)!important}
+${P} .fab{background:var(--accent)!important;color:var(--accent-ink)!important;box-shadow:var(--mint-fab-sh)!important}
+${P} .sgt.kc{background:var(--mint-kc);color:var(--mint-kc-ink)}
+${P} .sgt.kc .l{color:var(--mint-kc-sub)}
+${P} .sgt.kc .sgbar{background:var(--mint-kc-track)}
+${P} .sgt.kc .sgbar i{background:var(--mint-kc-ink)}
+${P} .hero .pill.light,${P} .hero .pill.light *{color:var(--accent-ink)!important}
+${P} .fdw-d.on{color:var(--accent-ink)!important}
+${P} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${P} .sgt:not(.big):not(.kc),${P} .chip:not(.on),${P} .link{box-shadow:var(--mint-edge)!important}
+${P} .sheet{background:var(--mint-sheet)!important;box-shadow:var(--mint-sheet-sh,none)}
+${P} .wrap .scrim{background:var(--mint-scrim)}
+${P} .grab,${P} .sgcap i{background:var(--mint-grab)}
+${P} .toast{background:var(--mint-toast)!important;color:var(--mint-toast-ink)!important;box-shadow:var(--mint-toast-sh,none)!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+${P} .toast.act button{background:var(--mint-toast-btn);color:inherit}
+${P} .dzr{background:var(--mint-row,var(--surface2));color:var(--mint-row-ink,var(--ink));box-shadow:var(--mint-edge)}
+${P} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--mint-sel,var(--accent))}
+${P} .dzc{color:var(--mint-acc-text,var(--accent))}
+${P} .dzo{background:var(--mint-row,var(--surface2));color:var(--mint-row-ink,var(--ink));box-shadow:var(--mint-edge)}
+${P} :focus-visible{outline-color:var(--mint-sel,var(--accent))}
+/* reminder levels and the caffeine curve, in this palette */
+${P} ul.rml>li.rmd.lv-Urgent{background:linear-gradient(90deg,color-mix(in srgb,var(--mint-urgent) 16%,transparent),transparent 70%)!important;box-shadow:inset 4px 0 0 var(--mint-urgent)!important}
+${P} ul.rml>li.rmd.lv-Urgent .rt{color:var(--mint-urgent-text)}
+${P} ul.rml>li.rmd.lv-Urgent .rm-m b.lvt{background:var(--mint-urgent);color:var(--mint-urgent-on)!important}
+${P} ul.rml>li.rmd.lv-High{box-shadow:inset 3px 0 0 var(--mint-high)!important}
+${P} ul.rml>li.rmd.lv-Low{box-shadow:inset 3px 0 0 var(--mint-low)!important}
+${P} .lv-Urgent{--imp:var(--mint-urgent-text)}${P} .lv-High{--imp:var(--mint-high-text)}${P} .lv-Low{--imp:var(--mint-low-text)}
+${P} li.row.lvr:not(.rmd).lv-Urgent{box-shadow:inset 5px 0 0 var(--mint-urgent)!important;background:linear-gradient(90deg,color-mix(in srgb,var(--mint-urgent) 14%,transparent),transparent 55%)!important}
+${P} li.row.lvr:not(.rmd).lv-High{box-shadow:inset 4px 0 0 var(--mint-high)!important}
+${P} li.row.lvr:not(.rmd).lv-Low{box-shadow:inset 3px 0 0 var(--mint-low)!important}
+${P} .lvpick .sw-Low{--lc:var(--mint-low-text)}${P} .lvpick .sw-High{--lc:var(--mint-high-text)}${P} .lvpick .sw-Urgent{--lc:var(--mint-urgent-text)}
+${P} .lvpick .sw-Urgent[aria-pressed="true"]{background:var(--mint-urgent);color:var(--mint-urgent-on)}
+${P} .cg-l{stroke:var(--mint-caf)}${P} .cg-l.hot{stroke:var(--mint-urgent)}${P} .cg-wired{fill:var(--mint-urgent)}
+${P} .cg-dot{fill:var(--mint-caf);stroke:var(--surface)}
+${P} .cg-m.rdy path{stroke:var(--good)}${P} .cg-m.rdy text{fill:var(--good)}
+${P} .cg-m.bed path{stroke:var(--mint-low-text)}${P} .cg-m.bed text{fill:var(--mint-low-text)}
+${P} .cg-z circle{fill:var(--mint-low-text)}${P} .cg-z svg path{fill:var(--surface)}
+${P} .cg-as{color:var(--mint-low-text)}
+${P} .caf-di{background:color-mix(in srgb,var(--mint-caf) 18%,transparent);color:var(--mint-caf-text)}
+${P} .caf-rc svg{color:var(--mint-caf-text)}
+${P} .caf-l button[aria-pressed="true"]{background:color-mix(in srgb,var(--mint-caf) 16%,transparent)}
+${P} .wd i.has{color:var(--accent-ink)}
+${P} .wd.on span{color:var(--mint-on-sub)}
+${P} .ilq{background:var(--mint-urgent);color:var(--mint-urgent-on);box-shadow:none}
+${P} .jw-in button{background:var(--mint-solid);color:var(--mint-solid-ink);box-shadow:none}
+${P} #tryNext{color:var(--accent-ink)!important}
+${P} body::before{background:linear-gradient(to bottom,var(--mint-shade),transparent)!important}
+${P} .nbrail{background:var(--bar);color:var(--bar-ink);box-shadow:var(--mint-bar-sh)}
+/* ---- two inks: light on the black cards (the default), dark for anything that sits straight on the sage page ---- */
+${P} #view :is(.sec-h,.pane>p,.pane>.small,.pane>.hint,.pane>.cap,.pane>h2,.pane>h3,.sec>p,.sec>.small,.sec>.hint,.sec>.cap,.sec>h3,.sec>h4,.tli>.tm){--ink:var(--mint-pi);--ink2:var(--mint-pi);--muted:var(--mint-ps);--line:rgb(14 26 17 / .16);color:var(--mint-pi)}
+${P} #view .sec-h :is(.link,.chip,.seg2,.ib){--ink:#F2F6EC;--ink2:#DCE3D5;--muted:#AEBAA8;--line:rgb(240 250 235 / .1)}
+${P} #view .sec-h :is(h2,h2 *,.cap,small,span:not(.link span),svg.i:not(.link svg)){color:var(--mint-pi)}
+${P} #view .sec-h :is(.link,.link *){color:#F2F6EC}
+${P}.sg-over .top{background:var(--bg)!important}
+/* ---- type: a squared grotesque, medium weights ---- */
+${P} body{font-weight:450;letter-spacing:-.005em}
+${P} .sgl>i,${P} .sghd .sgl>i{font-size:clamp(38px,11.6vw,48px);font-weight:600;letter-spacing:-.045em;line-height:1.02}
+${P} h2,${P} :is(#top,#view) h2{font-weight:600;font-size:21px;letter-spacing:-.03em}
+${P} h3{font-weight:600;letter-spacing:-.035em}
+${P} .card h4,${P} h4{font-weight:600}
+${P} .rt,${P} ul.rml>li.rmd .rt,${P} .dl-t{font-weight:550}
+${P} .primary{font-weight:650}${P} .secondary{font-weight:600}
+${P}[data-ltab="today"] #top .hello h1 em{font-weight:650}
+${P}[data-ltab]:not([data-ltab="today"]) #top .hello h1{font-weight:650!important}
+${P} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:600!important;letter-spacing:-.04em!important}
+${P} #view .sgt.big .n,${P} #view .sgt.kc .n{font-family:var(--sgf)!important;font-weight:600!important;letter-spacing:-.05em!important}
+${P} #view .sgt.big .n{font-size:50px!important}
+${P} #view .sgt.big:not(.wk) .n{font-size:56px!important}
+/* ---- the backdrop ---- */
+${P} .mint-blk{position:absolute;right:14px;top:calc(var(--tb,62px) + 6px);width:160px;height:176px;overflow:visible}
+${P} .sgscene[data-k="today"] .mint-blk{top:calc(var(--tb,62px) + 84px);width:164px;height:180px;right:12px}
+${P}:not([data-lay="port"]) .sgscene[data-k="today"] .mint-blk{top:calc(var(--tb,62px) + 6px);width:150px;height:165px}
+${P}:not([data-lay="port"]) .mint-blk{width:150px;height:165px}
+${P} .mint-b polygon{stroke-width:7;stroke-linejoin:round}
+${P} .mint-ln path{fill:none;stroke:rgb(14 26 17 / .34);stroke-width:1}
+${P} .sgcap{background:transparent}${P} .sgcap i{display:none}
+${P} .sgscene.dz{contain:layout}
+/* ---- shape: cut corners on everything you press, squared cards ---- */
+${P} .chip,${P} .link,${P} .sgpill,${P} .cal-f button,${P} .ad-pill,${P} .caf-rc button,${P} .sgt.nx,${P} .seg2 button,${P} .ts-pill,${P} .tip{border-radius:0!important;clip-path:var(--mint-c8)}
+${P} .primary,${P} .secondary,${P} .pill,${P} .sgbento .sgacts .pill,${P} .sheet .ghost,${P} .sheet [data-introplay],${P} .seg2,${P} .qbar,${P} .sgadd .tilt,${P} .banner button,${P} .jw-in button,${P} .toast{border-radius:0!important;clip-path:var(--mint-c12)}
+${P} .meta,${P} .delta,${P} .tag,${P} .imp-tag,${P} .sgpill b,${P} ul.rml>li.rmd.lv-Urgent .rm-m b.lvt{border-radius:0!important;clip-path:var(--mint-c5)}
+${P} .fab{border-radius:0!important;clip-path:var(--mint-c16)}
+${P} .ib,${P} .av,${P} .x,${P} .fd-nav button{border-radius:var(--r-s)!important}
+${P} .ico,${P} .chip .ico,${P} .mot .mi,${P} .caf-di,${P} .ad-big .ad-i,${P} .ad-pill .ad-i{border-radius:0!important;clip-path:var(--mint-c8)}
+${P} .ad-pill .ad-i,${P} .chip .ico{clip-path:var(--mint-c5)}
+${P} .chk i{border-radius:var(--r-xs)}
+${P} .tabs{border-radius:var(--r-l)}
+${P} .tabs .ind,${P} .tabs .ind.lens{border-radius:var(--r-m)}
+${P} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,.sgt,ul.list.rml){border-radius:var(--r-l)!important}
+${P} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.row,.empty,.tcard),${P} #view .sec[data-shade] .card-s :is(.card-s,.habit,.stat,.ts-tile,.hstat,.tchip){border-radius:var(--r-s)!important}
+${P} .hero,${P} .hero[class*=" h-"],${P} .journ-hero{border-radius:var(--r-l)}
+${P} .m-bottom{border-radius:28px 28px 0 0}
+${P} input,${P} textarea,${P} select{border-radius:var(--r-s)!important}
+${P} .badge{border-radius:var(--r-xs)}
+/* ---- blocks of colour ---- */
+${P} .sgt.big{background:#A6E660;--paper-ink:#0E1310;--paper-sub:rgb(14 19 16 / .82);--paper-2:rgb(14 19 16 / .16);--paper-line:rgb(14 19 16 / .16);--late:#7A1E08;color:#0E1310}
+${P} .sgt.big .sgring .a{stroke:#0E1310}
+${P} .sgt.big .sgwk .d.on .bar{background:#0E1310}
+${P} .sgt.pr{background:#F4A06B;color:#0E1310;--muted:rgb(14 19 16 / .84)}
+${P} .sgt.pr .l,${P} .sgt.pr .n small{color:rgb(14 19 16 / .84)}
+${P} .sgt.pr .sgbar{background:rgb(14 19 16 / .16)}${P} .sgt.pr .sgbar i{background:#0E1310}
+${P} .sgbar i{background:#A6E660}
+${P} .sgbento .sgacts .pill.light{background:#A6E660!important;color:#0E1310!important}
+${P} .sgbento .sgacts .pill.glassy{background:#0E1310!important;color:#F2F6EC!important}
+${P} .chip.on,${P} .chip[aria-pressed="true"],${P} .jg-chips .chip[aria-pressed="true"],${P} .seg2 button[aria-pressed="true"],${P} .day.on,${P} .qbar button,${P} .tip{background:#A6E660!important;color:#0E1310!important}
+${P} #view .folder.on,${P} #view .folder.card-s.on{background:#A6E660!important;color:#0E1310!important}
+${P} #view .folder.on b,${P} #view .folder.on .cap,${P} #view .folder.on span{color:#0E1310!important}
+${P} #view .folder.on .ico{background:#0E1310!important;color:#A6E660!important}
+${P} .chip.on .ico{background:#0E1310;color:#A6E660}
+${P} .chk i{border-color:rgb(240 250 235 / .45)}
+${P} .chk.on i{background:#A6E660;border-color:#A6E660;color:#0E1310}
+${P} .dl-bar i{background:#F4A06B!important}
+${P} #view .habit .hring{background:radial-gradient(closest-side,var(--surface) 80%,transparent 81% 100%),conic-gradient(#A6E660 var(--p),var(--surface2) 0)}
+${P} .mot .mi,${P} .qbi{color:#A6E660}
+${P} .cal-f button:last-child i{background:#F4A06B!important}
+${P} input::placeholder,${P} textarea::placeholder{color:#A3B09D;opacity:1}
+${P} input:focus,${P} textarea:focus{box-shadow:inset 0 0 0 2px #A6E660!important}
+${P} .hm button.now{box-shadow:0 0 0 2px var(--surface),0 0 0 3.5px #A6E660}
+/* ---- sheets ---- */
+${P} .sheet .navrow .ico,${P} .sgadd .tilt .ico{background:#0E1310}
+${P} .sheet .set-grp+.navrow{border-radius:16px 16px 0 0}
+${P} .sheet .navrow:has(+.set-grp),${P} .sheet .navrow:last-child{border-radius:0 0 16px 16px}
+${P} .sheet .set-grp+.navrow:has(+.set-grp),${P} .sheet .set-grp+.navrow:last-child{border-radius:var(--r-m)}
+${P} .ad-big{background:#1C241E;box-shadow:none;border-radius:var(--r-m)}
+${P} .ad-big .ad-i{background:var(--ac);box-shadow:none}
+${P} .ad-pill{background:#1C241E;box-shadow:none}
+${P} .ad-pill .ad-i{background:#0E1310;box-shadow:none;color:color-mix(in srgb,var(--ac) 70%,#fff)}
+${P} .ad-big:active,${P} .ad-pill:active{box-shadow:none}
+${P} .dzr,${P} .dzo{border-radius:var(--r-m)}
+/* ---- calendar ---- */
+${P} .wk.card-s{background:var(--surface)!important;box-shadow:none!important}
+${P} .wk .blk{color:#F2F6EC!important;border-radius:0!important}
+${P} .mgrid .mc,${P} .wk-head .wd{border-radius:var(--r-xs)}
+${P} .mgrid .mc.on,${P} .wk-head .wd.on{background:#A6E660;color:#0E1310}
+${P} .mgrid .mc.on b,${P} .wk-head .wd.on b{color:#0E1310!important}
+${P} .mgrid .mc.today,${P} .wk-head .wd.today{box-shadow:none}
+${P} .wd i.has{background:#F4A06B}
+${P} .mgrid .mc .dots i.due{background:#F4A06B}
+/* ---- the opening ---- */
+${P} #sgx .mint-cv{position:absolute;inset:0;background:#C6DCB4}
+${P} #sgx .mint-ix{position:absolute;will-change:transform,opacity}
+${P} #sgx .mint-blk{position:absolute;inset:0;width:100%;height:100%;top:0;right:0}
+${P} #sgx .mint-b,${P} #sgx .mint-ln,${P} #sgx .mint-dot{will-change:transform,opacity}
+${P} #sgx .mint-tx{position:absolute;text-align:center;color:#0E1A11;will-change:opacity}
+${P} #sgx .mint-tx span{display:inline-block;overflow:hidden;padding-bottom:.1em}
+${P} #sgx .mint-tx i{display:block;font:600 30px/1.05 var(--sgf);letter-spacing:-.04em}
+</style>`);
+}
+
+/* design: neon */
+{const S=dzSel('neon')+'[data-design]';
+DESIGNS.neon={name:'Neon',note:'Black and white panels, one green',chrome:'#000000',sw:['#000000','#FFFFFF','#2FEA6C','#1C1C1C'],
+  scene(k){const r=sgRnd({today:5,plan:17,work:29,health:41,mind:53}[k]||5);let h='';
+    if(k==='health'){const N=40,pts=[];for(let i=0;i<=N;i++){const x=i/N;pts.push([x*390,96-52*x-22*Math.sin(x*7.2+.6)*(.35+x*.65)-9*Math.sin(x*17)])}
+      const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' '),m=pts[29];
+      h=`<svg class="neon-ln" viewBox="0 0 390 150" preserveAspectRatio="none"><defs><linearGradient id="neonA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2FEA6C" stop-opacity=".5"/><stop offset="1" stop-color="#2FEA6C" stop-opacity="0"/></linearGradient></defs><path class="a" fill="url(#neonA)" d="${d} L390 150 L0 150Z"/><path d="${d}"/></svg><i class="neon-dot" style="left:${(m[0]/390*100).toFixed(1)}%;bottom:${(34+150-m[1]).toFixed(0)}px"></i>`}
+    else if(k==='mind'){const c=125,ring=[34,64,94,120].map(q=>`<circle class="r" cx="${c}" cy="${c}" r="${q}"/>`).join('');
+      const poly=[...Array(7)].map((_,i)=>{const a=i/7*6.283-1.2,q=48+r()*40;return (c+Math.cos(a)*q).toFixed(1)+','+(c+Math.sin(a)*q).toFixed(1)}).join(' ');
+      const dots=[...Array(22)].map((_,i)=>{const a=r()*6.283,q=14+r()*104,in1=q<70;return `<circle cx="${(c+Math.cos(a)*q).toFixed(1)}" cy="${(c+Math.sin(a)*q).toFixed(1)}" r="${in1?2.6:2}" fill="${in1?(i%3?'#2FEA6C':'#FFFFFF'):'#5E635F'}"/>`}).join('');
+      h=`<svg class="neon-rd" viewBox="0 0 250 250">${ring}<polygon points="${poly}"/>${dots}</svg>`}
+    else if(k==='plan'){const t=(new Date().getDay()+6)%7;
+      h=`<div class="neon-bars">${[...Array(7)].map((_,i)=>`<i class="${i===t?'w':i<t?'d':''}" style="height:${(i===t?100:34+r()*52).toFixed(0)}%"></i>`).join('')}</div><div class="neon-lb">${['M','T','W','T','F','S','S'].map((l,i)=>`<span class="${i===t?'on':''}">${l}</span>`).join('')}</div>`}
+    else if(k==='work'){h=`<div class="neon-bars">${[...Array(8)].map((_,i)=>`<i class="${i===7?'w':i<2?'d':''}" style="height:${(24+i*10.5+r()*5).toFixed(0)}%"></i>`).join('')}</div>`}
+    else{const hs=[46,70,38,84,58,100,66];h=`<div class="neon-bars">${hs.map((v,i)=>`<i class="${i===5?'w':i===2?'d':''}" style="height:${v}%"></i>`).join('')}</div>`}
+    return dzScene(k,`<div class="neon-bd neon-${k}" aria-hidden="true">${h}</div>`)},
+  intro(el,api){const W=api.W,H=api.H,A=api.A,N=7,w=Math.ceil(W/N)+1,OUT='cubic-bezier(.2,.8,.2,1)',IO='cubic-bezier(.7,0,.2,1)',hs=[.34,.58,.46,.78,.62,.9,.7],d=new Date(),CAP=w;
+    el.innerHTML=`<div class="neon-xc">${hs.map((_,i)=>`<i style="left:${i*(w-1)}px;width:${w}px;height:${H+CAP+2}px;transform:translateY(${H}px)"></i>`).join('')}</div><div class="neon-xt"><b>${esc(d.toLocaleDateString('en-US',{weekday:'long'}))}</b><span>${d.getDate()} ${esc(d.toLocaleDateString('en-US',{month:'long'}))}</span></div>`;
+    const cols=[...el.querySelectorAll('.neon-xc i')],tx=el.querySelector('.neon-xt'),T=1520,at=y=>`translateY(${Math.round(y)}px)`;
+    cols.forEach((c,i)=>{const y1=H*(1-hs[i]);A(c,[{transform:at(H)},{transform:at(y1)}],{duration:520,delay:60+i*55,easing:OUT,fill:'both'});
+      A(c,[{transform:at(y1)},{transform:at(-CAP)}],{duration:400,delay:800+i*18,easing:IO,fill:'forwards'})});
+    A(tx,[{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:340,delay:1080,easing:OUT,fill:'both'});
+    setTimeout(()=>{if(!el.isConnected)return;el.style.background='transparent';
+      A(tx,[{opacity:1},{opacity:0}],{duration:180,fill:'forwards'});
+      cols.forEach((c,i)=>A(c,[{transform:at(-CAP)},{transform:at(-(H+CAP+4))}],{duration:460,delay:i*40,easing:IO,fill:'forwards'}));
+      api.reveal(140)},T);
+    return T+460+N*40+40}
+};
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-neon">
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+${S}{
+  --bg:#000000; --surface:#111111; --surface2:#1C1C1C; --line:rgb(255 255 255 / .10); --ink:#FFFFFF; --ink2:#E6E8E6; --muted:#A3A8A4;
+  --accent:#2FEA6C; --accent-ink:#00140A;
+  --paper:#FFFFFF; --paper-ink:#050505; --paper-sub:#4C524E; --paper-2:#ECEEEC; --paper-line:rgb(0 0 0 / .10);
+  --ptile:#0A0A0A; --ptile-ink:#FFFFFF; --ptile-sub:#A3A8A4;
+  --bar:#0E0E0E; --bar-ink:#9CA19D; --late:#FF8A6B; --soon:#FFC46B; --good:#2FEA6C;
+  --sgf:'Outfit',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue',system-ui,'Segoe UI',Roboto,sans-serif;
+  --r-xl:32px; --r-l:28px; --r-m:16px; --r-s:12px; --r-xs:8px;
+  --dz-page:#000000; --dz-cover:#000000; --dz-cap-edge:inset 0 1px 0 rgb(255 255 255 / .16); --dz-grab:rgb(255 255 255 / .26);
+  --dz-hw:300; --dz-hls:-.04em; --dz-hd:#FFFFFF; --dz-hd2:#A3A8A4; --dz-h2w:400; --dz-h2ls:-.025em; --dz-nw:300; --dz-nls:-.035em;
+  --dz-ib:#0B0B0B; --dz-ib-ink:#FFFFFF; --dz-ib-edge:inset 0 0 0 1px rgb(255 255 255 / .18);
+  --dz-av:#FFFFFF; --dz-av-ink:#000000; --dz-pill:#111111; --dz-pill-ink:#FFFFFF;
+  --dz-edge:inset 0 1px 0 rgb(255 255 255 / .10),inset 0 0 0 1px rgb(255 255 255 / .07);
+  --dz-sheet:#101010; --dz-sheet-sh:inset 0 1px 0 rgb(255 255 255 / .14),0 -24px 60px rgb(0 0 0 / .7); --dz-sheet-grab:rgb(255 255 255 / .24);
+  --dz-big:#FFFFFF; --dz-big-sh:none;
+  --dz-kc:var(--accent); --dz-kc-sub:rgb(0 20 10 / .8); --dz-kc-track:rgb(0 0 0 / .16);
+  --dz-bar-sh:inset 0 1px 0 rgb(255 255 255 / .12),inset 0 0 0 1px rgb(255 255 255 / .08),0 14px 32px rgb(0 0 0 / .7);
+  --dz-ind:#FFFFFF; --dz-ind-ink:#000000; --dz-ind-sh:none;
+  --dz-fab:var(--accent); --dz-fab-ink:#00140A; --dz-fab-sh:inset 0 1px 0 rgb(255 255 255 / .4),0 12px 28px rgb(0 0 0 / .6);
+  --dz-key:linear-gradient(180deg,#202020,#161616); --dz-key-sh:inset 0 1px 0 rgb(255 255 255 / .13),inset 0 0 0 1px rgb(255 255 255 / .06),0 1px 2px rgb(0 0 0 / .5),0 12px 20px -14px rgb(0 0 0 / .9);
+  --dz-toast:#FFFFFF; --dz-toast-ink:#000000;
+  --dz-c1:#2FEA6C; --dz-c2:#FFFFFF; --dz-k1:#2FEA6C; --dz-k2:#FFFFFF; --dz-k3:#8A8F8B;
+  color-scheme:dark;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:var(--surface); --pf2:var(--surface); --pin:var(--surface2); --pin2:var(--surface2); --pedge:transparent; --pedge2:transparent;
+  --sh0:var(--dz-page); --sh1:var(--dz-page); --sh2:var(--dz-page); --sh3:var(--dz-page);
+  --spring:cubic-bezier(.2,.8,.2,1); --out:cubic-bezier(.2,.8,.2,1);
+  --glass-blur:0; --glass-tint:100;
+}
+/* ---------- page, cover, first paint ---------- */
+${S},${S} body{background:var(--dz-page)!important}
+${S} #boot0{background:var(--dz-page)!important;color:var(--dz-page)!important}
+${S} #splashBg,${S} #ix3.ix5{background:var(--dz-page)!important}
+${S} body::before{background:transparent!important}
+${S} #sgx.dzx{background:var(--dz-cover)}
+${S} .sgscene.dz{background:var(--dz-page)}
+${S} .sgcap{background:var(--dz-page);box-shadow:var(--dz-cap-edge)}
+${S} .sgcap i{background:var(--dz-grab)}
+${S}.sg-over .top{background:var(--dz-page)!important}
+${S}.sg-over body::after{background:var(--dz-page)}
+
+/* ---------- type ---------- */
+${S} .sgl>i{font-weight:var(--dz-hw);letter-spacing:var(--dz-hls)}
+${S} .sghd .sgl>i{color:var(--dz-hd);text-shadow:none;line-height:1.04}
+${S} .sghd .sgl.sg2>i{color:var(--dz-hd2)}
+${S} h2,${S} :is(#top,#view) h2{font-weight:var(--dz-h2w);letter-spacing:var(--dz-h2ls)}
+${S} h3,${S} #sheetBody h3{font-weight:var(--dz-h2w);letter-spacing:var(--dz-h2ls)}
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:var(--dz-nw)!important;letter-spacing:var(--dz-nls)!important}
+${S} #view .sgt.big .n,${S} #view .sgt.kc .n{font-family:var(--sgf)!important;font-weight:var(--dz-nw)!important;letter-spacing:var(--dz-nls)!important}
+${S} :is(.av,.badge,.sgpill b,.caf-gh,.lvt,.cg-as,.toast.act button),${S} li.row.rmd .rm-m b.lvt,${S} .hero .fd-head b,${S} .hero .fdv b{font-weight:600!important}
+${S} .cg-m text,${S} .cg-tl{font-weight:600}
+
+/* ---------- top bar ---------- */
+${S}:not(.sg-over) #top .ib{background:var(--dz-ib);color:var(--dz-ib-ink);box-shadow:var(--dz-ib-edge)!important}
+${S}:not(.sg-over) #top .av{background:var(--dz-av);color:var(--dz-av-ink)}
+${S} .av{background:var(--dz-av);color:var(--dz-av-ink)}
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:var(--dz-hd)!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:var(--dz-hd2)!important}
+${S}.sg-over #top .hello h1,${S}.sg-over #top .hello h1 em{color:var(--dz-hd)!important}
+${S}.sg-over #top .hello .cap,${S}.sg-over #top .hello h1 .hl1{color:var(--dz-hd2)!important}
+${S} .badge{background:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 3px var(--dz-page)}
+${S} .sgpill{background:var(--dz-pill);color:var(--dz-pill-ink);box-shadow:var(--dz-edge)}
+${S} .sgpill b{background:var(--accent);color:var(--accent-ink)}
+
+/* ---------- depth: surface step, hairline, top highlight, soft layered shadow ---------- */
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${S} .sgt:not(.big):not(.kc),${S} .chip:not(.on),${S} .link,${S} .ib{box-shadow:var(--dz-edge)!important}
+${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.row,.empty,.tcard){box-shadow:none!important}
+${S} .sheet{background:var(--dz-sheet)!important;box-shadow:var(--dz-sheet-sh)}
+${S} .grab{background:var(--dz-sheet-grab)}
+${S} .wk.card-s{background:var(--surface)!important;box-shadow:var(--dz-edge)!important}
+${S} .mgrid .mc.today,${S} .wk-head .wd.today{box-shadow:none}
+
+/* ---------- Today's tiles ---------- */
+${S} .sgt.big{background:var(--dz-big);box-shadow:var(--dz-big-sh)}
+${S} .sgt.kc{background:var(--dz-kc);color:var(--accent-ink);box-shadow:var(--dz-big-sh)}
+${S} .sgt.kc .l{color:var(--dz-kc-sub)}
+${S} .sgt.kc .sgbar{background:var(--dz-kc-track)}
+${S} .sgt.kc .sgbar i{background:var(--accent-ink)}
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero{box-shadow:var(--dz-big-sh)}
+${S} .hero .pill.light,${S} .hero .pill.light *{color:var(--accent-ink)!important}
+${S} .fdw-d.on{color:var(--accent-ink)!important}
+${S} .sgbento .sgacts .pill.glassy{box-shadow:var(--dz-edge)!important}
+
+/* ---------- tab bar and + ---------- */
+${S} .tabs{background:var(--bar);box-shadow:var(--dz-bar-sh)!important}
+${S} .tabs .ind,${S} .tabs .ind.lens{background:var(--dz-ind);box-shadow:var(--dz-ind-sh)}
+${S} .tabs button{color:var(--bar-ink)}
+${S} .tabs button.on,${S} .tabs button.under{color:var(--dz-ind-ink)!important}
+${S} .tabs.lensing button.on{color:var(--bar-ink)!important}
+${S} .tabs .ind.lens .lmag,${S} .tabs .ind.lens .lmag *{color:var(--dz-ind-ink)!important}
+${S} .fab{background:var(--dz-fab)!important;color:var(--dz-fab-ink);box-shadow:var(--dz-fab-sh)}
+${S} .fab svg{stroke:currentColor}
+${S} .fab:active{transform:scale(.94)}
+
+/* ---------- sheets, the + sheet, forms ---------- */
+${S} .ad-big{background:var(--dz-key);box-shadow:var(--dz-key-sh)}
+${S} .ad-pill{background:var(--dz-key);box-shadow:var(--dz-key-sh)}
+${S} .ad-big:active,${S} .ad-pill:active{box-shadow:var(--dz-edge)}
+${S} .ad-h i{background:var(--muted)}
+${S} input:focus,${S} textarea:focus{box-shadow:inset 0 0 0 2px var(--accent)}
+${S} .toast{background:var(--dz-toast)!important;color:var(--dz-toast-ink)!important;border:0;border-radius:999px;font:600 14px var(--sgf);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 1px 2px rgb(0 0 0 / .3),0 14px 30px -10px rgb(0 0 0 / .55)}
+${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--accent)}
+
+/* ---------- caffeine and calendar colours, from this palette ---------- */
+${S} .cg-l{stroke:var(--dz-c1)}${S} .cg-l.hot{stroke:var(--late)}${S} .cg-wired{fill:var(--late)}
+${S} .cg-dot{fill:var(--dz-c1)}
+${S} .cg-m.rdy path{stroke:var(--good)}${S} .cg-m.rdy text{fill:var(--good)}
+${S} .cg-m.bed path{stroke:var(--dz-c2)}${S} .cg-m.bed text{fill:var(--dz-c2)}
+${S} .cg-z circle{fill:var(--dz-c2)}${S} .cg-z svg path{fill:var(--surface)}
+${S} .cg-as{color:var(--dz-c2)}
+${S} .caf-di{background:color-mix(in srgb,var(--dz-c1) 18%,transparent);color:var(--dz-c1)}
+${S} .caf-rc svg{color:var(--dz-c1)}
+${S} .caf-l button[aria-pressed="true"]{background:color-mix(in srgb,var(--dz-c1) 14%,transparent)}
+${S} .k-class{--c1:var(--dz-k1)}${S} .k-meeting{--c1:var(--dz-k2)}${S} .k-block{--c1:var(--dz-k3)}
+${S} .cal-f button i.k-class{background:var(--dz-k1)!important}${S} .cal-f button i.k-meeting{background:var(--dz-k2)!important}
+${S} .wd i.has{background:var(--accent);color:var(--accent-ink)}
+${S} .hicog button[aria-pressed="true"]{color:var(--accent-ink)}
+${S} .lvpick .sw-Urgent[aria-pressed="true"]{color:#fff}
+${S} .jbar>i{background:var(--accent)}
+${S} .a3d svg.f{filter:none}
+${S} .wk .blk small{color:var(--ink2)}
+${S} .wk-head .wd.on span{color:inherit;opacity:.72}
+${S} #tryNext,${S} #tryNext *{color:var(--accent-ink)!important}
+
+${S} .ilq{background:var(--surface2)!important;color:var(--ink)!important}
+${S} #view .wk .blk small{color:var(--ink)}
+${S} .lvpick .sw-Urgent{--lc:var(--late)}
+${S} .lvpick .sw-Urgent[aria-pressed="true"]{background:var(--late);color:#1A0503}
+${S} ul.rml>li.rmd.lv-Urgent .rm-m b.lvt,${S} li.row.rmd.lv-Urgent .rm-m b.lvt{color:#1A0503!important}
+
+/* ---------- neon: black and white panels, one green, thin geometric type ---------- */
+${S} body{font-weight:400}
+${S} .sghd .sgl>i{font-size:clamp(40px,12.8vw,54px)}
+${S} .rt,${S} ul.rml>li.rmd .rt,${S} .dl-t,${S} .habit b,${S} .sheet .navrow .t,${S} .dzn b,${S} .dzo b{font-weight:500}
+${S} .sgt .l,${S} .sgt.big .l{font-weight:400}
+${S} #view .sgt.big .n{font-size:56px!important}
+${S} #view .sgt.big.wk .n{font-size:48px!important}
+${S} .sgt.kc .n{font-size:34px}
+${S} .hero .big,${S} .hero[class*=" h-"] .big{font-weight:300!important}
+/* controls are drawn in outline until they are chosen */
+${S} .chip:not(.on):not([aria-pressed="true"]),${S} #view .card-s .chip:not(.on):not([aria-pressed="true"]),${S} .sheet .chip:not(.on):not([aria-pressed="true"]){background:transparent;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .2)!important}
+${S} .chip .ico{background:var(--surface2)}
+${S} .chip.on .ico{background:#000;color:#fff}
+${S} .link{background:transparent;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .2)!important}
+${S} .secondary,${S} .sheet .ghost,${S} .sheet [data-introplay]{background:transparent;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .24)}
+${S} .sgbento .sgacts .pill.glassy{background:transparent!important;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .22)!important}
+${S} .cal-f button{background:transparent;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .16)}
+${S} .seg2{background:var(--surface);box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)}
+/* the arrow in a circle: on the two lit tiles, and around every chevron */
+${S} .sgt.big.wk::after,${S} .sgt.kc::after{content:"";position:absolute;right:12px;top:12px;width:30px;height:30px;border-radius:50%;background:#000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 16 16 8M9.5 8H16v6.5'/%3E%3C/svg%3E") center/16px no-repeat;pointer-events:none}
+${S} .sgt.kc::after{background-color:rgb(0 20 10 / .92)}
+${S} .sheet .navrow svg.chev,${S} .dzo svg.chev{width:30px;height:30px;padding:7px;border-radius:50%;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .16);color:var(--ink)}
+${S} .wk-nav{border-radius:50%;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .16);background:transparent}
+/* week bars and progress */
+${S} .sgwk .bar{border-radius:999px;background:var(--paper-2)}
+${S} .sgwk .d.on .bar{background:var(--accent)}
+${S} .sgt .sgbar{height:4px}
+${S} .sgt:not(.kc) .sgbar i{background:var(--accent)}
+${S} .dl-bar i{background:var(--accent)!important}
+${S} .chk.on i{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+/* the + sheet: white discs for the three keys, green glyphs on the rest */
+${S} .ad-big .ad-i{border-radius:50%;background:#FFFFFF;color:#000000;box-shadow:none}
+${S} .ad-pill .ad-i{background:#000000;color:var(--accent);box-shadow:inset 0 0 0 1px rgb(255 255 255 / .12)}
+${S} .qbi,${S} .mot .mi{color:var(--accent)}
+${S} .qbar{box-shadow:inset 0 0 0 1px rgb(255 255 255 / .10)}
+${S} .qbar button{background:#FFFFFF;color:#000000}
+${S} .jw-in button,${S} .jw-in button.secondary{background:#FFFFFF;color:#000000;box-shadow:none}
+/* calendar */
+${S} .mgrid .mc.on,${S} .wk-head .wd.on{background:#FFFFFF;color:#000000}
+${S} .mgrid .mc.today:not(.on) b{color:var(--accent)}
+${S} .wk .blk{border-radius:var(--r-xs)}
+${S} .nowline,${S} .nowline::before{background:var(--accent)}
+
+/* ---------- backdrop: a chart per tab ---------- */
+${S} .neon-bd{position:absolute;inset:0;pointer-events:none}
+${S} .neon-bars{position:absolute;left:18px;right:18px;bottom:52px;height:118px;display:flex;align-items:flex-end;gap:8px}
+${S} .neon-today .neon-bars{left:44%;height:132px;gap:7px}
+${S} .neon-bars i{flex:1 1 0;min-width:0;border-radius:999px;background:linear-gradient(180deg,#2FEA6C 0%,#2FEA6C 30%,rgb(47 234 108 / .14) 100%)}
+${S} .neon-bars i.w{background:linear-gradient(180deg,#FFFFFF 0%,#FFFFFF 30%,rgb(255 255 255 / .12) 100%)}
+${S} .neon-bars i.d{background:#141414;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .08)}
+${S} .neon-plan .neon-bars{bottom:70px;height:96px}
+${S} .neon-lb{position:absolute;left:18px;right:18px;bottom:46px;display:flex;gap:8px}
+${S} .neon-lb span{flex:1 1 0;text-align:center;font:400 12px/1 var(--sgf);color:#8F9490}
+${S} .neon-lb span.on{color:#FFFFFF}
+${S} .neon-ln{position:absolute;left:0;right:0;bottom:34px;width:100%;height:150px}
+${S} .neon-ln path{fill:none;stroke:#FFFFFF;stroke-width:1.4;vector-effect:non-scaling-stroke}
+${S} .neon-ln path.a{stroke:none;fill:url(#neonA)}
+${S} .neon-dot{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#2FEA6C;box-shadow:0 0 0 4px #000,0 0 0 5px rgb(255 255 255 / .5)}
+${S} .neon-rd{position:absolute;right:-34px;bottom:8px;width:250px;height:250px}
+${S} .neon-rd circle.r{fill:none;stroke:rgb(255 255 255 / .13);stroke-width:1}
+${S} .neon-rd polygon{fill:rgb(47 234 108 / .16);stroke:#2FEA6C;stroke-width:1.2;stroke-linejoin:round}
+
+/* ---------- opening: the chart fills the screen, then lifts off column by column ---------- */
+${S} .neon-xc i{position:absolute;top:0;background:#2FEA6C;border-radius:999px 999px 0 0;will-change:transform}
+${S} .neon-xt{position:absolute;left:24px;right:24px;top:38%;color:#00140A;opacity:0}
+${S} .neon-xt b{display:block;font:300 54px/1 var(--sgf);letter-spacing:-.04em}
+${S} .neon-xt span{display:block;margin-top:8px;font:400 20px/1.2 var(--sgf);letter-spacing:-.01em;color:rgb(0 20 10 / .8)}
+</style>`);}
+
+/* design: olive */
+{
+const S=dzSel('olive');
+const LAY={today:[[.9,150,196,'a'],[.62,120,118,'b'],[.775,78,74,'c']],plan:[[.84,132,150,'a'],[.6,96,92,'b'],[.985,90,104,'c']],
+  work:[[.92,124,158,'a'],[.69,108,122,'b'],[.5,70,62,'c']],health:[[.66,86,150,'b'],[.88,140,132,'a'],[.47,64,56,'c']],mind:[[.8,176,134,'a'],[.8,116,92,'b'],[.8,58,48,'c']]};
+/* arches rise from behind the page edge (266 of 300); a cream lamp hangs in the tallest one */
+const art=(k,W)=>{const L=LAY[k]||LAY.today,B=266,f=n=>n.toFixed(1);
+  const ar=L.map(([x,w,h,c])=>`<path class="olive-ar ${c}" data-h="${h}" d="M${f(x*W-w/2)},300V${f(B-h+w/2)}a${w/2},${w/2} 0 0 1 ${w},0V300Z"/>`).join('');
+  const t=L.reduce((a,b)=>b[2]>a[2]?b:a),lx=t[0]*W,top=B-t[2],ly=top+t[1]*.5+6;
+  return`<svg aria-hidden="true">${ar}<g class="olive-lamp"><path class="cord" d="M${f(lx)},${f(top+1)}V${f(ly-13)}"/><circle class="lamp" cx="${f(lx)}" cy="${f(ly)}" r="13"/></g></svg>`};
+/* where the scene sits right now, so the opening can draw the same picture in the same place */
+const geo=()=>{let k='today';try{k=state.tab||'today'}catch(e){}const sc=document.querySelector('#view .sgscene'),r=sc&&sc.getBoundingClientRect(),ok=r&&r.height>120&&r.top>-6&&r.top<220;
+  let tb=62;try{tb=document.getElementById('top').offsetHeight||62}catch(e){}
+  return{k,top:ok?r.top:0,h:ok?r.height:(k==='today'?300:232)+tb,tb}};
+const still=()=>{try{return document.documentElement.dataset.motion==='off'||matchMedia('(prefers-reduced-motion:reduce)').matches}catch(e){return false}};
+DESIGNS.olive={name:'Olive',note:'Khaki room, cream controls',chrome:'#3C3D2B',sw:['#2A2B1F','#444532','#DDB56A','#ECE6D3'],
+  scene(k){return dzScene(k,`<div class="olive-art">${art(k,Math.min(innerWidth,1200))}</div>`)},
+  intro(el,api){const g=geo();
+    if(still()){el.innerHTML=`<div class="olive-xbg"></div>`;api.reveal(0);api.A(el,[{opacity:1},{opacity:0}],{duration:300,fill:'both'});return 320}
+    /* the room first: arches rise one after another, the lamp comes on, then the page is let in */
+    const E='cubic-bezier(.2,.8,.2,1)';
+    el.innerHTML=`<div class="olive-xbg"></div><div class="olive-xs" style="top:${g.top}px;height:${g.h}px"><div class="olive-art">${art(g.k,api.W)}</div></div><div class="olive-xp" style="top:${g.top+g.h-34}px"></div>`;
+    [...el.querySelectorAll('.olive-ar')].forEach((n,i)=>api.A(n,[{transform:`translateY(${+n.dataset.h+44}px)`},{transform:'none'}],{duration:820,delay:140+i*150,easing:E,fill:'both'}));
+    api.A(el.querySelector('.olive-lamp'),[{opacity:0},{opacity:1}],{duration:420,delay:860,easing:'ease-out',fill:'both'});
+    api.A(el.querySelector('.lamp'),[{transform:'scale(.55)'},{transform:'none'}],{duration:520,delay:860,easing:E,fill:'both'});
+    api.reveal(1240);api.A(el,[{opacity:1},{opacity:0}],{duration:460,delay:1360,easing:'ease-out',fill:'both'});return 1840;}
+};
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-olive">
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300..600&display=swap');
+${S}{
+  --bg:#2A2B1F; --surface:#363728; --surface2:#444532; --line:rgb(242 238 224 / .09); --ink:#F2EEE0; --ink2:#DFDAC6; --muted:#BDB9A0;
+  --accent:#DDB56A; --accent-ink:#23241A;
+  --paper:#ECE6D3; --paper-ink:#23241A; --paper-sub:#55553F; --paper-2:#DCD5BD; --paper-line:rgb(35 36 26 / .13);
+  --ptile:#2A2B1F; --ptile-ink:#F2EEE0; --ptile-sub:#BDB9A0;
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --bar:#3B3C2B; --bar-ink:#C2BEA6; --late:#F29C80; --soon:#EBC27E; --good:#ACD198;
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:#363728; --pf2:#363728; --pin:#444532; --pin2:#444532; --pedge:transparent; --pedge2:transparent;
+  --sh0:#2A2B1F; --sh1:#2A2B1F; --sh2:#2A2B1F; --sh3:#2A2B1F;
+  --sgf:'Outfit',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text',system-ui,'Segoe UI',Roboto,sans-serif;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  color-scheme:dark;
+  --dz-hi:rgb(242 238 224 / .075);
+  --dz-raise:inset 0 1px 0 rgb(242 238 224 / .075),inset 0 0 0 1px rgb(242 238 224 / .035),0 1px 2px rgb(0 0 0 / .22),0 14px 24px -18px rgb(0 0 0 / 0.55);
+  --dz-flat:inset 0 0 0 1px rgb(242 238 224 / .05);
+  --dz-raise-s:inset 0 1px 0 rgb(242 238 224 / .085),inset 0 0 0 1px rgb(242 238 224 / .03),0 1px 2px rgb(0 0 0 / .2);
+  --dz-well:inset 0 1px 2px rgb(0 0 0 / .3),inset 0 0 0 1px rgb(242 238 224 / .04);
+  --dz-bar-sh:inset 0 1px 0 rgb(242 238 224 / .09),inset 0 0 0 1px rgb(242 238 224 / .04),0 1px 2px rgb(0 0 0 / .3),0 14px 30px -10px rgb(0 0 0 / .6);
+  --dz-raise-p:inset 0 1px 0 rgb(255 255 255 / .55),0 1px 2px rgb(0 0 0 / .25),0 16px 28px -18px rgb(0 0 0 / .6);
+  --dz-raise-k:inset 0 1px 0 rgb(255 255 255 / .3),0 1px 2px rgb(0 0 0 / .25),0 16px 28px -18px rgb(0 0 0 / .6);
+  --dz-scene:#3C3D2B; --dz-scrim:rgb(14 15 9 / .62);
+  --dz-top-ink:#F2EEE0; --dz-top-sub:rgb(242 238 224 / .74);
+  --dz-ib:#2A2B1F; --dz-ib-ink:#F2EEE0; --dz-ib-sh:inset 0 1px 0 rgb(242 238 224 / .08),0 1px 2px rgb(0 0 0 / .2);
+  --dz-av:#ECE6D3; --dz-av-ink:#23241A;
+  --dz-pill:#ECE6D3; --dz-pill-ink:#23241A; --dz-pillb:#23241A; --dz-pillb-ink:#F2EEE0; --dz-pill-sh:inset 0 1px 0 rgb(255 255 255 / .55),0 1px 2px rgb(0 0 0 / .25);
+  --dz-sel:#ECE6D3; --dz-sel-ink:#23241A; --dz-sel-sh:inset 0 1px 0 rgb(255 255 255 / .55),0 1px 2px rgb(0 0 0 / .28),0 8px 14px -10px rgb(0 0 0 / .55);
+  --dz-ind:#ECE6D3; --dz-ind-ink:#23241A; --dz-ind-sh:inset 0 1px 0 rgb(255 255 255 / .55),0 1px 2px rgb(0 0 0 / .3);
+  --dz-fab:#ECE6D3; --dz-fab-ink:#23241A; --dz-fab-sh:inset 0 1px 0 rgb(255 255 255 / .6),0 1px 2px rgb(0 0 0 / .3),0 14px 26px -10px rgb(0 0 0 / .6);
+  --dz-btn-sh:inset 0 1px 0 rgb(255 255 255 / .32),0 1px 2px rgb(0 0 0 / .25);
+  --dz-kc:var(--accent); --dz-kc-ink:#23241A; --dz-kc-sub:rgb(35 36 26 / .82); --dz-kc-track:rgb(35 36 26 / .16); --dz-kc-bar:#23241A;
+  --dz-sel-ico:#23241A; --dz-sel-ico-ink:#ECE6D3; --dz-plate:#8E2F10; --dz-focus:#DDB56A; --dz-chip:#ECE6D3; --dz-chip-ink:#23241A;
+  --dz-wh:300; --dz-th:-.035em; --dz-w2:500; --dz-t2:-.02em; --dz-wn:400; --dz-tn:-.025em; --dz-wb:500;
+}
+/* ---- surfaces that Signal pins per phone theme ---- */
+${S} .sheet{background:var(--surface);box-shadow:inset 0 1px 0 var(--dz-hi)}
+${S} .wrap .scrim{background:var(--dz-scrim)}
+${S} .sgscene.dz{background:var(--dz-scene)}
+${S} .sgcap{background:var(--bg);box-shadow:inset 0 1px 0 var(--dz-hi)}
+${S} .sgcap i,${S} .grab{background:color-mix(in srgb,var(--ink) 22%,transparent)}
+/* ---- depth: a surface step, a top highlight, a hairline and a soft neutral shadow ---- */
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${S} .sgt:not(.big):not(.kc),${S} .link,${S} .banner{box-shadow:var(--dz-raise)!important}
+${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.empty,.tcard,.link,.dl),${S} #view .sec[data-shade] .card-s :is(.card-s,.habit,.stat,.ts-tile,.hstat,.tchip){box-shadow:var(--dz-flat)!important}
+${S} .chip:not(.on),${S} .sgbento .sgacts .pill.glassy,${S} .sgt.nx{box-shadow:var(--dz-raise-s)!important}
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero,${S} .sgt.big{box-shadow:var(--dz-raise-p)!important}
+${S} .sgt.kc{background:var(--dz-kc);color:var(--dz-kc-ink);box-shadow:var(--dz-raise-k)!important}
+${S} .sgt.kc .l{color:var(--dz-kc-sub)}
+${S} .sgt.kc .sgbar{background:var(--dz-kc-track)}
+${S} .sgt.kc .sgbar i{background:var(--dz-kc-bar)}
+${S} .hero,${S} .hero[class*=" h-"],${S} .sgt.big{--late:var(--dz-plate)}
+${S} .hero .pill.light,${S} .hero .pill.light *{color:var(--accent-ink)!important}
+${S} .fdw-d.on{color:var(--accent-ink)!important}
+${S} .sgwk .bar{background:var(--paper-2)}
+${S} .sgwk .d.on .bar{background:var(--accent)}
+/* ---- selected things ---- */
+${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .jg-chips .chip[aria-pressed="true"],${S} .seg2 button[aria-pressed="true"],${S} .day.on,${S} .sgbento .sgacts .pill.light{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;box-shadow:var(--dz-sel-sh)!important}
+${S} #view .folder.on,${S} #view .folder.card-s.on{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;box-shadow:var(--dz-sel-sh)!important}
+${S} #view .folder.on b,${S} #view .folder.on .cap,${S} #view .folder.on span{color:var(--dz-sel-ink)!important}
+${S} #view .folder.on .ico,${S} .chip.on .ico{background:var(--dz-sel-ico)!important;color:var(--dz-sel-ico-ink)!important}
+${S} .day.on .cap{color:var(--dz-sel-ink)!important}
+${S} .chk.on i{background:var(--dz-sel);border-color:var(--dz-sel);color:var(--dz-sel-ink)}
+${S} .qbar button,${S} .jw-in button{background:var(--dz-sel);color:var(--dz-sel-ink)}
+${S} .tip{background:var(--dz-sel);color:var(--dz-sel-ink)}
+${S} .seg2{box-shadow:var(--dz-well)}
+/* ---- type ---- */
+${S} body{font-weight:400;letter-spacing:0}
+${S} .sgl>i,${S} .sghd .sgl>i{font-weight:var(--dz-wh)!important;letter-spacing:var(--dz-th);color:var(--dz-top-ink);text-shadow:none}
+${S} .sghd .sgl.sg2>i{color:var(--dz-top-sub)}
+${S} h2,${S} h3,${S} .card h4,${S} h4{font-weight:var(--dz-w2);letter-spacing:var(--dz-t2)}
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:var(--dz-wn)!important;letter-spacing:var(--dz-tn)!important}
+${S} #view .sgt.big .n,${S} #view .sgt.kc .n{font-family:var(--sgf)!important;font-weight:var(--dz-wn)!important;letter-spacing:var(--dz-tn)!important}
+${S} .hero .big,${S} .hero[class*=" h-"] .big{letter-spacing:var(--dz-tn)!important}
+${S} .rt,${S} .dl-t,${S} ul.rml>li.rmd .rt,${S} .habit b,${S} .mot b,${S} .sheet .navrow .t,${S} .dzn b,${S} .dzo b,${S} .caf-ln b,${S} .caf-dn b{font-weight:500}
+${S} .primary,${S} .secondary,${S} .pill,${S} .hero .pill,${S} .sgbento .sgacts .pill,${S} .link,${S} .chip,${S} .seg2 button,${S} .sgadd .tilt,${S} .ad-big,${S} .ad-pill,${S} .sheet .ghost,${S} .sheet [data-introplay],${S} .cal-f button,${S} .jw-in button{font-weight:var(--dz-wb)}
+${S} .ad-cap,${S} .ad-h,${S} .caf-gh,${S} .sheet .set-grp,${S} .fld>span,${S} .fld legend{font-weight:500}
+${S} .sgt .l,${S} #view .sgt.big .l{font-weight:400!important}
+${S} #view .sgt.big .v{font-weight:500!important}
+${S} .tabs button{font-weight:500}
+/* ---- the bar over the scene ---- */
+${S}:not(.sg-over) #top .ib{background:var(--dz-ib)!important;color:var(--dz-ib-ink);box-shadow:var(--dz-ib-sh)!important}
+${S}:not(.sg-over) #top .av{background:var(--dz-av);color:var(--dz-av-ink)}
+${S} .av{background:var(--dz-av);color:var(--dz-av-ink);font-weight:600}
+${S}.sg-over #top .ib{box-shadow:var(--dz-raise-s)!important}
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:var(--dz-top-ink)!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:var(--dz-top-sub)!important}
+${S} .badge{font-weight:600;color:var(--accent-ink)}
+${S} .sgpill{background:var(--dz-pill);color:var(--dz-pill-ink);font-weight:500;min-height:44px;box-shadow:var(--dz-pill-sh)}
+${S} .sgpill b{background:var(--dz-pillb);color:var(--dz-pillb-ink);font-weight:600}
+/* ---- dock ---- */
+${S} .tabs{background:var(--bar);box-shadow:var(--dz-bar-sh)!important}
+${S} .tabs .ind,${S} .tabs .ind.lens{background:var(--dz-ind);box-shadow:var(--dz-ind-sh)}
+${S} .tabs button{color:var(--bar-ink)}
+${S} .tabs button.on,${S} .tabs button.under{color:var(--dz-ind-ink)!important}
+${S} .tabs.lensing button.on{color:var(--bar-ink)!important}
+${S} .tabs .ind.lens .lmag,${S} .tabs .ind.lens .lmag *{color:var(--dz-ind-ink)!important}
+${S} .fab{background:var(--dz-fab)!important;color:var(--dz-fab-ink)!important;box-shadow:var(--dz-fab-sh)}
+${S} .fab svg{stroke:var(--dz-fab-ink)}
+/* ---- buttons and fields ---- */
+${S} .primary{box-shadow:var(--dz-btn-sh)}
+${S} .secondary,${S} .sheet .ghost,${S} .sheet [data-introplay],${S} .x{box-shadow:var(--dz-raise-s)}
+${S} input,${S} textarea,${S} select,${S} .caf-at input,${S} .caf-er input{box-shadow:var(--dz-well)!important}
+${S} input:focus,${S} textarea:focus{box-shadow:inset 0 0 0 2px var(--dz-focus)!important}
+${S} :focus-visible{outline-color:var(--dz-focus)}
+${S} .qbar{box-shadow:var(--dz-well)}
+${S} .qbar input{box-shadow:none!important}
+${S} .sheet .navrow .ico,${S} .sgadd .tilt .ico{background:var(--bg)}
+${S} .dzr,${S} .dzo{box-shadow:var(--dz-raise-s)}
+${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--dz-focus)}
+
+/* ---- the + sheet: icon chips take the palette, not a rainbow ---- */
+${S} .ad-big .ad-i{background:var(--dz-chip);color:var(--dz-chip-ink);box-shadow:inset 0 1px 0 rgb(255 255 255 / .22),0 5px 9px -6px rgb(0 0 0 / .6)}
+${S} .ad-pill .ad-i{color:var(--ink2);background:var(--bg)}
+${S} .ad-h i{background:var(--muted)}
+/* ---- calendar and data marks: one palette ---- */
+${S} .mgrid .mc .dots i{background:var(--muted)}
+${S} .mgrid .mc .dots i.due{background:var(--accent)}
+${S} .wk .blk{background:color-mix(in srgb,var(--c1,var(--muted)) 14%,var(--surface2))!important;border-left-color:color-mix(in srgb,var(--c1,var(--muted)) 45%,var(--muted))}
+${S} .cg-m.bed path{stroke:var(--muted)}${S} .cg-m.bed text{fill:var(--muted)}${S} .cg-z circle{fill:var(--surface2)}${S} .cg-as{color:var(--muted)}
+${S} .cg-m.rdy path{stroke:var(--good)}${S} .cg-m.rdy text{fill:var(--good)}
+${S} .cg-l,${S} .cg-l.hot{stroke:var(--accent)}${S} .cg-dot{fill:var(--accent)}${S} .cg-wired{fill:var(--accent)}
+${S} .caf-di{background:var(--bg);color:var(--ink2)}${S} .caf-rc svg{color:var(--muted)}
+${S} .caf-l button[aria-pressed="true"]{background:var(--line)}
+${S} .hicog button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+${S} .toast{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;font-weight:500;box-shadow:0 1px 2px rgb(0 0 0 / .3),0 12px 28px -10px rgb(0 0 0 / .6)!important;border:0!important}
+${S} :is(.chip,.pill,.link,.ib,.av,.primary,.secondary,.tile,.habit,.dl,.folder,.day,.sgt,.tilt,li.rmd){transition-timing-function:cubic-bezier(.2,.8,.2,1)}
+${S} .mgrid .mc.on,${S} .wk-head .wd.on{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;box-shadow:var(--dz-sel-sh)!important}
+${S} .mgrid .mc.on b,${S} .wk-head .wd.on b,${S} .wd.on.today b,${S} .wd.on span{color:var(--dz-sel-ink)!important}
+${S} .hero:has(>.a3d) .lead,${S} .hero.hasph .lead{max-width:52%!important}
+${S} #tryNext{color:var(--accent-ink)!important;font-weight:var(--dz-wb)!important}
+${S} .wd i.has{color:var(--accent-ink)}
+${S} .dzc{color:var(--ink)}
+${S} .cw-b{background:var(--line)}
+
+${S} .olive-art{position:absolute;left:0;right:0;bottom:0;height:300px;pointer-events:none}
+${S} .olive-art svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+${S} .olive-art .a{fill:#4C4D37}${S} .olive-art .b{fill:#5A5A40}${S} .olive-art .c{fill:#6B694A}${S} .olive-art .lamp{fill:#EFE8D2;transform-box:fill-box;transform-origin:center}
+${S} .olive-art .cord{stroke:rgb(239 232 210 / .5);stroke-width:1}
+${S} #sgx .olive-xbg{position:absolute;inset:0;background:#3C3D2B}
+${S} #sgx .olive-xs{position:absolute;left:0;right:0;overflow:hidden}
+${S} #sgx .olive-xp{position:absolute;left:0;right:0;bottom:0;background:#2A2B1F;border-radius:32px 32px 0 0;box-shadow:inset 0 1px 0 rgb(242 238 224 / .075)}
+/* cream is the control colour here: main actions are cream, brass marks what is live */
+${S} .primary,${S} .pill.light,${S} .hero .pill.light,${S} .hero[class*=" h-"]:not(.h-today) .pill.light{background:#DDB56A!important;color:#23241A!important}
+${S} .hero .ts-grid>button,${S} .hero .ts-grid>div{background:var(--paper-2)!important;color:var(--paper-ink)}
+</style>`);
+}
+
+/* design: orchid
+   A dark room with light coming in at the edge: near-black plum surfaces separated by hairlines, a thin geometric face,
+   an orchid accent with amber for progress. The backdrop is an orchid-to-amber wash over the week drawn as seven rings. */
+{
+const P=dzSel('orchid')+'[data-design]';
+/* the week as rings: days behind us are closed, today fills with the day, the rest wait */
+function orchidWeek(){
+  const d=new Date(),wd=(d.getDay()+6)%7,C=2*Math.PI*15,f=Math.max(.04,Math.min(1,(d.getHours()*60+d.getMinutes())/1440));let s='';
+  for(let i=0;i<7;i++){const x=new Date(d);x.setDate(d.getDate()-wd+i);const st=i<wd?'past':i===wd?'now':'next';
+    s+=`<span class="orchid-d ${st}"><small>${'MTWTFSS'[i]}</small><span class="orchid-r"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" class="t"/>${st==='now'?`<circle cx="18" cy="18" r="15" class="a" stroke-dasharray="${(C*f).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 18 18)"/>`:''}</svg><b>${x.getDate()}</b></span></span>`}
+  return`<div class="orchid-week" aria-hidden="true">${s}</div>`}
+const orchidSky=`<div class="orchid-sky" aria-hidden="true"><i class="orchid-w1"></i><i class="orchid-w2"></i><i class="orchid-w3"></i></div>`;
+DESIGNS.orchid={
+  name:'Orchid',note:'Near-black plum, orchid and amber light, thin type',chrome:'#0F0C11',
+  sw:['#0F0C11','#2A2130','#E79BDD','#F6EFF4'],
+  scene(k){return dzScene(k,orchidSky+orchidWeek())},
+  /* the opening: the room is dark, a band of orchid light crosses it with amber behind, the day is set in thin type, then the light settles into the top of the page */
+  intro(el,api){
+    const still=(typeof noMotion==='function'&&noMotion())||matchMedia('(prefers-reduced-motion:reduce)').matches,OUT='cubic-bezier(.2,.8,.2,1)',IO='cubic-bezier(.55,0,.2,1)';
+    const d=new Date(),W=api.W,H=api.H,S=Math.max(W,H)*1.25;
+    el.innerHTML=`<div class="orchid-cv"></div><i class="orchid-x1"></i><i class="orchid-x2"></i><div class="orchid-tx"><span><i>${esc(d.toLocaleDateString('en-US',{weekday:'long'}))}</i></span><span><i>${d.getDate()} ${esc(d.toLocaleDateString('en-US',{month:'long'}))}</i></span></div><div class="orchid-ln"></div>`;
+    const [cv,x1,x2,tx,ln]=el.children;
+    if(still){api.reveal(0);api.A(el,[{opacity:1},{opacity:0}],{duration:280,delay:120,fill:'forwards'});return 420}
+    [x1,x2].forEach(n=>{n.style.width=n.style.height=S+'px';n.style.left=(W-S)/2+'px';n.style.top=(H-S)/2+'px'});
+    /* the words stand where the page keeps its headline, so the handover is light changing, not text moving */
+    const hd=document.querySelector('#view .sghd'),hr=hd&&hd.getBoundingClientRect(),on=hr&&hr.width&&hr.top>20&&hr.top<H*.5;
+    tx.style.left=(on?hr.left:18)+'px';tx.style.top=(on?hr.top:H*.3)+'px';
+    ln.style.left=(on?hr.left:18)+'px';ln.style.top=((on?hr.top:H*.3)-18)+'px';
+    const T=1380;
+    api.A(x1,[{transform:`translate(${W*.9}px,${-H*.55}px) scale(.8)`,opacity:0},{transform:`translate(${W*.1}px,${-H*.12}px) scale(1)`,opacity:.9,offset:.55},{transform:`translate(${W*.42}px,${-H*.52}px) scale(.82)`,opacity:.85}],{duration:T+420,easing:IO,fill:'both'});
+    api.A(x2,[{transform:`translate(${-W*.9}px,${H*.6}px) scale(.7)`,opacity:0},{transform:`translate(${W*.25}px,${H*.3}px) scale(.9)`,opacity:.7,offset:.6},{transform:`translate(${W*.62}px,${-H*.22}px) scale(.6)`,opacity:.5}],{duration:T+420,delay:80,easing:IO,fill:'both'});
+    api.A(ln,[{transform:'scaleX(0)',opacity:0},{transform:'scaleX(1)',opacity:1}],{duration:700,delay:260,easing:OUT,fill:'both'});
+    [...tx.querySelectorAll('i')].forEach((n,i)=>api.A(n,[{transform:'translateY(105%)'},{transform:'none'}],{duration:720,delay:340+i*90,easing:OUT,fill:'both'}));
+    api.A(cv,[{opacity:1},{opacity:0}],{duration:460,delay:T,easing:'ease-out',fill:'forwards'});
+    [x1,x2,ln].forEach(n=>api.A(n,[{opacity:1},{opacity:0}],{duration:380,delay:T+120,easing:'ease-out',fill:'forwards',composite:'accumulate'}));
+    /* the words leave upward as the page's own headline rolls in from below */
+    [...tx.querySelectorAll('i')].forEach((n,i)=>api.A(n,[{transform:'none'},{transform:'translateY(-110%)'}],{duration:420,delay:T+20+i*60,easing:'cubic-bezier(.5,0,.75,.4)',fill:'forwards'}));
+    api.A(el,[{opacity:1},{opacity:0}],{duration:300,delay:T+260,fill:'forwards'});
+    api.reveal(T+40);
+    return T+580}
+};
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-orchid">
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@200..600&display=swap');
+${P}{
+  --bg:#0F0C11; --surface:#1A151D; --surface2:#28202C; --line:rgb(255 238 250 / .085); --ink:#F6EFF4; --ink2:#DFD4DC; --muted:#B9ADB8;
+  --accent:#E79BDD; --accent-ink:#1E0F1D;
+  --paper:#211A25; --paper-ink:#F6EFF4; --paper-sub:#BDB1BC; --paper-2:#322838; --paper-line:rgb(255 238 250 / .1);
+  --ptile:#120E14; --ptile-ink:#F6EFF4; --ptile-sub:#AEA2AD;
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --bar:#1D1621; --bar-ink:#AEA2AD; --late:#FFA090; --soon:#F6B880; --good:#93D8A6;
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:#1A151D; --pf2:#1A151D; --pin:#28202C; --pin2:#28202C; --pedge:transparent; --pedge2:transparent;
+  --sh0:#0F0C11; --sh1:#0F0C11; --sh2:#0F0C11; --sh3:#0F0C11;
+  --sgf:'Outfit',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Inter',system-ui,'Segoe UI',Roboto,sans-serif;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  --orchid-amber:#F6B880; --orchid-pale:#F3E3EE; --orchid-deep:#9C2F88;
+  --orchid-edge:inset 0 1px 0 rgb(255 238 250 / .075),inset 0 0 0 1px rgb(255 238 250 / .045);
+  --orchid-ib:#1D1621; --orchid-ib-ink:#F6EFF4; --orchid-ib-sh:inset 0 1px 0 rgb(255 238 250 / .1),inset 0 0 0 1px rgb(255 238 250 / .06); --orchid-av:#F3E3EE; --orchid-av-ink:#1E0F1D;
+  --orchid-hd:#FBF5F9; --orchid-hd2:#E6D6E1; --orchid-hd3:#E6D6E1; --orchid-on-sub:#5E4C5B; --orchid-solid:#F3E3EE; --orchid-solid-ink:#1E0F1D;
+  --orchid-pill:#1D1621; --orchid-pill-ink:#F6EFF4; --orchid-pillb:#F6B880; --orchid-pillb-ink:#1E0F1D;
+  --orchid-bar-sh:inset 0 1px 0 rgb(255 238 250 / .09),inset 0 0 0 1px rgb(255 238 250 / .05),0 16px 30px -12px rgb(0 0 0 / .7);
+  --orchid-ind:#F3E3EE; --orchid-ind-ink:#1E0F1D;
+  --orchid-fab-sh:inset 0 1px 0 rgb(255 255 255 / .4),0 1px 2px rgb(0 0 0 / .4),0 16px 26px -12px rgb(0 0 0 / .75);
+  --orchid-kc:#E79BDD; --orchid-kc-ink:#1E0F1D; --orchid-kc-sub:rgb(30 15 29 / .84); --orchid-kc-track:rgb(30 15 29 / .16);
+  --orchid-sheet:#17121A; --orchid-sheet-sh:inset 0 1px 0 rgb(255 238 250 / .1); --orchid-scrim:rgb(6 4 8 / .68); --orchid-grab:rgb(255 238 250 / .24);
+  --orchid-toast:#F3E3EE; --orchid-toast-ink:#1E0F1D; --orchid-toast-sh:0 14px 26px -12px rgb(0 0 0 / .7); --orchid-toast-btn:rgb(30 15 29 / .12);
+  --orchid-urgent:#FF7A68; --orchid-urgent-text:#FFA090; --orchid-urgent-on:#1E0F1D; --orchid-high:#F6B880; --orchid-high-text:#F6B880; --orchid-low:#9FA6C8; --orchid-low-text:#B4BAD8;
+  --orchid-caf:#F6B880; --orchid-caf-text:#F6B880;
+  --orchid-shade:rgb(8 6 9 / .6);
+  color-scheme:dark;
+}
+/* ---- shared plumbing: every colour the Signal sheet hard-codes is re-pointed at this design's own values ---- */
+${P},${P} body{background:var(--bg)!important}
+${P} #boot0{background:var(--bg)!important;color:var(--bg)!important}
+${P} .sgscene.dz{background:var(--orchid-scene,var(--bg))}
+${P} #top .ib,${P}:not(.sg-over) #top .ib{background:var(--orchid-ib)!important;color:var(--orchid-ib-ink)!important;box-shadow:var(--orchid-ib-sh)!important}
+${P} #top .av,${P}:not(.sg-over) #top .av{background:var(--orchid-av);color:var(--orchid-av-ink);box-shadow:var(--orchid-ib-sh)}
+${P}:not(.sg-over) #top .hello h1,${P}:not(.sg-over) #top .hello h1 em{color:var(--orchid-hd)!important}
+${P}:not(.sg-over) #top .hello .cap,${P}:not(.sg-over) #top .hello h1 .hl1{color:var(--orchid-hd3,var(--orchid-hd2))!important}
+${P}.sg-over #top .hello h1,${P}.sg-over #top .hello h1 em{color:var(--orchid-page-ink,var(--ink))!important}
+${P}.sg-over #top .hello .cap,${P}.sg-over #top .hello h1 .hl1{color:var(--orchid-page-sub,var(--muted))!important}
+${P} .sghd .sgl>i{color:var(--orchid-hd);text-shadow:none}
+${P} .sghd .sgl.sg2>i{color:var(--orchid-hd2)}
+${P} .sgpill{background:var(--orchid-pill);color:var(--orchid-pill-ink);height:44px;-webkit-backdrop-filter:none;backdrop-filter:none}
+${P} .sgpill b{background:var(--orchid-pillb);color:var(--orchid-pillb-ink)}
+${P} .badge{background:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 2px var(--bg)!important}
+${P} .tabs{background:var(--bar);box-shadow:var(--orchid-bar-sh)!important}
+${P} .tabs .ind,${P} .tabs .ind.lens{background:var(--orchid-ind);box-shadow:var(--orchid-ind-sh,none)}
+${P} .tabs button{color:var(--bar-ink)}
+${P} .tabs button.on,${P} .tabs button.under{color:var(--orchid-ind-ink)!important}
+${P} .tabs.lensing button.on{color:var(--bar-ink)!important}
+${P} .tabs .ind.lens .lmag,${P} .tabs .ind.lens .lmag *{color:var(--orchid-ind-ink)!important}
+${P} .fab{background:var(--accent)!important;color:var(--accent-ink)!important;box-shadow:var(--orchid-fab-sh)!important}
+${P} .sgt.kc{background:var(--orchid-kc);color:var(--orchid-kc-ink)}
+${P} .sgt.kc .l{color:var(--orchid-kc-sub)}
+${P} .sgt.kc .sgbar{background:var(--orchid-kc-track)}
+${P} .sgt.kc .sgbar i{background:var(--orchid-kc-ink)}
+${P} .hero .pill.light,${P} .hero .pill.light *{color:var(--accent-ink)!important}
+${P} .fdw-d.on{color:var(--accent-ink)!important}
+${P} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${P} .sgt:not(.big):not(.kc),${P} .chip:not(.on),${P} .link{box-shadow:var(--orchid-edge)!important}
+${P} .sheet{background:var(--orchid-sheet)!important;box-shadow:var(--orchid-sheet-sh,none)}
+${P} .wrap .scrim{background:var(--orchid-scrim)}
+${P} .grab,${P} .sgcap i{background:var(--orchid-grab)}
+${P} .toast{background:var(--orchid-toast)!important;color:var(--orchid-toast-ink)!important;box-shadow:var(--orchid-toast-sh,none)!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+${P} .toast.act button{background:var(--orchid-toast-btn);color:inherit}
+${P} .dzr{background:var(--orchid-row,var(--surface2));color:var(--orchid-row-ink,var(--ink));box-shadow:var(--orchid-edge)}
+${P} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--orchid-sel,var(--accent))}
+${P} .dzc{color:var(--orchid-acc-text,var(--accent))}
+${P} .dzo{background:var(--orchid-row,var(--surface2));color:var(--orchid-row-ink,var(--ink));box-shadow:var(--orchid-edge)}
+${P} :focus-visible{outline-color:var(--orchid-sel,var(--accent))}
+/* reminder levels and the caffeine curve, in this palette */
+${P} ul.rml>li.rmd.lv-Urgent{background:linear-gradient(90deg,color-mix(in srgb,var(--orchid-urgent) 16%,transparent),transparent 70%)!important;box-shadow:inset 4px 0 0 var(--orchid-urgent)!important}
+${P} ul.rml>li.rmd.lv-Urgent .rt{color:var(--orchid-urgent-text)}
+${P} ul.rml>li.rmd.lv-Urgent .rm-m b.lvt{background:var(--orchid-urgent);color:var(--orchid-urgent-on)!important}
+${P} ul.rml>li.rmd.lv-High{box-shadow:inset 3px 0 0 var(--orchid-high)!important}
+${P} ul.rml>li.rmd.lv-Low{box-shadow:inset 3px 0 0 var(--orchid-low)!important}
+${P} .lv-Urgent{--imp:var(--orchid-urgent-text)}${P} .lv-High{--imp:var(--orchid-high-text)}${P} .lv-Low{--imp:var(--orchid-low-text)}
+${P} li.row.lvr:not(.rmd).lv-Urgent{box-shadow:inset 5px 0 0 var(--orchid-urgent)!important;background:linear-gradient(90deg,color-mix(in srgb,var(--orchid-urgent) 14%,transparent),transparent 55%)!important}
+${P} li.row.lvr:not(.rmd).lv-High{box-shadow:inset 4px 0 0 var(--orchid-high)!important}
+${P} li.row.lvr:not(.rmd).lv-Low{box-shadow:inset 3px 0 0 var(--orchid-low)!important}
+${P} .lvpick .sw-Low{--lc:var(--orchid-low-text)}${P} .lvpick .sw-High{--lc:var(--orchid-high-text)}${P} .lvpick .sw-Urgent{--lc:var(--orchid-urgent-text)}
+${P} .lvpick .sw-Urgent[aria-pressed="true"]{background:var(--orchid-urgent);color:var(--orchid-urgent-on)}
+${P} .cg-l{stroke:var(--orchid-caf)}${P} .cg-l.hot{stroke:var(--orchid-urgent)}${P} .cg-wired{fill:var(--orchid-urgent)}
+${P} .cg-dot{fill:var(--orchid-caf);stroke:var(--surface)}
+${P} .cg-m.rdy path{stroke:var(--good)}${P} .cg-m.rdy text{fill:var(--good)}
+${P} .cg-m.bed path{stroke:var(--orchid-low-text)}${P} .cg-m.bed text{fill:var(--orchid-low-text)}
+${P} .cg-z circle{fill:var(--orchid-low-text)}${P} .cg-z svg path{fill:var(--surface)}
+${P} .cg-as{color:var(--orchid-low-text)}
+${P} .caf-di{background:color-mix(in srgb,var(--orchid-caf) 18%,transparent);color:var(--orchid-caf-text)}
+${P} .caf-rc svg{color:var(--orchid-caf-text)}
+${P} .caf-l button[aria-pressed="true"]{background:color-mix(in srgb,var(--orchid-caf) 16%,transparent)}
+${P} .wd i.has{color:var(--accent-ink)}
+${P} .wd.on span{color:var(--orchid-on-sub)}
+${P} .ilq{background:var(--orchid-urgent);color:var(--orchid-urgent-on);box-shadow:none}
+${P} .jw-in button{background:var(--orchid-solid);color:var(--orchid-solid-ink);box-shadow:none}
+${P} #tryNext{color:var(--accent-ink)!important}
+${P} body::before{background:linear-gradient(to bottom,var(--orchid-shade),transparent)!important}
+${P} .nbrail{background:var(--bar);color:var(--bar-ink);box-shadow:var(--orchid-bar-sh)}
+/* ---- type: thin and open. Size carries the hierarchy, weight stays between 300 and 500 ---- */
+${P} body{font-weight:400;letter-spacing:.002em}
+${P} .sgl>i,${P} .sghd .sgl>i{font-size:clamp(40px,12.6vw,52px);font-weight:300;letter-spacing:-.03em;line-height:1.04}
+${P} h2,${P} :is(#top,#view) h2{font-weight:400;font-size:22px;letter-spacing:-.015em}
+${P} h3{font-weight:400;font-size:26px;letter-spacing:-.02em}
+${P} .card h4,${P} h4{font-weight:500;letter-spacing:-.005em}
+${P} .rt,${P} ul.rml>li.rmd .rt,${P} .dl-t,${P} .sheet .navrow .t,${P} .dzn b,${P} .dzo b,${P} .habit b,${P} .mot b{font-weight:500;letter-spacing:0}
+${P} .primary,${P} .secondary,${P} .pill,${P} .sgbento .sgacts .pill,${P} .chip,${P} .link,${P} .seg2 button,${P} .sgadd .tilt,${P} .ad-big,${P} .ad-pill,${P} .cal-f button,${P} .sgpill{font-weight:500;letter-spacing:.005em}
+${P} .av,${P} .badge,${P} .sgpill b{font-weight:500}
+${P}[data-ltab="today"] #top .hello h1 em{font-weight:500}${P}[data-ltab="today"] #top .hello h1 .hl1{font-weight:400}
+${P}[data-ltab]:not([data-ltab="today"]) #top .hello h1{font-weight:500!important}
+${P} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:300!important;letter-spacing:-.02em!important}
+${P} #view .sgt.big .n,${P} #view .sgt.kc .n{font-family:var(--sgf)!important;font-weight:300!important;letter-spacing:-.03em!important}
+${P} #view .sgt.big .n{font-size:52px!important}
+${P} #view .sgt.big:not(.wk) .n{font-size:58px!important}
+${P} .sgt.kc .n{font-size:36px}
+${P} .sgt .n{font-size:28px}${P} .sgt.s .n{font-size:25px}
+${P} .hero .big,${P} .hero[class*=" h-"] .big{font-weight:200!important;font-size:68px}
+${P} .wnum{font-weight:200!important}
+${P} .tabs button{font-weight:500}
+${P} .ad-cap,${P} .ad-h,${P} .caf-gh,${P} .sgah{font-weight:500}
+${P} b,${P} strong{font-weight:500}
+/* ---- the backdrop ---- */
+${P} .orchid-sky{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#120D14,#0F0C11)}
+${P} .orchid-sky i{position:absolute;border-radius:50%}
+${P} .orchid-sky::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(15 12 17 / 0) 38%,rgb(15 12 17 / .5) 78%,rgb(15 12 17 / .62))}
+${P} .orchid-w1{width:560px;height:560px;right:-250px;top:-290px;background:radial-gradient(closest-side,rgb(214 96 196 / .95),rgb(190 78 174 / .6) 38%,rgb(150 56 140 / .22) 68%,rgb(150 56 140 / 0))}
+${P} .orchid-w2{width:440px;height:440px;right:-230px;top:60px;background:radial-gradient(closest-side,rgb(246 176 112 / .44),rgb(240 150 96 / .24) 42%,rgb(240 150 96 / .07) 72%,rgb(240 150 96 / 0))}
+${P} .orchid-w3{width:520px;height:520px;left:-300px;top:40px;background:radial-gradient(closest-side,rgb(120 52 124 / .34),rgb(120 52 124 / .12) 55%,rgb(120 52 124 / 0))}
+${P} .sgscene[data-k="plan"] .orchid-w1{right:auto;left:-260px;top:-300px}
+${P} .sgscene[data-k="plan"] .orchid-w2{right:-260px;top:-150px}
+${P} .sgscene[data-k="plan"] .orchid-w3{left:auto;right:-320px;top:80px}
+${P} .sgscene[data-k="work"] .orchid-w1{right:-300px;top:-200px}
+${P} .sgscene[data-k="work"] .orchid-w2{right:auto;left:-280px;top:20px}
+${P} .sgscene[data-k="health"] .orchid-w1{right:-120px;top:-380px}
+${P} .sgscene[data-k="health"] .orchid-w2{right:-260px;top:-20px}
+${P} .sgscene[data-k="mind"] .orchid-w1{right:auto;left:-120px;top:-400px}
+${P} .sgscene[data-k="mind"] .orchid-w2{right:-240px;top:40px;opacity:.7}
+${P} .orchid-week{position:absolute;left:18px;right:18px;bottom:52px;display:grid;grid-template-columns:repeat(7,1fr);justify-items:center}
+${P} .orchid-d{display:grid;justify-items:center;gap:7px}
+${P} .orchid-d small{font:400 12px/1 var(--sgf);color:#FBF5F9}
+${P} .orchid-r{position:relative;width:38px;height:38px;display:grid;place-items:center}
+${P} .orchid-r svg{position:absolute;inset:0;width:100%;height:100%}
+${P} .orchid-r circle{fill:none;stroke-width:1.5}
+${P} .orchid-r .t{stroke:rgb(255 240 250 / .26)}
+${P} .orchid-d.past .t{stroke:rgb(255 240 250 / .7)}
+${P} .orchid-d.now .t{stroke:rgb(255 240 250 / .3)}
+${P} .orchid-r .a{stroke:#F6B880;stroke-width:2.5;stroke-linecap:round}
+${P} .orchid-r b{position:relative;font:400 13px/1 var(--sgf);color:#FBF5F9;font-variant-numeric:tabular-nums}
+${P} .orchid-d.now b{color:#FFFFFF;font-weight:500}
+${P} .sgscene[data-k="today"] .orchid-week{bottom:54px}
+${P}:not([data-lay="port"]) .orchid-week,${P}:not([data-lay="port"]) .sgscene[data-k="today"] .orchid-week{left:auto;right:28px;width:min(420px,48%);bottom:26px}
+@supports (animation-timeline:scroll()){
+  ${P} .orchid-sky{animation:sgp34 linear both;animation-timeline:--sg;animation-range:0 460px}
+  ${P} .orchid-week{animation:sgp10 linear both;animation-timeline:--sg;animation-range:0 460px}
+}
+${P}[data-motion="off"] :is(.orchid-sky,.orchid-week){animation:none}
+@media (prefers-reduced-motion:reduce){${P} :is(.orchid-sky,.orchid-week){animation:none}}
+${P} .sgcap{box-shadow:inset 0 1px 0 rgb(255 238 250 / .1)}
+/* ---- surfaces: three steps of plum, a hairline of light on the top edge of each ---- */
+${P} .hero,${P} .hero[class*=" h-"],${P} .journ-hero{box-shadow:inset 0 1px 0 rgb(255 238 250 / .1),inset 0 0 0 1px rgb(255 238 250 / .05)}
+${P} .sgt.big{background:#F3E3EE;--paper-ink:#1E0F1D;--paper-sub:#5E4C5B;--paper-2:#E2CEDD;--paper-line:rgb(30 15 29 / .14);--late:#9E2A12;color:#1E0F1D}
+${P} .sgt.big .sgring .a,${P} .sgt.big .sgwk .d.on .bar{stroke:#9C2F88;background:#9C2F88}
+${P} .sgt.big .sgring .a{background:none}
+${P} .sgbar{background:rgb(255 238 250 / .1)}
+${P} .sgbar i{background:#F6B880}
+${P} .sgbento .sgacts .pill.light{background:#F3E3EE!important;color:#1E0F1D!important}
+${P} .sgbento .sgacts .pill.glassy{box-shadow:var(--orchid-edge)!important}
+${P} .chip.on,${P} .chip[aria-pressed="true"],${P} .seg2 button[aria-pressed="true"],${P} .folder.on,${P} .day.on{background:#F3E3EE!important;color:#1E0F1D!important}
+${P} .seg2{box-shadow:inset 0 0 0 1px rgb(255 238 250 / .05)}
+${P} input,${P} textarea,${P} select{box-shadow:inset 0 0 0 1px rgb(255 238 250 / .07)!important}
+${P} input::placeholder,${P} textarea::placeholder{color:#A99CA8;opacity:1}
+${P} input:focus,${P} textarea:focus{box-shadow:inset 0 0 0 1.5px #E79BDD!important}
+${P} .primary{box-shadow:inset 0 1px 0 rgb(255 255 255 / .35),0 12px 22px -14px rgb(0 0 0 / .8)}
+${P} .secondary,${P} .sheet .ghost,${P} .sheet [data-introplay],${P} .x{box-shadow:var(--orchid-edge)}
+${P} .chk i{border-width:1.5px;border-color:rgb(255 238 250 / .42)}
+${P} .chk.on i{background:#E79BDD;border-color:#E79BDD;color:#1E0F1D}
+${P} .dl-bar i{background:#F6B880!important}
+${P} #view .habit .hring{background:radial-gradient(closest-side,var(--surface) 84%,transparent 85% 100%),conic-gradient(#F6B880 var(--p),var(--surface2) 0)}
+${P} .mot .mi,${P} .qbi{color:#F6B880}
+${P} .cal-f button:last-child i{background:#F6B880!important}
+${P} .tip{background:#F3E3EE;color:#1E0F1D}
+/* ---- sheets ---- */
+${P} .sheet .navrow .ico,${P} .sgadd .tilt .ico{background:#120E14}
+${P} .ad-big{box-shadow:inset 0 1px 0 rgb(255 238 250 / .12),inset 0 0 0 1px rgb(255 238 250 / .05),0 1px 2px rgb(0 0 0 / .3),0 12px 22px -14px rgb(0 0 0 / .8)}
+${P} .ad-pill .ad-i{background:#120E14;color:color-mix(in srgb,var(--ac) 70%,#fff)}
+/* ---- calendar ---- */
+${P} .wk.card-s{background:var(--surface)!important}
+${P} .wk .blk{color:#F6EFF4!important}
+${P} .mgrid .mc.on,${P} .wk-head .wd.on{background:#F3E3EE;color:#1E0F1D}
+${P} .mgrid .mc.on b,${P} .wk-head .wd.on b{color:#1E0F1D!important}
+/* ---- the opening ---- */
+${P} #sgx .orchid-cv{position:absolute;inset:0;background:#0F0C11}
+${P} #sgx .orchid-x1,${P} #sgx .orchid-x2{position:absolute;border-radius:50%;will-change:transform,opacity}
+${P} #sgx .orchid-x1{background:radial-gradient(closest-side,rgb(214 96 196 / .95),rgb(190 78 174 / .55) 38%,rgb(150 56 140 / .2) 68%,rgb(150 56 140 / 0))}
+${P} #sgx .orchid-x2{background:radial-gradient(closest-side,rgb(246 176 112 / .8),rgb(240 150 96 / .4) 42%,rgb(240 150 96 / .1) 72%,rgb(240 150 96 / 0))}
+${P} #sgx .orchid-tx{position:absolute;color:#FBF5F9}
+${P} #sgx .orchid-tx span{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+${P} #sgx .orchid-tx i{display:block;font:300 clamp(40px,12.6vw,52px)/1.04 var(--sgf);letter-spacing:-.03em;will-change:transform}
+${P} #sgx .orchid-tx span+span i{color:#E6D6E1}
+${P} #sgx .orchid-ln{position:absolute;width:56px;height:1.5px;background:#F6B880;transform-origin:left;will-change:transform,opacity}
+</style>`);
+}
+
+/* design: plum */
+{
+const S=dzSel('plum');
+const RR=[44,92,146,206,272],ANG={plan:132,work:58,health:104,mind:36};
+/* a dial: hairline rings, ticks on the second, and one orange dot that marks how far through the day it is */
+const dial=(k,W)=>{const cx=W*.74,cy=k==='today'?128:104;let a=ANG[k]||90;
+  if(k==='today'){const d=new Date();a=160-140*((d.getHours()*60+d.getMinutes())/1440)}
+  return{cx,cy,a}};
+const art=(k,W)=>{const {cx,cy,a}=dial(k,W),f=n=>n.toFixed(1),R=RR[1];
+  const tk=[...Array(48)].map((_,i)=>{const t=i/48*Math.PI*2,l=i%4?3:7;return`M${f(cx+Math.cos(t)*(R-l))},${f(cy+Math.sin(t)*(R-l))}L${f(cx+Math.cos(t)*R)},${f(cy+Math.sin(t)*R)}`}).join('');
+  return`<svg aria-hidden="true">${RR.map((r,i)=>`<circle class="r${i===1?' m':''}" cx="${f(cx)}" cy="${f(cy)}" r="${r}"/>`).join('')}<path class="tk" d="${tk}"/><g class="orb" style="transform-origin:${f(cx)}px ${f(cy)}px"><circle class="dot" cx="${f(cx+R)}" cy="${f(cy)}" r="6.5" transform="rotate(${f(a)} ${f(cx)} ${f(cy)})"/></g></svg>`};
+/* where the scene sits right now, so the opening can draw the same picture in the same place */
+const geo=()=>{let k='today';try{k=state.tab||'today'}catch(e){}const sc=document.querySelector('#view .sgscene'),r=sc&&sc.getBoundingClientRect(),ok=r&&r.height>120&&r.top>-6&&r.top<220;
+  let tb=62;try{tb=document.getElementById('top').offsetHeight||62}catch(e){}
+  return{k,top:ok?r.top:0,h:ok?r.height:(k==='today'?300:232)+tb,tb}};
+const still=()=>{try{return document.documentElement.dataset.motion==='off'||matchMedia('(prefers-reduced-motion:reduce)').matches}catch(e){return false}};
+DESIGNS.plum={name:'Plum',note:'Aubergine tiles, one orange dot',chrome:'#221A27',sw:['#2A2130','#483C50','#F08A4B','#F3EDF1'],
+  scene(k){return dzScene(k,`<div class="plum-art">${art(k,Math.min(innerWidth,1200))}</div>`)},
+  intro(el,api){const g=geo();
+    if(still()){el.innerHTML=`<div class="plum-xbg"></div>`;api.reveal(0);api.A(el,[{opacity:1},{opacity:0}],{duration:300,fill:'both'});return 320}
+    /* the dial draws itself from the centre out, and the dot swings round to the time of day */
+    const E='cubic-bezier(.2,.8,.2,1)';
+    el.innerHTML=`<div class="plum-xbg"></div><div class="plum-xs" style="top:${g.top}px;height:${g.h}px"><div class="plum-art" style="top:${g.tb}px">${art(g.k,api.W)}</div></div><div class="plum-xp" style="top:${g.top+g.h-34}px"></div>`;
+    [...el.querySelectorAll('circle.r')].forEach((n,i)=>api.A(n,[{opacity:0,transform:'scale(.72)'},{opacity:1,transform:'none'}],{duration:760,delay:120+i*110,easing:E,fill:'both'}));
+    api.A(el.querySelector('.tk'),[{opacity:0},{opacity:1}],{duration:500,delay:520,easing:'ease-out',fill:'both'});
+    api.A(el.querySelector('.orb'),[{opacity:0,transform:'rotate(-150deg)'},{opacity:1,offset:.25,transform:'rotate(-118deg)'},{opacity:1,transform:'none'}],{duration:1100,delay:420,easing:'cubic-bezier(.3,.7,.2,1)',fill:'both'});
+    api.reveal(1420);api.A(el,[{opacity:1},{opacity:0}],{duration:460,delay:1540,easing:'ease-out',fill:'both'});return 2020;}
+};
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-plum">
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@200..600&display=swap');
+${S}{
+  --bg:#2A2130; --surface:#3A2F41; --surface2:#483C50; --line:rgb(246 238 244 / .09); --ink:#F3EDF1; --ink2:#E0D7DE; --muted:#C4B8C3;
+  --accent:#F08A4B; --accent-ink:#231A28;
+  --paper:#55475D; --paper-ink:#F8F2F6; --paper-sub:#DAD0D9; --paper-2:#65566D; --paper-line:rgb(255 255 255 / .13);
+  --ptile:#3A2F41; --ptile-ink:#F3EDF1; --ptile-sub:#C4B8C3;
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --bar:#3A2F41; --bar-ink:#C4B8C3; --late:#FFA07E; --soon:#F5C084; --good:#A6D6AE;
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:#3A2F41; --pf2:#3A2F41; --pin:#483C50; --pin2:#483C50; --pedge:transparent; --pedge2:transparent;
+  --sh0:#2A2130; --sh1:#2A2130; --sh2:#2A2130; --sh3:#2A2130;
+  --sgf:'Jost',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text',system-ui,'Segoe UI',Roboto,sans-serif;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  color-scheme:dark;
+  --dz-hi:rgb(255 244 252 / .09);
+  --dz-raise:inset 0 1px 0 rgb(255 244 252 / .1),inset 0 0 0 1px rgb(255 244 252 / .035),0 1px 1px rgb(12 8 14 / .3),0 6px 10px -4px rgb(12 8 14 / .35),0 22px 30px -16px rgb(12 8 14 / .6);
+  --dz-flat:inset 0 1px 0 rgb(255 244 252 / .07),inset 0 0 0 1px rgb(255 244 252 / .035);
+  --dz-raise-s:inset 0 1px 0 rgb(255 244 252 / .1),inset 0 0 0 1px rgb(255 244 252 / .03),0 1px 1px rgb(12 8 14 / .3),0 5px 9px -5px rgb(12 8 14 / .5);
+  --dz-well:inset 0 1px 3px rgb(12 8 14 / .42),inset 0 0 0 1px rgb(255 244 252 / .03);
+  --dz-bar-sh:inset 0 1px 0 rgb(255 244 252 / .11),inset 0 0 0 1px rgb(255 244 252 / .04),0 1px 2px rgb(12 8 14 / .35),0 16px 30px -10px rgb(12 8 14 / .7);
+  --dz-raise-p:inset 0 1px 0 rgb(255 244 252 / .16),inset 0 0 0 1px rgb(255 244 252 / .04),0 1px 1px rgb(12 8 14 / .3),0 6px 10px -4px rgb(12 8 14 / .35),0 22px 30px -16px rgb(12 8 14 / .6);
+  --dz-raise-k:var(--dz-raise);
+  --dz-scene:#221A27; --dz-scrim:rgb(14 9 17 / .64);
+  --dz-top-ink:#F3EDF1; --dz-top-sub:rgb(243 237 241 / .72);
+  --dz-ib:#3A2F41; --dz-ib-ink:#F3EDF1; --dz-ib-sh:var(--dz-raise-s);
+  --dz-av:#55475D; --dz-av-ink:#F8F2F6;
+  --dz-pill:#3A2F41; --dz-pill-ink:#F3EDF1; --dz-pillb:#F08A4B; --dz-pillb-ink:#231A28; --dz-pill-sh:var(--dz-raise-s);
+  --dz-sel:#65566D; --dz-sel-ink:#FBF6F9; --dz-sel-sh:inset 0 1px 0 rgb(255 244 252 / .2),0 1px 1px rgb(12 8 14 / .3),0 6px 10px -6px rgb(12 8 14 / .55);
+  --dz-ind:#65566D; --dz-ind-ink:#FBF6F9; --dz-ind-sh:inset 0 1px 0 rgb(255 244 252 / .2),0 1px 2px rgb(12 8 14 / .35);
+  --dz-fab:#F08A4B; --dz-fab-ink:#231A28; --dz-fab-sh:inset 0 1px 0 rgb(255 255 255 / .3),0 1px 2px rgb(12 8 14 / .35),0 16px 28px -10px rgb(12 8 14 / .7);
+  --dz-btn-sh:inset 0 1px 0 rgb(255 255 255 / .28),0 1px 2px rgb(12 8 14 / .3),0 8px 14px -8px rgb(12 8 14 / .5);
+  --dz-kc:#3A2F41; --dz-kc-ink:#F3EDF1; --dz-kc-sub:#C4B8C3; --dz-kc-track:#2A2130; --dz-kc-bar:#F08A4B;
+  --dz-sel-ico:#2A2130; --dz-sel-ico-ink:#F3EDF1; --dz-plate:#FFA07E; --dz-focus:#F08A4B; --dz-chip:#65566D; --dz-chip-ink:#FBF6F9;
+  --dz-wh:200; --dz-th:-.02em; --dz-w2:400; --dz-t2:-.01em; --dz-wn:300; --dz-tn:-.01em; --dz-wb:500;
+}
+/* ---- surfaces that Signal pins per phone theme ---- */
+${S} .sheet{background:var(--surface);box-shadow:inset 0 1px 0 var(--dz-hi)}
+${S} .wrap .scrim{background:var(--dz-scrim)}
+${S} .sgscene.dz{background:var(--dz-scene)}
+${S} .sgcap{background:var(--bg);box-shadow:inset 0 1px 0 var(--dz-hi)}
+${S} .sgcap i,${S} .grab{background:color-mix(in srgb,var(--ink) 22%,transparent)}
+/* ---- depth: a surface step, a top highlight, a hairline and a soft neutral shadow ---- */
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${S} .sgt:not(.big):not(.kc),${S} .link,${S} .banner{box-shadow:var(--dz-raise)!important}
+${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.empty,.tcard,.link,.dl),${S} #view .sec[data-shade] .card-s :is(.card-s,.habit,.stat,.ts-tile,.hstat,.tchip){box-shadow:var(--dz-flat)!important}
+${S} .chip:not(.on),${S} .sgbento .sgacts .pill.glassy,${S} .sgt.nx{box-shadow:var(--dz-raise-s)!important}
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero,${S} .sgt.big{box-shadow:var(--dz-raise-p)!important}
+${S} .sgt.kc{background:var(--dz-kc);color:var(--dz-kc-ink);box-shadow:var(--dz-raise-k)!important}
+${S} .sgt.kc .l{color:var(--dz-kc-sub)}
+${S} .sgt.kc .sgbar{background:var(--dz-kc-track)}
+${S} .sgt.kc .sgbar i{background:var(--dz-kc-bar)}
+${S} .hero,${S} .hero[class*=" h-"],${S} .sgt.big{--late:var(--dz-plate)}
+${S} .hero .pill.light,${S} .hero .pill.light *{color:var(--accent-ink)!important}
+${S} .fdw-d.on{color:var(--accent-ink)!important}
+${S} .sgwk .bar{background:var(--paper-2)}
+${S} .sgwk .d.on .bar{background:var(--accent)}
+/* ---- selected things ---- */
+${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .jg-chips .chip[aria-pressed="true"],${S} .seg2 button[aria-pressed="true"],${S} .day.on,${S} .sgbento .sgacts .pill.light{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;box-shadow:var(--dz-sel-sh)!important}
+${S} #view .folder.on,${S} #view .folder.card-s.on{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;box-shadow:var(--dz-sel-sh)!important}
+${S} #view .folder.on b,${S} #view .folder.on .cap,${S} #view .folder.on span{color:var(--dz-sel-ink)!important}
+${S} #view .folder.on .ico,${S} .chip.on .ico{background:var(--dz-sel-ico)!important;color:var(--dz-sel-ico-ink)!important}
+${S} .day.on .cap{color:var(--dz-sel-ink)!important}
+${S} .chk.on i{background:var(--dz-sel);border-color:var(--dz-sel);color:var(--dz-sel-ink)}
+${S} .qbar button,${S} .jw-in button{background:var(--dz-sel);color:var(--dz-sel-ink)}
+${S} .tip{background:var(--dz-sel);color:var(--dz-sel-ink)}
+${S} .seg2{box-shadow:var(--dz-well)}
+/* ---- type ---- */
+${S} body{font-weight:400;letter-spacing:0}
+${S} .sgl>i,${S} .sghd .sgl>i{font-weight:var(--dz-wh)!important;letter-spacing:var(--dz-th);color:var(--dz-top-ink);text-shadow:none}
+${S} .sghd .sgl.sg2>i{color:var(--dz-top-sub)}
+${S} h2,${S} h3,${S} .card h4,${S} h4{font-weight:var(--dz-w2);letter-spacing:var(--dz-t2)}
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:var(--dz-wn)!important;letter-spacing:var(--dz-tn)!important}
+${S} #view .sgt.big .n,${S} #view .sgt.kc .n{font-family:var(--sgf)!important;font-weight:var(--dz-wn)!important;letter-spacing:var(--dz-tn)!important}
+${S} .hero .big,${S} .hero[class*=" h-"] .big{letter-spacing:var(--dz-tn)!important}
+${S} .rt,${S} .dl-t,${S} ul.rml>li.rmd .rt,${S} .habit b,${S} .mot b,${S} .sheet .navrow .t,${S} .dzn b,${S} .dzo b,${S} .caf-ln b,${S} .caf-dn b{font-weight:500}
+${S} .primary,${S} .secondary,${S} .pill,${S} .hero .pill,${S} .sgbento .sgacts .pill,${S} .link,${S} .chip,${S} .seg2 button,${S} .sgadd .tilt,${S} .ad-big,${S} .ad-pill,${S} .sheet .ghost,${S} .sheet [data-introplay],${S} .cal-f button,${S} .jw-in button{font-weight:var(--dz-wb)}
+${S} .ad-cap,${S} .ad-h,${S} .caf-gh,${S} .sheet .set-grp,${S} .fld>span,${S} .fld legend{font-weight:500}
+${S} .sgt .l,${S} #view .sgt.big .l{font-weight:400!important}
+${S} #view .sgt.big .v{font-weight:500!important}
+${S} .tabs button{font-weight:500}
+/* ---- the bar over the scene ---- */
+${S}:not(.sg-over) #top .ib{background:var(--dz-ib)!important;color:var(--dz-ib-ink);box-shadow:var(--dz-ib-sh)!important}
+${S}:not(.sg-over) #top .av{background:var(--dz-av);color:var(--dz-av-ink)}
+${S} .av{background:var(--dz-av);color:var(--dz-av-ink);font-weight:600}
+${S}.sg-over #top .ib{box-shadow:var(--dz-raise-s)!important}
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:var(--dz-top-ink)!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:var(--dz-top-sub)!important}
+${S} .badge{font-weight:600;color:var(--accent-ink)}
+${S} .sgpill{background:var(--dz-pill);color:var(--dz-pill-ink);font-weight:500;min-height:44px;box-shadow:var(--dz-pill-sh)}
+${S} .sgpill b{background:var(--dz-pillb);color:var(--dz-pillb-ink);font-weight:600}
+/* ---- dock ---- */
+${S} .tabs{background:var(--bar);box-shadow:var(--dz-bar-sh)!important}
+${S} .tabs .ind,${S} .tabs .ind.lens{background:var(--dz-ind);box-shadow:var(--dz-ind-sh)}
+${S} .tabs button{color:var(--bar-ink)}
+${S} .tabs button.on,${S} .tabs button.under{color:var(--dz-ind-ink)!important}
+${S} .tabs.lensing button.on{color:var(--bar-ink)!important}
+${S} .tabs .ind.lens .lmag,${S} .tabs .ind.lens .lmag *{color:var(--dz-ind-ink)!important}
+${S} .fab{background:var(--dz-fab)!important;color:var(--dz-fab-ink)!important;box-shadow:var(--dz-fab-sh)}
+${S} .fab svg{stroke:var(--dz-fab-ink)}
+/* ---- buttons and fields ---- */
+${S} .primary{box-shadow:var(--dz-btn-sh)}
+${S} .secondary,${S} .sheet .ghost,${S} .sheet [data-introplay],${S} .x{box-shadow:var(--dz-raise-s)}
+${S} input,${S} textarea,${S} select,${S} .caf-at input,${S} .caf-er input{box-shadow:var(--dz-well)!important}
+${S} input:focus,${S} textarea:focus{box-shadow:inset 0 0 0 2px var(--dz-focus)!important}
+${S} :focus-visible{outline-color:var(--dz-focus)}
+${S} .qbar{box-shadow:var(--dz-well)}
+${S} .qbar input{box-shadow:none!important}
+${S} .sheet .navrow .ico,${S} .sgadd .tilt .ico{background:var(--bg)}
+${S} .dzr,${S} .dzo{box-shadow:var(--dz-raise-s)}
+${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--dz-focus)}
+
+/* ---- the + sheet: icon chips take the palette, not a rainbow ---- */
+${S} .ad-big .ad-i{background:var(--dz-chip);color:var(--dz-chip-ink);box-shadow:inset 0 1px 0 rgb(255 255 255 / .22),0 5px 9px -6px rgb(0 0 0 / .6)}
+${S} .ad-pill .ad-i{color:var(--ink2);background:var(--bg)}
+${S} .ad-h i{background:var(--muted)}
+/* ---- calendar and data marks: one palette ---- */
+${S} .mgrid .mc .dots i{background:var(--muted)}
+${S} .mgrid .mc .dots i.due{background:var(--accent)}
+${S} .wk .blk{background:color-mix(in srgb,var(--c1,var(--muted)) 14%,var(--surface2))!important;border-left-color:color-mix(in srgb,var(--c1,var(--muted)) 45%,var(--muted))}
+${S} .cg-m.bed path{stroke:var(--muted)}${S} .cg-m.bed text{fill:var(--muted)}${S} .cg-z circle{fill:var(--surface2)}${S} .cg-as{color:var(--muted)}
+${S} .cg-m.rdy path{stroke:var(--good)}${S} .cg-m.rdy text{fill:var(--good)}
+${S} .cg-l,${S} .cg-l.hot{stroke:var(--accent)}${S} .cg-dot{fill:var(--accent)}${S} .cg-wired{fill:var(--accent)}
+${S} .caf-di{background:var(--bg);color:var(--ink2)}${S} .caf-rc svg{color:var(--muted)}
+${S} .caf-l button[aria-pressed="true"]{background:var(--line)}
+${S} .hicog button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+${S} .toast{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;font-weight:500;box-shadow:0 1px 2px rgb(0 0 0 / .3),0 12px 28px -10px rgb(0 0 0 / .6)!important;border:0!important}
+${S} :is(.chip,.pill,.link,.ib,.av,.primary,.secondary,.tile,.habit,.dl,.folder,.day,.sgt,.tilt,li.rmd){transition-timing-function:cubic-bezier(.2,.8,.2,1)}
+${S} .mgrid .mc.on,${S} .wk-head .wd.on{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;box-shadow:var(--dz-sel-sh)!important}
+${S} .mgrid .mc.on b,${S} .wk-head .wd.on b,${S} .wd.on.today b,${S} .wd.on span{color:var(--dz-sel-ink)!important}
+${S} .hero:has(>.a3d) .lead,${S} .hero.hasph .lead{max-width:52%!important}
+${S} #tryNext{color:var(--accent-ink)!important;font-weight:var(--dz-wb)!important}
+${S} .wd i.has{color:var(--accent-ink)}
+${S} .dzc{color:var(--ink)}
+${S} .cw-b{background:var(--line)}
+
+${S} .plum-art{position:absolute;left:0;right:0;top:var(--tb,62px);height:300px;pointer-events:none}
+${S} .plum-art svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+${S} .plum-art circle.r{fill:none;stroke:rgb(255 244 252 / .085);stroke-width:1;transform-box:fill-box;transform-origin:center}
+${S} .plum-art circle.r.m{stroke:rgb(255 244 252 / .17)}
+${S} .plum-art .tk{stroke:rgb(255 244 252 / .2);stroke-width:1}
+${S} .plum-art .dot{fill:#F08A4B;stroke:#221A27;stroke-width:3}
+${S} .plum-art .orb{transform-box:view-box}
+${S} #sgx .plum-xbg{position:absolute;inset:0;background:#221A27}
+${S} #sgx .plum-xs{position:absolute;left:0;right:0;overflow:hidden}
+${S} #sgx .plum-xp{position:absolute;left:0;right:0;bottom:0;background:#2A2130;border-radius:32px 32px 0 0;box-shadow:inset 0 1px 0 rgb(255 244 252 / .09)}
+/* the live tile is a dark widget with one orange dot, the way a badge sits on an app icon */
+${S} .sgt.kc::after{content:"";position:absolute;right:14px;top:14px;width:9px;height:9px;border-radius:50%;background:#F08A4B}
+${S} .sgt.kc .n{color:#F3EDF1}
+${S} .sgring circle{stroke-width:5}
+${S} .sgl>i,${S} .sghd .sgl>i{line-height:1.06}
+${S} .hero .big,${S} .hero[class*=" h-"] .big,${S} .wnum{font-weight:200!important}
+${S} .badge{box-shadow:0 0 0 3px var(--dz-scene)}
+${S}.sg-over .badge{box-shadow:0 0 0 3px var(--bg)}
+${S} .hero .ts-grid>button,${S} .hero .ts-grid>div{background:var(--paper-2)!important}
+</style>`);
+}
+
+/* design: sandstone */
+{
+const S=dzSel('sandstone');
+const TONE=['#CCBEA7','#C1B29A','#B6A68D','#AA9A81'],ROW={today:[.3,.47,.64,.81],plan:[.36,.55,.74],work:[.42,.5,.8],health:[.34,.62,.7],mind:[.48,.58,.68]},SEED={today:5,plan:19,work:43,health:71,mind:97};
+/* cut stone, laid in courses that step up to the right; one block in each wall is the black of the panels */
+const wall=(k,W)=>{let s=SEED[k]||5;const r=()=>(s=(s*16807)%2147483647)/2147483647,out=[];
+  (ROW[k]||ROW.today).forEach((fx,i)=>{let x=fx*W+(r()*14-7),j=0;const y=222-i*46;while(x<W+8){const w=58+Math.round(r()*56);out.push({x,y,w,row:i,c:TONE[Math.floor(r()*4)],k:i===1&&j===1});x+=w+6;j++}});return out};
+const art=(k,W)=>`<svg aria-hidden="true">${wall(k,W).map(b=>`<rect class="sandstone-bl" data-row="${b.row}" x="${b.x.toFixed(1)}" y="${b.y}" width="${b.w}" height="40" rx="11" fill="${b.k?'#16130F':b.c}"/>`).join('')}</svg>`;
+/* where the scene sits right now, so the opening can draw the same picture in the same place */
+const geo=()=>{let k='today';try{k=state.tab||'today'}catch(e){}const sc=document.querySelector('#view .sgscene'),r=sc&&sc.getBoundingClientRect(),ok=r&&r.height>120&&r.top>-6&&r.top<220;
+  let tb=62;try{tb=document.getElementById('top').offsetHeight||62}catch(e){}
+  return{k,top:ok?r.top:0,h:ok?r.height:(k==='today'?300:232)+tb,tb}};
+const still=()=>{try{return document.documentElement.dataset.motion==='off'||matchMedia('(prefers-reduced-motion:reduce)').matches}catch(e){return false}};
+DESIGNS.sandstone={name:'Sandstone',note:'Beige stone on black panels',chrome:'#0F0E0C',sw:['#0F0E0C','#D9CCB8','#F2622A','#F0E8DC'],
+  scene(k){return dzScene(k,`<i class="sandstone-top"></i><div class="sandstone-art">${art(k,Math.min(innerWidth,1200))}</div>`)},
+  intro(el,api){const g=geo();
+    if(still()){el.innerHTML=`<div class="sandstone-xbg"></div>`;api.reveal(0);api.A(el,[{opacity:1},{opacity:0}],{duration:300,fill:'both'});return 320}
+    /* a wall is laid block by block, bottom course first, then the black panel slides up under it */
+    const E='cubic-bezier(.2,.8,.2,1)';
+    el.innerHTML=`<div class="sandstone-xbg"></div><i class="sandstone-top" style="height:${g.top+20}px;border-radius:0"></i><div class="sandstone-xs" style="top:${g.top}px;height:${g.h}px"><i class="sandstone-top" style="height:${g.tb+4}px"></i><div class="sandstone-art">${art(g.k,api.W)}</div></div><div class="sandstone-xp" style="top:${g.top+g.h-34}px"></div>`;
+    [...el.querySelectorAll('.sandstone-bl')].forEach((n,i)=>api.A(n,[{opacity:0,transform:'translateY(-26px)'},{opacity:1,transform:'none'}],{duration:440,delay:120+i*52,easing:E,fill:'both'}));
+    api.A(el.querySelector('.sandstone-xp'),[{transform:`translateY(${api.H}px)`},{transform:'none'}],{duration:640,delay:900,easing:'cubic-bezier(.3,.75,.2,1)',fill:'both'});
+    api.reveal(1380);api.A(el,[{opacity:1},{opacity:0}],{duration:420,delay:1500,easing:'ease-out',fill:'both'});return 1940;}
+};
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-sandstone">
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300..700&display=swap');
+${S}{
+  --bg:#0F0E0C; --surface:#1C1A17; --surface2:#292622; --line:rgb(240 232 220 / .085); --ink:#F0E8DC; --ink2:#DDD3C4; --muted:#B3A999;
+  --accent:#F2622A; --accent-ink:#14110E;
+  --paper:#D9CCB8; --paper-ink:#16130F; --paper-sub:#4F473B; --paper-2:#C8BAA4; --paper-line:rgb(22 19 15 / .15);
+  --ptile:#16130F; --ptile-ink:#F0E8DC; --ptile-sub:#B3A999;
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --bar:#1F1D1A; --bar-ink:#B3A999; --late:#FF9C78; --soon:#F2BE7C; --good:#A3D3A4;
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:#1C1A17; --pf2:#1C1A17; --pin:#292622; --pin2:#292622; --pedge:transparent; --pedge2:transparent;
+  --sh0:#0F0E0C; --sh1:#0F0E0C; --sh2:#0F0E0C; --sh3:#0F0E0C;
+  --sgf:'Nunito',ui-rounded,'SF Pro Rounded',-apple-system,BlinkMacSystemFont,system-ui,'Segoe UI',Roboto,sans-serif;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  color-scheme:dark;
+  --dz-hi:rgb(240 232 220 / .075);
+  --dz-raise:inset 0 1px 0 rgb(240 232 220 / .075),inset 0 0 0 1px rgb(240 232 220 / .035),0 1px 2px rgb(0 0 0 / .22),0 14px 24px -18px rgb(0 0 0 / 0.8);
+  --dz-flat:inset 0 0 0 1px rgb(240 232 220 / .05);
+  --dz-raise-s:inset 0 1px 0 rgb(240 232 220 / .085),inset 0 0 0 1px rgb(240 232 220 / .03),0 1px 2px rgb(0 0 0 / .2);
+  --dz-well:inset 0 1px 2px rgb(0 0 0 / .3),inset 0 0 0 1px rgb(240 232 220 / .04);
+  --dz-bar-sh:inset 0 1px 0 rgb(240 232 220 / .09),inset 0 0 0 1px rgb(240 232 220 / .04),0 1px 2px rgb(0 0 0 / .3),0 14px 30px -10px rgb(0 0 0 / .6);
+  --dz-raise-p:inset 0 1px 0 rgb(255 255 255 / .45),0 1px 2px rgb(0 0 0 / .4),0 16px 28px -18px rgb(0 0 0 / .8);
+  --dz-raise-k:inset 0 1px 0 rgb(255 255 255 / .26),0 1px 2px rgb(0 0 0 / .4),0 16px 28px -18px rgb(0 0 0 / .8);
+  --dz-scene:#D9CCB8; --dz-scrim:rgb(0 0 0 / .66);
+  --dz-top-ink:#16130F; --dz-top-sub:rgb(22 19 15 / .72);
+  --dz-ib:#1C1A17; --dz-ib-ink:#F0E8DC; --dz-ib-sh:inset 0 1px 0 rgb(240 232 220 / .085),inset 0 0 0 1px rgb(240 232 220 / .03);
+  --dz-av:#D9CCB8; --dz-av-ink:#16130F;
+  --dz-pill:#16130F; --dz-pill-ink:#F0E8DC; --dz-pillb:#F2622A; --dz-pillb-ink:#14110E; --dz-pill-sh:0 1px 2px rgb(60 45 25 / .3),0 10px 16px -10px rgb(60 45 25 / .5);
+  --dz-sel:#D9CCB8; --dz-sel-ink:#16130F; --dz-sel-sh:inset 0 1px 0 rgb(255 255 255 / .45),0 1px 2px rgb(0 0 0 / .4);
+  --dz-ind:#D9CCB8; --dz-ind-ink:#16130F; --dz-ind-sh:inset 0 1px 0 rgb(255 255 255 / .45),0 1px 2px rgb(0 0 0 / .4);
+  --dz-fab:#F0E8DC; --dz-fab-ink:#16130F; --dz-fab-sh:inset 0 1px 0 rgb(255 255 255 / .7),0 1px 2px rgb(0 0 0 / .4),0 14px 26px -10px rgb(0 0 0 / .8);
+  --dz-btn-sh:inset 0 1px 0 rgb(255 255 255 / .26),0 1px 2px rgb(0 0 0 / .4);
+  --dz-kc:var(--accent); --dz-kc-ink:#14110E; --dz-kc-sub:rgb(20 17 14 / .84); --dz-kc-track:rgb(20 17 14 / .18); --dz-kc-bar:#14110E;
+  --dz-sel-ico:#16130F; --dz-sel-ico-ink:#D9CCB8; --dz-plate:#8A2A0C; --dz-focus:#F0E8DC; --dz-chip:#D9CCB8; --dz-chip-ink:#16130F;
+  --dz-wh:300; --dz-th:-.035em; --dz-w2:600; --dz-t2:-.02em; --dz-wn:400; --dz-tn:-.025em; --dz-wb:600;
+}
+/* ---- surfaces that Signal pins per phone theme ---- */
+${S} .sheet{background:var(--surface);box-shadow:inset 0 1px 0 var(--dz-hi)}
+${S} .wrap .scrim{background:var(--dz-scrim)}
+${S} .sgscene.dz{background:var(--dz-scene)}
+${S} .sgcap{background:var(--bg);box-shadow:inset 0 1px 0 var(--dz-hi)}
+${S} .sgcap i,${S} .grab{background:color-mix(in srgb,var(--ink) 22%,transparent)}
+/* ---- depth: a surface step, a top highlight, a hairline and a soft neutral shadow ---- */
+${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${S} .sgt:not(.big):not(.kc),${S} .link,${S} .banner{box-shadow:var(--dz-raise)!important}
+${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.empty,.tcard,.link,.dl),${S} #view .sec[data-shade] .card-s :is(.card-s,.habit,.stat,.ts-tile,.hstat,.tchip){box-shadow:var(--dz-flat)!important}
+${S} .chip:not(.on),${S} .sgbento .sgacts .pill.glassy,${S} .sgt.nx{box-shadow:var(--dz-raise-s)!important}
+${S} .hero,${S} .hero[class*=" h-"],${S} .journ-hero,${S} .sgt.big{box-shadow:var(--dz-raise-p)!important}
+${S} .sgt.kc{background:var(--dz-kc);color:var(--dz-kc-ink);box-shadow:var(--dz-raise-k)!important}
+${S} .sgt.kc .l{color:var(--dz-kc-sub)}
+${S} .sgt.kc .sgbar{background:var(--dz-kc-track)}
+${S} .sgt.kc .sgbar i{background:var(--dz-kc-bar)}
+${S} .hero,${S} .hero[class*=" h-"],${S} .sgt.big{--late:var(--dz-plate)}
+${S} .hero .pill.light,${S} .hero .pill.light *{color:var(--accent-ink)!important}
+${S} .fdw-d.on{color:var(--accent-ink)!important}
+${S} .sgwk .bar{background:var(--paper-2)}
+${S} .sgwk .d.on .bar{background:var(--accent)}
+/* ---- selected things ---- */
+${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .jg-chips .chip[aria-pressed="true"],${S} .seg2 button[aria-pressed="true"],${S} .day.on,${S} .sgbento .sgacts .pill.light{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;box-shadow:var(--dz-sel-sh)!important}
+${S} #view .folder.on,${S} #view .folder.card-s.on{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;box-shadow:var(--dz-sel-sh)!important}
+${S} #view .folder.on b,${S} #view .folder.on .cap,${S} #view .folder.on span{color:var(--dz-sel-ink)!important}
+${S} #view .folder.on .ico,${S} .chip.on .ico{background:var(--dz-sel-ico)!important;color:var(--dz-sel-ico-ink)!important}
+${S} .day.on .cap{color:var(--dz-sel-ink)!important}
+${S} .chk.on i{background:var(--dz-sel);border-color:var(--dz-sel);color:var(--dz-sel-ink)}
+${S} .qbar button,${S} .jw-in button{background:var(--dz-sel);color:var(--dz-sel-ink)}
+${S} .tip{background:var(--dz-sel);color:var(--dz-sel-ink)}
+${S} .seg2{box-shadow:var(--dz-well)}
+/* ---- type ---- */
+${S} body{font-weight:400;letter-spacing:0}
+${S} .sgl>i,${S} .sghd .sgl>i{font-weight:var(--dz-wh)!important;letter-spacing:var(--dz-th);color:var(--dz-top-ink);text-shadow:none}
+${S} .sghd .sgl.sg2>i{color:var(--dz-top-sub)}
+${S} h2,${S} h3,${S} .card h4,${S} h4{font-weight:var(--dz-w2);letter-spacing:var(--dz-t2)}
+${S} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l span,.dl .cd-l small){font-weight:var(--dz-wn)!important;letter-spacing:var(--dz-tn)!important}
+${S} #view .sgt.big .n,${S} #view .sgt.kc .n{font-family:var(--sgf)!important;font-weight:var(--dz-wn)!important;letter-spacing:var(--dz-tn)!important}
+${S} .hero .big,${S} .hero[class*=" h-"] .big{letter-spacing:var(--dz-tn)!important}
+${S} .rt,${S} .dl-t,${S} ul.rml>li.rmd .rt,${S} .habit b,${S} .mot b,${S} .sheet .navrow .t,${S} .dzn b,${S} .dzo b,${S} .caf-ln b,${S} .caf-dn b{font-weight:500}
+${S} .primary,${S} .secondary,${S} .pill,${S} .hero .pill,${S} .sgbento .sgacts .pill,${S} .link,${S} .chip,${S} .seg2 button,${S} .sgadd .tilt,${S} .ad-big,${S} .ad-pill,${S} .sheet .ghost,${S} .sheet [data-introplay],${S} .cal-f button,${S} .jw-in button{font-weight:var(--dz-wb)}
+${S} .ad-cap,${S} .ad-h,${S} .caf-gh,${S} .sheet .set-grp,${S} .fld>span,${S} .fld legend{font-weight:500}
+${S} .sgt .l,${S} #view .sgt.big .l{font-weight:400!important}
+${S} #view .sgt.big .v{font-weight:500!important}
+${S} .tabs button{font-weight:500}
+/* ---- the bar over the scene ---- */
+${S}:not(.sg-over) #top .ib{background:var(--dz-ib)!important;color:var(--dz-ib-ink);box-shadow:var(--dz-ib-sh)!important}
+${S}:not(.sg-over) #top .av{background:var(--dz-av);color:var(--dz-av-ink)}
+${S} .av{background:var(--dz-av);color:var(--dz-av-ink);font-weight:600}
+${S}.sg-over #top .ib{box-shadow:var(--dz-raise-s)!important}
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:var(--dz-top-ink)!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:var(--dz-top-sub)!important}
+${S} .badge{font-weight:600;color:var(--accent-ink)}
+${S} .sgpill{background:var(--dz-pill);color:var(--dz-pill-ink);font-weight:500;min-height:44px;box-shadow:var(--dz-pill-sh)}
+${S} .sgpill b{background:var(--dz-pillb);color:var(--dz-pillb-ink);font-weight:600}
+/* ---- dock ---- */
+${S} .tabs{background:var(--bar);box-shadow:var(--dz-bar-sh)!important}
+${S} .tabs .ind,${S} .tabs .ind.lens{background:var(--dz-ind);box-shadow:var(--dz-ind-sh)}
+${S} .tabs button{color:var(--bar-ink)}
+${S} .tabs button.on,${S} .tabs button.under{color:var(--dz-ind-ink)!important}
+${S} .tabs.lensing button.on{color:var(--bar-ink)!important}
+${S} .tabs .ind.lens .lmag,${S} .tabs .ind.lens .lmag *{color:var(--dz-ind-ink)!important}
+${S} .fab{background:var(--dz-fab)!important;color:var(--dz-fab-ink)!important;box-shadow:var(--dz-fab-sh)}
+${S} .fab svg{stroke:var(--dz-fab-ink)}
+/* ---- buttons and fields ---- */
+${S} .primary{box-shadow:var(--dz-btn-sh)}
+${S} .secondary,${S} .sheet .ghost,${S} .sheet [data-introplay],${S} .x{box-shadow:var(--dz-raise-s)}
+${S} input,${S} textarea,${S} select,${S} .caf-at input,${S} .caf-er input{box-shadow:var(--dz-well)!important}
+${S} input:focus,${S} textarea:focus{box-shadow:inset 0 0 0 2px var(--dz-focus)!important}
+${S} :focus-visible{outline-color:var(--dz-focus)}
+${S} .qbar{box-shadow:var(--dz-well)}
+${S} .qbar input{box-shadow:none!important}
+${S} .sheet .navrow .ico,${S} .sgadd .tilt .ico{background:var(--bg)}
+${S} .dzr,${S} .dzo{box-shadow:var(--dz-raise-s)}
+${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--dz-focus)}
+
+/* ---- the + sheet: icon chips take the palette, not a rainbow ---- */
+${S} .ad-big .ad-i{background:var(--dz-chip);color:var(--dz-chip-ink);box-shadow:inset 0 1px 0 rgb(255 255 255 / .22),0 5px 9px -6px rgb(0 0 0 / .6)}
+${S} .ad-pill .ad-i{color:var(--ink2);background:var(--bg)}
+${S} .ad-h i{background:var(--muted)}
+/* ---- calendar and data marks: one palette ---- */
+${S} .mgrid .mc .dots i{background:var(--muted)}
+${S} .mgrid .mc .dots i.due{background:var(--accent)}
+${S} .wk .blk{background:color-mix(in srgb,var(--c1,var(--muted)) 14%,var(--surface2))!important;border-left-color:color-mix(in srgb,var(--c1,var(--muted)) 45%,var(--muted))}
+${S} .cg-m.bed path{stroke:var(--muted)}${S} .cg-m.bed text{fill:var(--muted)}${S} .cg-z circle{fill:var(--surface2)}${S} .cg-as{color:var(--muted)}
+${S} .cg-m.rdy path{stroke:var(--good)}${S} .cg-m.rdy text{fill:var(--good)}
+${S} .cg-l,${S} .cg-l.hot{stroke:var(--accent)}${S} .cg-dot{fill:var(--accent)}${S} .cg-wired{fill:var(--accent)}
+${S} .caf-di{background:var(--bg);color:var(--ink2)}${S} .caf-rc svg{color:var(--muted)}
+${S} .caf-l button[aria-pressed="true"]{background:var(--line)}
+${S} .hicog button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+${S} .toast{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;font-weight:500;box-shadow:0 1px 2px rgb(0 0 0 / .3),0 12px 28px -10px rgb(0 0 0 / .6)!important;border:0!important}
+${S} :is(.chip,.pill,.link,.ib,.av,.primary,.secondary,.tile,.habit,.dl,.folder,.day,.sgt,.tilt,li.rmd){transition-timing-function:cubic-bezier(.2,.8,.2,1)}
+${S} .mgrid .mc.on,${S} .wk-head .wd.on{background:var(--dz-sel)!important;color:var(--dz-sel-ink)!important;box-shadow:var(--dz-sel-sh)!important}
+${S} .mgrid .mc.on b,${S} .wk-head .wd.on b,${S} .wd.on.today b,${S} .wd.on span{color:var(--dz-sel-ink)!important}
+${S} .hero:has(>.a3d) .lead,${S} .hero.hasph .lead{max-width:52%!important}
+${S} #tryNext{color:var(--accent-ink)!important;font-weight:var(--dz-wb)!important}
+${S} .wd i.has{color:var(--accent-ink)}
+${S} .dzc{color:var(--ink)}
+${S} .cw-b{background:var(--line)}
+
+${S} .sandstone-art{position:absolute;left:0;right:0;bottom:0;height:300px;pointer-events:none}
+${S} .sandstone-art svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+${S} .sandstone-top{position:absolute;left:0;right:0;top:0;height:calc(var(--tb,62px) + 4px);background:#0F0E0C;border-radius:0 0 28px 28px}
+${S} .sghd{top:calc(var(--tb,62px) + 18px)}
+${S} #sgx .sandstone-xbg{position:absolute;inset:0;background:#D9CCB8}
+${S} #sgx .sandstone-xs{position:absolute;left:0;right:0;overflow:hidden}
+${S} #sgx .sandstone-xp{position:absolute;left:0;right:0;bottom:0;background:#0F0E0C;border-radius:32px 32px 0 0}
+/* the bar always sits on the black band, so it keeps its panel colours */
+${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:#F0E8DC!important}
+${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:#B3A999!important}
+${S} .rt,${S} .dl-t,${S} ul.rml>li.rmd .rt,${S} .habit b,${S} .mot b,${S} .sheet .navrow .t,${S} .dzn b,${S} .dzo b,${S} .caf-ln b,${S} .caf-dn b{font-weight:600}
+${S} body{font-weight:500}
+${S} .sgt .l,${S} #view .sgt.big .l{font-weight:500!important}
+${S} #view .sgt.big .v{font-weight:600!important}
+${S} .tabs button{font-weight:600}
+${S} .cap,${S} #view .cap,${S} .sheet .cap,${S} .rs,${S} .hint,${S} small{font-weight:500}
+</style>`);
+}
+
+/* design: tempo
+   A light warm-grey desk of soft raised discs and wells. Numbers are set in dots, the way a timer shows them,
+   labels in a quiet mono, and orange marks the one live thing on screen. The backdrop is a dial that tells time
+   at a different scale on each tab (day, month, week, year). */
+{
+const P=dzSel('tempo')+'[data-design]';
+const tempoMono=`'Geist Mono',ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace`;
+/* what the dial shows on each tab: n dots, how many are behind us, a caption, the number, a line under it */
+function tempoRead(k){
+  const d=new Date(),y=d.getFullYear();
+  if(k==='plan'){const n=new Date(y,d.getMonth()+1,0).getDate();return{n,f:(d.getDate()-.5)/n,cap:d.toLocaleDateString('en-US',{month:'long'}),v:String(d.getDate()),sub:'of '+n}}
+  if(k==='work'){let open=0;try{open=db.entries.filter(e=>e.type==='task'&&!e.done).length}catch(e){}
+    const wd=(d.getDay()+6)%7;return{n:28,f:(wd+(d.getHours()*60+d.getMinutes())/1440)/7,cap:'Open',v:String(open),sub:open===1?'task':'tasks'}}
+  if(k==='health'||k==='mind'){const doy=Math.round((Date.UTC(y,d.getMonth(),d.getDate())-Date.UTC(y,0,0))/864e5),len=(y%4===0&&y%100!==0)||y%400===0?366:365;
+    if(k==='health'){const wk=Math.min(52,Math.ceil(doy/7));return{n:52,f:(wk-.5)/52,cap:'Week',v:String(wk),sub:'of 52'}}
+    return{n:73,f:(doy-.5)/len,cap:'Day',v:String(doy),sub:'of '+len}}
+  const m=d.getHours()*60+d.getMinutes(),h=d.getHours()%12||12;
+  return{n:60,f:m/1440,cap:d.getHours()<12?'Morning':d.getHours()<18?'Afternoon':'Evening',v:h+':'+String(d.getMinutes()).padStart(2,'0'),sub:Math.round(m/14.4)+'% of the day',clk:1}}
+/* the colon is drawn as two dots so it reads as a clock, whatever the dot font does with ':' */
+const tempoNum=v=>esc(v).replace(':','<i class="tempo-col"></i>');
+function tempoDots(n,f){
+  const now=Math.max(0,Math.min(n-1,Math.floor(f*n)));let s='';
+  for(let i=0;i<n;i++){const a=i/n*Math.PI*2-Math.PI/2,x=(100+90*Math.cos(a)).toFixed(2),yy=(100+90*Math.sin(a)).toFixed(2),big=n>12&&i%(n===60?5:n===52?13:n===28?4:n===73?0:7)===0&&n!==73;
+    if(i===now)continue;
+    s+=`<circle cx="${x}" cy="${yy}" r="${i<now?(big?2.5:1.7):(big?2.1:1.4)}" class="${i<now?'p':'f'}"/>`}
+  const a=now/n*Math.PI*2-Math.PI/2;
+  return s+`<circle cx="${(100+90*Math.cos(a)).toFixed(2)}" cy="${(100+90*Math.sin(a)).toFixed(2)}" r="5" class="n"/>`}
+function tempoDial(k,cls){const r=tempoRead(k);
+  return`<div class="tempo-dial ${cls||''}" data-k="${k}" aria-hidden="true"><svg viewBox="0 0 200 200">${tempoDots(r.n,r.f)}</svg><div class="tempo-well"><small class="tempo-cap">${esc(r.cap)}</small><b class="tempo-n${r.clk?' tempo-clk':''}">${tempoNum(r.v)}</b><small class="tempo-sub${r.clk?' tempo-pct':''}">${esc(r.sub)}</small></div></div>`}
+DESIGNS.tempo={
+  name:'Tempo',note:'Warm grey, raised discs, numbers in dots',chrome:'#E9E9E6',
+  sw:['#E9E9E6','#FBFBFA','#FF5A1F','#151515'],
+  scene(k){return dzScene(k,tempoDial(k))},
+  /* the opening: the dial's dots count in one by one, the orange marker runs round to now, and the dial settles into its place on the page */
+  intro(el,api){
+    const still=(typeof noMotion==='function'&&noMotion())||matchMedia('(prefers-reduced-motion:reduce)').matches,OUT='cubic-bezier(.2,.8,.2,1)';
+    const k=(typeof state!=='undefined'&&state.tab)||'today',r=tempoRead(k);
+    el.innerHTML=`<div class="tempo-cv"></div><div class="tempo-ix">${tempoDial(k,'tempo-big')}</div>`;
+    const cv=el.firstChild,box=el.lastChild,dial=box.firstChild;
+    if(still){api.reveal(0);api.A(el,[{opacity:1},{opacity:0}],{duration:280,delay:120,fill:'forwards'});return 420}
+    const D=Math.min(280,api.W-96);box.style.cssText=`left:${(api.W-D)/2}px;top:${(api.H-D)/2-20}px;width:${D}px;height:${D}px`;
+    const dots=[...dial.querySelectorAll('circle:not(.n)')],mark=dial.querySelector('circle.n'),well=dial.querySelector('.tempo-well');
+    api.A(dial,[{opacity:0,transform:'scale(.94)'},{opacity:1,transform:'none'}],{duration:360,easing:OUT,fill:'backwards'});
+    dots.forEach((c,i)=>api.A(c,[{opacity:0},{opacity:1}],{duration:160,delay:160+i/dots.length*640,fill:'backwards'}));
+    api.A(well,[{opacity:0},{opacity:1}],{duration:320,delay:420,fill:'backwards'});
+    /* the marker travels from twelve o'clock to where now is */
+    const turn=Math.floor(r.f*r.n)/r.n*360;mark.style.transformOrigin='100px 100px';
+    api.A(mark,[{transform:`rotate(${-turn}deg)`,opacity:0},{transform:`rotate(${-turn}deg)`,opacity:1,offset:.12},{transform:'rotate(0deg)',opacity:1}],{duration:900,delay:200,easing:'cubic-bezier(.45,0,.15,1)',fill:'backwards'});
+    /* hand over to the page: glide onto the real dial if it is in view, otherwise ease away */
+    const T=1280,real=document.querySelector('#view .tempo-dial'),rr=real&&real.getBoundingClientRect();
+    let to='scale(.9)';
+    if(rr&&rr.width&&rr.top>0&&rr.bottom<api.H){const s=rr.width/D;to=`translate(${rr.left+rr.width/2-api.W/2}px,${rr.top+rr.height/2-(api.H/2-20)}px) scale(${s})`}
+    api.A(box,[{transform:'none'},{transform:to}],{duration:620,delay:T,easing:'cubic-bezier(.5,0,.15,1)',fill:'forwards'});
+    api.A(cv,[{opacity:1},{opacity:0}],{duration:420,delay:T+120,easing:'ease-out',fill:'forwards'});
+    api.A(box,[{opacity:1},{opacity:0}],{duration:160,delay:T+600,fill:'forwards'});
+    api.reveal(T+60);
+    return T+780}
+};
+/* the clock on Today keeps time while the page is open */
+setInterval(()=>{try{if(document.documentElement.dataset.design!=='tempo'||document.hidden)return;const r=tempoRead('today');
+  document.querySelectorAll('.tempo-clk').forEach(n=>{if(n.dataset.v!==r.v){n.dataset.v=r.v;n.innerHTML=tempoNum(r.v)}});
+  document.querySelectorAll('.tempo-pct').forEach(n=>{if(n.textContent!==r.sub)n.textContent=r.sub})}catch(e){}},20000);
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-tempo">
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap');
+${P}{
+  --bg:#E9E9E6; --surface:#FBFBFA; --surface2:#EFEFEC; --line:rgb(20 20 24 / .08); --ink:#151515; --ink2:#2E2E2C; --muted:#5C5C58;
+  --accent:#FF5A1F; --accent-ink:#151515;
+  --paper:#FBFBFA; --paper-ink:#151515; --paper-sub:#5C5C58; --paper-2:#EFEFEC; --paper-line:rgb(20 20 24 / .09);
+  --ptile:#151515; --ptile-ink:#F5F5F2; --ptile-sub:#B0B0AB;
+  --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
+  --bar:#151515; --bar-ink:#A6A6A1; --late:#B5360A; --soon:#8A5200; --good:#1F7A43;
+  --hi:transparent; --shadow:none; --card-shadow:none;
+  --pf1:#FBFBFA; --pf2:#FBFBFA; --pin:#EFEFEC; --pin2:#EFEFEC; --pedge:transparent; --pedge2:transparent;
+  --sh0:#E9E9E6; --sh1:#E9E9E6; --sh2:#E9E9E6; --sh3:#E9E9E6;
+  --sgf:'Geist',-apple-system,BlinkMacSystemFont,'SF Pro Text','SF Pro Display','Inter',system-ui,'Segoe UI',Roboto,sans-serif;
+  --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
+  --tempo-mono:${tempoMono};
+  --tempo-raise:inset 0 1px 0 #fff,0 0 0 1px rgb(20 20 24 / .035),0 1px 2px rgb(20 20 24 / .05),0 10px 22px -12px rgb(20 20 30 / .22);
+  --tempo-disc:inset 0 1px 0 #fff,0 0 0 1px rgb(20 20 24 / .04),0 1px 2px rgb(20 20 24 / .07),0 8px 16px -6px rgb(20 20 30 / .2);
+  --tempo-well:inset 0 1px 2px rgb(20 20 24 / .11),inset 0 0 0 1px rgb(20 20 24 / .03),0 1px 0 rgb(255 255 255 / .8);
+  --tempo-edge:var(--tempo-raise);
+  --tempo-ib:#FBFBFA; --tempo-ib-ink:#151515; --tempo-ib-sh:var(--tempo-disc); --tempo-av:#151515; --tempo-av-ink:#F5F5F2;
+  --tempo-hd:#151515; --tempo-hd2:#777772; --tempo-hd3:#5C5C58; --tempo-on-sub:#B0B0AB; --tempo-solid:#151515; --tempo-solid-ink:#F5F5F2;
+  --tempo-pill:#151515; --tempo-pill-ink:#F5F5F2; --tempo-pillb:#FF5A1F; --tempo-pillb-ink:#151515;
+  --tempo-bar-sh:inset 0 1px 0 rgb(255 255 255 / .1),0 1px 2px rgb(20 20 24 / .2),0 16px 28px -12px rgb(20 20 30 / .5);
+  --tempo-ind:#FBFBFA; --tempo-ind-ink:#151515; --tempo-ind-sh:inset 0 -1px 0 rgb(20 20 24 / .12);
+  --tempo-fab-sh:inset 0 1px 0 rgb(255 255 255 / .35),inset 0 -1px 0 rgb(20 20 24 / .12),0 1px 2px rgb(20 20 24 / .18),0 14px 22px -10px rgb(60 30 16 / .5);
+  --tempo-kc:#FF5A1F; --tempo-kc-ink:#151515; --tempo-kc-sub:rgb(21 21 21 / .86); --tempo-kc-track:rgb(21 21 21 / .16);
+  --tempo-sheet:#EDEDEA; --tempo-sheet-sh:inset 0 1px 0 #fff,0 -12px 40px -12px rgb(20 20 30 / .3); --tempo-scrim:rgb(40 40 44 / .38); --tempo-grab:rgb(20 20 24 / .18);
+  --tempo-toast:#151515; --tempo-toast-ink:#F5F5F2; --tempo-toast-sh:0 12px 24px -10px rgb(20 20 30 / .45); --tempo-toast-btn:rgb(255 255 255 / .14);
+  --tempo-row:#FBFBFA; --tempo-sel:#151515; --tempo-acc-text:#B5360A;
+  --tempo-urgent:#C2370F; --tempo-urgent-text:#A8300C; --tempo-urgent-on:#fff; --tempo-high:#D08A1E; --tempo-high-text:#7C4E00; --tempo-low:#8793A8; --tempo-low-text:#4E5A70;
+  --tempo-caf:#B26A2C; --tempo-caf-text:#8A4E18;
+  --tempo-shade:rgb(233 233 230 / .92);
+  color-scheme:light;
+}
+/* ---- shared plumbing: every colour the Signal sheet hard-codes is re-pointed at this design's own values ---- */
+${P},${P} body{background:var(--bg)!important}
+${P} #boot0{background:var(--bg)!important;color:var(--bg)!important}
+${P} .sgscene.dz{background:var(--tempo-scene,var(--bg))}
+${P} #top .ib,${P}:not(.sg-over) #top .ib{background:var(--tempo-ib)!important;color:var(--tempo-ib-ink)!important;box-shadow:var(--tempo-ib-sh)!important}
+${P} #top .av,${P}:not(.sg-over) #top .av{background:var(--tempo-av);color:var(--tempo-av-ink);box-shadow:var(--tempo-ib-sh)}
+${P}:not(.sg-over) #top .hello h1,${P}:not(.sg-over) #top .hello h1 em{color:var(--tempo-hd)!important}
+${P}:not(.sg-over) #top .hello .cap,${P}:not(.sg-over) #top .hello h1 .hl1{color:var(--tempo-hd3,var(--tempo-hd2))!important}
+${P}.sg-over #top .hello h1,${P}.sg-over #top .hello h1 em{color:var(--tempo-page-ink,var(--ink))!important}
+${P}.sg-over #top .hello .cap,${P}.sg-over #top .hello h1 .hl1{color:var(--tempo-page-sub,var(--muted))!important}
+${P} .sghd .sgl>i{color:var(--tempo-hd);text-shadow:none}
+${P} .sghd .sgl.sg2>i{color:var(--tempo-hd2)}
+${P} .sgpill{background:var(--tempo-pill);color:var(--tempo-pill-ink);height:44px;-webkit-backdrop-filter:none;backdrop-filter:none}
+${P} .sgpill b{background:var(--tempo-pillb);color:var(--tempo-pillb-ink)}
+${P} .badge{background:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 2px var(--bg)!important}
+${P} .tabs{background:var(--bar);box-shadow:var(--tempo-bar-sh)!important}
+${P} .tabs .ind,${P} .tabs .ind.lens{background:var(--tempo-ind);box-shadow:var(--tempo-ind-sh,none)}
+${P} .tabs button{color:var(--bar-ink)}
+${P} .tabs button.on,${P} .tabs button.under{color:var(--tempo-ind-ink)!important}
+${P} .tabs.lensing button.on{color:var(--bar-ink)!important}
+${P} .tabs .ind.lens .lmag,${P} .tabs .ind.lens .lmag *{color:var(--tempo-ind-ink)!important}
+${P} .fab{background:var(--accent)!important;color:var(--accent-ink)!important;box-shadow:var(--tempo-fab-sh)!important}
+${P} .sgt.kc{background:var(--tempo-kc);color:var(--tempo-kc-ink)}
+${P} .sgt.kc .l{color:var(--tempo-kc-sub)}
+${P} .sgt.kc .sgbar{background:var(--tempo-kc-track)}
+${P} .sgt.kc .sgbar i{background:var(--tempo-kc-ink)}
+${P} .hero .pill.light,${P} .hero .pill.light *{color:var(--accent-ink)!important}
+${P} .fdw-d.on{color:var(--accent-ink)!important}
+${P} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat,ul.list.rml),${P} .sgt:not(.big):not(.kc),${P} .chip:not(.on),${P} .link{box-shadow:var(--tempo-edge)!important}
+${P} .sheet{background:var(--tempo-sheet)!important;box-shadow:var(--tempo-sheet-sh,none)}
+${P} .wrap .scrim{background:var(--tempo-scrim)}
+${P} .grab,${P} .sgcap i{background:var(--tempo-grab)}
+${P} .toast{background:var(--tempo-toast)!important;color:var(--tempo-toast-ink)!important;box-shadow:var(--tempo-toast-sh,none)!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+${P} .toast.act button{background:var(--tempo-toast-btn);color:inherit}
+${P} .dzr{background:var(--tempo-row,var(--surface2));color:var(--tempo-row-ink,var(--ink));box-shadow:var(--tempo-edge)}
+${P} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--tempo-sel,var(--accent))}
+${P} .dzc{color:var(--tempo-acc-text,var(--accent))}
+${P} .dzo{background:var(--tempo-row,var(--surface2));color:var(--tempo-row-ink,var(--ink));box-shadow:var(--tempo-edge)}
+${P} :focus-visible{outline-color:var(--tempo-sel,var(--accent))}
+/* reminder levels and the caffeine curve, in this palette */
+${P} ul.rml>li.rmd.lv-Urgent{background:linear-gradient(90deg,color-mix(in srgb,var(--tempo-urgent) 16%,transparent),transparent 70%)!important;box-shadow:inset 4px 0 0 var(--tempo-urgent)!important}
+${P} ul.rml>li.rmd.lv-Urgent .rt{color:var(--tempo-urgent-text)}
+${P} ul.rml>li.rmd.lv-Urgent .rm-m b.lvt{background:var(--tempo-urgent);color:var(--tempo-urgent-on)!important}
+${P} ul.rml>li.rmd.lv-High{box-shadow:inset 3px 0 0 var(--tempo-high)!important}
+${P} ul.rml>li.rmd.lv-Low{box-shadow:inset 3px 0 0 var(--tempo-low)!important}
+${P} .lv-Urgent{--imp:var(--tempo-urgent-text)}${P} .lv-High{--imp:var(--tempo-high-text)}${P} .lv-Low{--imp:var(--tempo-low-text)}
+${P} li.row.lvr:not(.rmd).lv-Urgent{box-shadow:inset 5px 0 0 var(--tempo-urgent)!important;background:linear-gradient(90deg,color-mix(in srgb,var(--tempo-urgent) 14%,transparent),transparent 55%)!important}
+${P} li.row.lvr:not(.rmd).lv-High{box-shadow:inset 4px 0 0 var(--tempo-high)!important}
+${P} li.row.lvr:not(.rmd).lv-Low{box-shadow:inset 3px 0 0 var(--tempo-low)!important}
+${P} .lvpick .sw-Low{--lc:var(--tempo-low-text)}${P} .lvpick .sw-High{--lc:var(--tempo-high-text)}${P} .lvpick .sw-Urgent{--lc:var(--tempo-urgent-text)}
+${P} .lvpick .sw-Urgent[aria-pressed="true"]{background:var(--tempo-urgent);color:var(--tempo-urgent-on)}
+${P} .cg-l{stroke:var(--tempo-caf)}${P} .cg-l.hot{stroke:var(--tempo-urgent)}${P} .cg-wired{fill:var(--tempo-urgent)}
+${P} .cg-dot{fill:var(--tempo-caf);stroke:var(--surface)}
+${P} .cg-m.rdy path{stroke:var(--good)}${P} .cg-m.rdy text{fill:var(--good)}
+${P} .cg-m.bed path{stroke:var(--tempo-low-text)}${P} .cg-m.bed text{fill:var(--tempo-low-text)}
+${P} .cg-z circle{fill:var(--tempo-low-text)}${P} .cg-z svg path{fill:var(--surface)}
+${P} .cg-as{color:var(--tempo-low-text)}
+${P} .caf-di{background:color-mix(in srgb,var(--tempo-caf) 18%,transparent);color:var(--tempo-caf-text)}
+${P} .caf-rc svg{color:var(--tempo-caf-text)}
+${P} .caf-l button[aria-pressed="true"]{background:color-mix(in srgb,var(--tempo-caf) 16%,transparent)}
+${P} .wd i.has{color:var(--accent-ink)}
+${P} .wd.on span{color:var(--tempo-on-sub)}
+${P} .ilq{background:var(--tempo-urgent);color:var(--tempo-urgent-on);box-shadow:none}
+${P} .jw-in button{background:var(--tempo-solid);color:var(--tempo-solid-ink);box-shadow:none}
+${P} #tryNext{color:var(--accent-ink)!important}
+${P} body::before{background:linear-gradient(to bottom,var(--tempo-shade),transparent)!important}
+${P} .nbrail{background:var(--bar);color:var(--bar-ink);box-shadow:var(--tempo-bar-sh)}
+/* ---- type: one sans at 500 and 600, dots for the numbers, mono for the small labels ---- */
+${P} body{font-weight:450;letter-spacing:-.003em}
+${P} .sgl>i,${P} .sghd .sgl>i{font-size:clamp(34px,10.4vw,42px);font-weight:600;letter-spacing:-.035em;line-height:1.06}
+${P} h2,${P} :is(#top,#view) h2{font-weight:600;font-size:20px;letter-spacing:-.025em}
+${P} h3{font-weight:600;letter-spacing:-.03em}
+${P} .card h4,${P} h4{font-weight:600}
+${P} .rt,${P} ul.rml>li.rmd .rt,${P} .dl-t{font-weight:550}
+${P} .primary{font-weight:600}${P} .secondary{font-weight:550}
+${P} .av{font-weight:600}${P} .badge{font-weight:600}
+${P}[data-ltab="today"] #top .hello h1 em{font-weight:600}
+${P}[data-ltab]:not([data-ltab="today"]) #top .hello h1{font-weight:600!important}
+${P} :is(.num,.big,.wnum,.tile b,.stat .v,.ts-grid b,.ts-c b,.macros b,.hero-stats b,.hstat b,.cd-n,.tv b,.buseta b,.jt b,.jst b,.sgt .n,.dl .cd-l small){font-weight:600!important;letter-spacing:-.02em!important}
+${P} #view .sgt .n,${P} #view .dl .cd-l span,${P} .tempo-n{font-family:"Doto8",var(--sgf)!important;font-weight:900!important;letter-spacing:.01em!important;font-variant-numeric:tabular-nums}
+${P} #view .sgt .n small{font-family:var(--tempo-mono)!important;font-weight:500;font-size:12px;letter-spacing:0!important}
+${P} #view .sgt .l,${P} #view .sgt.big .l,${P} .sgwk .lb,${P} .tempo-cap,${P} .tempo-sub,${P} #view .dl-s,${P} .sgpill b{font-family:var(--tempo-mono)!important;letter-spacing:0!important}
+${P} #view .sgt .l,${P} #view .sgt.big .l{font-size:12px!important;font-weight:500!important}
+/* ---- the dial ---- */
+${P} .tempo-dial{position:absolute;right:20px;top:calc(var(--tb,62px) + 4px);width:146px;height:146px;border-radius:50%;
+  background:linear-gradient(150deg,#FFFFFF,#F1F1EE);box-shadow:inset 0 1px 0 #fff,0 0 0 1px rgb(20 20 24 / .03),-6px -8px 18px rgb(255 255 255 / .85),8px 14px 28px -6px rgb(20 20 30 / .2)}
+${P} .sgscene[data-k="today"] .tempo-dial{top:calc(var(--tb,62px) + 98px);width:162px;height:162px}
+${P}:not([data-lay="port"]) .sgscene[data-k="today"] .tempo-dial{top:calc(var(--tb,62px) + 4px);width:146px;height:146px}
+${P} .tempo-dial svg{position:absolute;inset:6%;width:88%;height:88%;overflow:visible}
+${P} .tempo-dial circle.p{fill:#151515}${P} .tempo-dial circle.f{fill:#C2C2BD}${P} .tempo-dial circle.n{fill:#FF5A1F}
+${P} .tempo-well{position:absolute;inset:17%;border-radius:50%;background:#F0F0ED;box-shadow:inset 2px 3px 7px rgb(20 20 24 / .09),inset -2px -3px 6px rgb(255 255 255 / .9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#151515}
+${P} .tempo-n{font-size:30px;line-height:1;display:flex;align-items:center}
+${P} .tempo-col{display:block;width:.14em;height:.5em;margin:0 .09em;background:radial-gradient(circle,currentColor 0 62%,transparent 66%) top/100% .14em no-repeat,radial-gradient(circle,currentColor 0 62%,transparent 66%) bottom/100% .14em no-repeat}
+${P} .sgscene[data-k="today"] .tempo-n{font-size:31px}
+${P} .tempo-cap,${P} .tempo-sub{font-size:10.5px;line-height:1.1;font-weight:500;color:#5C5C58;white-space:nowrap}
+${P} .sgcap{background:transparent}${P} .sgcap i{display:none}
+${P} .sgscene.dz{contain:layout}
+/* ---- top bar ---- */
+${P}.sg-over .top{box-shadow:0 1px 0 rgb(20 20 24 / .06)}
+/* ---- surfaces: raised cards, wells for anything you type or slide in ---- */
+${P} .hero,${P} .hero[class*=" h-"],${P} .journ-hero{box-shadow:var(--tempo-raise)}
+${P} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.empty,.tcard),${P} #view .sec[data-shade] .card-s :is(.card-s,.habit,.stat,.ts-tile,.hstat,.tchip){box-shadow:none!important}
+${P} .sgt.big{background:#151515;--paper-ink:#F5F5F2;--paper-sub:#B0B0AB;--paper-2:#34342F;--paper-line:rgb(255 255 255 / .14);--late:#FF9A72;color:#F5F5F2;box-shadow:inset 0 1px 0 rgb(255 255 255 / .1),0 12px 22px -12px rgb(20 20 30 / .45)}
+${P} .sgt.kc{box-shadow:inset 0 1px 0 rgb(255 255 255 / .3),0 12px 22px -12px rgb(60 30 16 / .4)}
+${P} .sgbar{background:#E3E3DF;box-shadow:inset 0 1px 1px rgb(20 20 24 / .1)}
+${P} .sgbento .sgacts .pill.glassy{box-shadow:var(--tempo-raise)!important}
+${P} .sgbento .sgacts .pill.light{box-shadow:0 10px 18px -10px rgb(20 20 30 / .5)}
+${P} .ico{background:var(--surface2)}
+${P} .chip .ico{box-shadow:inset 0 1px 2px rgb(20 20 24 / .08)}
+${P} .chip.on,${P} .chip[aria-pressed="true"]{box-shadow:0 8px 14px -8px rgb(20 20 30 / .5)}
+${P} .seg2{background:#E1E1DD;box-shadow:var(--tempo-well)}
+${P} #view .card-s .seg2{background:#E6E6E2}
+${P} .seg2 button{color:#4E4E4A}
+${P} .seg2 button[aria-pressed="true"]{background:#FBFBFA;color:#151515;box-shadow:var(--tempo-disc)}
+${P} input,${P} textarea,${P} select,${P} .jg-min{background-color:#E4E4E0!important;box-shadow:var(--tempo-well)!important;color:#151515}
+${P} #view .card-s :is(input,textarea,select){background-color:#EBEBE7!important}
+${P} input::placeholder,${P} textarea::placeholder{color:#62625E;opacity:1}
+${P} input:focus,${P} textarea:focus{box-shadow:inset 0 0 0 2px #151515!important}
+${P} .qbar{background:#E4E4E0;box-shadow:var(--tempo-well)}
+${P} .qbar input{background:transparent!important;box-shadow:none!important}
+${P} .primary{box-shadow:inset 0 1px 0 rgb(255 255 255 / .35),0 1px 2px rgb(20 20 24 / .14),0 12px 20px -12px rgb(60 30 16 / .55)}
+${P} .secondary,${P} .sheet .ghost,${P} .sheet [data-introplay],${P} .x,${P} .banner button,${P} #view .card-s .link{background:#FBFBFA;box-shadow:var(--tempo-disc)}
+${P} :is(.primary,.secondary,.pill,.link):disabled{box-shadow:none!important}
+${P} .chk i{border-color:rgb(20 20 24 / .34);background:#F4F4F1;box-shadow:inset 0 1px 2px rgb(20 20 24 / .1)}
+${P} .chk.on i{background:#151515;border-color:#151515;color:#FBFBFA}
+${P} .meta,${P} .delta,${P} .tag{background:#E8E8E4;color:#2E2E2C}
+${P} .dl-bar{background:#E3E3DF}
+${P} .mot .mi,${P} .qbi{color:#C2410C}
+${P} .tip{background:#151515;color:#F5F5F2}
+/* ---- sheets ---- */
+${P} .sheet{--surface2:#FBFBFA}
+${P} .sheet .navrow{box-shadow:none}
+${P} .sheet .navrow+.navrow{box-shadow:inset 0 1px 0 rgb(20 20 24 / .07)}
+${P} .sheet .navrow .ico,${P} .sgadd .tilt .ico{background:#ECECE8}
+${P} .sheet .chip:not(.on):not([aria-pressed="true"]){background:#FBFBFA}
+${P} .ad-big{background:linear-gradient(180deg,#FFFFFF,#F4F4F1);box-shadow:inset 0 1px 0 #fff,0 0 0 1px rgb(20 20 24 / .04),0 1px 2px rgb(20 20 24 / .07),0 12px 20px -12px rgb(20 20 30 / .3)}
+${P} .ad-big .ad-i{box-shadow:inset 0 1px 0 rgb(255 255 255 / .4),inset 0 -1px 0 rgb(0 0 0 / .14),0 6px 10px -6px rgb(20 20 30 / .45)}
+${P} .ad-pill{background:linear-gradient(180deg,#FFFFFF,#F4F4F1);box-shadow:inset 0 1px 0 #fff,0 0 0 1px rgb(20 20 24 / .04),0 1px 2px rgb(20 20 24 / .06),0 8px 14px -10px rgb(20 20 30 / .3)}
+${P} .ad-pill .ad-i{background:#ECECE8;box-shadow:inset 0 1px 2px rgb(20 20 24 / .12);color:color-mix(in srgb,var(--ac) 62%,#151515)}
+${P} .ad-big:active,${P} .ad-pill:active{box-shadow:inset 0 1px 2px rgb(20 20 24 / .12),0 0 0 1px rgb(20 20 24 / .04)}
+${P} .caf-l,${P} .caf-er,${P} .caf-dd,${P} .lvpick button,${P} .caf-rc button{box-shadow:0 0 0 1px rgb(20 20 24 / .05)}
+${P} .caf-er input{background-color:#E4E4E0!important}
+${P} .hicog button[aria-pressed="true"]{color:#151515}
+/* ---- calendar ---- */
+${P} .wk.card-s{background:var(--surface)!important;box-shadow:var(--tempo-raise)!important}
+${P} .mgrid .mc.today,${P} .wk-head .wd.today{box-shadow:0 8px 14px -8px rgb(20 20 30 / .5)}
+${P} .wk .blk{background:color-mix(in srgb,var(--c1,#8E88D8) 20%,#FBFBFA)!important;color:#151515!important}
+${P} .cal-f button{box-shadow:var(--tempo-raise)}
+/* ---- the opening ---- */
+${P} #sgx .tempo-cv{position:absolute;inset:0;background:#E9E9E6}
+${P} #sgx .tempo-ix{position:absolute;will-change:transform,opacity}
+${P} #sgx .tempo-dial{position:absolute;inset:0;width:auto;height:auto;top:0;right:0}
+${P} #sgx .tempo-n{font-size:54px}
+${P} #sgx .tempo-cap,${P} #sgx .tempo-sub{font-size:14px}
+${P} #sgx .tempo-well{gap:7px}
+</style>`);
+}
 
 /* after every design has registered: honour a #design= link and apply the saved choice */
 try{const m=/[#&]design=([a-z0-9-]+)/.exec(location.hash);if(m&&DESIGNS[m[1]])localStorage.setItem('lifeDesign',m[1])}catch(e){}
