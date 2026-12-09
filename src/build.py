@@ -7,7 +7,7 @@ body=lines[5]
 SCRIPT_CDN="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js"
 CONNECT_OTHER="https://world.openfoodfacts.org https://cdn.jsdelivr.net https://fonts.googleapis.com https://fonts.gstatic.com"
 csp=("default-src 'self'; script-src 'self' 'unsafe-inline' "+SCRIPT_CDN+"; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-     "font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://raw.githubusercontent.com https://images.unsplash.com; media-src 'self' blob: data: mediastream:; "
+     "font-src https://fonts.gstatic.com data:; img-src 'self' data: blob: https://raw.githubusercontent.com https://images.unsplash.com; media-src 'self' blob: data: mediastream:; "
      "connect-src 'self' https://*.workers.dev wss://*.workers.dev "+CONNECT_OTHER+"; "
      "worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'")
 connect_other=CONNECT_OTHER
@@ -35,7 +35,7 @@ m.content="connect-src 'self' "+u.origin+" wss://"+u.host+" {connect_other}";doc
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Life">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 '''+open('launch_links.html').read()+f'''
 {headbits}
 <style>html{{background:#080A09}}body{{margin:0}}[hidden]{{display:none!important}}img{{max-width:100%}}</style>
@@ -68,7 +68,7 @@ except FileNotFoundError: prev=''
 m=re.search(r"life-v(\d+)",prev) or re.search(r"life-v(\d+)",open('sw.src.js').read())
 nv=int(m.group(1))+1
 sw=re.sub(r"life-v\d+",f"life-v{nv}",open('sw.src.js').read(),count=1)
-body=body.replace('/*@@EXT@@*/','\n'.join(open(f).read() for f in ['secure.js','ext.js','more.js','ui2.js','ui3.js','icons.js','ui4.js','feat.js','grades26.js','journey.js','premium.js','nutri.js','coach.js','skin.js','nov30.js','ux5.js']))
+body=body.replace('/*@@EXT@@*/','\n'.join(open(f).read() for f in ['secure.js','ext.js','more.js','ui2.js','ui3.js','icons.js','ui4.js','feat.js','grades26.js','journey.js','premium.js','nutri.js','coach.js','skin.js','nov30.js','ux5.js','dec8.js']))
 # one radius scale for the whole app: every single border-radius snaps to 8 / 12 / 16 / 22 / 28
 def _rad(m):
     n=int(m.group(1))

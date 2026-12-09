@@ -219,7 +219,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-hico]');if
 .ad-cap{font:800 12px var(--ui);color:var(--muted);margin:2px 2px 8px}
 .ad-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .ad-big{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:12px;min-height:86px;padding:12px;border-radius:18px;text-align:left;
-  background:color-mix(in srgb,var(--ac) 16%,var(--surface2));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ac) 30%,transparent);font:750 14.5px var(--ui);color:var(--ink);transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
+  background:color-mix(in srgb,var(--ac) 16%,var(--surface2));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ac) 30%,transparent);font:750 14.5px var(--ui);color:var(--ink);transition:transform .14s ease-out}
 .ad-big:active,.ad-pill:active{transform:scale(.95)}
 .ad-big .ad-i{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--ac);color:#fff}
 .ad-big .ad-i svg{width:20px;height:20px}
@@ -229,7 +229,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-hico]');if
 .ad-h{display:flex;align-items:center;gap:8px;font:800 13px var(--ui);color:var(--ink);margin:0 2px 8px}
 .ad-h i{width:8px;height:8px;border-radius:50%;background:var(--ac)}
 .ad-row{display:flex;flex-wrap:wrap;gap:6px}
-.ad-pill{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border-radius:999px;background:var(--surface2);font:700 13.5px var(--ui);color:var(--ink);transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
+.ad-pill{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border-radius:999px;background:var(--surface2);font:700 13.5px var(--ui);color:var(--ink);transition:transform .14s ease-out}
 .ad-pill .ad-i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:var(--ac);background:color-mix(in srgb,var(--ac) 20%,transparent)}
 .ad-pill .ad-i svg{width:16px;height:16px}
 /* reminder levels: one scale, cool to warm */
