@@ -485,6 +485,9 @@ ${S} .caf-di{background:#1F1F1F;color:#fff}
 ${S} .caf-rc svg{color:var(--dz-c1)}
 ${S} .hicog button[aria-pressed="true"]{color:var(--accent-ink)}
 ${V} .habit .hring{background:radial-gradient(closest-side,#131313 80%,transparent 81% 100%),conic-gradient(var(--accent) var(--p),#2A2A2A 0)}
+${V} .habits{grid-auto-rows:1fr}
+${V} .habit{min-width:0;justify-content:flex-start}
+${V} .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${V} .tile b{font-size:22px}
 ${V} .wnum{font-size:56px}
 ${V} .jstreak b.num{font-size:34px}

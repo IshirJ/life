@@ -33,8 +33,9 @@ function dzIntro(preview,fn){
   if(!preview){SC.style.opacity='1';SC.style.transition='none'}
   let fin=false;const done=()=>{if(fin||window.__ixHold)return;fin=true;
     /* never snap: the opening's last frame dissolves into the page underneath, so a few pixels of difference never read as a jump or a second start */
-    try{el.getAnimations().forEach(a=>a.finish())}catch(e){}
-    let out=null;try{if(!noMotion())out=el.animate([{opacity:1},{opacity:0}],{duration:300,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'})}catch(e){}
+    let out=null,o0=1;try{o0=+getComputedStyle(el).opacity}catch(e){}
+    /* the overlay's own fade may already be done or half-done: carry on from where it is, never restart it from full */
+    try{el.getAnimations({subtree:true}).forEach(a=>{if(a.effect&&a.effect.target===el)a.cancel();else a.finish()})}catch(e){}try{if(!noMotion()&&o0>.04)out=el.animate([{opacity:o0},{opacity:0}],{duration:300,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'})}catch(e){}
     if(out)out.finished.then(()=>el.remove(),()=>el.remove());else el.remove();R.classList.remove('ix-run');window.__ixLive=false;
     if(window.__ixPend){window.__ixPend=false;setTimeout(()=>render(false),60)}
     const h=document.getElementById('hi');if(h){h.style.transition='';h.style.opacity='';h.style.visibility=''}

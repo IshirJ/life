@@ -428,6 +428,16 @@ ${S} .dl .dl-bar>i{position:relative;height:2px;background:${EM_O};border-radius
 ${S} .dl .dl-bar>i::after{content:"";position:absolute;right:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:${EM_O};box-shadow:0 0 0 3px #141414}
 ${S} .dl:first-child .cd-l span{color:${EM_O}}
 /* tiles + habits */
+${S} .habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;align-items:stretch}
+${S} #view .habit{min-width:0;min-height:124px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;text-align:center;padding:14px 8px}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head .wd{min-width:0}
+${S} li.row{align-items:center}
+${S} li.row .rowbtn{align-self:center;display:flex;align-items:center;flex:1;min-width:0;padding-top:0;padding-bottom:0}
+${S} li.row .rowbtn .rt{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+${S} .wk-cols{border-radius:0 0 var(--r-md) var(--r-md)}
+${S} #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${S} #view .tile{border-radius:16px;transition:transform .12s var(--em-out)}
 ${S} #view button.tile:active{transform:scale(.97)}
 ${S} .tile .cap{font:500 12px/16px var(--em-f);color:#A1A19E}

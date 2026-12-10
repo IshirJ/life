@@ -331,6 +331,9 @@ const CSS=`
 § .dls{gap:8px}
 § #view .dl{padding:14px 14px 16px;border-radius:22px!important;background:var(--surface)!important;transition:transform .14s var(--ss-out)}
 § #view .dl:active,§ #view .tile:active,§ #view .habit:active{transform:scale(.97)}
+§ #view .habits{grid-auto-rows:1fr}
+§ #view .habit{min-width:0;justify-content:flex-start}
+§ #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 § .dl .cd-l span{font:300 34px/1 var(--sgf)!important;color:var(--ink)}
 § .dl .cd-l small{font:400 15px/1 var(--sgf)!important;color:var(--muted)}
 § .dl-t{font:600 14.5px/1.3 var(--sgf);color:var(--ink)}§ .dl-s{font:400 13px var(--sgf);color:var(--muted)}
@@ -551,6 +554,9 @@ const CSS=`
 § .mgrid .mc .dots i{background:var(--muted)}
 § .mgrid .mc .dots i.due{background:var(--accent)}
 § .mgrid .mc.on,§ .wk-head .wd.on,§ .day.on{background:var(--white)!important;color:var(--white-ink)!important;box-shadow:var(--ss-lift)!important}
+§ .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+§ .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+§ .wk-head .wd{min-width:0}
 § .mgrid .mc.on b,§ .wk-head .wd.on b,§ .wd.on.today b,§ .wd.on span,§ .day.on .cap{color:var(--white-ink)!important}
 § .wk .blk{background:var(--surface2)!important;border-left:3px solid var(--ink2);border-radius:8px;color:var(--ink)}
 § .wd i.has{color:var(--muted)!important;background:var(--muted)!important;width:5px!important;height:5px!important;min-width:0;border-radius:50%;font-size:0!important}

@@ -368,6 +368,16 @@ ${S} .habits{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 ${S} #view .habit{padding:12px 8px;border-radius:16px!important;gap:8px}
 ${S} #view .habit b{font:500 13px/18px var(--sgf)}
 ${S} #view .habit small{font:500 12px/16px var(--gr-mono);color:#B8B3AB}
+${S} .habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:8px;align-items:stretch}
+${S} #view .habit{min-width:0;min-height:124px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;text-align:center;padding:14px 8px}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head .wd{min-width:0}
+${S} li.row{align-items:center}
+${S} li.row .rowbtn{align-self:center;display:flex;align-items:center;flex:1;min-width:0;padding-top:0;padding-bottom:0}
+${S} li.row .rowbtn .rt{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+${S} .wk-cols{border-radius:0 0 var(--r-md) var(--r-md)}
+${S} #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${S} #view .habit .hring{width:48px;height:48px;background:radial-gradient(closest-side,#2B2A28 0 74%,transparent 76%),conic-gradient(#DAD6CE var(--p),#1E1D1B 0);box-shadow:0 1px 0 rgb(255 255 255 / .06)}
 ${S} #view .habit .hring>span{background:linear-gradient(180deg,#4C4945,#3A3835);width:34px;height:34px;box-shadow:inset 0 1px 0 rgb(255 255 255 / .12)}
 ${S} #view .habit.on .hring{background:radial-gradient(closest-side,#2B2A28 0 74%,transparent 76%),conic-gradient(#DAD6CE 100%,#1E1D1B 0)}

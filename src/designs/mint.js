@@ -383,6 +383,16 @@ ${P} .banner button{border-radius:var(--r-pill)!important;clip-path:none;backgro
 ${P} .banner svg{color:#A3AF9D}
 ${P} #view .tile{padding:12px}
 ${P} #view .tile .cap,${P} #view .tile small{color:#A3AF9D}
+${P} .habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;align-items:stretch}
+${P} #view .habit{min-width:0;min-height:124px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;text-align:center;padding:14px 8px}
+${P} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${P} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${P} .wk-head .wd{min-width:0}
+${P} li.row{align-items:center}
+${P} li.row .rowbtn{align-self:center;display:flex;align-items:center;flex:1;min-width:0;padding-top:0;padding-bottom:0}
+${P} li.row .rowbtn .rt{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+${P} .wk-cols{border-radius:0 0 var(--r-md) var(--r-md)}
+${P} #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${P} #view .habit .hring{background:radial-gradient(closest-side,${C.s1} 80%,transparent 81% 100%),conic-gradient(${C.lime} var(--p),${C.s2} 0)}
 ${P} .sgbar{background:${C.s2}}${P} .sgbar i{background:${C.lime};transform-origin:0 50%}
 ${P} .hm button.now{box-shadow:0 0 0 2px ${C.black},0 0 0 3.5px ${C.ink}}

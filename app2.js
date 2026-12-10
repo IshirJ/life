@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=267';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=268';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -7721,8 +7721,9 @@ function dzIntro(preview,fn){
   if(!preview){SC.style.opacity='1';SC.style.transition='none'}
   let fin=false;const done=()=>{if(fin||window.__ixHold)return;fin=true;
     /* never snap: the opening's last frame dissolves into the page underneath, so a few pixels of difference never read as a jump or a second start */
-    try{el.getAnimations().forEach(a=>a.finish())}catch(e){}
-    let out=null;try{if(!noMotion())out=el.animate([{opacity:1},{opacity:0}],{duration:300,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'})}catch(e){}
+    let out=null,o0=1;try{o0=+getComputedStyle(el).opacity}catch(e){}
+    /* the overlay's own fade may already be done or half-done: carry on from where it is, never restart it from full */
+    try{el.getAnimations({subtree:true}).forEach(a=>{if(a.effect&&a.effect.target===el)a.cancel();else a.finish()})}catch(e){}try{if(!noMotion()&&o0>.04)out=el.animate([{opacity:o0},{opacity:0}],{duration:300,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'})}catch(e){}
     if(out)out.finished.then(()=>el.remove(),()=>el.remove());else el.remove();R.classList.remove('ix-run');window.__ixLive=false;
     if(window.__ixPend){window.__ixPend=false;setTimeout(()=>render(false),60)}
     const h=document.getElementById('hi');if(h){h.style.transition='';h.style.opacity='';h.style.visibility=''}
@@ -8210,6 +8211,16 @@ ${S} .dl .dl-bar>i{position:relative;height:2px;background:${EM_O};border-radius
 ${S} .dl .dl-bar>i::after{content:"";position:absolute;right:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:${EM_O};box-shadow:0 0 0 3px #141414}
 ${S} .dl:first-child .cd-l span{color:${EM_O}}
 /* tiles + habits */
+${S} .habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;align-items:stretch}
+${S} #view .habit{min-width:0;min-height:124px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;text-align:center;padding:14px 8px}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head .wd{min-width:0}
+${S} li.row{align-items:center}
+${S} li.row .rowbtn{align-self:center;display:flex;align-items:center;flex:1;min-width:0;padding-top:0;padding-bottom:0}
+${S} li.row .rowbtn .rt{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+${S} .wk-cols{border-radius:0 0 var(--r-md) var(--r-md)}
+${S} #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${S} #view .tile{border-radius:var(--r-m);transition:transform .12s var(--em-out)}
 ${S} #view button.tile:active{transform:scale(.97)}
 ${S} .tile .cap{font:500 12px/16px var(--em-f);color:#A1A19E}
@@ -8782,6 +8793,16 @@ ${S} .habits{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 ${S} #view .habit{padding:12px 8px;border-radius:var(--r-m)!important;gap:8px}
 ${S} #view .habit b{font:500 13px/18px var(--sgf)}
 ${S} #view .habit small{font:500 12px/16px var(--gr-mono);color:#B8B3AB}
+${S} .habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:8px;align-items:stretch}
+${S} #view .habit{min-width:0;min-height:124px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;text-align:center;padding:14px 8px}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head .wd{min-width:0}
+${S} li.row{align-items:center}
+${S} li.row .rowbtn{align-self:center;display:flex;align-items:center;flex:1;min-width:0;padding-top:0;padding-bottom:0}
+${S} li.row .rowbtn .rt{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+${S} .wk-cols{border-radius:0 0 var(--r-md) var(--r-md)}
+${S} #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${S} #view .habit .hring{width:48px;height:48px;background:radial-gradient(closest-side,#2B2A28 0 74%,transparent 76%),conic-gradient(#DAD6CE var(--p),#1E1D1B 0);box-shadow:0 1px 0 rgb(255 255 255 / .06)}
 ${S} #view .habit .hring>span{background:linear-gradient(180deg,#4C4945,#3A3835);width:34px;height:34px;box-shadow:inset 0 1px 0 rgb(255 255 255 / .12)}
 ${S} #view .habit.on .hring{background:radial-gradient(closest-side,#2B2A28 0 74%,transparent 76%),conic-gradient(#DAD6CE 100%,#1E1D1B 0)}
@@ -9470,6 +9491,16 @@ ${P} .banner button{border-radius:var(--r-pill)!important;clip-path:none;backgro
 ${P} .banner svg{color:#A3AF9D}
 ${P} #view .tile{padding:12px}
 ${P} #view .tile .cap,${P} #view .tile small{color:#A3AF9D}
+${P} .habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;align-items:stretch}
+${P} #view .habit{min-width:0;min-height:124px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;text-align:center;padding:14px 8px}
+${P} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${P} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${P} .wk-head .wd{min-width:0}
+${P} li.row{align-items:center}
+${P} li.row .rowbtn{align-self:center;display:flex;align-items:center;flex:1;min-width:0;padding-top:0;padding-bottom:0}
+${P} li.row .rowbtn .rt{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+${P} .wk-cols{border-radius:0 0 var(--r-md) var(--r-md)}
+${P} #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${P} #view .habit .hring{background:radial-gradient(closest-side,${C.s1} 80%,transparent 81% 100%),conic-gradient(${C.lime} var(--p),${C.s2} 0)}
 ${P} .sgbar{background:${C.s2}}${P} .sgbar i{background:${C.lime};transform-origin:0 50%}
 ${P} .hm button.now{box-shadow:0 0 0 2px ${C.black},0 0 0 3.5px ${C.ink}}
@@ -10159,6 +10190,9 @@ ${S} .caf-di{background:#1F1F1F;color:#fff}
 ${S} .caf-rc svg{color:var(--dz-c1)}
 ${S} .hicog button[aria-pressed="true"]{color:var(--accent-ink)}
 ${V} .habit .hring{background:radial-gradient(closest-side,#131313 80%,transparent 81% 100%),conic-gradient(var(--accent) var(--p),#2A2A2A 0)}
+${V} .habits{grid-auto-rows:1fr}
+${V} .habit{min-width:0;justify-content:flex-start}
+${V} .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${V} .tile b{font-size:22px}
 ${V} .wnum{font-size:56px}
 ${V} .jstreak b.num{font-size:34px}
@@ -10721,18 +10755,18 @@ ${S} #view .dl .dl-s::before{content:"";position:absolute;left:8px;top:10px;widt
 ${S} #view .dl .dl-bar{display:none}
 
 /* habits: a switch, or a level and a ruler */
-${S} #view .habits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-${S} #view .habit{display:grid!important;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto;align-items:center;justify-items:start;gap:0 12px;padding:16px!important;min-height:0;height:auto;text-align:left;transition:transform .12s var(--ol-e)}
-${S} #view .habit .hring{grid-area:1/1/3/2;width:48px;height:48px;border-radius:50%;background:var(--ol-knob)!important;display:grid;place-items:center;color:var(--ink)}
+${S} #view .habits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:12px}
+${S} #view .habit{display:grid!important;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto;align-items:center;justify-items:start;gap:0 10px;padding:14px!important;min-height:0;height:auto;text-align:left;align-content:space-between;transition:transform .12s var(--ol-e)}
+${S} #view .habit .hring{grid-area:1/1/3/2;width:38px;height:38px;border-radius:50%;background:var(--ol-knob)!important;display:grid;place-items:center;color:var(--ink)}
 ${S} #view .habit.olive-done .hring{background:var(--ol-cream)!important;color:var(--ol-ci)}
 ${S} #view .habit .hring>span{background:none!important;display:grid;place-items:center;width:auto;height:auto;color:inherit}
-${S} #view .habit .hring svg{width:20px;height:20px}
-${S} #view .habit>b{grid-area:1/2;font:500 16px/1.25 var(--sgf)!important;align-self:end;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
-${S} #view .habit>small{grid-area:2/2;font:400 13px/1.3 var(--sgf)!important;color:var(--muted);align-self:start}
+${S} #view .habit .hring svg{width:18px;height:18px}
+${S} #view .habit>b{grid-area:1/2;min-width:0;width:100%;font:500 16px/1.25 var(--sgf)!important;align-self:end;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+${S} #view .habit>small{grid-area:2/2;font:400 12px/1.3 var(--sgf)!important;color:var(--muted);align-self:start;min-width:0;width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${S} #view .habit .olive-hx{grid-area:3/1/4/3;justify-self:stretch;display:flex;justify-content:flex-end;margin-top:14px}
 ${S} #view .habit .olive-rule{flex:1;height:28px}
 ${S} #view .habit .olive-rule b{top:4px;left:max(4px,calc(var(--p) - 24px))}
-${S} #view .habit.hmore{background:transparent!important;box-shadow:var(--ol-ring)!important}
+${S} #view .habit.hmore{align-content:center;background:transparent!important;box-shadow:var(--ol-ring)!important}
 ${S} #view .habit.hmore .hring{background:transparent!important;box-shadow:var(--ol-ring)}
 
 /* tiles and the per-tab summary card */
@@ -10792,6 +10826,9 @@ ${S} .wk .blk small{color:inherit!important;opacity:.85}
 ${S} .wk .nowline{background:var(--ol-hot)!important}
 ${S} .wk .nowline::before{background:var(--ol-hot)!important}
 ${S} .wk-head .wd{border-radius:var(--r-m);color:var(--ink)}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head .wd{min-width:0}
 ${S} .wk-head .wd.on,${S} .day.on{background:var(--ol-cream)!important;color:var(--ol-ci)!important;box-shadow:var(--ol-cream-sh)!important}
 ${S} .wk-head .wd.on b,${S} .wd.on.today b,${S} .wd.on span,${S} .day.on .cap,${S} .day.on *{color:var(--ol-ci)!important}
 ${S} .wk-head .wd.today:not(.on) b{color:var(--accent)!important}
@@ -11194,6 +11231,13 @@ ${P} .caf-rc svg{color:var(--o-amber)}
 ${P} .caf-l button[aria-pressed="true"]{background:#33251F}
 ${P} .dl-bar i,${P} .sgbar i{background:var(--o-amber)!important}
 ${P} .sgbar{background:rgb(255 238 250 / .12)}
+${P} .habits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;align-items:stretch}
+${P} #view .habit{min-width:0;min-height:124px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;text-align:center;padding:14px 8px}
+${P} li.row{align-items:center}
+${P} li.row .rowbtn{align-self:center;display:flex;align-items:center;flex:1;min-width:0;padding-top:0;padding-bottom:0}
+${P} li.row .rowbtn .rt{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+${P} .wk-cols{border-radius:0 0 var(--r-md) var(--r-md)}
+${P} #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${P} #view .habit .hring{background:radial-gradient(closest-side,#1D1720 84%,transparent 85% 100%),conic-gradient(var(--o-amber) var(--p),var(--surface2) 0)}
 ${P} .mot .mi,${P} .qbi{color:var(--o-amber)}
 ${P} .mgrid .mc.on,${P} .wk-head .wd.on{background:var(--o-pale);color:#1E0F1D}
@@ -11459,6 +11503,9 @@ ${P} .chip.on:not([data-sub]),${P} .chip[aria-pressed="true"]:not([data-sub]){ba
 /* ---------- calendar ---------- */
 ${P} .cal-ctl{margin-top:4px}
 ${P} #view .wk.card-s,${P} #view .tray.card-s{background:var(--o-card)!important}
+${P} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${P} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${P} .wk-head .wd{min-width:0}
 ${P} .wk-nav{border-radius:50%;background:#120E14;box-shadow:var(--o-edge)}
 ${P} .wk-top b{font:400 17px var(--sgf)}
 ${P} .tchip{border-radius:var(--r-m)!important}
@@ -11877,6 +11924,9 @@ const CSS=`
 § .dls{gap:8px}
 § #view .dl{padding:14px 14px 16px;border-radius:var(--r-l)!important;background:var(--surface)!important;transition:transform .14s var(--ss-out)}
 § #view .dl:active,§ #view .tile:active,§ #view .habit:active{transform:scale(.97)}
+§ #view .habits{grid-auto-rows:1fr}
+§ #view .habit{min-width:0;justify-content:flex-start}
+§ #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 § .dl .cd-l span{font:300 34px/1 var(--sgf)!important;color:var(--ink)}
 § .dl .cd-l small{font:400 15px/1 var(--sgf)!important;color:var(--muted)}
 § .dl-t{font:600 14.5px/1.3 var(--sgf);color:var(--ink)}§ .dl-s{font:400 13px var(--sgf);color:var(--muted)}
@@ -12097,6 +12147,9 @@ const CSS=`
 § .mgrid .mc .dots i{background:var(--muted)}
 § .mgrid .mc .dots i.due{background:var(--accent)}
 § .mgrid .mc.on,§ .wk-head .wd.on,§ .day.on{background:var(--white)!important;color:var(--white-ink)!important;box-shadow:var(--ss-lift)!important}
+§ .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+§ .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+§ .wk-head .wd{min-width:0}
 § .mgrid .mc.on b,§ .wk-head .wd.on b,§ .wd.on.today b,§ .wd.on span,§ .day.on .cap{color:var(--white-ink)!important}
 § .wk .blk{background:var(--surface2)!important;border-left:3px solid var(--ink2);border-radius:var(--r-xs);color:var(--ink)}
 § .wd i.has{color:var(--muted)!important;background:var(--muted)!important;width:5px!important;height:5px!important;min-width:0;border-radius:50%;font-size:0!important}
@@ -12471,6 +12524,9 @@ ${P} .caf-cu .secondary{min-width:64px;padding:0 16px}
 ${P} :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 ${P} .habit b{font:600 15px/1.3 var(--sgf)}
 ${P} .habit small{font:500 13px/1.3 var(--sgf)}
+${P} #view .habits{grid-auto-rows:1fr}
+${P} #view .habit{min-width:0;justify-content:flex-start}
+${P} #view .habit :is(b,small){display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${P} .mot b{font:600 15px/1.3 var(--sgf)}
 ${P} .mot .mi{color:var(--accent)}
 ${P} .signal-ping{position:fixed;z-index:2147483000;border-radius:50%;border:2px solid;pointer-events:none;will-change:transform,opacity}
@@ -12607,6 +12663,9 @@ ${P} .wk.card-s{background:var(--surface);box-shadow:var(--sg-e1)!important}
 ${P} .wk-top b{font:600 17px/1.2 var(--sgf);letter-spacing:-.01em}
 ${P} .wk-nav{width:44px;height:44px;background:var(--surface2);box-shadow:inset 0 1px 0 rgb(255 250 245 / .08)}
 ${P} .wk-hours span,${P} .mgrid .mh,${P} .wk-head .wd span{font:500 12px var(--sgf);color:var(--muted);font-variant-numeric:tabular-nums}
+${P} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${P} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${P} .wk-head .wd{min-width:0}
 ${P} .mgrid .mc b.num,${P} .wk-head .wd b.num{font:600 15px var(--sgf)!important;letter-spacing:0!important}
 ${P} .mgrid .mc.today,${P} .wk-head .wd.today{background:var(--accent)!important;color:var(--accent-ink)!important;box-shadow:var(--sg-orange)}
 ${P} .mgrid .mc.today b,${P} .wk-head .wd.today b,${P} .wk-head .wd.today span{color:var(--accent-ink)!important}

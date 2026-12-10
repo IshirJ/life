@@ -428,18 +428,18 @@ ${S} #view .dl .dl-s::before{content:"";position:absolute;left:8px;top:10px;widt
 ${S} #view .dl .dl-bar{display:none}
 
 /* habits: a switch, or a level and a ruler */
-${S} #view .habits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-${S} #view .habit{display:grid!important;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto;align-items:center;justify-items:start;gap:0 12px;padding:16px!important;min-height:0;height:auto;text-align:left;transition:transform .12s var(--ol-e)}
-${S} #view .habit .hring{grid-area:1/1/3/2;width:48px;height:48px;border-radius:50%;background:var(--ol-knob)!important;display:grid;place-items:center;color:var(--ink)}
+${S} #view .habits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:12px}
+${S} #view .habit{display:grid!important;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto;align-items:center;justify-items:start;gap:0 10px;padding:14px!important;min-height:0;height:auto;text-align:left;align-content:space-between;transition:transform .12s var(--ol-e)}
+${S} #view .habit .hring{grid-area:1/1/3/2;width:38px;height:38px;border-radius:50%;background:var(--ol-knob)!important;display:grid;place-items:center;color:var(--ink)}
 ${S} #view .habit.olive-done .hring{background:var(--ol-cream)!important;color:var(--ol-ci)}
 ${S} #view .habit .hring>span{background:none!important;display:grid;place-items:center;width:auto;height:auto;color:inherit}
-${S} #view .habit .hring svg{width:20px;height:20px}
-${S} #view .habit>b{grid-area:1/2;font:500 16px/1.25 var(--sgf)!important;align-self:end;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
-${S} #view .habit>small{grid-area:2/2;font:400 13px/1.3 var(--sgf)!important;color:var(--muted);align-self:start}
+${S} #view .habit .hring svg{width:18px;height:18px}
+${S} #view .habit>b{grid-area:1/2;min-width:0;width:100%;font:500 16px/1.25 var(--sgf)!important;align-self:end;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+${S} #view .habit>small{grid-area:2/2;font:400 12px/1.3 var(--sgf)!important;color:var(--muted);align-self:start;min-width:0;width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 ${S} #view .habit .olive-hx{grid-area:3/1/4/3;justify-self:stretch;display:flex;justify-content:flex-end;margin-top:14px}
 ${S} #view .habit .olive-rule{flex:1;height:28px}
 ${S} #view .habit .olive-rule b{top:4px;left:max(4px,calc(var(--p) - 24px))}
-${S} #view .habit.hmore{background:transparent!important;box-shadow:var(--ol-ring)!important}
+${S} #view .habit.hmore{align-content:center;background:transparent!important;box-shadow:var(--ol-ring)!important}
 ${S} #view .habit.hmore .hring{background:transparent!important;box-shadow:var(--ol-ring)}
 
 /* tiles and the per-tab summary card */
@@ -499,6 +499,9 @@ ${S} .wk .blk small{color:inherit!important;opacity:.85}
 ${S} .wk .nowline{background:var(--ol-hot)!important}
 ${S} .wk .nowline::before{background:var(--ol-hot)!important}
 ${S} .wk-head .wd{border-radius:16px;color:var(--ink)}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head .wd{min-width:0}
 ${S} .wk-head .wd.on,${S} .day.on{background:var(--ol-cream)!important;color:var(--ol-ci)!important;box-shadow:var(--ol-cream-sh)!important}
 ${S} .wk-head .wd.on b,${S} .wd.on.today b,${S} .wd.on span,${S} .day.on .cap,${S} .day.on *{color:var(--ol-ci)!important}
 ${S} .wk-head .wd.today:not(.on) b{color:var(--accent)!important}
