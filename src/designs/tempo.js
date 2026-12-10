@@ -131,7 +131,8 @@ function tempoHero(k,el){
     const well=hd.firstChild.lastChild,hs=hd.lastChild;
     if(cap)well.appendChild(cap);big.classList.add('tempo-n');tempoDotify(big);big.dataset.len=len<=2?'s':len<=4?'m':len<=6?'l':'x';well.appendChild(big);
     well.insertAdjacentHTML('beforeend',`<small class="tempo-sub"><span>${esc(s.sub)}</span></small>`);
-    if(lead)hs.appendChild(lead);if(st)hs.appendChild(st);
+    if(lead&&cap&&lead.textContent.trim().split(/\s+/).length<=2){cap.textContent=cap.textContent.trim()+' '+lead.textContent.trim();lead.remove()}
+    else if(lead)hs.appendChild(lead);if(st)hs.appendChild(st);
     h.prepend(hd);h.classList.add('tempo-hx')})}
 
 /* ---------- the tab bar: the white capsule slides, the icons make room ---------- */
@@ -174,9 +175,9 @@ DESIGNS.tempo={
   /* arriving on a tab: the headline and the parts settle upward in order, the ring lights clockwise, the numbers count */
   arrive(v,from,delay,light){const d0=delay||0;
     v.querySelectorAll(':scope>.sgscene .sgl>i').forEach((n,i)=>tempoA(n,[{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:280,delay:d0+i*40,easing:tempoOUT,fill:'backwards'}));
-    const kids=[];v.querySelectorAll(':scope>*:not(.sgscene):not(.sgcap)').forEach(n=>{if(n.matches('.tempo-top'))kids.push(...n.children);else kids.push(n)});
-    kids.filter(n=>n.offsetParent&&!(light&&n.matches('.tempo-dial'))&&n.getBoundingClientRect().top<innerHeight).slice(0,7).forEach((n,i)=>tempoA(n,[{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:300,delay:d0+70+i*36,easing:tempoOUT,fill:'backwards'}));
-    v.querySelectorAll('.tempo-dial').forEach(dl=>{if(dl.getBoundingClientRect().top>innerHeight)return;const cs=[...dl.querySelectorAll('circle')],n=cs.length;
+    const opening=!!document.getElementById('sgx'),kids=[];v.querySelectorAll(':scope>*:not(.sgscene):not(.sgcap)').forEach(n=>{if(n.matches('.tempo-top'))kids.push(...n.children);else kids.push(n)});
+    kids.filter(n=>n.offsetParent&&!((light||opening)&&n.matches('.tempo-dial'))&&n.getBoundingClientRect().top<innerHeight).slice(0,7).forEach((n,i)=>tempoA(n,[{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:300,delay:d0+70+i*36,easing:tempoOUT,fill:'backwards'}));
+    v.querySelectorAll('.tempo-dial').forEach(dl=>{if(opening&&dl.matches('.tempo-big'))return;if(dl.getBoundingClientRect().top>innerHeight)return;const cs=[...dl.querySelectorAll('circle')],n=cs.length;
       cs.forEach((c,i)=>tempoA(c,[{opacity:0},{opacity:1}],{duration:140,delay:d0+120+(c.matches('.n,.m')?360:i/n*340),fill:'backwards'}));
       dl.querySelectorAll('.tempo-n').forEach(b=>tempoCount(b,d0+120))});
     if(!light)v.querySelectorAll('.tempo-num .sgt .n').forEach(b=>{if(b.getBoundingClientRect().top<innerHeight)tempoCount(b,d0+200)});
@@ -342,8 +343,7 @@ ${P} .sec-h{min-height:44px;margin:0 0 8px;gap:8px;align-items:center}
 ${P} .sec-h .tempo-ct2{font:500 12px var(--tempo-mono);color:#5E5E5A;margin-top:5px}
 ${P} .sec-h .tempo-sp{flex:1}
 ${P} .sec-h .link,${P} #view .card-s .link,${P} .link{min-height:44px;padding:0 4px;background:none!important;box-shadow:none!important;color:#151515;font:500 14px var(--sgf);border-radius:999px;text-decoration:none}
-${P} .sec-h .link{padding:0 14px;height:36px;min-height:36px;margin:4px 0;background:#FBFBFA!important;box-shadow:var(--tempo-disc)!important;position:relative}
-${P} .sec-h .link::after{content:"";position:absolute;inset:-4px 0}
+${P} .sec-h .link{padding:0 16px;height:44px;min-height:44px;margin:0;background:#FBFBFA!important;box-shadow:var(--tempo-disc)!important;position:relative}
 ${P} .sec-h .link svg{width:15px;height:15px}
 ${P} .tempo-plus{width:44px;height:44px;border-radius:50%;background:#FBFBFA;color:#151515;box-shadow:var(--tempo-disc);display:grid;place-items:center;flex:none;transition:transform .12s ${tempoOUT}}
 ${P} .tempo-plus svg{width:18px;height:18px}
@@ -490,7 +490,7 @@ ${P} .seg2{background:var(--tempo-well-bg)!important;box-shadow:var(--tempo-well
 ${P} .seg2 button{min-height:44px;border-radius:999px;background:none;color:#4A4A46;font:500 14px var(--sgf);transition:transform .12s ${tempoOUT}}
 ${P} .seg2 button[aria-pressed="true"]{background:#FBFBFA!important;color:#151515!important;box-shadow:var(--tempo-disc);font-weight:600}
 ${P} .seg2 button:active{transform:scale(.96)}
-${P} .chips.tempo-seg{display:flex;gap:0;margin:20px -16px 0;padding:4px 16px 12px;overflow-x:auto;scrollbar-width:none}
+${P} .chips.tempo-seg{display:flex;gap:0;margin:24px -16px 0;padding:4px 16px 12px;overflow-x:auto;scrollbar-width:none}
 ${P} .chips.tempo-seg::-webkit-scrollbar{display:none}
 ${P} .chips.tempo-seg .chip{flex:none;height:44px;padding:0 16px;border-radius:999px;background:var(--tempo-well-bg)!important;color:#4A4A46!important;box-shadow:inset 0 1px 0 rgb(20 20 24 / .1),inset 0 -1px 0 rgb(255 255 255 / .8)!important;font:500 14px var(--sgf);border-radius:0}
 ${P} .chips.tempo-seg .chip:first-child{border-radius:999px 0 0 999px;padding-left:20px}
@@ -604,7 +604,7 @@ ${P} .dzc{color:#151515;font-family:var(--tempo-mono);font-size:12px}
 ${P} .dzn small,${P} .dzo small{font-family:var(--sgf);font-weight:400}
 /* the + sheet: the most used types are round controls, the rest are capsules */
 ${P} .ad-top{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px 8px;padding:4px 0 8px;width:100%;justify-items:center}
-${P} .ad-big{width:100%;display:grid;justify-items:center;gap:8px;min-height:0;height:auto;padding:0;background:none!important;box-shadow:none!important;border:0;border-radius:0;color:#5E5E5A}
+${P} .ad-big{width:100%!important;max-width:none!important;justify-self:stretch!important;margin:0!important;display:grid;justify-items:center;gap:8px;min-height:0;height:auto;padding:0;background:none!important;box-shadow:none!important;border:0;border-radius:0;color:#5E5E5A}
 ${P} .ad-big .ad-i{width:64px;height:64px;border-radius:50%;background:#FBFBFA!important;color:#151515!important;box-shadow:var(--tempo-disc)!important;display:grid;place-items:center;transition:transform .12s ${tempoOUT}}
 ${P} .ad-big .ad-i svg{width:24px;height:24px}
 ${P} .ad-big .ad-l{font:500 12px var(--tempo-mono);color:#5E5E5A}
@@ -639,6 +639,18 @@ ${P} .hero .fdp{min-width:44px;border-radius:22px!important;background:#F1F1EE!i
 ${P} .hero .fdp[aria-pressed="true"],${P} .hero .fdp.on{background:#151515!important;color:#F5F5F2!important}
 ${P} .hero .fdp[aria-pressed="true"] *,${P} .hero .fdp.on *{color:#F5F5F2!important}
 ${P} .hero .fdp .fill{background:#151515;opacity:.12}
+/* short phones: the head, alarm and dial give up a few pixels so the three round controls clear the tab bar */
+@media (max-height:720px){
+${P} .sgscene.dz{padding-top:calc(var(--tb,62px) + 2px)}
+${P} .sghd .sgl>i{font-size:30px;line-height:1.08}
+${P} .sghd .sgl.sg2>i{min-height:32px}
+${P} .pane>.sgscene+.sgcap+*{margin-top:12px}
+${P} .tempo-alert{min-height:56px;margin-bottom:12px;padding:6px 12px 6px 6px;gap:10px;border-radius:20px}
+${P} .tempo-alert .tempo-ab{width:44px;height:44px}
+${P} .tempo-big{width:max(212px,min(288px,calc(100vw - 102px),calc(100dvh - 424px)))}
+${P} .tempo-big .tempo-n{font-size:clamp(40px,12vw,52px);margin:8px 0 10px}
+${P} .tempo-top>.tempo-ctl{margin-top:16px}
+}
 /* ---------- the opening ---------- */
 ${P} #sgx .tempo-cv{position:absolute;inset:0;background:#EBEBE8}
 ${P} #sgx .tempo-ix{position:absolute;will-change:transform,opacity}

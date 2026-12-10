@@ -237,6 +237,7 @@ ${P} .sgl{display:block;overflow:hidden;padding-bottom:.08em}
 ${P} .sgl>i,${P} .sghd .sgl>i{display:block;font:500 clamp(36px,10.6vw,44px)/1.06 var(--sgf);letter-spacing:-.03em;color:${C.ink};text-shadow:none;font-style:normal}
 ${P} .sghd .sgl.sg2>i{color:#A3AF9D}
 ${P} .mint-deco{position:absolute;right:0;top:calc(var(--tb,62px) + 4px);width:120px;height:90px;pointer-events:none}
+${P} .sgscene:not([data-k="today"]) .mint-deco{transform:scale(.72);transform-origin:100% 0}
 ${P} .mint-deco path{fill:none;stroke:rgb(240 250 235 / .22);stroke-width:1;vector-effect:non-scaling-stroke}
 ${P} .mint-deco circle{fill:#A3AF9D}
 ${P} .mint-deco polygon{fill:none;stroke:rgb(240 250 235 / .3);stroke-width:1}
@@ -376,7 +377,7 @@ ${P} #view .mot{width:calc(100% + 16px);margin-top:12px;padding:12px 16px;min-he
 ${P} #view .mot:active{transform:scale(.98)}
 ${P} .mot .mi{border-radius:0!important;clip-path:var(--mint-hex);background:${C.s2}!important;color:${C.lime};width:36px;height:40px}
 ${P} .mot small{color:#A3AF9D}
-${P} #view .banner{margin-top:12px;padding:12px 8px 12px 16px;color:#D3DBCD;gap:12px}
+${P} #view .banner{margin-top:12px;padding:12px 12px 12px 20px;color:#D3DBCD;gap:12px}
 ${P} .banner button{border-radius:999px!important;clip-path:none;background:${C.s2}!important;color:${C.ink}!important;font:500 14px var(--sgf);min-height:44px}
 ${P} .banner svg{color:#A3AF9D}
 ${P} #view .tile{padding:12px}
@@ -551,6 +552,8 @@ ${P} .ad-pill .ad-i{width:18px;height:18px;background:none!important;box-shadow:
 /* importance: four cells, and the chosen one fills with its level */
 ${P} .lvpick{gap:4px}
 ${P} .lvpick button{height:auto;aspect-ratio:1/1.1547;border-radius:0!important;clip-path:var(--mint-hex);background:${C.s2}!important;box-shadow:none!important;color:var(--lc);font:500 13px var(--sgf);gap:4px;transition:transform .14s ease-out,background-color .16s}
+${P} .lvpick button{display:grid;grid-template-rows:24px auto;justify-items:center;align-content:center}
+${P} .lvpick button svg{width:22px;height:22px}
 ${P} .lvpick button:active{transform:scale(.94)}
 ${P} .lvpick .sw-Low{--lc:var(--mint-low-text);--lf:${C.lilac}}${P} .lvpick .sw-Normal{--lc:${C.ink};--lf:${C.ink}}${P} .lvpick .sw-High{--lc:var(--mint-high-text);--lf:${C.orange}}${P} .lvpick .sw-Urgent{--lc:var(--mint-urgent-text);--lf:${C.coral}}
 ${P} .lvpick button[aria-pressed="true"]{background:var(--lf)!important;color:${C.black}!important;font-weight:600;box-shadow:none!important}
@@ -575,7 +578,7 @@ ${P} #sgx .mint-tx span{display:block;overflow:hidden;padding-bottom:.1em}
 ${P} #sgx .mint-tx i{display:block;font:500 34px/1.08 var(--sgf);letter-spacing:-.03em;font-style:normal}
 ${P} #sgx .mint-tx .s2 i{color:#3D523F}
 /* ---------- stillness ---------- */
-${P}[data-motion="off"] :is(.mint-h,.fab,.x,.chip,.pill,.primary,.secondary,.link,.sgpill,.chk i,.top,.sheet,.seg2 button,.ad-big,.ad-pill,.lvpick button){transition:none!important}
-@media (prefers-reduced-motion:reduce){${P} :is(.mint-h,.fab,.x,.chip,.pill,.primary,.secondary,.link,.sgpill,.chk i,.top,.sheet,.seg2 button,.ad-big,.ad-pill,.lvpick button){transition:none!important}}
+${P}[data-motion="off"] *,${P}[data-motion="off"] *::before,${P}[data-motion="off"] *::after{transition:none!important;animation:none!important}
+@media (prefers-reduced-motion:reduce){${P} *,${P} *::before,${P} *::after{transition:none!important;animation:none!important}}
 </style>`);
 }

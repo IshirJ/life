@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=255';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=256';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -8251,7 +8251,10 @@ ${S} .cal-f button i.k-class{background:var(--dz-k1)!important}${S} .cal-f butto
 ${S} .wk-nav{border-radius:var(--r-s);background:var(--surface2)}
 ${S} .wk-head{gap:4px}
 /* the seven days are always seven equal columns, whether or not the weekend has anything on it */
-${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk.card-s{padding-left:6px;padding-right:6px}
+${S} .wk-head{gap:2px}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:24px repeat(7,minmax(0,1fr))!important}
+${S} .wk-body{grid-template-columns:24px minmax(0,1fr);gap:2px}
 ${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
 ${S} .wk-head .wd{min-width:0}
 ${S} .wk-head .wd{border-radius:var(--r-s);background:transparent!important;box-shadow:none!important;color:var(--ink)}
@@ -9839,7 +9842,9 @@ ${S} #view .folder.new b{color:var(--f-pink)}
 ${S} .wk.card-s{background:${K}!important;padding:16px 12px 12px}
 ${S} .wk-top b{font:500 16px var(--sgf)}
 ${S} .wk-nav{width:44px;height:44px;border-radius:50%;background:${K2};color:${INK}}
-${S} .wk-head{grid-template-columns:28px repeat(7,minmax(0,1fr));gap:4px;align-items:stretch;margin-bottom:8px}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head{gap:4px;align-items:stretch;margin-bottom:8px}
 ${S} .wk-head .wd{min-width:0;width:auto}
 ${S} .wk-head .wd{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;min-height:92px;padding:4px 0 10px;border-radius:999px;background:${K2};color:${INK};box-shadow:none}
 ${S} .wk-head .wd b{order:-1;width:100%;max-width:36px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:${K3};font:500 14px var(--sgf)!important;color:${INK}}
@@ -11665,6 +11670,10 @@ ${S} .cal-f button[aria-pressed="false"] i{opacity:.35}
 ${S} .k-class{--c1:#2FEA6C}${S} .k-meeting{--c1:#FFFFFF}${S} .k-block{--c1:#8D928E}${S} .k-ext{--c1:#8D928E}
 ${S} .cal-f button i.k-class{background:#2FEA6C!important}${S} .cal-f button i.k-meeting{background:#FFFFFF!important}${S} .cal-f button:last-child i{background:var(--hot)!important}
 ${V} .wk.card-s{background:#0D0D0D!important;box-shadow:var(--edge)!important;border-radius:var(--r-l)!important}
+/* equal columns */
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head .wd{min-width:0}
 ${S} .wk-nav{width:44px;height:44px;border-radius:50%;background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .2)}
 ${S} .wk-top b{font:400 20px/1.2 var(--sgf);letter-spacing:-.02em}
 ${V} .wk .blk{background:#1A1A1A!important;color:#fff!important;border-left:0;border-radius:var(--r-s);padding:6px 8px 6px 12px;font-weight:500;box-shadow:inset 3px 0 0 var(--c1,#8D928E)!important}

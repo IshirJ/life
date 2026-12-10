@@ -245,9 +245,9 @@ ${P}.sg-over .top,${P}.sg-over .top.float{background:var(--bg)!important;-webkit
 /* ---------- the wash: one light, behind the top of the page. The page is not a sheet over a picture, it is one room ---------- */
 ${P} .sgscene.dz{height:auto!important;min-height:0;overflow:visible;contain:none;background:none;margin:calc(-1 * var(--tb,62px)) -16px 0;padding:calc(var(--tb,62px) + 4px) 16px 0;border-radius:0}
 ${P} .sgcap{display:none}
-${P} .orchid-sky{position:absolute;left:0;right:0;top:0;height:640px;overflow:hidden;pointer-events:none;z-index:-1;animation:none!important;
+${P} .orchid-sky{contain:paint;position:absolute;left:0;right:0;top:0;height:640px;overflow:hidden;pointer-events:none;z-index:-1;animation:none!important;
   background:radial-gradient(360px 330px at 108% 236px,rgb(206 92 188 / .92),rgb(170 68 156 / .5) 44%,rgb(120 46 116 / .14) 74%,rgb(120 46 116 / 0)),radial-gradient(300px 260px at 112% 470px,rgb(240 160 100 / .5),rgb(232 140 92 / .2) 50%,rgb(232 140 92 / 0)),radial-gradient(320px 300px at -14% 330px,rgb(110 46 116 / .4),rgb(110 46 116 / 0) 70%)}
-${P} .orchid-sky::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0E0B10 0,rgb(14 11 16 / .55) 70px,rgb(14 11 16 / 0) 150px,rgb(14 11 16 / 0) 400px,#0E0B10 630px)}
+${P} .orchid-sky::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0E0B10 0,rgb(14 11 16 / .55) 70px,rgb(14 11 16 / 0) 150px,rgb(14 11 16 / 0) 58%,#0E0B10 100%)}
 ${P} .orchid-sky i{display:none}
 ${P} .sgscene[data-k="plan"] .orchid-sky,${P} .sgscene[data-k="health"] .orchid-sky{transform:scaleX(-1)}
 ${P} .sgscene[data-k="work"] .orchid-sky,${P} .sgscene[data-k="mind"] .orchid-sky{height:520px}
@@ -256,7 +256,10 @@ ${P} .sghd .sgh{display:flex;flex-wrap:wrap;gap:0 8px;align-items:baseline}
 ${P} .sgl{overflow:visible;padding:0;margin:0}
 ${P} .sgl>i,${P} .sghd .sgl>i{font:300 28px/1.15 var(--sgf);letter-spacing:-.015em;color:#FFF8FC;text-shadow:none;will-change:auto}
 ${P} .sghd .sgl.sg2>i{color:#EAD9E5}
-${P} .sgscene[data-k="plan"] .sghd{position:absolute!important;width:1px;height:1px;min-height:0;padding:0;overflow:hidden;clip-path:inset(50%)}
+${P} .sgscene[data-k="plan"] .sghd{display:none!important}
+/* week view: the calendar card already carries its own week header, so the ring strip steps aside */
+${P} .pane:has(.wk-head) .orchid-strip.live{display:none}
+${P} .pane:has(.wk-head) .sgscene[data-k="plan"]{padding-bottom:0}
 /* ---------- the switch (home) and every segmented control: a dark track, a lifted thumb that slides ---------- */
 ${P} .orchid-sw,${P} .seg2{position:relative;display:flex;gap:0;padding:2px;height:48px;border-radius:999px;background:#1C1620;box-shadow:var(--o-edge);border:0}
 ${P} .orchid-sw{width:232px;margin:4px auto 12px}
@@ -429,6 +432,11 @@ ${P} .lvpick button{border-radius:16px;background:#120E14;box-shadow:var(--o-edg
 ${P} .lvpick button[aria-pressed="true"]{background:var(--o-lift);box-shadow:var(--o-edge2);color:#FFF8FC}
 ${P} .lvpick .sw-Urgent[aria-pressed="true"]{background:var(--o-urgent);color:var(--o-urgent-ink)}
 ${P} .lvpick .sw-Urgent[aria-pressed="true"] *{color:var(--o-urgent-ink)!important}
+${P} li.row.rmd.lv-Urgent .rm-m b.lvt{padding:0!important;border-radius:0!important;background:none!important}
+${P} ul.rml>li.rmd .rm-b,${P} ul.rml>li.rmd .rm-b::before,${P} ul.rml>li.rmd .rm-b::after{animation:none!important}
+${P} ul.rml>li.rmd.lv-Urgent .rm-b{box-shadow:none!important}
+${P} .lvpick button{display:grid;grid-template-rows:24px auto;justify-items:center;align-content:center;gap:4px}
+${P} .lvpick button svg{width:22px;height:22px}
 /* deadlines */
 ${P} #view .dl{position:relative;padding:14px}
 ${P} .orchid-pc{position:absolute;right:12px;top:12px;height:24px;padding:0 8px;display:inline-flex;align-items:center;border-radius:999px;background:#120E14;color:var(--ink2);font:400 12px/1 var(--sgf);font-variant-numeric:tabular-nums}
@@ -447,7 +455,7 @@ ${P} .hero-stats b,${P} .hero .hero-stats b{font-size:22px!important;color:#FFF8
 ${P} #view .hero .pill{height:44px;border-radius:999px;font:500 14px var(--sgf)}
 ${P} #view .hero .pill.light,${P} #view .hero[class*=" h-"]:not(.h-today) .pill.light{background:var(--o-pale)!important;color:#1E0F1D!important}
 ${P} #view .hero .pill.glassy{background:#2C1232!important;color:#FFF8FC!important}
-${P} .hero .hart::after{background:#2C1232!important}
+${P} .hero .hart::after{display:none!important}
 /* tiles and numbers */
 ${P} .tile b{font-size:26px}
 ${P} .stat .v{font-size:30px}
@@ -479,7 +487,7 @@ ${P} input:focus,${P} textarea:focus{box-shadow:inset 0 0 0 1.5px var(--accent)!
 ${P} .fld>span,${P} .fld legend{font:400 13px var(--sgf);color:var(--muted)}
 ${P} .qbar{background:#120E14;box-shadow:inset 0 0 0 1px rgb(255 238 250 / .09)}
 ${P} .qbar input{box-shadow:none!important;background:none}
-${P} .qbar button{background:var(--o-pale);color:#1E0F1D}
+${P} .qbar button{background:var(--o-pale);color:#1E0F1D;min-width:44px;min-height:44px}
 /* ---------- sheets: a second room. The wash comes in at the top, close sits on the left, the title is centred ---------- */
 ${P} .wrap .scrim{background:rgb(6 4 8 / .72)}
 ${P} .sheet{background:#151117!important;box-shadow:inset 0 1px 0 rgb(255 238 250 / .12);padding:10px 16px 22px;isolation:isolate}
