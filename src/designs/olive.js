@@ -32,6 +32,10 @@ function applyF(p,move){
 /* the one item that cannot wait: an Urgent reminder or task that is due, or anything overdue */
 function pressing(){try{let best=null;for(const e of db.entries){if((e.type!=='reminder'&&e.type!=='task')||e.done||!e.due)continue;const n=dayDiff(e.due),l=lvOf(e);
     const s=l==='Urgent'&&n<=0?0:n<0?1:l==='Urgent'&&n<=1?2:9;if(s>2)continue;if(!best||s<best.s||(s===best.s&&n<best.n))best={e,s,n,l}}return best}catch(e){return null}}
+/* only one row on a screen is filled hot: the pressing item, and only where the top bar is not already showing it */
+let OBS=null,RAF=0;
+function markSolid(){try{if(!dzIs('olive'))return;const v=document.getElementById('view');if(!v)return;const hot=v.querySelector('.olive-bar')?null:pressing();
+  v.querySelectorAll('li.row[data-sid]').forEach(li=>li.classList.toggle('olive-solid',!!hot&&li.dataset.sid===String(hot.e.id)&&!li.classList.contains('olive-dup')))}catch(e){}}
 const dial=p=>{const R=44,cx=60,cy=58,pt=(a,r)=>[(cx+r*Math.cos(a)).toFixed(1),(cy+r*Math.sin(a)).toFixed(1)],a0=Math.PI,a1=Math.PI*(1+p/100);
   let t='';for(let i=0;i<=20;i++){const a=Math.PI*(1+i/20),[x1,y1]=pt(a,R-(i%5?5:9)),[x2,y2]=pt(a,R-1);t+=`<path class="${i/20*100<=p?'on':''}" d="M${x1},${y1}L${x2},${y2}"/>`}
   const [kx,ky]=pt(a1,R+7),[sx,sy]=pt(a0,R+7),[ex,ey]=pt(2*Math.PI,R+7);
@@ -147,12 +151,13 @@ const art=(W,H)=>{const B=H,f=n=>n.toFixed(1),L=[[.80,W*.56,H*.60,'a'],[.44,W*.4
 
 DESIGNS.olive={name:'Olive',note:'Khaki room, cream knobs, one sliding track',chrome:'#504E39',sw:['#403F2D','#353526','#E8B56B','#EFE9D6'],
   scene(k){return dzScene(k,'')},
-  enter(){document.addEventListener('click',onClick,true);POS=null;LAST=null},
-  leave(){document.removeEventListener('click',onClick,true);POS=null;
+  enter(){document.addEventListener('click',onClick,true);POS=null;LAST=null;
+    try{const v=document.getElementById('view');if(v){OBS=new MutationObserver(()=>{cancelAnimationFrame(RAF);RAF=requestAnimationFrame(markSolid)});OBS.observe(v,{childList:true,subtree:true})}}catch(e){}},
+  leave(){document.removeEventListener('click',onClick,true);POS=null;try{if(OBS)OBS.disconnect();OBS=null;cancelAnimationFrame(RAF);document.querySelectorAll('.olive-solid').forEach(n=>n.classList.remove('olive-solid'))}catch(e){}
     try{document.querySelectorAll('#tabs button,#ind').forEach(b=>b.getAnimations&&b.getAnimations().forEach(a=>a.cancel()))}catch(e){}
     try{const s=document.querySelector('.sheet');if(s)s.classList.remove('olive-add','olive-caf')}catch(e){}},
-  pane(k,p){if(k==='today')paneToday(p);else paneOther(k,p)},
-  sheet:sheetHook,
+  pane(k,p){if(k==='today')paneToday(p);else paneOther(k,p);markSolid()},
+  sheet(el){sheetHook(el);markSolid()},
   arrive,
   intro(el,api){const W=api.W,H=api.H,d=new Date();let due=0,urg=0;
     try{for(const e of db.entries){if((e.type!=='task'&&e.type!=='reminder')||e.done||!e.due)continue;const n=dayDiff(e.due);if(n<=0){due++;if(n<0||lvOf(e)==='Urgent')urg++}}}catch(e){}
@@ -392,18 +397,20 @@ ${S} #view li.row.rmd.lv-High .rm-b{background:var(--accent)!important;color:var
 ${S} #view li.row.rmd.lv-High .rm-m b.lvt{color:var(--accent)!important;background:none;padding:0}
 ${S} #view li.row.rmd.lv-Low .rm-m b.lvt{color:var(--muted)!important}
 ${S} #view ul.rml>li.row.lv-High{box-shadow:inset 0 0 0 1.5px rgb(232 181 107 / .55),0 16px 28px -20px rgb(0 0 0 / .5)!important}
-${S} #view li.row.lv-Urgent:not(.done):not(.olive-dup){background:var(--ol-hot)!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .28),0 1px 2px rgb(0 0 0 / .25),0 16px 28px -18px rgb(0 0 0 / .6)!important;border-radius:999px!important}
-${S} #view .list:not(.rml)>li.row.lv-Urgent:not(.done){margin:4px 6px;padding-left:6px;padding-right:2px}
-${S} #view .list:not(.rml)>li.row.lv-Urgent:not(.done)::before,${S} #view .list:not(.rml)>li.row.lv-Urgent:not(.done)+.row::before{display:none}
-${S} #view li.row.lv-Urgent:not(.done):not(.olive-dup) :is(.rt,.rm-m span,.meta){color:var(--ol-hot-ink)!important}
-${S} #view li.row.lv-Urgent:not(.done):not(.olive-dup) .rm-b{background:var(--ol-cream)!important;color:var(--ol-ci)!important;box-shadow:var(--ol-cream-sh)!important}
-${S} #view li.row.lv-Urgent:not(.done) :is(.rm-m b.lvt,.lvt){background:var(--ol-hot-ink)!important;color:#FBE3D9!important;padding:0 8px;border-radius:999px}
-${S} #view li.row.lv-Urgent:not(.done):not(.olive-dup) .chk i{background:var(--ol-hot-ink)!important;box-shadow:none}
-${S} #view li.row.olive-dup{box-shadow:inset 0 0 0 1.5px var(--ol-hot),0 16px 28px -20px rgb(0 0 0 / .5)!important}
-${S} #view li.row.olive-dup .rm-b{background:var(--ol-hot)!important;color:var(--ol-hot-ink)!important}
-${S} #view li.row.olive-dup .rm-m b.lvt{background:var(--ol-hot)!important;color:var(--ol-hot-ink)!important}
-${S} #view li.row:not(.lv-Urgent):not(.done) .rm-m .late,${S} #view li.row:not(.lv-Urgent):not(.done) .meta.late{background:var(--ol-hot);color:var(--ol-hot-ink)!important;font-weight:500!important;padding:0 8px;line-height:20px!important;border-radius:999px}
-${S} #view ul.rml>li.row:not(.lv-Urgent):not(.done):has(.rm-m .late){box-shadow:inset 0 0 0 1.5px var(--ol-hot),0 16px 28px -20px rgb(0 0 0 / .5)!important}
+${S} #view li.row.olive-solid:not(.done){background:var(--ol-hot)!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .28),0 1px 2px rgb(0 0 0 / .25),0 16px 28px -18px rgb(0 0 0 / .6)!important;border-radius:999px!important}
+${S} #view .list:not(.rml)>li.row.olive-solid:not(.done){margin:4px 6px;padding-left:6px;padding-right:2px}
+${S} #view .list:not(.rml)>li.row.olive-solid:not(.done)::before,${S} #view .list:not(.rml)>li.row.olive-solid:not(.done)+.row::before{display:none}
+${S} #view li.row.olive-solid:not(.done) :is(.rt,.rm-m span,.meta){color:var(--ol-hot-ink)!important}
+${S} #view li.row.olive-solid:not(.done) .rm-b{background:var(--ol-cream)!important;color:var(--ol-ci)!important;box-shadow:var(--ol-cream-sh)!important}
+${S} #view li.row.olive-solid:not(.done) :is(.rm-m b.lvt,.lvt,.rm-m .late,.meta.late){background:var(--ol-hot-ink)!important;color:#FBE3D9!important;padding:0 8px;border-radius:999px}
+${S} #view li.row.olive-solid:not(.done) .chk i{background:var(--ol-hot-ink)!important;box-shadow:none}
+/* an Urgent item that is not the one pressing thing keeps the hot colour as a ring and a hot dot only */
+${S} #view li.row:is(.olive-dup,.lv-Urgent:not(.olive-solid)):not(.done){background:var(--ol-pan)!important;box-shadow:inset 0 0 0 1.5px var(--ol-hot),0 16px 28px -20px rgb(0 0 0 / .5)!important;border-radius:999px!important}
+${S} #view li.row:is(.olive-dup,.lv-Urgent:not(.olive-solid)):not(.done) .rm-b{background:var(--ol-hot)!important;color:var(--ol-hot-ink)!important}
+${S} #view li.row:is(.olive-dup,.lv-Urgent:not(.olive-solid)):not(.done) .rm-m b.lvt{background:var(--ol-hot)!important;color:var(--ol-hot-ink)!important;padding:0 8px;border-radius:999px}
+${S} #view li.row:is(.olive-dup,.lv-Urgent:not(.olive-solid)):not(.done) .rt{color:var(--ink)!important}
+${S} #view li.row:not(.lv-Urgent):not(.olive-solid):not(.done) .rm-m .late,${S} #view li.row:not(.lv-Urgent):not(.olive-solid):not(.done) .meta.late{background:var(--ol-hot);color:var(--ol-hot-ink)!important;font-weight:500!important;padding:0 8px;line-height:20px!important;border-radius:999px}
+${S} #view ul.rml>li.row:not(.lv-Urgent):not(.olive-solid):not(.done):has(.rm-m .late){box-shadow:inset 0 0 0 1.5px var(--ol-hot),0 16px 28px -20px rgb(0 0 0 / .5)!important}
 ${S} #view li.row.lvr:not(.rmd).lv-High{box-shadow:none!important}
 ${S} #view li.row.lvr:not(.rmd).lv-High .lvt{color:var(--accent)}
 ${S} #view li.row.lvr:not(.rmd).lv-Low{box-shadow:none!important}
@@ -472,6 +479,7 @@ ${S} .banner .bkx{background:transparent!important;box-shadow:none!important;col
 ${S} #sampleBar{margin:0 0 4px!important}
 
 /* ---------- calendar ---------- */
+${S} .tray-l{margin:0 -16px;padding:0 16px 4px;scroll-padding:0 16px}
 ${S} .cal-f{display:flex;gap:8px;margin:12px 0}
 ${S} .cal-f button{height:44px;padding:0 14px;border-radius:999px;background:transparent!important;color:var(--muted)!important;font:400 14px var(--sgf)!important;box-shadow:inset 0 0 0 1px rgb(239 233 214 / .2)!important;border:0;gap:8px;transition:transform .12s var(--ol-e),background-color .16s}
 ${S} .cal-f button[aria-pressed="true"]{background:var(--ol-knob)!important;color:var(--ink)!important;box-shadow:inset 0 1px 0 rgb(239 233 214 / .12)!important}
@@ -538,6 +546,7 @@ ${S}:not([data-lay="port"]) .tabs button.on{color:var(--ol-ci)!important}
 ${S} .wrap .scrim{background:rgb(18 18 11 / .66)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 ${S} .sheet{background:linear-gradient(180deg,#4B4A35 0,#3B3A2A 220px) #3B3A2A!important;box-shadow:inset 0 1px 0 rgb(239 233 214 / .1),0 -1px 2px rgb(0 0 0 / .2)!important;padding:12px 16px 24px!important;border-radius:28px 28px 0 0!important;color:var(--ink);-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 ${S} .sheet.m-bottom{transition:transform .38s var(--ol-e),opacity .2s ease!important}
+${S} .sheet.m-bottom,${S} .sheet.m-bottom.tall{left:0!important;right:0!important;bottom:0!important;max-width:none!important;border-radius:28px 28px 0 0!important;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))!important}
 ${S} .wrap.closing .sheet{transition:transform .26s cubic-bezier(.4,0,.8,.4),opacity .22s ease!important}
 ${S} #sheetBody>*{transition:opacity .26s ease,transform .34s var(--ol-e)!important}
 ${S} .wrap:not(.open) #sheetBody>*{opacity:0;transform:translateX(24px)!important}
@@ -582,7 +591,7 @@ ${S} .sheet .ad-top::-webkit-scrollbar{display:none}
 ${S} .sheet .ad-big{flex:none;width:136px;height:auto!important;display:grid!important;grid-template-rows:auto auto auto;justify-items:start;gap:0;padding:8px 8px 14px!important;border-radius:28px!important;background:var(--ol-pan2)!important;box-shadow:var(--ol-card)!important;color:var(--ink);text-align:left;transition:transform .12s var(--ol-e)}
 ${S} .sheet .ad-big:first-child{background:var(--ol-cream)!important;color:var(--ol-ci);box-shadow:var(--ol-cream-sh)!important}
 ${S} .sheet .ad-big:active{transform:scale(.96)}
-${S} .sheet .ad-big .ad-i{width:100%!important;height:76px!important;border-radius:22px!important;background:var(--ol-well)!important;color:var(--ink)!important;box-shadow:none!important;display:grid;place-items:center}
+${S} .sheet .ad-big .ad-i{justify-self:stretch;width:100%!important;height:76px!important;border-radius:22px!important;background:var(--ol-well)!important;color:var(--ink)!important;box-shadow:none!important;display:grid;place-items:center}
 ${S} .sheet .ad-big:first-child .ad-i{background:var(--ol-cream2)!important;color:var(--ol-ci)!important}
 ${S} .sheet .ad-big .ad-i svg{width:28px;height:28px;stroke-width:1.4}
 ${S} .sheet .ad-big .ad-l{font:500 15px/1.3 var(--sgf)!important;padding:12px 8px 0;color:inherit}
@@ -618,7 +627,7 @@ ${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 1.5px var(--ol-cream)!impo
 ${S} .dzn b,${S} .dzo b{font-weight:500!important}
 ${S} .dzc{color:var(--ink)!important;font-weight:500}
 /* caffeine */
-${S} .caf-l button{border-radius:999px!important;min-height:60px;padding:6px 20px 6px 6px!important;background:transparent!important;transition:background-color .12s}
+${S} .caf-l button{border:0!important;box-shadow:none!important;border-radius:999px!important;min-height:60px;padding:6px 20px 6px 6px!important;background:transparent!important;transition:background-color .12s}
 ${S} .caf-l button:active{background:var(--ol-pan)!important}
 ${S} .caf-l button[aria-pressed="true"]{background:var(--ol-cream)!important;color:var(--ol-ci)!important;box-shadow:var(--ol-cream-sh)}
 ${S} .caf-l button[aria-pressed="true"] *{color:var(--ol-ci)!important}
@@ -646,9 +655,9 @@ ${S} #tryNext{color:var(--accent-ink)!important;font-weight:500!important}
 
 ${S}[data-ltab]:not([data-ltab="today"]) #top .hello h1{display:none!important}
 ${S}[data-ltab]:not([data-ltab="today"]) #top .hello .cap{font:500 16px/1.2 var(--sgf)!important;color:var(--ink)!important}
-${S} .hero-actions .pill.light:not(:only-child){background:var(--ol-cream)!important;color:var(--ol-ci)!important;box-shadow:var(--ol-cream-sh)!important;justify-content:center;padding:0 12px}
-${S} .hero-actions .pill.light:not(:only-child) *{color:var(--ol-ci)!important}
-${S} .hero-actions .pill.light:not(:only-child) svg{order:0;width:16px!important;height:16px!important;padding:0;background:none;margin:0;border-radius:0}
+${S} .hero .hero-actions .pill.light:not(:only-child):not(#o){background:var(--ol-cream)!important;color:var(--ol-ci)!important;box-shadow:var(--ol-cream-sh)!important;justify-content:center;padding:0 12px}
+${S} .hero .hero-actions .pill.light:not(:only-child):not(#o) *,${S} .hero .hero-actions .pill.light:not(:only-child):not(#o) svg{color:var(--ol-ci)!important;stroke:var(--ol-ci)}
+${S} .hero .hero-actions .pill.light:not(:only-child):not(#o) svg{order:0;width:16px!important;height:16px!important;padding:0;background:none;margin:0;border-radius:0}
 ${S} .hero-actions .pill{padding:0 10px;font-size:14px!important;gap:6px}
 ${S} #view .dl .cd-l{display:grid!important;grid-auto-flow:column;place-content:center;align-items:baseline;padding:0!important;height:72px!important;min-height:72px;width:100%;position:static!important;line-height:1!important}
 

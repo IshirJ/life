@@ -68,7 +68,10 @@ DESIGNS.sandstone={name:'Sandstone',note:'Black panels on sand, a tall slab on e
       sec.classList.add('sandstone-cal');
     }else{const hero=q(':scope>.hero:not(.sgoff)'),chips=q(':scope>.chips');
       if(hero)hp.appendChild(hero);
-      if(chips){chips.classList.add('sandstone-tabs');hp.appendChild(chips)}
+      if(chips&&!hero){chips.classList.add('sandstone-tabs','sandstone-vt');const d=new Date(),stage=mk('div','sandstone-stage'),
+        mono=mk('div','sandstone-mono sandstone-date',`<span class="l">${esc(d.toLocaleDateString('en-US',{weekday:'long'}))}</span><span class="n">${d.getDate()}</span><span class="v">${esc(d.toLocaleDateString('en-US',{month:'long',year:'numeric'}))}</span>`);
+        stage.appendChild(chips);stage.appendChild(mono);hp.appendChild(stage)}
+      else if(chips){chips.classList.add('sandstone-tabs');hp.appendChild(chips)}
       if(!hero)hp.classList.add('sandstone-bare');
     }
   },
@@ -209,6 +212,13 @@ const CSS=`
 § #view .sandstone-stage .sgt,§ #view .sandstone-wk .sgt,§ #view .sandstone-trio .sgt{grid-column:auto!important;grid-row:auto!important;margin:0}
 § #view .sandstone-stage>.sandstone-mono{margin-top:-120px;display:flex!important}
 § #view .sandstone-hp:not([data-k="today"]) .sandstone-stage>.sandstone-mono{margin-top:-72px}
+/* Today's headline runs two lines wide: the slab starts under it, not behind it */
+§ #view .sandstone-hp[data-k="today"] .sandstone-stage>.sandstone-mono{margin-top:-58px}
+§ .sheet .sel-btn,§ .sheet .sel-btn *{font-weight:400}
+/* a page with no figure of its own: the sub-tabs stack beside the date slab */
+§ #view .sandstone-tabs.sandstone-vt{flex-direction:column;align-items:stretch;gap:4px;border-radius:28px;overflow:visible;padding:8px!important}
+§ #view .sandstone-tabs.sandstone-vt .chip{width:100%;justify-content:flex-start;height:52px}
+§ #view .sandstone-bare .sandstone-stage{align-items:stretch}
 § .banner[hidden]{display:none!important}
 
 /* ---------- panels ---------- */
@@ -475,7 +485,7 @@ const CSS=`
 /* ---------- sheets: a black panel that rises over sand ---------- */
 § .wrap .scrim{background:rgb(200 187 166 / .92)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 § .sheet{background:var(--bg)!important;box-shadow:0 -1px 0 rgb(242 235 223 / .08),0 -24px 48px -24px rgb(0 0 0 / .5)!important;padding:12px 16px 20px;transition:transform .36s var(--ss-out),opacity .2s ease}
-§ .sheet.m-bottom{left:8px;right:8px;bottom:calc(12px + env(safe-area-inset-bottom,0px));border-radius:28px!important;padding-bottom:20px;max-height:calc(100% - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 28px);transform:translateY(calc(100% + 24px))}
+§ .sheet.m-bottom{left:0;right:0;bottom:0;max-width:none;border-radius:28px 28px 0 0!important;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px));max-height:calc(100% - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 28px);transform:translateY(calc(100% + 24px))}
 § .sheet.m-bottom.tall{top:calc(12px + env(safe-area-inset-top,0px))}
 § .sheet.m-top,§ .sheet.m-zoom,§ .sheet.m-center{border-radius:28px!important;left:8px;right:8px}
 § .wrap.open .sheet{transform:none}

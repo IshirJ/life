@@ -174,7 +174,8 @@ ${S} #top .av .avr{display:none}
 ${S} #top .ib svg{width:20px;height:20px}
 ${S} #top .ib:active,${S} #top .av:active{box-shadow:var(--pl-well)!important}
 ${S} .badge{min-width:18px;height:18px;padding:0 5px;top:-5px;right:-5px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:600 11px/18px var(--sgf);box-shadow:0 0 0 3px var(--bg)}
-${S} .plum-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:8px 2px 16px}
+${S} .plum-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:16px 2px 16px}
+${S} .sgscene.dz.plum-sc[data-k="today"]{margin-top:8px!important}
 ${S} .plum-tt{font:200 44px/1 var(--sgf);color:var(--ink);letter-spacing:-.01em}
 ${S} .plum-td{font:400 13px/1 var(--sgf);color:var(--muted)}
 
@@ -217,7 +218,7 @@ ${S} #view .plum-board .sgt.s{position:relative;aspect-ratio:1;min-height:72px;p
 ${S} .plum-board .sgt.s .ic{position:static;width:22px;height:22px;color:var(--ink2)}
 ${S} .plum-board .sgt.s .ic svg{width:22px;height:22px;stroke-width:1.6}
 ${S} .plum-board .sgt.s .n{font:400 15px/16px var(--sgf)!important;color:var(--ink);letter-spacing:0!important}
-${S} .plum-board .sgt.s .l{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+${S} .plum-board .sgt.s .l{position:absolute;left:0;top:0;width:100%;height:16px;opacity:0;pointer-events:none;overflow:hidden;white-space:nowrap}
 ${S} .plum-dot{position:absolute;right:-5px;top:-5px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--bg)}
 /* the text widget */
 ${S} .plum-board .plum-quote{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;padding:18px 16px;min-height:0;height:auto;text-align:left;border-radius:16px!important}
@@ -306,18 +307,27 @@ ${S} ul.list>li.row.lvr:not(.rmd)+li.row,${S} ul.list>li.row+li.row.lvr:not(.rmd
 ${S} .lvb i{background:var(--muted)}
 /* High: an orange ring on the corner and orange words */
 ${S} ul.rml>li.rmd .rt{font-weight:400!important}
-${S} #view ul.list.rml>li.row.rmd.lv-High::after{content:"";position:absolute;right:-4px;top:-4px;width:12px;height:12px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2.5px var(--accent),0 0 0 3px var(--bg)}
+${S} #view ul.list.rml>li.row.rmd.lv-High{box-shadow:inset 0 0 0 1.5px rgb(245 151 92 / .5),var(--pl-raise-s)!important}
+${S} #view ul.list.rml>li.row.rmd.lv-High::after{content:"";display:block!important;position:absolute;right:-5px;top:-5px;width:14px;height:14px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 3px var(--accent),0 0 0 3px var(--bg)}
 ${S} li.row.lv-High .lvb i{background:var(--accent)}
 ${S} #view li.row.lv-High .rt,${S} .sheet li.row.lv-High .rt{font-weight:500!important}
 ${S} li.row.rmd.lv-High .rm-m b.lvt,${S} li.row.lv-High .lvt{color:var(--accent)!important}
 /* Urgent and late: a lighter tile, a solid orange dot on its corner and a solid orange label. Nothing else is filled with orange. */
 ${S} #view ul.list.rml>li.row.rmd.lv-Urgent,${S} #view ul.list.rml>li.row.rmd.plum-late{background:#4E4258!important;box-shadow:inset 1px 1px 0 rgb(255 244 252 / .14),inset -1px -1px 0 var(--pl-dark),inset 4px 0 0 var(--accent),6px 9px 18px -5px rgb(10 6 12 / .7)!important}
-${S} #view ul.list.rml>li.row.rmd.lv-Urgent::after,${S} #view ul.list.rml>li.row.rmd.plum-late::after{content:"";position:absolute;right:-5px;top:-5px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--bg)}
+${S} #view ul.list.rml>li.row.rmd.lv-Urgent::after,${S} #view ul.list.rml>li.row.rmd.plum-late::after{content:"";display:block!important;position:absolute;right:-5px;top:-5px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--bg)}
 ${S} li.row.lv-Urgent .lvb i{background:var(--accent-ink)}
 ${S} #view ul.rml>li.lv-Urgent .rm-m,${S} #view ul.rml>li.plum-late .rm-m{color:var(--ink2)}
 ${S} #view li.row.lv-Urgent .rt,${S} #view li.row.plum-late .rt,${S} .sheet li.row.lv-Urgent .rt,${S} .sheet li.row.plum-late .rt{font-weight:500!important;color:var(--ink)!important}
 ${S} #view li.row.rmd.lv-Urgent .rm-m b.lvt,${S} #view li.row.lv-Urgent .lvt,${S} #view li.row.row .late,${S} #view .meta.late,${S} .sheet li.row.lv-Urgent .lvt,${S} .sheet li.row.row .late{display:inline-flex;align-items:center;gap:4px;height:20px;padding:0 8px!important;border-radius:999px;background:var(--accent)!important;color:var(--accent-ink)!important;font:600 12px/20px var(--sgf)!important}
 ${S} li.row.lv-Urgent:not(.rmd),${S} li.row.plum-late:not(.rmd){background:none!important}
+/* two weights for reading (400) and marking (500): nothing stock-bold is left */
+${S} .tray-h b,${S} .wk-top b,${S} .tchip .tt,${S} .tchip small,${S} .sheet .sel-btn,${S} .sheet .sel-btn *,${S} .sheet input,${S} .sheet select,${S} #view .tdy,${S} li.row .rm-m span,${S} .lvpick button,${S} .wk .blk,${S} .wk .blk *{font-weight:400!important}
+${S} .tray-h b{font-weight:500!important;font-size:15px}
+${S} .wk-top b,${S} .lvpick button[aria-pressed="true"]{font-weight:500!important}
+${S} .tray-l{margin:0 -16px;padding:0 16px 4px}
+${S} .lvpick button{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+${S} .lvpick button>:first-child{box-sizing:border-box;flex:none;height:28px;display:grid;place-items:center}
+${S} .lvpick button>svg:first-child{width:28px;height:28px;padding:2px}
 /* ================= controls ================= */
 ${S} :where(button,a.btn,label.pill,[role="button"],[data-open],[data-add],.chip,.tile,.navrow,.trow){transition:transform .12s ${E}}
 ${S} :where(button,a.btn,label.pill,[role="button"],[data-open],[data-add],.chip,.tile,.navrow,.trow):active{transform:scale(.975);filter:none}
@@ -407,6 +417,7 @@ ${S} .cal-f i{background:var(--muted)!important;border-radius:50%}
 ${S} .cal-f i.due{background:var(--accent)!important}
 ${S} .mgrid .mc{border-radius:8px!important;background:none!important;box-shadow:none!important;color:var(--ink2)}
 ${S} .mgrid .mc b{font-weight:400}
+${S} .mgrid .mc{min-width:44px;min-height:44px}
 ${S} .wk-nav{border-radius:8px!important;background:var(--surface2)!important;box-shadow:var(--pl-raise-s)!important;color:var(--ink)}
 ${S} .wk-nav:active{box-shadow:var(--pl-well)!important}
 ${S} .mgrid .mc.today{box-shadow:var(--pl-well)!important;background:var(--ptile)!important}
@@ -414,7 +425,9 @@ ${S} .mgrid .mc.on,${S} .wk-head .wd.on,${S} .day.on{background:var(--surface2)!
 ${S} .mgrid .mc.on b,${S} .wk-head .wd.on b,${S} .wd.on.today b,${S} .wd.on span,${S} .day.on .cap{color:var(--ink)!important}
 ${S} .mgrid .mc .dots i{background:var(--muted)}
 ${S} .mgrid .mc .dots i.due{background:var(--accent)}
-${S} .wk .blk{background:var(--surface2)!important;border:0!important;border-radius:8px!important;box-shadow:var(--pl-raise-s);color:var(--ink)}
+${S} .wk .blk{background:var(--surface2)!important;border:0!important;border-radius:8px!important;box-shadow:inset 3px 0 0 var(--accent),var(--pl-raise-s);color:var(--ink)}
+${S} li.row.urg2,${S} li.row.urg3{background:var(--surface2)!important;box-shadow:inset 0 0 0 1.5px rgb(245 151 92 / .55)!important}
+${S} li.row.urg2 .t,${S} li.row.urg3 .t,${S} li.row.urg3 b:first-child{color:var(--ink)!important}
 ${S} .wk .blk small,${S} .wk .blk time{color:var(--accent)}
 ${S} .wk .now,${S} .nowline{background:var(--accent)!important}
 ${S} .tchip{border-radius:12px!important}
