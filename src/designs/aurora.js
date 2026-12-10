@@ -148,7 +148,7 @@ ${S} #boot0{background:var(--dz-page)!important;color:var(--dz-page)!important}
 ${S} #splashBg,${S} #ix3.ix5{background:var(--dz-page)!important}
 ${S} body::before{background:transparent!important}
 ${S} #sgx.dzx{background:var(--dz-cover)}
-${S}.sg-over .top{background:var(--dz-page)!important;box-shadow:0 1px 0 var(--line)}
+${S}.sg-over .top{background:var(--dz-page)!important;box-shadow:0 -40px 0 40px var(--dz-page),0 1px 0 var(--line)}
 ${S}.sg-over body::after{background:var(--dz-page)}
 
 /* ---------- type: Display for titles and figures, Text for everything read ---------- */
@@ -280,7 +280,7 @@ ${S} .chk.on i{background:var(--dz-teal);border-color:var(--dz-teal);color:${NAV
 ${S} .chk.on i svg{opacity:1}
 /* levels. Low and Normal are navy; High is a flat yellow block; late is yellow running to coral; Urgent is the one coral block */
 ${S} #view li.row.lvr{--imp:var(--muted)}
-${S} #view li.row.lv-Low:not(.done){background:transparent!important;box-shadow:inset 0 0 0 1px var(--line)!important}
+${S} #view li.row.lv-Low:not(.done){background:var(--dz-page)!important;box-shadow:inset 0 0 0 1px var(--line)!important}
 ${S} #view li.row.lv-Low .rt{color:var(--ink2);opacity:1}
 ${S} li.row .lvt,${S} li.row.rmd .rm-m b.lvt{display:inline-flex;align-items:center;gap:4px;height:20px;padding:0 6px;border-radius:6px;background:var(--surface2);color:var(--ink2)!important;font:600 11px/1 var(--sgf);letter-spacing:0;margin:0}
 ${S} li.row .lvt .lvb{height:10px}${S} li.row .lvt .lvb i{width:3px}
@@ -341,7 +341,7 @@ ${S} input[type="time"],${S} input[type="date"]{font-variant-numeric:tabular-num
 ${S} .qbar{border-radius:16px;background:#0A0E29;box-shadow:inset 0 0 0 1px var(--line)}
 ${S} .qbar input{background:transparent!important;box-shadow:none!important}
 ${S} .qbi,${S} .mot .mi{color:var(--dz-teal)}
-${S} .qbar button,${S} .jw-in button{border-radius:12px;background:var(--dz-teal);color:${NAVY}}
+${S} .qbar button,${S} .jw-in button{min-width:44px;min-height:44px;border-radius:12px;background:var(--dz-teal);color:${NAVY}}
 ${S} .mot .mi{border-radius:12px;background:var(--surface2)}
 ${S} .toast{background:#F4F5FF!important;color:${NAVY}!important;border:0;border-radius:12px;font:600 14px var(--sgf);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 1px 2px rgb(0 0 0 / .3),0 14px 30px -10px rgb(0 0 0 / .55)}
 ${S} .toast.act button{color:#0B5A52}
@@ -482,6 +482,13 @@ ${S} .cal-f button i{border-radius:3px}
 ${S} .cal-f button i.k-class{background:var(--dz-k1)!important}${S} .cal-f button i.k-meeting{background:var(--dz-k2)!important}${S} .cal-f button i.due{background:var(--dz-yellow)!important}
 ${S} .wk-nav{border-radius:12px;background:var(--surface2)}
 ${S} .wk-head{gap:4px}
+/* the seven days are always seven equal columns, whether or not the weekend has anything on it */
+${S} .wk.card-s{padding-left:6px;padding-right:6px}
+${S} .wk-head{gap:2px}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:24px repeat(7,minmax(0,1fr))!important}
+${S} .wk-body{grid-template-columns:24px minmax(0,1fr);gap:2px}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head .wd{min-width:0}
 ${S} .wk-head .wd{border-radius:12px;background:transparent!important;box-shadow:none!important;color:var(--ink)}
 ${S} .wk-head .wd span{color:var(--muted);opacity:1}
 ${S} .wk-head .wd b.num{font-size:16px;color:inherit;background:none;box-shadow:none}
@@ -494,7 +501,8 @@ ${S} .wk .blk small{color:var(--ink2)}
 ${S} #view .wk .blk small{color:var(--ink)}
 ${S} .nowline,${S} .nowline::before{background:var(--dz-hot)}
 ${S} .mgrid{gap:2px}
-${S} .mgrid .mc{padding:4px 0 0;gap:4px;background:transparent!important;box-shadow:none!important;aspect-ratio:1/1.12}
+${S} .mgrid .mc{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;width:100%;min-width:0;min-height:52px;padding:4px 0 0;gap:4px;background:transparent!important;box-shadow:none!important;aspect-ratio:auto}
+${S} .mgrid .mc .dots{justify-content:center}
 ${S} .mgrid .mc b.num{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:14px;box-shadow:inset 0 0 0 2px rgb(170 185 255 / .16);color:var(--ink)}
 ${S} .mgrid .mc:has(.dots i) b.num{box-shadow:inset 0 0 0 2px var(--dz-teal)}
 ${S} .mgrid .mc:has(.dots i.due) b.num{box-shadow:inset 0 0 0 2px var(--dz-yellow)}

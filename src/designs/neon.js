@@ -30,7 +30,7 @@ function neonBars(s){const mx=Math.max(1,...s.vals),n=s.vals.length,W=358,Hh=132
   /* the area curve behind the bars follows the same numbers, eased between days */
   const pts=hs.map((h,i)=>[(i+.5)/n*W,Hh-h*Hh*.62-10]),p0=[0,pts[0][1]+6],pn=[W,pts[n-1][1]+6],all=[p0,...pts,pn];
   let d=`M${all[0][0]} ${all[0][1].toFixed(1)}`;for(let i=1;i<all.length;i++){const a=all[i-1],b=all[i],cx=(a[0]+b[0])/2;d+=` C${cx.toFixed(1)} ${a[1].toFixed(1)} ${cx.toFixed(1)} ${b[1].toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`}
-  return`<div class="neon-ch" role="img" aria-label="${esc(s.cap)}"><svg class="neon-area" viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" aria-hidden="true"><path class="f" d="${d} L${W} ${Hh} L0 ${Hh}Z"/><path class="s" d="${d}"/></svg>
+  const emp=s.vals.every(v=>!v);return`<div class="neon-ch${emp?' e':''}" role="img" aria-label="${esc(s.cap)}"><svg class="neon-area" viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" aria-hidden="true"><path class="f" d="${d} L${W} ${Hh} L0 ${Hh}Z"/><path class="s" d="${d}"/></svg>
     <div class="neon-bars">${s.vals.map((v,i)=>`<i class="${i===s.on?'w':''}${v?'':' z'}" style="--h:${hs[i].toFixed(3)}"><s>${v?(s.big&&v>=1000?(v/1000).toFixed(1)+'k':v):''}</s><b></b></i>`).join('')}</div>
     <div class="neon-lb">${s.labs.map((l,i)=>`<span class="${i===s.on?'on':''}">${esc(l)}</span>`).join('')}</div></div><p class="neon-cap">${esc(s.cap)}</p>`}
 function neonRadar(){const E=db.entries,subs=(TABS.mind.subs||[]).slice(0,6),cnt=subs.map(([k])=>k==='cards'?(()=>{try{return(db.cards||[]).length}catch(e){return 0}})():E.filter(e=>e.type===k&&!e.done).length);
@@ -235,6 +235,7 @@ ${S} .neon-bars>i.w>s{color:#fff}
 ${S} .neon-lb{position:absolute;left:0;right:0;bottom:0;display:flex;gap:8px}
 ${S} .neon-lb span{flex:1 1 0;text-align:center;font:400 12px/1 var(--sgf);color:#8D928E}
 ${S} .neon-lb span.on{color:#fff}
+${S} .neon-ch.e{height:120px}${S} .neon-ch.e .neon-area,${S} .neon-ch.e .neon-bars{height:96px}${S} .neon-ch.e .neon-bars>i>b{height:calc(var(--h) * 80px)}
 ${S} .neon-cap{display:block;margin:10px 0 0;font:400 12px/1.3 var(--sgf);color:#8D928E;text-align:left}
 ${S} .neon-rdw{height:208px;margin-top:12px}
 ${S} .neon-rd{display:block;width:100%;height:100%;overflow:visible}
@@ -254,8 +255,8 @@ ${V} .neon-wp .sghd .sgl.sg2>i{color:#6A706C}
 ${V} .neon-wp .sgpill{position:relative;display:grid;place-items:center;width:48px;height:48px;margin:2px 0 0;padding:0;border-radius:50%;background:#000 ${AR('fff')} center/22px no-repeat;color:transparent;font-size:0;box-shadow:none}
 ${V} .neon-wp .sgpill b{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--hot);color:var(--hot-ink);font:600 12px/20px var(--sgf);box-shadow:0 0 0 2px #fff}
 ${S} .neon-kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;margin-top:20px}
-${S} .neon-k{position:relative;display:block;min-width:0;padding:14px 4px 16px;text-align:left;color:#050505;box-shadow:inset 0 1px 0 rgb(0 0 0 / .10);border-radius:0;background:none;transition:opacity .12s}
-${S} .neon-k .l{display:block;padding-right:22px;font:500 13.5px/1.2 var(--sgf);color:#050505;white-space:nowrap}
+${S} .neon-k{position:relative;display:flex;flex-direction:column;align-items:stretch;min-width:0;padding:14px 4px 16px;text-align:left;color:#050505;box-shadow:inset 0 1px 0 rgb(0 0 0 / .10);border-radius:0;background:none;transition:opacity .12s}
+${S} .neon-k .l{order:-1;display:block;padding-right:22px;font:500 13.5px/1.2 var(--sgf);color:#050505;white-space:nowrap}
 ${S} .neon-k .neon-ar{position:absolute;right:2px;top:12px;width:18px;height:18px;color:#050505}
 ${S} .neon-as{display:block;width:100%;height:100%}
 ${S} .neon-ar{display:block;transition:transform .14s ${OUT}}
@@ -429,7 +430,7 @@ ${S} .ib{box-shadow:var(--edge)!important}
 ${S} .ico{background:#1F1F1F;color:#fff}
 ${S} .ilq{background:#1F1F1F!important;color:#fff!important}
 ${S} .qbar{background:#131313;box-shadow:var(--edge)}
-${S} .qbar button{background:#fff;color:#000}
+${S} .qbar button{min-width:44px;min-height:44px;background:#fff;color:#000}
 ${S} .qbi{color:#A3A8A4}
 ${S} .jw-in button,${S} .jw-in button.secondary{background:#fff;color:#000;box-shadow:none}
 ${S} .jbar>i{background:var(--accent)}
@@ -451,6 +452,10 @@ ${S} .cal-f button[aria-pressed="false"] i{opacity:.35}
 ${S} .k-class{--c1:#2FEA6C}${S} .k-meeting{--c1:#FFFFFF}${S} .k-block{--c1:#8D928E}${S} .k-ext{--c1:#8D928E}
 ${S} .cal-f button i.k-class{background:#2FEA6C!important}${S} .cal-f button i.k-meeting{background:#FFFFFF!important}${S} .cal-f button:last-child i{background:var(--hot)!important}
 ${V} .wk.card-s{background:#0D0D0D!important;box-shadow:var(--edge)!important;border-radius:22px!important}
+/* equal columns */
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+${S} .wk-head .wd{min-width:0}
 ${S} .wk-nav{width:44px;height:44px;border-radius:50%;background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .2)}
 ${S} .wk-top b{font:400 20px/1.2 var(--sgf);letter-spacing:-.02em}
 ${V} .wk .blk{background:#1A1A1A!important;color:#fff!important;border-left:0;border-radius:12px;padding:6px 8px 6px 12px;font-weight:500;box-shadow:inset 3px 0 0 var(--c1,#8D928E)!important}
@@ -460,6 +465,7 @@ ${S} .nowline,${S} .nowline::before{background:var(--hot)}
 ${S} .mgrid .mh,${S} .wk-head .wd span{font:400 12px var(--sgf);color:#8D928E}
 ${S} .mgrid .mc b.num,${S} .wk-head .wd b.num{font-weight:400!important;letter-spacing:-.01em!important}
 ${S} .mgrid .mc,${S} .wk-head .wd{border-radius:16px;box-shadow:none}
+${S} .mgrid .mc{min-height:44px;min-width:44px}${V} .card-s:has(>.mgrid){padding-left:8px;padding-right:8px}
 ${S} .mgrid .mc.today,${S} .wk-head .wd.today{box-shadow:inset 0 0 0 1.5px #2FEA6C}
 ${S} .mgrid .mc.on,${S} .wk-head .wd.on{background:#fff;color:#050505;box-shadow:none}
 ${S} .mgrid .mc.on b,${S} .wk-head .wd.on b,${S} .wk-head .wd.on span{color:#050505!important;opacity:1}
@@ -581,7 +587,8 @@ ${S} .lvpick .sw-Urgent{color:#B3260A}
 ${S} .lvpick .sw-Urgent[aria-pressed="true"]{background:var(--hot);color:var(--hot-ink)}
 ${S} .lvpick button:active{transform:scale(.96)}
 /* caffeine */
-${S} .sheet .caf-l button{border-radius:16px}
+${S} .sheet .caf-l{border-radius:16px;background:#F2F4F2}${S} .sheet .caf-l button{border-radius:0;box-shadow:none;background:transparent;border-bottom:1px solid rgb(0 0 0 / .08)}${S} .sheet .caf-l button:last-child{border-bottom:0}${S} .sheet .caf-ln small{font-weight:400;color:#565C58}
+${S} .sheet select,${S} .sheet .sel-btn,${S} .sheet .sel{border:0!important;box-shadow:none!important;border-radius:16px!important;background:#F2F4F2!important}
 ${S} .sheet .caf-l button[aria-pressed="true"]{background:#050505;color:#fff}
 ${S} .sheet .caf-l button[aria-pressed="true"] :is(b,small,.num){color:#fff}
 ${S} .sheet .caf-di{background:#ECEEEC;color:#050505}

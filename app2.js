@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=257';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=258';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -7916,7 +7916,7 @@ ${S} #boot0{background:var(--dz-page)!important;color:var(--dz-page)!important}
 ${S} #splashBg,${S} #ix3.ix5{background:var(--dz-page)!important}
 ${S} body::before{background:transparent!important}
 ${S} #sgx.dzx{background:var(--dz-cover)}
-${S}.sg-over .top{background:var(--dz-page)!important;box-shadow:0 1px 0 var(--line)}
+${S}.sg-over .top{background:var(--dz-page)!important;box-shadow:0 -40px 0 40px var(--dz-page),0 1px 0 var(--line)}
 ${S}.sg-over body::after{background:var(--dz-page)}
 
 /* ---------- type: Display for titles and figures, Text for everything read ---------- */
@@ -9622,7 +9622,7 @@ ${S} #boot0{background:var(--f-page)!important;color:var(--f-page)!important}
 ${S} #splashBg,${S} #ix3.ix5{background:var(--f-page)!important}
 ${S} body::before{background:transparent!important}
 ${S} #sgx.dzx{background:var(--f-page)}
-${S}.sg-over .top{background:var(--f-page)!important;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 1px 0 rgb(12 20 16 / .1)}
+${S}.sg-over .top{background:var(--f-page)!important;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 -40px 0 40px var(--f-page),0 1px 0 rgb(12 20 16 / .1)}
 ${S}.sg-over body::after{background:var(--f-page)}
 /* text straight on the mint page reads in dark ink; everything inside a card goes back to light */
 ${S} :is(.sec-h,.sghd,#top .hello,.tli>.tm,.pane>p,.pane>.small,.pane>.cap,.pane>.hint,.sec>p,.sec>.small,.sec>.cap,.sec>.hint,.sec>h3,.sec>h4,.pane>h3,.pane>h4,.sprig){--ink:var(--f-pink);--ink2:#1E2A23;--muted:var(--f-psub);--line:rgb(12 20 16 / .14);--late:#A12A14;--soon:#6B4A00;--good:#1D6541;color:var(--f-pink)}
@@ -11473,8 +11473,8 @@ ${V} .neon-wp .sghd .sgl.sg2>i{color:#6A706C}
 ${V} .neon-wp .sgpill{position:relative;display:grid;place-items:center;width:48px;height:48px;margin:2px 0 0;padding:0;border-radius:50%;background:#000 ${AR('fff')} center/22px no-repeat;color:transparent;font-size:0;box-shadow:none}
 ${V} .neon-wp .sgpill b{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--hot);color:var(--hot-ink);font:600 12px/20px var(--sgf);box-shadow:0 0 0 2px #fff}
 ${S} .neon-kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;margin-top:20px}
-${S} .neon-k{position:relative;display:block;min-width:0;padding:14px 4px 16px;text-align:left;color:#050505;box-shadow:inset 0 1px 0 rgb(0 0 0 / .10);border-radius:0;background:none;transition:opacity .12s}
-${S} .neon-k .l{display:block;padding-right:22px;font:500 13.5px/1.2 var(--sgf);color:#050505;white-space:nowrap}
+${S} .neon-k{position:relative;display:flex;flex-direction:column;align-items:stretch;min-width:0;padding:14px 4px 16px;text-align:left;color:#050505;box-shadow:inset 0 1px 0 rgb(0 0 0 / .10);border-radius:0;background:none;transition:opacity .12s}
+${S} .neon-k .l{order:-1;display:block;padding-right:22px;font:500 13.5px/1.2 var(--sgf);color:#050505;white-space:nowrap}
 ${S} .neon-k .neon-ar{position:absolute;right:2px;top:12px;width:18px;height:18px;color:#050505}
 ${S} .neon-as{display:block;width:100%;height:100%}
 ${S} .neon-ar{display:block;transition:transform .14s ${OUT}}

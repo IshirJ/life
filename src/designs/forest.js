@@ -76,6 +76,10 @@ function rows(root){root.querySelectorAll('li.row[data-sid]').forEach(li=>{if(li
 function names(root){root.querySelectorAll('.forest-quick .chip').forEach(b=>{if(b.querySelector('.forest-vn'))return;[...b.childNodes].forEach(n=>{if(n.nodeType===3&&n.textContent.trim()){const s=document.createElement('span');s.className='forest-vn';s.textContent=n.textContent.trim();n.replaceWith(s)}})})}
 function count(root,d0){if(still())return;root.querySelectorAll('[data-forest-count]').forEach(n=>{const to=+n.dataset.forestCount||0,suf=n.dataset.forestSuf||'',t0=performance.now()+(d0||0),D=520;if(!to)return;
   const step=t=>{if(!n.isConnected)return;const p=Math.max(0,Math.min(1,(t-t0)/D)),e=1-Math.pow(1-p,3);n.textContent=Math.round(to*e).toLocaleString()+suf;if(p<1)requestAnimationFrame(step)};n.textContent='0'+suf;requestAnimationFrame(step)})}
+/* Urgent first, then High, Normal, Low; the order inside a level stays as the app gave it */
+function sortRem(root){const RK={Urgent:0,High:1,Normal:2,Low:3},lv=li=>{for(const k in RK)if(li.classList.contains('lv-'+k))return RK[k];return 2};
+  root.querySelectorAll('ul.rml').forEach(ul=>{const li=[...ul.children].filter(n=>n.matches('li.row')),want=li.map((n,i)=>[lv(n),i,n]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(x=>x[2]);
+    if(li.length===ul.children.length&&want.some((n,i)=>n!==li[i]))want.forEach(n=>ul.appendChild(n))})}
 function onClick(ev){if(!dzIs('forest'))return;const b=ev.target.closest&&ev.target.closest('[data-forest-per]');if(!b)return;
   PER=b.dataset.forestPer;const seg=b.parentNode,card=seg.parentNode,ch=card.querySelector('.forest-chart');seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
   if(ch){ch.innerHTML=barsHTML(PER);grow(ch,0)}if(!still())A(b,[{transform:'scale(.94)'},{transform:'none'}],{duration:220,easing:OUT})}
@@ -84,9 +88,9 @@ DESIGNS.forest={name:'Forest',note:'Black cards on pale mint, capsules that rise
   scene(k){return dzScene(k,'')},
   enter(){const f=document.getElementById('fab');if(f&&!f.querySelector('.forest-fl'))f.insertAdjacentHTML('beforeend','<span class="forest-fl" aria-hidden="true">Add</span>');
     document.addEventListener('click',onClick);
-    const v=document.getElementById('view');if(v&&!obs){obs=new MutationObserver(()=>{if(obsRaf)return;obsRaf=requestAnimationFrame(()=>{obsRaf=0;if(dzIs('forest')){try{rows(v);names(v)}catch(e){}}})});obs.observe(v,{childList:true,subtree:true})}},
+    const v=document.getElementById('view');if(v&&!obs){obs=new MutationObserver(()=>{if(obsRaf)return;obsRaf=requestAnimationFrame(()=>{obsRaf=0;if(dzIs('forest')){try{rows(v);names(v);sortRem(v)}catch(e){}}})});obs.observe(v,{childList:true,subtree:true})}},
   leave(){document.querySelectorAll('.forest-fl').forEach(n=>n.remove());document.removeEventListener('click',onClick);if(obs){obs.disconnect();obs=null}if(obsRaf){cancelAnimationFrame(obsRaf);obsRaf=0}},
-  pane(k,el){if(k==='today')buildToday(el);rows(el);names(el)},
+  pane(k,el){if(k==='today')buildToday(el);rows(el);names(el);sortRem(el)},
   sheet(el){const fresh=!document.getElementById('wrap').classList.contains('open'),body=el.querySelector('#sheetBody');if(still()||!body)return;
     /* the sheet rises as one card, then its rows rise from their base in order */
     if(fresh)A(el,[{transform:'translateY(48px)',opacity:0},{transform:'none',opacity:1}],{duration:320,easing:OUT});
@@ -136,7 +140,7 @@ ${S} #boot0{background:var(--f-page)!important;color:var(--f-page)!important}
 ${S} #splashBg,${S} #ix3.ix5{background:var(--f-page)!important}
 ${S} body::before{background:transparent!important}
 ${S} #sgx.dzx{background:var(--f-page)}
-${S}.sg-over .top{background:var(--f-page)!important;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 1px 0 rgb(12 20 16 / .1)}
+${S}.sg-over .top{background:var(--f-page)!important;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 -40px 0 40px var(--f-page),0 1px 0 rgb(12 20 16 / .1)}
 ${S}.sg-over body::after{background:var(--f-page)}
 /* text straight on the mint page reads in dark ink; everything inside a card goes back to light */
 ${S} :is(.sec-h,.sghd,#top .hello,.tli>.tm,.pane>p,.pane>.small,.pane>.cap,.pane>.hint,.sec>p,.sec>.small,.sec>.cap,.sec>.hint,.sec>h3,.sec>h4,.pane>h3,.pane>h4,.sprig){--ink:var(--f-pink);--ink2:#1E2A23;--muted:var(--f-psub);--line:rgb(12 20 16 / .14);--late:#A12A14;--soon:#6B4A00;--good:#1D6541;color:var(--f-pink)}
@@ -176,10 +180,10 @@ ${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.row,.e
 ${S} .forest-card{padding:20px;color:${INK}}
 ${S} .pane>.sec,${S} .pane>section.sec,${S} .pane>.forest-top{margin-top:28px}
 ${S} .pane>.sgscene+.sgcap+*,${S} .pane>.forest-top{margin-top:0}
-${S} .sec-h{margin-bottom:12px;min-height:36px;padding:0 4px}
-${S} .link{height:36px;min-height:36px;padding:0 14px;border-radius:999px;background:${K};color:${INK};font:500 13px var(--sgf);box-shadow:none!important;position:relative}
-${S} .link::after{content:"";position:absolute;inset:-4px 0}
+${S} .sec-h{margin-bottom:12px;min-height:44px;padding:0 4px}
+${S} .link{height:44px;min-height:44px;padding:0 16px;border-radius:999px;background:${K};color:${INK};font:500 13px var(--sgf);box-shadow:none!important;position:relative}
 ${S} .forest-off{display:none!important}
+${S} #view .pane{padding-bottom:calc(48px + env(safe-area-inset-bottom,0px))}
 
 /* ---------- Today: the balance card ---------- */
 ${S} .forest-hero{padding:24px 20px 20px;color:${INK}}
@@ -204,11 +208,11 @@ ${S} .forest-ai{flex:none;width:44px;height:44px;border-radius:50%;display:grid;
 ${S} .forest-ai svg{width:20px;height:20px}
 ${S} .forest-at{display:grid;min-width:0;flex:1}
 ${S} .forest-at b{font:600 16px/1.25 var(--sgf);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-${S} .forest-at small{font:500 13px/1.3 var(--sgf);color:#3D0B05}
+${S} .forest-at small{font:500 13px/1.3 var(--sgf);color:#2B0803!important}
 ${S} .forest-an{flex:none;min-width:36px;height:28px;padding:0 8px;border-radius:999px;display:grid;place-items:center;background:#1A0503;color:#FFB4A6;font:600 13px var(--sgf)}
 
 /* ---------- the quick row: tall capsules, a disc on top, the name up the side ---------- */
-${S} .forest-quick .chips{display:flex;gap:8px;margin:0 -16px;padding:0 16px 4px;overflow-x:auto;scroll-snap-type:x proximity}
+${S} .forest-quick .chips{display:flex;gap:8px;margin:0 -16px -20px;padding:0 16px 28px;overflow-x:auto;scroll-snap-type:x proximity}
 ${S} .forest-quick .chip{flex:0 0 56px;width:56px;height:140px;padding:6px 0 16px;gap:12px;flex-direction:column;justify-content:flex-start;align-items:center;border-radius:999px;background:${K};box-shadow:var(--f-edge)!important;scroll-snap-align:start}
 ${S} .forest-quick .chip .ico{width:44px;height:44px;border-radius:50%;background:${SAGE};color:${MINK};flex:none}
 ${S} .forest-quick .chip .ico::before{display:none}
@@ -221,8 +225,7 @@ ${S} .forest-vn{flex:1;writing-mode:vertical-rl;transform:rotate(180deg);text-al
 /* ---------- the period switch ---------- */
 ${S} .forest-seg,${S} .seg2{display:flex;gap:0;padding:4px;border-radius:999px;background:${K2};box-shadow:none}
 ${S} .sec>.cal-ctl .seg2,${S} .pane>.seg2,${S} .sec>.seg2{background:${K};box-shadow:var(--f-edge)}
-${S} .forest-seg button,${S} .seg2 button{flex:1;height:40px;min-height:40px;border-radius:999px;font:500 14px var(--sgf);color:${MUT};position:relative}
-${S} .forest-seg button::after,${S} .seg2 button::after{content:"";position:absolute;inset:-6px 0}
+${S} .forest-seg button,${S} .seg2 button{flex:1;height:44px;min-height:44px;border-radius:999px;font:500 14px var(--sgf);color:${MUT};position:relative}
 ${S} .forest-seg button[aria-pressed="true"],${S} .seg2 button[aria-pressed="true"]{background:${MINT};color:${MINK}}
 /* capsule bars */
 ${S} .forest-bars{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:20px}
@@ -252,7 +255,7 @@ ${S} .forest-tiles .sgt.s .n{font:500 16px/1.2 var(--sgf)!important;letter-spaci
 ${S} .forest-tiles .sgt.s .l{font:400 12px/1.2 var(--sgf);color:${MUT};white-space:nowrap}
 
 /* ---------- sub-tabs: a row of square tiles ---------- */
-${S} .chips[role="tablist"]{display:flex;gap:8px;margin:0 -16px 20px;padding:0 16px 4px;overflow-x:auto}
+${S} .chips[role="tablist"]{display:flex;gap:8px;margin:0 -16px 0;padding:0 16px 28px;overflow-x:auto}
 ${S} .chips[role="tablist"] .chip{flex:0 0 auto;display:grid;justify-items:start;align-content:space-between;min-width:84px;height:80px;padding:10px 12px;border-radius:22px;background:${K};color:${INK};font:500 13px/1.2 var(--sgf);box-shadow:var(--f-edge)!important}
 ${S} .chips[role="tablist"] .chip .ico{width:32px;height:32px;border-radius:50%;background:${K2};color:${INK}}
 ${S} .chips[role="tablist"] .chip .ico::before{display:none}
@@ -340,7 +343,7 @@ ${S} .a3d svg.f{filter:none}
 ${S} #tryNext,${S} #tryNext *{color:${MINK}!important}
 ${S} .ilq{background:${K2}!important;color:${INK}!important}
 /* folders: tall capsules again, the name up the side */
-${S} .folders{gap:8px;margin:20px -16px 0;padding:0 16px 4px;align-items:stretch}
+${S} .folders{gap:8px;margin:20px -16px -8px;padding:0 16px 24px;align-items:stretch}
 ${S} #view .folder,${S} #view .folder.card-s{flex:0 0 56px;width:56px;height:156px;padding:6px 0 14px;gap:10px;align-items:center;justify-content:flex-start;border-radius:999px!important;background:${K}}
 ${S} #view .folder .ico{width:44px;height:44px;border-radius:50%;background:${K2};color:${INK};flex:none}
 ${S} #view .folder .ico::before{display:none}
@@ -357,7 +360,10 @@ ${S} #view .folder.new b{color:var(--f-pink)}
 ${S} .wk.card-s{background:${K}!important;padding:16px 12px 12px}
 ${S} .wk-top b{font:500 16px var(--sgf)}
 ${S} .wk-nav{width:44px;height:44px;border-radius:50%;background:${K2};color:${INK}}
+${S} .wk-head:has(>.wd:nth-child(7)){grid-template-columns:28px repeat(7,minmax(0,1fr))!important}
+${S} .wk-cols:has(>:nth-child(7)){grid-template-columns:repeat(7,minmax(0,1fr))!important}
 ${S} .wk-head{gap:4px;align-items:stretch;margin-bottom:8px}
+${S} .wk-head .wd{min-width:0;width:auto}
 ${S} .wk-head .wd{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;min-height:92px;padding:4px 0 10px;border-radius:999px;background:${K2};color:${INK};box-shadow:none}
 ${S} .wk-head .wd b{order:-1;width:100%;max-width:36px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:${K3};font:500 14px var(--sgf)!important;color:${INK}}
 ${S} .wk-head .wd span{font:400 12px/1 var(--sgf);color:${MUT};opacity:1}
@@ -442,7 +448,7 @@ ${S} .ad-pill .ad-i{width:28px;height:28px;border-radius:50%;background:${K3};co
 ${S} .ad-pill .ad-i svg{width:16px;height:16px}
 ${S} .ad-pill .ad-l{font:500 13px/1.2 var(--sgf);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 ${S} .qbar{background:${K2};border-radius:999px;box-shadow:none}
-${S} .qbar button,${S} .jw-in button{background:${MINT};color:${MINK};border-radius:50%}
+${S} .qbar button,${S} .jw-in button{min-width:44px;min-height:44px;background:${MINT};color:${MINK};border-radius:50%}
 ${S} .toast{background:${K}!important;color:${INK}!important;border:0;border-radius:999px;font:500 14px var(--sgf);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 1px 2px rgb(0 0 0 / .3),0 14px 30px -10px rgb(0 0 0 / .55)}
 ${S} .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 1.5px ${MINT}}
 ${S} .dzc{color:${MINT}}
