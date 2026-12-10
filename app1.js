@@ -130,7 +130,10 @@ function seed(){
   ];
 }
 function load(){LOADED=true;
-  try{const r=localStorage.getItem(KEY);if(r){const d=JSON.parse(r);if(d&&d.enc){LOCKED_BLOB=d;return}if(Array.isArray(d.entries)){db=d;db.entries=cleanEntries(db.entries);db.settings=cleanSettings(db.settings);return}}}catch(e){}
+  let r=null;
+  try{r=localStorage.getItem(KEY);if(r){const d=JSON.parse(r);if(d&&d.enc){LOCKED_BLOB=d;return}if(Array.isArray(d.entries)){const E=cleanEntries(d.entries),S=cleanSettings(d.settings);d.entries=E;d.settings=S;db=d;return}}}catch(e){console.error(e)}
+  /* stored data exists but could not be read: keep an untouched copy and never write example data over it */
+  if(r){try{if(!localStorage.getItem(KEY+'.rescue'))localStorage.setItem(KEY+'.rescue',r)}catch(e){}FROZEN=true;setTimeout(()=>{try{toast('Your saved data could not be opened. It is kept safe; nothing will be overwritten.')}catch(e){}},1500)}
   db.entries=seed();
 }
 /* true while the passcode screen is up: the real data is still encrypted and `db` is an empty placeholder */
@@ -871,7 +874,7 @@ function openSearch(){
 }
 
 /* ---------- settings + live appearance editor ---------- */
-const APP_VER='263';
+const APP_VER='264';
 const ACCENTS=['#D9552E','#2F6BFF','#1FA45A','#8B4CF0','#E0336B','#2A2A2A'];
 const HEROS=['#4E6A5A','#2C3A5A','#5A3A2E','#1E1E1E','#6A4FC4','#0F6E73'];
 function applyLook(){
