@@ -90,7 +90,7 @@ function orchidDeadlines(el){
     const p=Math.max(0,Math.min(100,Math.round((Date.now()-st)/(due-st)*100)));b.insertAdjacentHTML('afterbegin',`<span class="orchid-pc${p>=85?' hot':''}">${p}%</span>`)})}
 
 /* settle: the one motion. A short fade and rise, staggered, ease-out */
-function orchidSettle(nodes,d0,step,dy){if(still())return;nodes.forEach((n,i)=>{try{n.animate([{opacity:0,transform:`translateY(${dy||14}px)`},{opacity:1,transform:'none'}],{duration:340,delay:(d0||0)+i*(step||45),easing:OUT,fill:'backwards'})}catch(e){}})}
+function orchidSettle(nodes,d0,step,dy){if(still())return;nodes.forEach((n,i)=>{try{n.getAnimations().forEach(a=>a.cancel());n.animate([{opacity:0,transform:`translateY(${dy||14}px)`},{opacity:1,transform:'none'}],{duration:340,delay:(d0||0)+i*(step||45),easing:OUT,fill:'backwards'})}catch(e){}})}
 
 DESIGNS[ID]={
   name:'Orchid',note:'Featured cards, week rings, a small icon dock',chrome:'#0E0B10',
@@ -107,7 +107,7 @@ DESIGNS[ID]={
     const body=el.querySelector('#sheetBody');if(body&&!body.dataset.orchidIn){body.dataset.orchidIn='1';orchidSettle([...body.children].slice(0,9),90,35,12);setTimeout(()=>{delete body.dataset.orchidIn},400)}},
   /* a tab arrives the way everything here does: the light shifts across, the page settles under it */
   arrive(el,from,delay,light){
-    const d0=delay||0,sky=el.querySelector('.orchid-sky');
+    const d0=delay||0,sky=el.querySelector('.orchid-sky');try{el.getAnimations({subtree:true}).forEach(a=>a.cancel())}catch(e){}
     if(sky)try{sky.animate([{opacity:.25,transform:'translateX(36px)'},{opacity:1,transform:'none'}],{duration:440,delay:d0,easing:OUT,fill:'backwards'})}catch(e){}
     const sc=el.querySelector(':scope>.sgscene'),kids=[...(sc?[...sc.children].filter(n=>!n.matches('.orchid-sky')):[]),...[...el.children].filter(n=>!n.matches('.sgscene,.sgcap')&&n.offsetParent&&n.getBoundingClientRect().top<innerHeight)].slice(0,8);
     orchidSettle(kids,d0+40,45,14);
@@ -481,7 +481,7 @@ ${P} .tchip .tt{font-weight:400}
 ${P} .primary{height:52px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:500 15px var(--sgf);box-shadow:inset 0 1px 0 rgb(255 255 255 / .35)}
 ${P} .secondary{height:52px;border-radius:999px;background:#1C1620;color:var(--ink);font:400 15px var(--sgf);box-shadow:var(--o-edge2)}
 ${P} .sheet .ghost,${P} .sheet [data-introplay]{box-shadow:var(--o-edge2)}
-${P} input,${P} textarea,${P} select,${P} .sel>button{border-radius:16px;background:#120E14;box-shadow:inset 0 0 0 1px rgb(255 238 250 / .09)!important;font:400 16px var(--sgf);color:var(--ink)}
+${P} input,${P} textarea,${P} select,${P} .sel>button{border-radius:12px;background:#120E14;box-shadow:inset 0 0 0 1px rgb(255 238 250 / .09)!important;font:400 16px var(--sgf);color:var(--ink)}
 ${P} input::placeholder,${P} textarea::placeholder{color:#A99CA8;opacity:1}
 ${P} input:focus,${P} textarea:focus{box-shadow:inset 0 0 0 1.5px var(--accent)!important}
 ${P} .fld>span,${P} .fld legend{font:400 13px var(--sgf);color:var(--muted)}
@@ -490,7 +490,7 @@ ${P} .qbar input{box-shadow:none!important;background:none}
 ${P} .qbar button{background:var(--o-pale);color:#1E0F1D;min-width:44px;min-height:44px}
 /* ---------- sheets: a second room. The wash comes in at the top, close sits on the left, the title is centred ---------- */
 ${P} .wrap .scrim{background:rgb(6 4 8 / .72)}
-${P} .sheet{background:#151117!important;box-shadow:inset 0 1px 0 rgb(255 238 250 / .12);padding:10px 16px 22px;isolation:isolate}
+${P} .sheet{border-radius:28px 28px 0 0;background:#151117!important;box-shadow:inset 0 1px 0 rgb(255 238 250 / .12);padding:10px 16px 22px;isolation:isolate}
 ${P} .sheet::before{content:"";position:absolute;left:0;right:0;top:0;height:150px;z-index:-1;pointer-events:none;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0;
   background:radial-gradient(280px 150px at 100% 0,#7A2F78,rgb(122 47 120 / .45) 46%,rgb(122 47 120 / 0) 78%),radial-gradient(220px 110px at 0 0,rgb(176 96 60 / .4),rgb(176 96 60 / 0) 72%)}
 ${P} .m-bottom{border-radius:28px 28px 0 0}
@@ -552,5 +552,8 @@ ${P} #sgx .orchid-tx{color:#FFF8FC}
 ${P} #sgx .orchid-tx span{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
 ${P} #sgx .orchid-tx i{display:block;font:300 40px/1.1 var(--sgf);letter-spacing:-.02em;will-change:transform}
 ${P} #sgx .orchid-tx span+span i{color:#EAD9E5}
+
+${P} .orchid-fc,${P} #view :is(.card-s,.tile,.habit,.dl){box-shadow:inset 0 1px 0 rgb(255 238 250 / .09),inset 0 0 0 1px rgb(255 238 250 / .045),0 1px 2px rgb(0 0 0 / .3),0 14px 24px -16px rgb(0 0 0 / .6)!important}
+${P} body,${P} #view{font-variant-numeric:tabular-nums}
 </style>`);
 }

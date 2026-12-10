@@ -483,7 +483,7 @@ const CSS=`
 § .nbrail{background:var(--surface)!important;color:var(--ink)!important;box-shadow:var(--ss-float)!important}
 
 /* ---------- sheets: a black panel that rises over sand ---------- */
-§ .wrap .scrim{background:rgb(200 187 166 / .92)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+§ .wrap .scrim{background:rgb(8 6 4 / .7)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 § .sheet{background:var(--bg)!important;box-shadow:0 -1px 0 rgb(242 235 223 / .08),0 -24px 48px -24px rgb(0 0 0 / .5)!important;padding:12px 16px 20px;transition:transform .36s var(--ss-out),opacity .2s ease}
 § .sheet.m-bottom{left:0;right:0;bottom:0;max-width:none;border-radius:28px 28px 0 0!important;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px));max-height:calc(100% - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 28px);transform:translateY(calc(100% + 24px))}
 § .sheet.m-bottom.tall{top:calc(12px + env(safe-area-inset-top,0px))}

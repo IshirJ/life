@@ -300,9 +300,9 @@ ${S} .olive-sl{font:400 13px/1.2 var(--sgf);color:var(--ink2);white-space:nowrap
 ${S} .olive-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 0}
 ${S} .olive-card{display:grid;grid-template-rows:auto auto auto;gap:0;min-width:0;padding:8px 8px 14px;border-radius:28px;background:var(--ol-pan2);color:var(--ink);text-align:left;box-shadow:var(--ol-card);transition:transform .12s var(--ol-e)}
 ${S} .olive-card:active,${S} .olive-lv:active,${S} #view .dl:active,${S} #view .tile:active,${S} #view .habit:active,${S} .mot:active{transform:scale(.975)}
-${S} .olive-card.olive-cream{background:var(--ol-cream);color:var(--ol-ci);box-shadow:var(--ol-cream-sh)}
+${S} .olive-card.olive-cream{background:var(--ol-pan2);color:var(--ink);box-shadow:var(--ol-card)}
 ${S} .olive-pic{height:92px;border-radius:22px;background:var(--ol-well);display:grid;place-items:center;overflow:hidden;position:relative}
-${S} .olive-cream .olive-pic{background:var(--ol-cream2)}
+${S} .olive-cream .olive-pic{background:var(--ol-well);box-shadow:var(--ol-well-sh)}
 ${S} .olive-ct{display:grid;gap:2px;padding:12px 8px 0}
 ${S} .olive-ct b{font:300 34px/1 var(--sgf);letter-spacing:-.03em}
 ${S} .olive-ct span{font:500 14px/1.3 var(--sgf)}
@@ -310,15 +310,15 @@ ${S} .olive-ft{display:flex;align-items:center;gap:8px;padding:8px 8px 0;min-wid
 ${S} .olive-ft i{width:8px;height:8px;border-radius:50%;flex:none;background:var(--ol-cs)}
 ${S} .olive-ft i.on{background:var(--accent)}
 ${S} .olive-ft span{font:400 12.5px/1.3 var(--sgf);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-${S} .olive-cream .olive-ft span{color:var(--ol-cs)}
+${S} .olive-cream .olive-ft span{color:var(--muted)}
 ${S} .olive-pic .sgwk{display:flex!important;align-items:flex-end;gap:6px;height:60px;width:calc(100% - 28px);margin:0}
 ${S} .olive-pic .sgwk .d{flex:1;display:grid;justify-items:center;align-content:end;gap:4px;height:100%}
-${S} .olive-pic .sgwk .bar{display:block;width:100%;max-width:12px;border-radius:999px;background:var(--ol-cs)!important;opacity:.45}
-${S} .olive-pic .sgwk .d.on .bar{background:var(--ol-ci)!important;opacity:1}
-${S} .olive-pic .sgwk .lb{font:400 11px/1 var(--sgf);color:var(--ol-cs)}
+${S} .olive-pic .sgwk .bar{display:block;width:100%;max-width:12px;border-radius:999px;background:var(--ol-cream)!important;opacity:.28}
+${S} .olive-pic .sgwk .d.on .bar{background:var(--ol-cream)!important;opacity:1}
+${S} .olive-pic .sgwk .lb{font:400 11px/1 var(--sgf);color:var(--muted)}
 ${S} .olive-pic .sgring{width:64px;height:64px;position:static!important}
-${S} .olive-pic .sgring circle{fill:none;stroke:rgb(36 37 26 / .16);stroke-width:6}
-${S} .olive-pic .sgring .a{stroke:var(--ol-ci);stroke-linecap:round}
+${S} .olive-pic .sgring circle{fill:none;stroke:rgb(239 233 214 / .14);stroke-width:6}
+${S} .olive-pic .sgring .a{stroke:var(--ol-cream);stroke-linecap:round}
 ${S} .olive-dial{width:120px;height:68px;margin-top:6px}
 ${S} .olive-dial path{fill:none;stroke:rgb(239 233 214 / .3);stroke-width:1.5;stroke-linecap:round}
 ${S} .olive-dial path.on{stroke:var(--ol-cream)}
@@ -556,7 +556,7 @@ ${S} .sheet .x,${S} .x{width:44px;height:44px;border-radius:50%;background:trans
 ${S} .sheet .x:active{transform:scale(.94);background:var(--ol-knob)!important}
 ${S} .fld{gap:8px;margin:0 0 16px}
 ${S} .fld>span,${S} .fld legend,${S} .ad-cap,${S} .ad-h,${S} .caf-gh,${S} .sheet .set-grp{font:400 13.5px/1.2 var(--sgf)!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
-${S} input,${S} textarea,${S} select,${S} .sel-btn,${S} .caf-at input,${S} .caf-er input{background:var(--ol-well)!important;color:var(--ink)!important;border:0!important;border-radius:16px!important;box-shadow:var(--ol-well-sh)!important;font:400 16px var(--sgf)!important}
+${S} input,${S} textarea,${S} select,${S} .sel-btn,${S} .caf-at input,${S} .caf-er input{background:var(--ol-well)!important;color:var(--ink)!important;border:0!important;border-radius:12px!important;box-shadow:var(--ol-well-sh)!important;font:400 16px var(--sgf)!important}
 ${S} input::placeholder,${S} textarea::placeholder{color:#A9A58E}
 ${S} input:focus,${S} textarea:focus,${S} .sel-btn:focus-visible{box-shadow:inset 0 0 0 1.5px var(--ol-cream)!important;outline:0}
 ${S} :focus-visible{outline:2px solid var(--ol-cream);outline-offset:2px}
