@@ -31,7 +31,11 @@ function dzIntro(preview,fn){
   R.classList.remove('ix-on','ix-run');window.__ixLive=true;
   try{splashBg.style.display='none';splash.style.display='none'}catch(e){}
   if(!preview){SC.style.opacity='1';SC.style.transition='none'}
-  let fin=false;const done=()=>{if(fin||window.__ixHold)return;fin=true;el.remove();R.classList.remove('ix-run');window.__ixLive=false;
+  let fin=false;const done=()=>{if(fin||window.__ixHold)return;fin=true;
+    /* never snap: the opening's last frame dissolves into the page underneath, so a few pixels of difference never read as a jump or a second start */
+    try{el.getAnimations().forEach(a=>a.finish())}catch(e){}
+    let out=null;try{if(!noMotion())out=el.animate([{opacity:1},{opacity:0}],{duration:300,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'})}catch(e){}
+    if(out)out.finished.then(()=>el.remove(),()=>el.remove());else el.remove();R.classList.remove('ix-run');window.__ixLive=false;
     if(window.__ixPend){window.__ixPend=false;setTimeout(()=>render(false),60)}
     const h=document.getElementById('hi');if(h){h.style.transition='';h.style.opacity='';h.style.visibility=''}
     if(!preview){SC.style.transition='';setTimeout(endSplash,200)}};
