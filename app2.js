@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=253';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=254';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -7738,6 +7738,12 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   dzSet(b.dataset.dz);openDesigns();toast(`${DESIGNS[DZ()].name} is on`)});
 {const _os=openSettings;openSettings=function(){const r=_os.apply(this,arguments);try{const g=document.querySelector('.sheet .set-grp');if(g&&!document.getElementById('dzOpen'))g.insertAdjacentHTML('beforebegin',`<button id="dzOpen" class="dzo" data-dzopen><span><b>Design</b><small>${esc(DESIGNS[DZ()].name)} · ${Object.keys(DESIGNS).length} to choose from</small></span>${ic('chev','i chev r')}</button>`)}catch(e){}return r}}
 (document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dzcss">
+/* shared floor for every design: base-layout controls that were under 44px */
+html:root[data-skin="signal"] .wk-head .wd{position:relative}
+html:root[data-skin="signal"] .wk-head .wd::after{content:"";position:absolute;inset:0 -9px;min-height:44px}
+html:root[data-skin="signal"] .mgrid .mc{min-height:44px;min-width:44px}
+html:root[data-skin="signal"] button.link{min-height:44px}
+html:root[data-skin="signal"] #qaAdd{min-width:52px}
 .dzl{display:grid;gap:8px}
 .dzr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;min-height:68px;padding:8px 16px 8px 8px;border-radius:var(--r-m);background:var(--surface2);text-align:left;color:var(--ink)}
 .dzr[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--accent)}
