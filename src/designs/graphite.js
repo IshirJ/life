@@ -7,6 +7,7 @@
 {
 const GR_NOISE="url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.09'/%3E%3C/svg%3E\")";
 const GR_N=90,GR_OUT='cubic-bezier(.2,.8,.2,1)';
+let GR_INTRO=false;
 let GR_MODE='day';                                   /* what the dial reads; kept in memory only */
 const grNoMo=()=>{try{return noMotion()}catch(e){return false}};
 const grIc=(n,c)=>{try{return P[n]?ic(n,c):''}catch(e){return''}};
@@ -110,11 +111,12 @@ DESIGNS.graphite={
     const gs=el.querySelectorAll('#sheetBody>.ad-g');
     if(gs.length){const p=document.createElement('div');p.className='graphite-adp';gs[0].before(p);gs.forEach(g=>p.appendChild(g))}},
   /* arriving on a tab: the panels come on one after another, the lamps run up the dial, the pointer turns */
-  arrive(v,from,delay,light){const d0=delay||0;
+  arrive(v,from,delay,light){const d0=delay||0;try{v.getAnimations({subtree:true}).forEach(x=>x.cancel())}catch(e){}
     [...v.children].filter(n=>n.offsetParent!==null&&n.getBoundingClientRect().top<innerHeight).slice(0,8)
       .forEach((n,i)=>grA(n,[{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:220,delay:d0+i*38,easing:GR_OUT,fill:'backwards'}));
     grFit(v);const hero=v.querySelector('.graphite-hero');
-    if(hero)setTimeout(()=>{if(hero.isConnected)grMode(hero,GR_MODE,true)},d0+90);
+    const sw0=!GR_INTRO;GR_INTRO=false;
+    if(hero)setTimeout(()=>{if(hero.isConnected)grMode(hero,GR_MODE,sw0)},d0+90);
     v.querySelectorAll('.hero:not(.sgoff) .big.num').forEach(b=>{const t=b.textContent.trim();if(/^[\d,.\-−]+$/.test(t))setTimeout(()=>grCount(b,t,380),d0+60)});
     return true},
   /* the opening: the unit powers on. The lamps run round the ring, the pointer follows them to the stop, the name
@@ -126,10 +128,20 @@ DESIGNS.graphite={
     el.innerHTML=`<i class="graphite-gn"></i><div class="graphite-iw" style="${pos}"><svg class="graphite-dial" viewBox="-130 -130 260 260">${grDialSvg('grI')}</svg><span class="graphite-ir"><b>Life</b><small>${esc(d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}))}</small></span></div>`;
     const wrap=el.querySelector('.graphite-iw'),t=[...el.querySelectorAll('.graphite-t1 path')],pt=el.querySelector('.graphite-pt'),r=el.querySelector('.graphite-ir');
     A(wrap,[{opacity:0},{opacity:1}],{duration:260,easing:'ease-out',fill:'both'});
-    t.forEach((x,i)=>A(x,[{opacity:0},{opacity:1}],{duration:90,delay:260+i*8,easing:'linear',fill:'both'}));
-    A(pt,[{transform:'rotate(-135deg)'},{transform:'rotate(135deg)'}],{duration:GR_N*8+60,delay:260,easing:'linear',fill:'both'});
+    /* power-on: the lamps run up with the pointer, then it settles back to what Today reads. One curve drives pointer and lamps,
+       and the dial it leaves behind is exactly the one on the page, so the plate clears onto the same object. */
+    let pv=0;try{const hh=document.querySelector('#view .graphite-hero');pv=Math.max(0,Math.min(1,(hh._gr[GR_MODE]||hh._gr.day).p))}catch(e){}
+    const nv=Math.round(pv*GR_N),SW=GR_N*6+60,BK=380,T1=260,T2=T1+SW+60,IOc='cubic-bezier(.65,0,.35,1)';
+    const bz=(a1,b1,a2,b2)=>u=>{const c=(p,q,k)=>3*p*k*(1-k)*(1-k)+3*q*k*k*(1-k)+k*k*k;return[c(a1,a2,u),c(b1,b2,u)]};
+    const cur=bz(.65,0,.35,1),pts=[];for(let k=0;k<=400;k++)pts.push(cur(k/400));
+    const when=(f,D)=>{for(let k=0;k<pts.length;k++)if(pts[k][1]>=f)return pts[k][0]*D;return D};
+    t.forEach((x,i)=>{A(x,[{opacity:0},{opacity:1}],{duration:120,delay:T1+when(i/GR_N,SW),easing:'ease-out',fill:'both'});
+      if(!(i<=nv&&pv>0)){const thr=nv>=GR_N?1:(1-i/GR_N)/(1-nv/GR_N);if(thr<=1)A(x,[{opacity:1},{opacity:0}],{duration:100,delay:T2+when(Math.min(1,thr),BK),easing:'ease-in',fill:'forwards'})}});
+    A(pt,[{transform:'rotate(-135deg)'},{transform:'rotate(135deg)'}],{duration:SW,delay:T1,easing:IOc,fill:'both'});
+    A(pt,[{transform:'rotate(135deg)'},{transform:`rotate(${-135+270*nv/GR_N}deg)`}],{duration:BK,delay:T2,easing:IOc,fill:'forwards'});
+    GR_INTRO=true;
     A(r,[{opacity:0},{opacity:1}],{duration:240,delay:620,easing:'ease-out',fill:'both'});
-    const T=1380;api.reveal(T-40);
+    const T=T2+BK+120;api.reveal(T-40);
     A(el,[{opacity:1},{opacity:0}],{duration:320,delay:T,easing:'ease-out',fill:'forwards'});
     return T+320}
 };
@@ -142,6 +154,7 @@ const KEY='inset 0 1px 0 rgb(255 255 255 / .11),inset 0 -1px 0 rgb(0 0 0 / .28),
 const KEYD='inset 0 2px 3px rgb(0 0 0 / .5),inset 0 0 0 1px rgb(0 0 0 / .25),0 1px 0 rgb(255 255 255 / .05)';
 const UP='inset 0 1px 0 rgb(255 255 255 / .07),0 1px 0 rgb(0 0 0 / .45),0 12px 20px -14px rgb(0 0 0 / .6)';
 const WELL='inset 0 1px 2px rgb(0 0 0 / .55),inset 0 0 0 1px rgb(0 0 0 / .22),0 1px 0 rgb(255 255 255 / .06)';
+const KEYO='inset 0 1px 0 rgb(255 255 255 / .28),inset 0 -1px 0 rgb(80 20 0 / .35),0 1px 1px rgb(0 0 0 / .45),0 5px 9px -5px rgb(0 0 0 / .6)';
 const PAPER='inset 0 1px 0 rgb(255 255 255 / .6),inset 0 -1px 0 rgb(0 0 0 / .18),0 1px 1px rgb(0 0 0 / .4),0 5px 9px -5px rgb(0 0 0 / .55)';
 (document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dz-graphite">
 ${S}{
@@ -157,7 +170,7 @@ ${S}{
   --sgf:"Geist",-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,"Segoe UI",Roboto,sans-serif;
   --gr-mono:"Geist Mono",ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
   --gr-well:#1E1D1B; --gr-cap:#413F3B; --gr-pap:#DAD6CE; --gr-pink:#1C1B19; --gr-or:#FF5A2A; --gr-ort:#FF8256; --gr-am:#F2B05A;
-  --gr-n:${GR_NOISE}; --gr-key:${KEY}; --gr-keyd:${KEYD}; --gr-up:${UP}; --gr-wl:${WELL}; --gr-pp:${PAPER};
+  --gr-n:${GR_NOISE}; --gr-key:${KEY}; --gr-keyd:${KEYD}; --gr-up:${UP}; --gr-wl:${WELL}; --gr-pp:${PAPER}; --gr-po:${KEYO};
   --gr-e:${GR_OUT};
   color-scheme:dark;
 }
@@ -192,7 +205,7 @@ ${S} #top .hello h1,${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .h
 ${S} #top .hello .cap,${S}:not(.sg-over) #top .hello .cap{color:#B8B3AB!important}
 ${S}[data-ltab="today"] #top .hello h1 .hl1,${S}[data-ltab="today"] #top .hello h1 br{display:none}
 ${S}[data-ltab="today"] #top .hello h1 em{font:600 15px/20px var(--sgf)!important}
-${S} .badge,${S}:not(.sg-over) #top .badge{top:-5px;right:-5px;min-width:18px;height:18px;border-radius:999px;background:#DAD6CE;color:#1C1B19;font:600 11px/18px var(--gr-mono);box-shadow:0 0 0 2px #2B2A28}
+${S} .badge,${S}:not(.sg-over) #top .badge{top:-5px;right:-5px;min-width:18px;height:18px;border-radius:999px;background:#FF6C3B;color:#1A0B05;font:600 11px/18px var(--gr-mono);box-shadow:0 0 0 2px #2B2A28}
 ${S} #sampleBar{margin:0 0 8px}
 
 /* ---------- the scene is only a nameplate here; the dial is real and lives in the page ---------- */
@@ -257,7 +270,7 @@ ${S} .graphite-now .sgacts{display:grid;grid-template-columns:minmax(0,1fr) 56px
 ${S} .graphite-now .sgacts .pill{height:48px;min-width:0;padding:0 8px;border-radius:12px;font:500 14px var(--sgf);gap:8px}
 ${S} .graphite-now .sgacts .pill.light,${S} .graphite-now .sgacts .pill.glassy{background:linear-gradient(180deg,#45423E,#3A3835)!important;color:#F0EDE8!important;box-shadow:var(--gr-key)!important}
 ${S} .graphite-now .sgacts .pill.light *{color:#F0EDE8!important}
-${S} .graphite-now .sgacts #fab2{order:0;width:56px;height:56px;padding:0;border-radius:50%;font-size:0;gap:0;background:linear-gradient(180deg,#E4E0D8,#C9C5BD)!important;color:#1C1B19!important;box-shadow:var(--gr-pp)!important}
+${S} .graphite-now .sgacts #fab2{order:0;width:56px;height:56px;padding:0;border-radius:50%;font-size:0;gap:0;background:linear-gradient(180deg,#4A4743,#3A3835)!important;color:#F0EDE8!important;box-shadow:var(--gr-key)!important}
 ${S} .graphite-now .sgacts #fab2 svg{width:22px;height:22px;stroke-width:2.2}
 ${S} .graphite-now .sgacts .pill:first-child{order:-1}
 ${S} .graphite-now .sgacts .pill svg{width:17px;height:17px}
@@ -280,7 +293,7 @@ ${S} .mot b{font:600 15px/20px var(--sgf)}
 ${S} .mot small{font:400 13px/18px var(--sgf);color:#B8B3AB}
 ${S} .ico{border-radius:8px;background:#1E1D1B;color:#DCD8D1;box-shadow:var(--gr-wl)}
 ${S} .empty{color:#B8B3AB}
-${S} .tip{border-radius:8px;background:#DAD6CE;color:#1C1B19;font:500 13px var(--sgf)}
+${S} .tip{border-radius:8px;background:#413F3B;color:#F0EDE8;font:500 13px var(--sgf)}
 
 /* rows: one panel, hairlines, a lamp on the left and a switch on the right */
 ${S} .row{min-height:64px;padding:10px 12px 10px 16px;gap:12px}
@@ -382,7 +395,7 @@ ${S} .heat-top .seg2{position:relative}
 ${S} .heat-top .seg2 button::after{content:"";position:absolute;top:-4px;bottom:-4px;width:44px}
 ${S} .heat-top .seg2 button{position:relative}
 ${S} .heat-top .seg2 button::after{left:50%;margin-left:-22px}
-${S} .primary{height:52px;border-radius:12px;background:linear-gradient(180deg,#E4E0D8,#C9C5BD);color:#1C1B19;font:600 15px var(--sgf);box-shadow:var(--gr-pp)}
+${S} .primary{height:52px;border-radius:12px;background:linear-gradient(180deg,#FF6C3B,#EE4D1D);color:#1A0B05;font:600 15px var(--sgf);box-shadow:var(--gr-po)}
 ${S} .secondary{height:52px;border-radius:12px;background:linear-gradient(180deg,#4E4B47,#42403C);color:#F0EDE8;font:500 15px var(--sgf);box-shadow:var(--gr-key)}
 ${S} .sheet .secondary,${S} .sheet .ghost,${S} .sheet [data-introplay]{height:52px;border-radius:12px;background:linear-gradient(180deg,#4E4B47,#42403C);color:#F0EDE8;font:500 15px var(--sgf);box-shadow:var(--gr-key)}
 ${S} .danger{border-radius:12px}
@@ -433,8 +446,8 @@ ${S} .hero-stats b,${S} .hero .hero-stats b{font-size:14px!important;line-height
 ${S} .hero.gr-long .big{grid-column:1/-1}
 ${S} .hero.gr-long>.hero-stats{grid-column:1/-1;grid-row:auto;margin-top:12px}
 ${S} .hero>.hero-actions{margin-top:16px;gap:8px}
-${S} .hero .pill.light,${S} .hero[class*=" h-"]:not(.h-today) .pill.light{background:linear-gradient(180deg,#E4E0D8,#C9C5BD)!important;color:#1C1B19!important;box-shadow:var(--gr-pp)!important}
-${S} .hero .pill.light,${S} .hero .pill.light *{color:#1C1B19!important}
+${S} .hero .pill.light,${S} .hero[class*=" h-"]:not(.h-today) .pill.light{background:linear-gradient(180deg,#FF6C3B,#EE4D1D)!important;color:#1A0B05!important;box-shadow:var(--gr-po)!important}
+${S} .hero .pill.light,${S} .hero .pill.light *{color:#1A0B05!important}
 ${S} .hero .pill.glassy{background:linear-gradient(180deg,#4E4B47,#42403C)!important;color:#F0EDE8!important;box-shadow:var(--gr-key)!important}
 ${S} .hero .fd-nav button{border-radius:12px;background:linear-gradient(180deg,#4E4B47,#42403C);color:#F0EDE8;box-shadow:var(--gr-key)}
 ${S} .hero .fd-head b,${S} .hero .fdv b{color:#F0EDE8!important;font-weight:600}
@@ -512,7 +525,8 @@ ${S} .mgrid .mc.out .dots{opacity:.5}
 ${S} .mgrid .mc .dots i{width:4px;height:4px;background:#8E8A83}
 ${S} .mgrid .mc .dots i.due{background:#FF5A2A}
 ${S} .mgrid .mc.today,${S} .wk-head .wd.today{box-shadow:inset 0 0 0 1.5px #8E8A83}
-${S} .mc.on,${S} .wd.on,${S} .mgrid .mc.on{background:linear-gradient(180deg,#E4E0D8,#C9C5BD);box-shadow:var(--gr-pp)}
+${S} .mc.on,${S} .wd.on,${S} .mgrid .mc.on{background:linear-gradient(180deg,#FF6C3B,#EE4D1D);color:#1A0B05;box-shadow:var(--gr-po)}
+${S} .mc.on b,${S} .wd.on b,${S} .wd.on span{color:#1A0B05!important}
 ${S} .mgrid .mc.on b.num,${S} .wk-head .wd.on b.num,${S} .mc.on.today b,${S} .wd.on.today b{color:#1C1B19}
 ${S} .mc.on .dots i:not(.due){background:#55524D}
 ${S} .mc.on .dots i.due{background:#D8421A}
@@ -552,7 +566,8 @@ ${S} .fab,${SP} .fab{width:54px;height:54px;border-radius:12px;background:linear
 ${S} .fab svg,${S} .fab svg.i{width:24px;height:24px;color:#1C1B19;stroke:#1C1B19;stroke-width:2.2}
 ${S} .fab:active{transform:translateY(1.5px)!important}
 ${S} .nbrail{background:linear-gradient(180deg,#45423E,#383633);color:#B8B3AB;border-radius:12px;box-shadow:var(--gr-key)}
-${S} .toast{border-radius:12px;background:linear-gradient(180deg,#E4E0D8,#C9C5BD);color:#1C1B19;font:500 14px/20px var(--sgf);box-shadow:var(--gr-pp),0 16px 26px -12px rgb(0 0 0 / .8)}
+${S} .toast{border-radius:12px;background:linear-gradient(180deg,#4A4743,#3A3835);color:#F0EDE8;font:500 14px/20px var(--sgf);box-shadow:var(--gr-key),0 16px 26px -12px rgb(0 0 0 / .8)}
+${S} .toast button{color:#FF8256}
 ${S} .toast.act button{color:#1C1B19;font-weight:600}
 
 /* ---------- drawers ---------- */
@@ -590,7 +605,7 @@ ${S} .ad-big .ad-i{width:36px;height:36px;border-radius:8px;background:#1E1D1B;c
 ${S} .ad-q{margin:12px 0 0}
 ${S} .qbar{border-radius:12px;background:#1E1D1B;box-shadow:var(--gr-wl)}
 ${S} .qbar input{box-shadow:none;background:transparent;border-radius:12px!important}
-${S} .qbar button{min-width:44px;min-height:44px;border-radius:8px;background:linear-gradient(180deg,#E4E0D8,#C9C5BD);color:#1C1B19;box-shadow:var(--gr-pp)}
+${S} .qbar button{min-width:44px;min-height:44px;border-radius:8px;background:linear-gradient(180deg,#FF6C3B,#EE4D1D);color:#1A0B05;box-shadow:var(--gr-po)}
 ${S} .qbi{color:#B8B3AB}
 ${S} .graphite-adp{margin-top:16px;border-radius:16px;background:#383633;box-shadow:inset 0 1px 0 rgb(255 255 255 / .07),0 1px 0 rgb(0 0 0 / .4)}
 ${S} .graphite-adp .ad-g{display:grid;grid-template-columns:76px minmax(0,1fr);align-items:start;gap:8px;margin:0;padding:10px 10px 10px 14px}

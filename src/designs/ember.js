@@ -163,7 +163,8 @@ DESIGNS.ember={
       const fix=()=>{const f=q.querySelector('form');if(!f||f.dataset.em)return;f.dataset.em='1';const inp=f.querySelector('input'),btn=f.querySelector('button[type="submit"]'),bi=f.querySelector('.qbi');if(inp)inp.placeholder='Type it: spent 12 coffee';if(btn)btn.textContent='Add';if(bi)bi.innerHTML=emI('plus')};
       fix();setTimeout(fix,0)}},
   /* arriving on a tab: the page comes in along the direction you travelled, the marker runs to its place, numbers count */
-  arrive(v,from,delay,light){const d0=delay||0,i=EM_ORDER.indexOf(state.tab),dir=emPrev<0||light||i===emPrev?0:(i>emPrev?1:-1);emPrev=i;
+  arrive(v,from,delay,light){try{v.getAnimations({subtree:true}).forEach(a=>a.cancel())}catch(e){}
+    const d0=delay||0,i=EM_ORDER.indexOf(state.tab),dir=emPrev<0||light||i===emPrev?0:(i>emPrev?1:-1);emPrev=i;
     const kids=[...v.children].filter(n=>n.offsetParent!==null&&n.getBoundingClientRect().top<innerHeight);
     const parts=[];kids.forEach(n=>{if(n.classList.contains('ember-home'))parts.push(...n.children);else parts.push(n)});
     parts.slice(0,9).forEach((n,j)=>emA(n,[{opacity:0,transform:dir?`translateX(${dir*28}px)`:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:300,delay:d0+j*32,easing:EM_OUT,fill:'backwards'}));
@@ -253,7 +254,7 @@ ${S} .ember-find .qbar,${S} .sheet .qbar{position:relative;display:grid;grid-tem
 ${S} .qbar .qbi{color:#A1A19E;display:grid;place-items:center}
 ${S} .qbar .qbi svg{width:18px;height:18px}
 ${S} .qbar input{height:44px;padding:0;background:transparent!important;box-shadow:none!important;border:0;font:500 15px var(--em-f);color:#F5F5F3;min-width:0}
-${S} .qbar button[type="submit"]{min-width:64px;height:44px;padding:0 16px;border-radius:12px;background:#F5F5F3;color:#0A0A0A;font:700 14px var(--em-f);box-shadow:none;transition:transform .12s var(--em-out)}
+${S} .qbar button[type="submit"]{min-width:64px;height:44px;padding:0 16px;border-radius:12px;background:${EM_O};color:#0A0A0A;font:700 14px var(--em-f);box-shadow:none;transition:transform .12s var(--em-out)}
 ${S} .qbar button[type="submit"]:active{transform:scale(.95)}
 ${S} .qbar:focus-within{box-shadow:inset 0 0 0 1.5px rgb(255 255 255 / .28)}
 ${S} .qbar .qprev{position:absolute;left:16px;right:16px;top:100%;margin-top:4px;font:500 12px/16px var(--em-f);color:#A1A19E}
@@ -443,7 +444,7 @@ ${S} #view .chips[role="tablist"],${S} #view .pane>.chips{gap:8px}
 ${S} .chip,${S} #view .chip:not(.on){height:44px;padding:0 16px;border-radius:999px;background:#141414!important;color:#C9C9C6;font:600 14px var(--em-f);box-shadow:var(--em-hl)!important;transition:transform .12s var(--em-out),background-color .16s,color .16s}
 ${S} .chip .ico{display:none}
 ${S} .chip:active{transform:scale(.96)}
-${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .chip[aria-selected="true"],${S} .jg-chips .chip[aria-pressed="true"]{background:#F5F5F3!important;color:#0A0A0A!important;box-shadow:none!important}
+${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .chip[aria-selected="true"],${S} .jg-chips .chip[aria-pressed="true"]{background:#262626!important;color:#F5F5F3!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .08),inset 0 0 0 1.5px ${EM_O}!important}
 ${S} .seg2{background:#141414;border-radius:12px;padding:4px;box-shadow:var(--em-hl)}
 ${S} #view .card-s .seg2,${S} .sheet .seg2{background:#0A0A0A}
 ${S} .seg2 button{height:44px;border-radius:8px;color:#A1A19E;font:600 14px var(--em-f);transition:background-color .16s,color .16s,transform .12s var(--em-out)}
@@ -461,7 +462,7 @@ ${S} input:focus,${S} textarea:focus,${S} select:focus{box-shadow:inset 0 0 0 1.
 ${S} input::placeholder,${S} textarea::placeholder{color:#8B8B88;opacity:1}
 ${S} .fld>span,${S} label.fld>span{font:500 12px/16px var(--em-f);color:#A1A19E;letter-spacing:0;text-transform:none}
 ${S} .wk-nav{width:44px;height:44px;background:#1E1E1E;box-shadow:var(--em-hl);border-radius:50%}
-${S} .pill.light{background:#F5F5F3!important;color:#0A0A0A!important;font:700 14px var(--em-f)}
+${S} .pill.light{background:${EM_O}!important;color:#0A0A0A!important;font:700 14px var(--em-f)}
 ${S} .pill.glassy{background:#262626!important;color:#F5F5F3!important;box-shadow:var(--em-hl)!important;font:600 14px var(--em-f);-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 ${S} .pill{transition:transform .12s var(--em-out)}
 ${S} .pill:active{transform:scale(.96)}
@@ -497,8 +498,8 @@ ${SP} .tabs button:active svg.i{transform:scale(.86)}
 ${SP} .tabs button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 ${SP} .tabs button.on,${SP} .tabs.lensing button.on{color:#0A0A0A!important}
 ${SP} .tabs button.under{color:#F5F5F3!important}
-${SP} .ember-disc{position:absolute;left:0;top:0;width:20%;height:48px;display:grid;place-items:center;pointer-events:none;z-index:0;transition:transform .32s var(--em-out);will-change:transform}
-${SP} .ember-disc i{width:48px;height:48px;border-radius:50%;background:#F5F5F3;box-shadow:inset 0 1px 0 rgb(255 255 255 / .6)}
+${SP} .ember-disc{position:absolute;left:0;top:0;width:20%;height:48px;display:grid;place-items:center;pointer-events:none;z-index:0;transition:transform .36s cubic-bezier(.65,0,.35,1);will-change:transform}
+${SP} .ember-disc i{width:48px;height:48px;border-radius:50%;background:${EM_O};box-shadow:inset 0 1px 0 rgb(255 255 255 / .3),0 1px 2px rgb(0 0 0 / .5)}
 ${SP} .tabs:has(#tabs button:nth-child(2).on) .ember-disc{transform:translateX(100%)}
 ${SP} .tabs:has(#tabs button:nth-child(3).on) .ember-disc{transform:translateX(200%)}
 ${SP} .tabs:has(#tabs button:nth-child(4).on) .ember-disc{transform:translateX(300%)}
@@ -508,7 +509,7 @@ ${SP} .fab{flex:none;width:48px;height:48px;margin-left:12px;border-radius:50%;b
 ${SP} .fab:active{transform:scale(.92)!important;background:#3A3A38!important}
 ${SP} .fab svg,${SP} .fab svg.i{width:22px;height:22px;color:#F5F5F3;stroke:#F5F5F3;stroke-width:2.2}
 ${S}:not([data-lay="port"]) .tabs{background:#161616;box-shadow:var(--em-hl)!important}
-${S}:not([data-lay="port"]) .tabs .ind{background:#F5F5F3}
+${S}:not([data-lay="port"]) .tabs .ind{background:${EM_O}}
 ${S}:not([data-lay="port"]) .tabs button.on{color:#0A0A0A!important}
 ${S}:not([data-lay="port"]) .fab{background:#2A2A2A!important;color:#F5F5F3}
 
@@ -553,7 +554,7 @@ ${S} .ad-pill .ad-i{width:32px;height:32px;background:#2A2A2A;color:#F5F5F3}
 ${S} .lvpick{gap:8px}
 ${S} .lvpick button,${S} .swl button{background:#181818!important;color:#C9C9C6!important;box-shadow:var(--em-hl)!important;border-radius:12px;font:600 13px var(--em-f);min-height:52px;transition:transform .12s var(--em-out)}
 ${S} .lvpick button:active{transform:scale(.96)}
-${S} .lvpick button[aria-pressed="true"]{background:#F5F5F3!important;color:#0A0A0A!important}
+${S} .lvpick button[aria-pressed="true"]{background:#262626!important;color:#F5F5F3!important;box-shadow:inset 0 0 0 1.5px ${EM_O}!important}
 ${S} .lvpick button.sw-High[aria-pressed="true"]{background:#181818!important;color:${EM_O}!important;box-shadow:inset 0 0 0 1.5px ${EM_O}!important}
 ${S} .lvpick button.sw-Urgent[aria-pressed="true"],${S} .swl button.sw-Urgent{background:${EM_O}!important;color:#0A0A0A!important;box-shadow:none!important}
 ${S} .swl button.sw-High{color:${EM_O}!important}
@@ -590,10 +591,10 @@ ${S} .mgrid .mc.out b{opacity:1;color:#7C7C79}
 ${S} .mgrid .mc.out .dots{opacity:.5}
 ${S} .mgrid .mc .dots i{background:#8B8B88}
 ${S} .mgrid .mc .dots i.due{background:${EM_O}}
-${S} .mc.on,${S} .wd.on{background:#F5F5F3;color:#0A0A0A}
-${S} .mc.on .dots i:not(.due){background:#55554F}
+${S} .mc.on,${S} .wd.on{background:${EM_O};color:#0A0A0A}
+${S} .mc.on .dots i:not(.due){background:#0A0A0A}
 ${S} .mc.on.today b,${S} .wd.on.today b{color:#0A0A0A}
-${S} .wd.on span{color:#55554F}
+${S} .wd.on span{color:rgb(10 10 10 / .7)}
 ${S} .mc.today:not(.on) b,${S} .wd.today:not(.on) b{color:${EM_O}}
 ${S} .wd i.has{background:${EM_O};color:#0A0A0A}
 ${S} .cw-more{min-height:44px}
@@ -601,8 +602,8 @@ ${S} .cw-b{background:rgb(255 255 255 / .08)!important}
 ${S} .ember-week .ember-mapsvg{height:156px}
 
 /* ================= toast ================= */
-${S} .toast,${S} .tip{background:#F5F5F3;color:#0A0A0A;font:600 14px var(--em-f);border-radius:999px;box-shadow:0 1px 2px rgb(0 0 0 / .5),0 16px 28px -12px rgb(0 0 0 / .9)}
-${S} .toast button{color:#0A0A0A;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+${S} .toast,${S} .tip{background:#262626;color:#F5F5F3;font:600 14px var(--em-f);border-radius:999px;box-shadow:inset 0 1px 0 rgb(255 255 255 / .1),inset 0 0 0 1px rgb(255 255 255 / .06),0 16px 28px -12px rgb(0 0 0 / .9)}
+${S} .toast button{color:#F5F5F3;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
 /* ================= the opening ================= */
 ${S} .ember-ix{position:absolute;display:grid;gap:16px;color:#F5F5F3}
