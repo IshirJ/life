@@ -18,7 +18,7 @@ const count=(n,delay)=>{if(!n||n.dataset.sandstoneC)return;const t=[...n.childNo
 /* everything arrives the same way: it rises from its base and settles, no overshoot */
 const rise=(n,delay,dist,dur)=>A(n,[{opacity:0,transform:`translateY(${dist||28}px)`},{opacity:1,transform:'none'}],{duration:dur||360,delay:delay||0,easing:OUT,fill:'backwards'});
 let _mi=null;
-DESIGNS.sandstone={name:'Sandstone',note:'Black panels on sand, a tall slab on every screen',chrome:'#0E0D0B',sw:['#D6C9B4','#0E0D0B','#F26B2A','#F4EEE4'],
+DESIGNS.sandstone={name:'Sandstone',note:'Charcoal panels on a brown-black page, a taupe slab on every screen',chrome:'#120F0C',sw:['#120F0C','#1E1A16','#F26B2A','#F4EEE4'],
   scene(k){return dzScene(k,'')},
   enter(){
     /* the tab disc slides on a rail with no overshoot */
@@ -113,17 +113,17 @@ DESIGNS.sandstone={name:'Sandstone',note:'Black panels on sand, a tall slab on e
 const CSS=`
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
 §{
-  --sand:#D6C9B4; --sand2:#C3B49C; --sand-ink:#16130F;
-  --bg:#0E0D0B; --surface:#191714; --surface2:#24211D; --ss3:#322E28; --line:rgb(242 235 223 / .09); --ink:#F2EBDF; --ink2:#DCD3C5; --muted:#A99F90;
+  --sand:#120F0C; --sand2:#1A1612; --sand-ink:#16130F;
+  --bg:#1E1A16; --surface:#28231E; --surface2:#332D27; --ss3:#433B33; --line:rgb(242 235 223 / .09); --ink:#F2EBDF; --ink2:#DCD3C5; --muted:#A99F90;
   --white:#F4EEE4; --white-ink:#14110E;
   --accent:#F26B2A; --accent-ink:#14110E;
   --paper:#F4EEE4; --paper-ink:#14110E; --paper-sub:#4C453B; --paper-2:#E2D9CB; --paper-line:rgb(20 17 14 / .14);
-  --ptile:#191714; --ptile-ink:#F2EBDF; --ptile-sub:#A99F90;
+  --ptile:#28231E; --ptile-ink:#F2EBDF; --ptile-sub:#A99F90;
   --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
-  --bar:#191714; --bar-ink:#A99F90; --late:#F26B2A; --soon:#DCD3C5; --good:#B9D3A8;
+  --bar:#28231E; --bar-ink:#A99F90; --late:#F26B2A; --soon:#DCD3C5; --good:#B9D3A8;
   --hi:transparent; --shadow:none; --card-shadow:none;
-  --pf1:#191714; --pf2:#191714; --pin:#24211D; --pin2:#24211D; --pedge:transparent; --pedge2:transparent;
-  --sh0:#0E0D0B; --sh1:#0E0D0B; --sh2:#0E0D0B; --sh3:#0E0D0B;
+  --pf1:#28231E; --pf2:#28231E; --pin:#332D27; --pin2:#332D27; --pedge:transparent; --pedge2:transparent;
+  --sh0:#120F0C; --sh1:#120F0C; --sh2:#120F0C; --sh3:#120F0C;
   --sgf:'Outfit',-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text',system-ui,'Segoe UI',Roboto,sans-serif;
   --serif:var(--sgf); --ui:var(--sgf); --mono:var(--sgf); --dot:var(--sgf);
   --ss-out:${OUT};
@@ -131,13 +131,13 @@ const CSS=`
   --ss-card:inset 0 1px 0 rgb(242 235 223 / .07),inset 0 0 0 1px rgb(242 235 223 / .045);
   --ss-lift:inset 0 1px 0 rgb(255 255 255 / .5),0 1px 2px rgb(0 0 0 / .35),0 8px 16px -8px rgb(0 0 0 / .55);
   --ss-float:inset 0 1px 0 rgb(242 235 223 / .1),inset 0 0 0 1px rgb(242 235 223 / .06),0 1px 2px rgb(0 0 0 / .3),0 12px 24px -8px rgb(0 0 0 / .45),0 28px 48px -24px rgb(0 0 0 / .5);
-  --ss-stone:radial-gradient(rgb(0 0 0 / .32) .8px,transparent 1.25px) 0 0/5px 5px,linear-gradient(180deg,#857D70 0%,#5E574E 34%,#2B2824 78%,#1A1815 100%);
+  --ss-stone:radial-gradient(rgb(0 0 0 / .32) .8px,transparent 1.25px) 0 0/5px 5px,linear-gradient(180deg,#A39682 0%,#7C705F 32%,#4A4238 74%,#2E2923 100%);
   color-scheme:dark;
 }
 /* ---------- the ground: sand, with black panels standing on it ---------- */
 §,§ body{background:var(--sand)!important}
 § body::before{background:var(--sand)}
-§ #boot0,§ #splashBg{background:var(--bg)!important}
+§ #boot0,§ #splashBg{background:var(--sand)!important}
 § body{font-weight:400;letter-spacing:0}
 § body,§ body *:not(svg):not(svg *){font-variant-numeric:tabular-nums}
 § ::selection{background:var(--accent);color:var(--accent-ink)}

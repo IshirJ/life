@@ -50,6 +50,8 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   dzSet(b.dataset.dz);openDesigns();toast(`${DESIGNS[DZ()].name} is on`)});
 {const _os=openSettings;openSettings=function(){const r=_os.apply(this,arguments);try{const g=document.querySelector('.sheet .set-grp');if(g&&!document.getElementById('dzOpen'))g.insertAdjacentHTML('beforebegin',`<button id="dzOpen" class="dzo" data-dzopen><span><b>Design</b><small>${esc(DESIGNS[DZ()].name)} · ${Object.keys(DESIGNS).length} to choose from</small></span>${ic('chev','i chev r')}</button>`)}catch(e){}return r}}
 (document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dzcss">
+/* shared shape scale: every design uses these so boxes feel the same family across looks */
+html:root[data-skin="signal"]{--r-xs:8px;--r-sm:12px;--r-md:16px;--r-lg:22px;--r-xl:28px;--r-pill:999px}
 /* shared floor for every design: base-layout controls that were under 44px */
 html:root[data-skin="signal"] .wk-head .wd{position:relative}
 html:root[data-skin="signal"] .wk-head .wd::after{content:"";position:absolute;inset:0 -9px;min-height:44px}
