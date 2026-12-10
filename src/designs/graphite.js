@@ -56,6 +56,9 @@ function grModes(el){
   if(kc&&cal)M.fuel={n:tx(q(kc,'.n')),l:/left/i.test(tx(q(kc,'.l')))?'kcal left':tx(q(kc,'.l')).toLowerCase(),s:`${cal.v} of ${cal.g.replace(/^\/\s*/,'')} eaten`,p:cal.p,go:kc.dataset.goto||'health:food',ic:'flame',name:'Calories'};
   if(pr&&pro)M.prot={n:pro.v,l:'protein',s:`of ${pro.g.replace(/^\/\s*/,'')} today`,p:pro.p,go:pr.dataset.goto||'health:food',ic:'dumbbell',name:'Protein'};
   return M}
+/* a readout too long for its column drops the stats window underneath instead of running under it */
+function grFit(root){try{root.querySelectorAll('.hero:not(.graphite-hero)').forEach(h=>{const b=h.querySelector(':scope>.big'),st=h.querySelector(':scope>.hero-stats');if(!b||!st)return;
+  h.classList.remove('gr-long');if(!b.clientWidth)return;const t=b.textContent.trim();if(t.length>7||b.scrollWidth>b.clientWidth+1)h.classList.add('gr-long')})}catch(e){}}
 function grMode(hero,m,sweep){const M=hero._gr||{};if(!M[m])m='day';GR_MODE=m;const d=M[m];if(!d)return;
   hero.querySelectorAll('[data-grmode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.grmode===m)));
   const rd=hero.querySelector('.graphite-rd');rd.dataset.goto=d.go;rd.setAttribute('aria-label',`${d.n} ${d.l}. ${d.s}`);
@@ -99,7 +102,7 @@ DESIGNS.graphite={
   /* the faces come in through a link added after boot, so a slow network can never hold the app or these rules back */
   enter(){GR_MODE='day';try{if(!document.getElementById('dz-graphite-f')){const l=document.createElement('link');l.id='dz-graphite-f';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500;600&display=swap';document.head.appendChild(l)}}catch(e){}},
   leave(){try{const l=document.getElementById('dz-graphite-f');if(l)l.remove();document.querySelectorAll('.graphite-hero,.graphite-now').forEach(n=>n.remove())}catch(e){}},
-  pane(k,el){if(k==='today')grToday(el);if(k==='plan')grPlan(el)},
+  pane(k,el){if(k==='today')grToday(el);if(k==='plan')grPlan(el);requestAnimationFrame(()=>grFit(el))},
   /* every sheet is a drawer that comes up from the chin */
   sheet(el){const w=document.getElementById('wrap'),first=!(w&&w.classList.contains('open'));
     if(el.classList.contains('morph')){el.classList.remove('morph');el._from=null;el.style.transform='';el.style.opacity='';try{el.getAnimations().forEach(a=>a.cancel())}catch(e){}}
@@ -110,7 +113,7 @@ DESIGNS.graphite={
   arrive(v,from,delay,light){const d0=delay||0;
     [...v.children].filter(n=>n.offsetParent!==null&&n.getBoundingClientRect().top<innerHeight).slice(0,8)
       .forEach((n,i)=>grA(n,[{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:220,delay:d0+i*38,easing:GR_OUT,fill:'backwards'}));
-    const hero=v.querySelector('.graphite-hero');
+    grFit(v);const hero=v.querySelector('.graphite-hero');
     if(hero)setTimeout(()=>{if(hero.isConnected)grMode(hero,GR_MODE,true)},d0+90);
     v.querySelectorAll('.hero:not(.sgoff) .big.num').forEach(b=>{const t=b.textContent.trim();if(/^[\d,.\-−]+$/.test(t))setTimeout(()=>grCount(b,t,380),d0+60)});
     return true},
@@ -147,7 +150,7 @@ ${S}{
   --paper:#353431; --paper-ink:#F0EDE8; --paper-sub:#B8B3AB; --paper-2:#413F3B; --paper-line:rgb(255 255 255 / .08);
   --ptile:#1E1D1B; --ptile-ink:#F0EDE8; --ptile-sub:#B8B3AB;
   --sage:var(--paper); --sage-ink:var(--paper-ink); --sage-soft:var(--paper-2);
-  --bar:#232220; --bar-ink:#B8B3AB; --late:#FF8256; --soon:#F2B05A; --good:#93D2A4;
+  --bar:#232220; --bar-ink:#B8B3AB; --late:#FF8256; --soon:#F2B05A; --good:#DAD6CE;
   --hi:transparent; --shadow:none; --card-shadow:none;
   --pf1:#353431; --pf2:#353431; --pin:#413F3B; --pin2:#413F3B; --pedge:transparent; --pedge2:transparent;
   --sh0:#2B2A28; --sh1:#2B2A28; --sh2:#2B2A28; --sh3:#2B2A28;
@@ -264,7 +267,7 @@ ${S} #view :is(.card-s,.list,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.
 ${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.row,.empty,.tcard),${S} #view .sec[data-shade] .card-s :is(.card-s,.habit,.stat,.ts-tile,.hstat,.tchip){background:#413F3B!important;border-radius:12px!important;box-shadow:inset 0 1px 0 rgb(255 255 255 / .07),0 1px 1px rgb(0 0 0 / .3)!important}
 ${S} #view .list .row{background:transparent!important;box-shadow:none!important;border-radius:0!important}
 ${S} .sec{margin-top:28px}
-${S} .sec-h{min-height:44px;margin-bottom:8px;padding:0 4px}
+${S} .sec-h{min-height:44px;margin-bottom:8px;padding:0}
 ${S} .link{height:36px;padding:0 12px;border-radius:8px;background:linear-gradient(180deg,#45423E,#3A3835);color:#F0EDE8;font:500 13px var(--sgf);box-shadow:var(--gr-key)!important}
 ${S} #view .card-s .link{background:linear-gradient(180deg,#4E4B47,#42403C)}
 ${S} .banner{padding:12px 12px 12px 16px;gap:12px;font-size:13px;line-height:18px;color:#DCD8D1}
@@ -402,7 +405,7 @@ ${S} #view .card-s .chip:not(.on):not([aria-pressed="true"]),${S} .sheet .chip:n
 ${S} .chip .ico{width:32px;height:32px}
 ${S} .chip.on,${S} .chip[aria-pressed="true"],${S} .jg-chips .chip[aria-pressed="true"]{background:#262523!important;color:#F0EDE8!important;box-shadow:var(--gr-keyd)!important}
 ${S} .chip.on .ico{background:#1E1D1B;color:#F0EDE8}
-${SP} #view .pane>.chips[role="tablist"]{gap:8px;margin:0 -16px 12px;padding:2px 16px 10px;-webkit-mask:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 24px),transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 24px),transparent 100%)}
+${SP} #view .pane>.chips[role="tablist"]{gap:8px;margin:8px -16px 12px;padding:2px 16px 10px;-webkit-mask:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 24px),transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 16px,#000 calc(100% - 24px),transparent 100%)}
 ${S} #view .pane>.chips[role="tablist"] .chip{position:relative;flex:none;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;width:76px;height:68px;padding:0 4px 9px;border-radius:12px;font:500 12px/16px var(--sgf);color:#B8B3AB}
 ${S} #view .pane>.chips[role="tablist"] .chip .ico{width:24px;height:24px;background:none;box-shadow:none;color:inherit}
 ${S} #view .pane>.chips[role="tablist"] .chip .ico svg{width:20px;height:20px}
@@ -427,6 +430,8 @@ ${S} .hero>.hero-stats>div{display:flex;align-items:center;justify-content:space
 ${S} .hero>.hero-stats>div+div{box-shadow:inset 0 1px 0 rgb(255 255 255 / .06)}
 ${S} .hero>.hero-stats .cap{white-space:nowrap}
 ${S} .hero-stats b,${S} .hero .hero-stats b{font-size:14px!important;line-height:20px;color:#F0EDE8!important;white-space:nowrap}
+${S} .hero.gr-long .big{grid-column:1/-1}
+${S} .hero.gr-long>.hero-stats{grid-column:1/-1;grid-row:auto;margin-top:12px}
 ${S} .hero>.hero-actions{margin-top:16px;gap:8px}
 ${S} .hero .pill.light,${S} .hero[class*=" h-"]:not(.h-today) .pill.light{background:linear-gradient(180deg,#E4E0D8,#C9C5BD)!important;color:#1C1B19!important;box-shadow:var(--gr-pp)!important}
 ${S} .hero .pill.light,${S} .hero .pill.light *{color:#1C1B19!important}
@@ -446,6 +451,23 @@ ${S} .fd-search{border-radius:12px!important;background:#1E1D1B!important;color:
 ${S} .fd-search .sc,${S} .fd-search .sc.ai{border-radius:8px;background:linear-gradient(180deg,#4E4B47,#42403C);color:#F0EDE8;box-shadow:var(--gr-key)}
 ${S} :is(.fd-add,.pjx-edit,.fav,.addc){min-width:44px;min-height:44px}
 ${S} .chipx{min-height:44px;border-radius:12px}
+/* palette: the only orange on a screen is urgency; positives and chart lines read as warm paper */
+${S} .wcard svg.chart .line,${S} svg.chart polyline.line{stroke:#DAD6CE}
+${S} svg.chart circle{stroke:#DAD6CE}
+${S} .fl-tabs button[aria-selected="true"]::after{background:#DAD6CE;height:2px;border-radius:2px}
+${S} .fl-top{align-items:center;gap:8px}
+${S} .fl-top .chipx,${S} .fl-top .ring2{height:44px;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;border-radius:12px}
+${S} .fl-top .ring2{border:0;background:#1E1D1B;box-shadow:var(--gr-wl)}
+${S} .fl-top select,${S} .fl-top .sel-btn{min-height:44px;height:44px}
+${S} .searchbox{height:52px;padding:0 14px;border:0;border-radius:12px;background:#1E1D1B;box-shadow:var(--gr-wl)}
+${S} .searchbox input{height:48px;background:transparent!important;box-shadow:none!important;border-radius:0!important}
+${S} .logbtn{height:52px;border-radius:12px}
+${S} .jbar>em{background:rgb(218 214 206 / .22);box-shadow:inset 0 0 0 1.5px rgb(218 214 206 / .7)}
+${S} .fl-top{flex-wrap:nowrap;min-width:0}
+${S} .fl-top .chipx{font-size:13px;padding:0 12px;gap:6px;white-space:nowrap}
+${S} .fl-top .ring2{padding:0 10px}
+${S} .fl-top>.grow{display:none}
+${S} .fl-top>#flCopy{margin-left:auto;flex:none}
 ${S} #view input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),${S} .sheet input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="hidden"]){min-height:44px}
 ${S} .segs i{background:#1E1D1B}${S} .segs i.on{background:#DAD6CE}
 ${S} .jbar>i{background:#1E1D1B!important;box-shadow:var(--gr-wl)}

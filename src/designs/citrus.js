@@ -80,7 +80,9 @@ DESIGNS.citrus={
   enter(){try{const nav=document.querySelector('nav.tabs');
     if(nav&&!document.getElementById('citrusSearch'))nav.insertAdjacentHTML('beforeend',`<button type="button" id="citrusSearch" class="citrus-nb" aria-label="Search everything">${ic('search')}</button>`);
     setTimeout(()=>{try{moveInd(true)}catch(e){}},40)}catch(e){console.error(e)}},
-  leave(){try{const b=document.getElementById('citrusSearch');if(b)b.remove();setTimeout(()=>{try{moveInd(true)}catch(e){}},40)}catch(e){}},
+  leave(){try{const b=document.getElementById('citrusSearch');if(b)b.remove();
+    const wipe=()=>{try{document.querySelectorAll('[class*="citrus-"]').forEach(n=>{[...n.classList].forEach(c=>{if(c.indexOf('citrus-')===0)n.classList.remove(c)});if(!n.getAttribute('class'))n.removeAttribute('class')});document.querySelectorAll('[id^="citrus"]').forEach(n=>n.remove())}catch(e){}};
+    wipe();setTimeout(wipe,0);setTimeout(wipe,120);setTimeout(()=>{try{moveInd(true)}catch(e){}},40)}catch(e){}},
   pane(k,el){try{if(k==='today')ctToday(el)}catch(e){console.error(e)}},
   sheet(el){try{el.classList.add('citrus-sh');
     /* the assistant is one tap from the + sheet on every tab */
@@ -222,7 +224,7 @@ ${S} .citrus-add #fab2 svg{width:18px;height:18px}
 ${S} .citrus-add #fab2:active{transform:scale(.98);background:#E2DACE!important}
 
 /* round categories */
-${S} #view .pane>.chips{display:flex!important;gap:0;margin:16px -16px 0;padding:4px 10px 8px;overflow-x:auto;-webkit-mask:none;mask:none;scroll-snap-type:x proximity}
+${S} #view .pane>.chips{display:flex!important;gap:0;margin:16px -16px 0;padding:4px 16px 8px 9px!important;scroll-padding-left:9px;overflow-x:auto;-webkit-mask:none;mask:none;scroll-snap-type:x proximity}
 ${S} #view .pane>.chips .chip{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;width:70px;height:auto;min-height:84px;padding:0;border:0;border-radius:16px;background:none!important;box-shadow:none!important;font:500 12px/16px var(--sgf);color:#4A433B!important;white-space:nowrap;scroll-snap-align:start;transition:none}
 ${S} #view .pane>.chips .chip .ico{width:56px;height:56px;border-radius:50%;background:#FFFFFF;color:#1E1A16;box-shadow:var(--ct-card);display:grid;place-items:center;transition:transform .14s var(--ct-out)}
 ${S} #view .pane>.chips .chip .ico::before,${S} #view .pane>.chips .chip .ico::after{display:none}
@@ -266,11 +268,12 @@ ${S} .citrus-due{margin-top:24px}
 
 /* ================= sections, cards ================= */
 ${S} #view .sec{margin-top:28px}
-${S} #view .sec-h{min-height:44px;margin-bottom:8px;padding:0 4px}
+${S} #view .sec-h{min-height:44px;margin-bottom:8px;padding:0}
 ${S} #view :is(.card-s,.tile,.habit,.stat,.hstat,.gcard,.dl,.mot,.banner,.empty,.wcard,.heat){background:#FFFFFF;border:0!important;border-radius:22px!important;box-shadow:var(--ct-card)!important}
 ${S} #view .card-s :is(.card-s,.habit,.tile,.stat,.ts-tile,.hstat,.tchip,.empty,.tcard){box-shadow:none!important;background:#F6F2EC;border-radius:16px!important}
 ${S} .link{min-height:44px;padding:0 12px;border-radius:16px;background:transparent!important;box-shadow:none!important;border:0;color:#B4470F;font:500 14px/20px var(--sgf);transition:background-color .12s}
 ${S} .link:active{background:#ECE6DD!important}
+${S} .jbar>em{background:rgb(180 71 15 / .16);box-shadow:inset 0 0 0 1.5px rgb(180 71 15 / .6)}
 ${S} .link svg{width:16px;height:16px}
 ${S} .mot{margin-top:16px;padding:12px 16px 12px 12px;gap:12px;min-height:68px}
 ${S} .mot .mi{width:44px;height:44px;border-radius:50%;background:#FCE8D9;color:#8E3A0C}

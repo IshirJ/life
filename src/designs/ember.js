@@ -39,7 +39,7 @@ function emMap(seed,stops,t,labels,route){const p=route||EM_RT,a=p[0],z=p[p.leng
     return`<circle class="s${s.past?' p':''}${s.hot?' h':''}" cx="${x}" cy="${c[1].toFixed(1)}" r="${s.hot?5:4}"/>`}).join('');
   return`<svg class="ember-mapsvg" viewBox="0 0 358 168" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${emStreets(seed)}
     <g class="ember-rl"><polyline class="b" points="${emPts(p)}"/>${t==null?'':`<polyline class="a" points="${emPts(done)}"/>`}
-      ${route?'':`<circle class="n0" cx="${a[0]}" cy="${a[1]}" r="5"/><circle class="n1" cx="${z[0]}" cy="${z[1]}" r="5"/>`}${dots}
+      ${route||(t!=null&&t<.06)?'':`<circle class="n0" cx="${a[0]}" cy="${a[1]}" r="5"/><circle class="n1" cx="${z[0]}" cy="${z[1]}" r="5"/>`}${dots}
       ${labels?`<text class="el" x="${a[0]-6}" y="${a[1]+22}">${emE(labels[0])}</text><text class="el" x="${z[0]+6}" y="${z[1]-14}" text-anchor="end">${emE(labels[1])}</text>`:''}
       ${t==null||route?'':`<g class="ember-now" style="transform:translate(${at[0].toFixed(1)}px,${at[1].toFixed(1)}px)"><circle class="r" r="11"/><circle class="m" r="6"/></g>`}</g></svg>`}
 
@@ -231,7 +231,7 @@ ${S} .ib:active{transform:scale(.94);background:#262626}
 ${S} .av,${S}:not(.sg-over) #top .av{background:#262626;color:#F5F5F3;font:700 14px var(--em-f);box-shadow:var(--em-hl)}
 ${S} #top .hello h1,${S} #top .hello h1 em,${S}:not(.sg-over) #top .hello h1,${S}:not(.sg-over) #top .hello h1 em{color:#F5F5F3!important;font:600 15px/20px var(--em-f)!important;letter-spacing:0}
 ${S} #top .hello .cap,${S} #top .hello h1 .hl1,${S}:not(.sg-over) #top .hello .cap,${S}:not(.sg-over) #top .hello h1 .hl1{color:#A1A19E!important;font:500 12px/16px var(--em-f)!important;letter-spacing:0}
-${S} .badge,${S}:not(.sg-over) #top .badge{background:${EM_O};color:#0A0A0A;font:700 11px var(--em-f);box-shadow:0 0 0 2px #000}
+${S} .badge,${S}:not(.sg-over) #top .badge{background:#F5F5F3;color:#0A0A0A;font:700 11px var(--em-f);box-shadow:0 0 0 2px #000}
 
 /* ================= headline ================= */
 ${S} .sgscene.dz{height:auto!important;margin:0!important;padding:8px 0 0;overflow:visible;contain:none;background:none!important;border-radius:0!important}
@@ -241,7 +241,7 @@ ${S} .sghd .sgl>i,${S} .sgl>i{font:700 34px/40px var(--em-f)!important;letter-sp
 ${S} .sghd .sgl.sg2>i{color:#8B8B88}
 ${S} .sgpill{flex:none;height:44px;margin:0 0 -2px;padding:0 14px 0 8px;border-radius:999px;background:#161616;color:#F5F5F3;font:600 13px var(--em-f);box-shadow:var(--em-hl);transition:transform .12s var(--em-out)}
 ${S} .sgpill:active{transform:scale(.96)}
-${S} .sgpill b{background:${EM_O};color:#0A0A0A;font:700 12px var(--em-f);min-width:24px;height:24px}
+${S} .sgpill b{background:#2E2E2E;color:#F5F5F3;font:700 12px var(--em-f);min-width:24px;height:24px}
 ${S} #view .pane>.sgscene+.sgcap+*{margin-top:16px!important}
 
 /* ================= Home ================= */
@@ -253,7 +253,7 @@ ${S} .ember-find .qbar,${S} .sheet .qbar{position:relative;display:grid;grid-tem
 ${S} .qbar .qbi{color:#A1A19E;display:grid;place-items:center}
 ${S} .qbar .qbi svg{width:18px;height:18px}
 ${S} .qbar input{height:44px;padding:0;background:transparent!important;box-shadow:none!important;border:0;font:500 15px var(--em-f);color:#F5F5F3;min-width:0}
-${S} .qbar button[type="submit"]{min-width:64px;height:44px;padding:0 16px;border-radius:12px;background:${EM_O};color:#0A0A0A;font:700 14px var(--em-f);box-shadow:inset 0 1px 0 rgb(255 255 255 / .25);transition:transform .12s var(--em-out)}
+${S} .qbar button[type="submit"]{min-width:64px;height:44px;padding:0 16px;border-radius:12px;background:#F5F5F3;color:#0A0A0A;font:700 14px var(--em-f);box-shadow:none;transition:transform .12s var(--em-out)}
 ${S} .qbar button[type="submit"]:active{transform:scale(.95)}
 ${S} .qbar:focus-within{box-shadow:inset 0 0 0 1.5px rgb(255 255 255 / .28)}
 ${S} .qbar .qprev{position:absolute;left:16px;right:16px;top:100%;margin-top:4px;font:500 12px/16px var(--em-f);color:#A1A19E}
@@ -265,12 +265,12 @@ ${S} .ember-sh h2{margin:0}
 ${S} .ember-kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 ${S} .ember-k{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:116px;padding:16px 8px 14px;border-radius:16px;background:#141414;color:#F5F5F3;text-align:center;box-shadow:var(--em-hl);transition:transform .12s var(--em-out),background-color .12s}
 ${S} .ember-k:active,${S} .ember-c:active{transform:scale(.97);background:#1E1E1E}
-${S} .ember-ki{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:${EM_O};color:#0A0A0A;margin-bottom:4px}
+${S} .ember-ki{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#262626;color:#F5F5F3;margin-bottom:4px;box-shadow:var(--em-hl)}
 ${S} .ember-ki svg{width:17px;height:17px;stroke-width:2.2}
 ${S} .ember-k b{font:700 22px/28px var(--em-f);letter-spacing:-.01em}
 ${S} .ember-k small{font:500 12px/16px var(--em-f);color:#A1A19E;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* the active card */
-${S} .ember-act{display:grid;gap:12px;padding:16px;border-radius:22px;background:#141414;box-shadow:var(--em-up);color:#F5F5F3}
+${S} .ember-act{display:grid;gap:12px;padding:16px;border-radius:22px;background:#141414;box-shadow:inset 0 0 0 1.5px ${EM_O},0 12px 24px -12px rgb(0 0 0 / .9);color:#F5F5F3}
 ${S} .ember-act-h{display:flex;align-items:center;justify-content:space-between;min-height:24px}
 ${S} .ember-act-k{font:500 12px/16px var(--em-f);color:#A1A19E}
 ${S} .ember-tag{height:24px;padding:0 10px;border-radius:999px;display:inline-flex;align-items:center;font:700 12px var(--em-f);color:${EM_O};box-shadow:inset 0 0 0 1.5px ${EM_O}}
@@ -322,21 +322,21 @@ ${S} .ember-st{fill:none;stroke:#fff;stroke-opacity:.06;stroke-width:1;vector-ef
 ${S} .ember-av{fill:none;stroke:#fff;stroke-opacity:.035;stroke-width:7}
 ${S} .ember-rl polyline{fill:none;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
 ${S} .ember-rl .b{stroke:#3A3A38}
-${S} .ember-rl .a{stroke:${EM_O}}
-${S} .ember-rl .n0{fill:#101010;stroke:${EM_O};stroke-width:2.5}
+${S} .ember-rl .a{stroke:#8B8B88}
+${S} .ember-rl .n0{fill:#101010;stroke:#C9C9C6;stroke-width:2.5}
 ${S} .ember-rl .n1{fill:#101010;stroke:#8B8B88;stroke-width:2.5}
 ${S} .ember-rl .s{fill:#101010;stroke:#C9C9C6;stroke-width:2}
-${S} .ember-rl .s.p{fill:${EM_O};stroke:#101010}
+${S} .ember-rl .s.p{fill:#8B8B88;stroke:#101010}
 ${S} .ember-rl .s.h{fill:#F5F5F3;stroke:#101010}
 ${S} .ember-rl .el,${S} .ember-rl .sl{font:500 11px var(--em-f);fill:#A1A19E}
 ${S} .ember-rl .sl.h{font-weight:700;fill:#F5F5F3}
 ${S} .ember-rl .w{fill:#101010;stroke:#5E5E5B;stroke-width:2}
-${S} .ember-rl .w.p{stroke:${EM_O}}
-${S} .ember-rl .w.h{fill:${EM_O};stroke:#101010;stroke-width:3}
+${S} .ember-rl .w.p{stroke:#8B8B88}
+${S} .ember-rl .w.h{fill:#F5F5F3;stroke:#101010;stroke-width:3}
 ${S} .ember-rl .wn{font:700 11px var(--em-f);fill:#D2D2CF;font-variant-numeric:tabular-nums}
 ${S} .ember-rl .wn.h{fill:#0A0A0A}
-${S} .ember-now .m{fill:${EM_O};stroke:#101010;stroke-width:3}
-${S} .ember-now .r{fill:none;stroke:${EM_O};stroke-opacity:.4;stroke-width:1.5}
+${S} .ember-now .m{fill:#F5F5F3;stroke:#101010;stroke-width:3}
+${S} .ember-now .r{fill:none;stroke:#F5F5F3;stroke-opacity:.35;stroke-width:1.5}
 ${S} .ember-mf{display:flex;align-items:center;gap:12px;min-height:60px;margin:0 8px 8px;padding:8px 12px 8px 8px;border-radius:16px;background:#1C1C1C;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .04)}
 ${S} .ember-mf-i{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#2A2A2A;color:#F5F5F3}
 ${S} .ember-mf-i svg{width:18px;height:18px}
@@ -356,7 +356,7 @@ ${S} .ember-acts{display:flex!important;align-items:center;gap:8px;margin:0!impo
 ${S} .ember-acts .pill{flex:none!important;width:44px;min-width:44px;height:44px!important;min-height:44px;padding:0!important;border-radius:50%!important;display:grid!important;place-items:center;font-size:0!important;gap:0!important;background:#262626!important;color:#F5F5F3!important;box-shadow:var(--em-hl)!important;transition:transform .12s var(--em-out)}
 ${S} .ember-acts .pill svg{width:18px;height:18px;margin:0}
 ${S} .ember-acts .pill.light{flex:1!important;width:auto;display:flex!important;justify-content:flex-start;gap:12px!important;padding:0 16px 0 0!important;border-radius:999px!important;background:transparent!important;box-shadow:none!important;font:600 15px var(--em-f)!important;color:#F5F5F3!important}
-${S} .ember-acts .pill.light svg{box-sizing:content-box;width:18px;height:18px;padding:13px;border-radius:50%;background:${EM_O};color:#0A0A0A;stroke:#0A0A0A}
+${S} .ember-acts .pill.light svg{box-sizing:content-box;width:18px;height:18px;padding:13px;border-radius:50%;background:#262626;color:#F5F5F3;stroke:#F5F5F3}
 ${S} .ember-acts .pill:active{transform:scale(.95)}
 
 /* ================= surfaces, sections, lists ================= */
@@ -367,7 +367,7 @@ ${S} .sec-h{min-height:44px;margin-bottom:4px}
 ${S} h2,${S} #view h2,${S} #top h2{font:600 16px/24px var(--em-f)!important;letter-spacing:-.005em!important;color:#F5F5F3}
 ${S} #view h2 em{color:inherit}
 ${S} .sec-h .cap{font:500 13px var(--em-f);color:#A1A19E;letter-spacing:0;text-transform:none}
-${S} .link,${S} #view .link{background:none!important;box-shadow:none!important;color:${EM_O};font:600 13px var(--em-f);padding:0 4px;min-height:44px;border-radius:8px;transition:opacity .12s}
+${S} .link,${S} #view .link{background:none!important;box-shadow:none!important;color:#C9C9C6;font:600 13px var(--em-f);padding:0 4px;min-height:44px;border-radius:8px;transition:opacity .12s}
 ${S} .link:active{opacity:.6}
 ${S} .cap{letter-spacing:0;text-transform:none}
 ${S} #view .mot{border-radius:16px!important;min-height:64px;transition:transform .12s var(--em-out)}
@@ -498,7 +498,7 @@ ${SP} .tabs button span{position:absolute;width:1px;height:1px;overflow:hidden;c
 ${SP} .tabs button.on,${SP} .tabs.lensing button.on{color:#0A0A0A!important}
 ${SP} .tabs button.under{color:#F5F5F3!important}
 ${SP} .ember-disc{position:absolute;left:0;top:0;width:20%;height:48px;display:grid;place-items:center;pointer-events:none;z-index:0;transition:transform .32s var(--em-out);will-change:transform}
-${SP} .ember-disc i{width:48px;height:48px;border-radius:50%;background:${EM_O};box-shadow:inset 0 1px 0 rgb(255 255 255 / .3)}
+${SP} .ember-disc i{width:48px;height:48px;border-radius:50%;background:#F5F5F3;box-shadow:inset 0 1px 0 rgb(255 255 255 / .6)}
 ${SP} .tabs:has(#tabs button:nth-child(2).on) .ember-disc{transform:translateX(100%)}
 ${SP} .tabs:has(#tabs button:nth-child(3).on) .ember-disc{transform:translateX(200%)}
 ${SP} .tabs:has(#tabs button:nth-child(4).on) .ember-disc{transform:translateX(300%)}
@@ -508,7 +508,7 @@ ${SP} .fab{flex:none;width:48px;height:48px;margin-left:12px;border-radius:50%;b
 ${SP} .fab:active{transform:scale(.92)!important;background:#3A3A38!important}
 ${SP} .fab svg,${SP} .fab svg.i{width:22px;height:22px;color:#F5F5F3;stroke:#F5F5F3;stroke-width:2.2}
 ${S}:not([data-lay="port"]) .tabs{background:#161616;box-shadow:var(--em-hl)!important}
-${S}:not([data-lay="port"]) .tabs .ind{background:${EM_O}}
+${S}:not([data-lay="port"]) .tabs .ind{background:#F5F5F3}
 ${S}:not([data-lay="port"]) .tabs button.on{color:#0A0A0A!important}
 ${S}:not([data-lay="port"]) .fab{background:#2A2A2A!important;color:#F5F5F3}
 
