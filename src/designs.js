@@ -4,7 +4,11 @@ const DESIGNS={signal:{name:'Signal',note:'Dusk ridgeline, orange sun',sw:['#161
 function DZ(){let id='signal';try{id=localStorage.getItem('lifeDesign')||'signal'}catch(e){}return DESIGNS[id]?id:'signal'}
 function dzSel(id){return`html:root[data-skin="signal"][data-design="${id}"]`}
 function dzApply(){const id=DZ(),R=document.documentElement;R.dataset.design=id;
+  /* a design may rearrange the app's chrome: leave() must undo everything enter() did */
+  try{const want=skinOn()?id:null;if(DZ_LIVE!==want){if(DZ_LIVE&&DESIGNS[DZ_LIVE]&&DESIGNS[DZ_LIVE].leave)DESIGNS[DZ_LIVE].leave();DZ_LIVE=want;if(want&&DESIGNS[want].enter)DESIGNS[want].enter()}}catch(e){console.error(e)}
   try{const m=document.querySelector('meta[name="theme-color"]'),c=DESIGNS[id].chrome;if(m&&c&&skinOn())m.content=c}catch(e){}}
+function dzIs(id){return skinOn()&&DZ()===id}
+let DZ_LIVE=null;
 function dzSet(id){if(!DESIGNS[id])return;try{localStorage.setItem('lifeDesign',id)}catch(e){}
   try{if(!skinOn())setLook('skin','signal')}catch(e){}
   dzApply();for(const k in VIEWS)delete VIEWS[k];try{render(false)}catch(e){console.error(e)}}
@@ -58,5 +62,12 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
 #sgx.dzx{position:fixed;inset:0;z-index:2147483500;overflow:hidden;pointer-events:none;contain:strict}
 html:root[data-skin="signal"] .sgscene.dz{background:var(--bg)}
 </style>`);
-try{const m=/[#&]design=([a-z0-9-]+)/.exec(location.hash);if(m&&DESIGNS[m[1]])localStorage.setItem('lifeDesign',m[1])}catch(e){}
-dzApply();
+
+/* layout-level hooks for the active design:
+   pane(k, el)   after a tab's pane is built: move, wrap or add nodes (keep the data-* attributes handlers rely on)
+   sheet(el)     after any bottom sheet opens or re-renders
+   arrive(el, from, delay, light)  replaces the default tab-arrival motion; return true if handled */
+{const _bp=buildPane;buildPane=function(k){const p=_bp.apply(this,arguments);try{const d=skinOn()&&DESIGNS[DZ()];if(d&&d.pane)d.pane(k,p)}catch(e){console.error(e)}return p}}
+{const _op=openSheet;openSheet=function(){const r=_op.apply(this,arguments);try{const d=skinOn()&&DESIGNS[DZ()],el=document.querySelector('.sheet');if(d&&d.sheet&&el)d.sheet(el)}catch(e){console.error(e)}return r}}
+{const _ar=sgArrive;sgArrive=function(v,from,delay,light){try{const d=skinOn()&&DESIGNS[DZ()];if(d&&d.arrive&&!noMotion()&&d.arrive(v,from,delay,light))return}catch(e){console.error(e)}return _ar.apply(this,arguments)}}
+{const _sl=setLook;setLook=function(){const r=_sl.apply(this,arguments);try{dzApply()}catch(e){}return r}}
