@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=260';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=261';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -8409,6 +8409,7 @@ ${S}[data-motion="off"] :is(.ember-disc,.sheet,#sheetBody>*){transition:none!imp
 {
 const GR_NOISE="url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.09'/%3E%3C/svg%3E\")";
 const GR_N=90,GR_OUT='cubic-bezier(.2,.8,.2,1)';
+let GR_INTRO=false;
 let GR_MODE='day';                                   /* what the dial reads; kept in memory only */
 const grNoMo=()=>{try{return noMotion()}catch(e){return false}};
 const grIc=(n,c)=>{try{return P[n]?ic(n,c):''}catch(e){return''}};
@@ -8512,11 +8513,12 @@ DESIGNS.graphite={
     const gs=el.querySelectorAll('#sheetBody>.ad-g');
     if(gs.length){const p=document.createElement('div');p.className='graphite-adp';gs[0].before(p);gs.forEach(g=>p.appendChild(g))}},
   /* arriving on a tab: the panels come on one after another, the lamps run up the dial, the pointer turns */
-  arrive(v,from,delay,light){const d0=delay||0;
+  arrive(v,from,delay,light){const d0=delay||0;try{v.getAnimations({subtree:true}).forEach(x=>x.cancel())}catch(e){}
     [...v.children].filter(n=>n.offsetParent!==null&&n.getBoundingClientRect().top<innerHeight).slice(0,8)
       .forEach((n,i)=>grA(n,[{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:220,delay:d0+i*38,easing:GR_OUT,fill:'backwards'}));
     grFit(v);const hero=v.querySelector('.graphite-hero');
-    if(hero)setTimeout(()=>{if(hero.isConnected)grMode(hero,GR_MODE,true)},d0+90);
+    const sw0=!GR_INTRO;GR_INTRO=false;
+    if(hero)setTimeout(()=>{if(hero.isConnected)grMode(hero,GR_MODE,sw0)},d0+90);
     v.querySelectorAll('.hero:not(.sgoff) .big.num').forEach(b=>{const t=b.textContent.trim();if(/^[\d,.\-−]+$/.test(t))setTimeout(()=>grCount(b,t,380),d0+60)});
     return true},
   /* the opening: the unit powers on. The lamps run round the ring, the pointer follows them to the stop, the name
@@ -8528,10 +8530,20 @@ DESIGNS.graphite={
     el.innerHTML=`<i class="graphite-gn"></i><div class="graphite-iw" style="${pos}"><svg class="graphite-dial" viewBox="-130 -130 260 260">${grDialSvg('grI')}</svg><span class="graphite-ir"><b>Life</b><small>${esc(d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}))}</small></span></div>`;
     const wrap=el.querySelector('.graphite-iw'),t=[...el.querySelectorAll('.graphite-t1 path')],pt=el.querySelector('.graphite-pt'),r=el.querySelector('.graphite-ir');
     A(wrap,[{opacity:0},{opacity:1}],{duration:260,easing:'ease-out',fill:'both'});
-    t.forEach((x,i)=>A(x,[{opacity:0},{opacity:1}],{duration:90,delay:260+i*8,easing:'linear',fill:'both'}));
-    A(pt,[{transform:'rotate(-135deg)'},{transform:'rotate(135deg)'}],{duration:GR_N*8+60,delay:260,easing:'linear',fill:'both'});
+    /* power-on: the lamps run up with the pointer, then it settles back to what Today reads. One curve drives pointer and lamps,
+       and the dial it leaves behind is exactly the one on the page, so the plate clears onto the same object. */
+    let pv=0;try{const hh=document.querySelector('#view .graphite-hero');pv=Math.max(0,Math.min(1,(hh._gr[GR_MODE]||hh._gr.day).p))}catch(e){}
+    const nv=Math.round(pv*GR_N),SW=GR_N*6+60,BK=380,T1=260,T2=T1+SW+60,IOc='cubic-bezier(.65,0,.35,1)';
+    const bz=(a1,b1,a2,b2)=>u=>{const c=(p,q,k)=>3*p*k*(1-k)*(1-k)+3*q*k*k*(1-k)+k*k*k;return[c(a1,a2,u),c(b1,b2,u)]};
+    const cur=bz(.65,0,.35,1),pts=[];for(let k=0;k<=400;k++)pts.push(cur(k/400));
+    const when=(f,D)=>{for(let k=0;k<pts.length;k++)if(pts[k][1]>=f)return pts[k][0]*D;return D};
+    t.forEach((x,i)=>{A(x,[{opacity:0},{opacity:1}],{duration:120,delay:T1+when(i/GR_N,SW),easing:'ease-out',fill:'both'});
+      if(!(i<=nv&&pv>0)){const thr=nv>=GR_N?1:(1-i/GR_N)/(1-nv/GR_N);if(thr<=1)A(x,[{opacity:1},{opacity:0}],{duration:100,delay:T2+when(Math.min(1,thr),BK),easing:'ease-in',fill:'forwards'})}});
+    A(pt,[{transform:'rotate(-135deg)'},{transform:'rotate(135deg)'}],{duration:SW,delay:T1,easing:IOc,fill:'both'});
+    A(pt,[{transform:'rotate(135deg)'},{transform:`rotate(${-135+270*nv/GR_N}deg)`}],{duration:BK,delay:T2,easing:IOc,fill:'forwards'});
+    GR_INTRO=true;
     A(r,[{opacity:0},{opacity:1}],{duration:240,delay:620,easing:'ease-out',fill:'both'});
-    const T=1380;api.reveal(T-40);
+    const T=T2+BK+120;api.reveal(T-40);
     A(el,[{opacity:1},{opacity:0}],{duration:320,delay:T,easing:'ease-out',fill:'forwards'});
     return T+320}
 };
