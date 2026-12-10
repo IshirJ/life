@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=264';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=265';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -7738,6 +7738,9 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
   dzSet(b.dataset.dz);openDesigns();toast(`${DESIGNS[DZ()].name} is on`)});
 {const _os=openSettings;openSettings=function(){const r=_os.apply(this,arguments);try{const g=document.querySelector('.sheet .set-grp');if(g&&!document.getElementById('dzOpen'))g.insertAdjacentHTML('beforebegin',`<button id="dzOpen" class="dzo" data-dzopen><span><b>Design</b><small>${esc(DESIGNS[DZ()].name)} · ${Object.keys(DESIGNS).length} to choose from</small></span>${ic('chev','i chev r')}</button>`)}catch(e){}return r}}
 (document.body||document.head).insertAdjacentHTML('beforeend',`<style id="dzcss">
+/* the status-bar strip: content now runs up to the top edge and fades out under the clock and battery instead of stopping at a hard band */
+html:root[data-skin="signal"] body::before,html:root[data-skin="signal"].sg-over body::after{height:calc(env(safe-area-inset-top,0px) + 14px)!important;
+  background:linear-gradient(180deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 82%,transparent) 55%,transparent 100%)!important}
 /* shared shape scale: every design uses these so boxes feel the same family across looks */
 html:root[data-skin="signal"]{--r-xs:8px;--r-sm:12px;--r-md:16px;--r-lg:22px;--r-xl:28px;--r-pill:999px}
 /* shared floor for every design: base-layout controls that were under 44px */
@@ -7764,7 +7767,12 @@ html:root[data-skin="signal"] .sgscene.dz{background:var(--bg)}
    sheet(el)     after any bottom sheet opens or re-renders
    arrive(el, from, delay, light)  replaces the default tab-arrival motion; return true if handled */
 {const _bp=buildPane;buildPane=function(k){const p=_bp.apply(this,arguments);try{const d=skinOn()&&DESIGNS[DZ()];if(d&&d.pane)d.pane(k,p)}catch(e){console.error(e)}return p}}
-{const _op=openSheet;openSheet=function(){const r=_op.apply(this,arguments);try{const d=skinOn()&&DESIGNS[DZ()],el=document.querySelector('.sheet');if(d&&d.sheet&&el)d.sheet(el)}catch(e){console.error(e)}return r}}
+{const _op=openSheet;openSheet=function(){const r=_op.apply(this,arguments);try{const d=skinOn()&&DESIGNS[DZ()],el=document.querySelector('.sheet');
+  if(el){const before=new Set(el.getAnimations());if(d&&d.sheet)d.sheet(el);
+    /* one entrance only: the base app layers its own zoom-in animations on the sheet; when the design adds its own, drop the rest,
+       and when several base ones overlap keep only the last, so the sheet never looks like it opened twice */
+    const all=el.getAnimations().filter(a=>a.playState!=='finished'),mine=all.filter(a=>!before.has(a)),keep=mine.length?mine[mine.length-1]:all[all.length-1];
+    for(const a of all)if(a!==keep&&!(a.effect&&a.effect.target!==el))a.cancel()}}catch(e){console.error(e)}return r}}
 {const _ar=sgArrive;sgArrive=function(v,from,delay,light){try{const d=skinOn()&&DESIGNS[DZ()];if(d&&d.arrive&&!noMotion()&&d.arrive(v,from,delay,light))return}catch(e){console.error(e)}return _ar.apply(this,arguments)}}
 {const _sl=setLook;setLook=function(){const r=_sl.apply(this,arguments);try{dzApply()}catch(e){}return r}}
 
@@ -13305,6 +13313,16 @@ ${P}[data-motion="off"] *{transition:none!important}
 @media (prefers-reduced-motion:reduce){${P} *{transition:none!important}}
 </style>`);
 }
+
+/* v265 (Dec 10): example entries never mix with real data. As soon as the store holds anything real (after a restore, a sync pull or
+   the first real entry), the examples go, so "Example lab" and friends never sit in a real calendar. */
+function dropSamplesIfReal(){try{if(!LOADED||isLocked()||!db||!Array.isArray(db.entries))return false;const E=db.entries;
+  if(E.some(e=>e.sample)&&E.some(e=>!e.sample&&!/^jw-/.test(String(e.id)))){db.entries=E.filter(e=>!e.sample);const b=document.getElementById('sampleBar');if(b)b.hidden=true;return true}}catch(e){}return false}
+{const _s=save;save=function(){dropSamplesIfReal();return _s.apply(this,arguments)}}
+{const _r=render;render=function(){if(dropSamplesIfReal())_s2();return _r.apply(this,arguments)};function _s2(){try{save()}catch(e){}}}
+/* the banner's own button: works wherever a design has moved it */
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#clearSamples');if(!b)return;e.preventDefault();e.stopImmediatePropagation();
+  db.entries=db.entries.filter(x=>!x.sample);const s=document.getElementById('sampleBar');if(s)s.hidden=true;try{save()}catch(e){}render(true);toast('Examples removed')},true);
 
 /* after every design has registered: honour a #design= link and apply the saved choice */
 try{const m=/[#&]design=([a-z0-9-]+)/.exec(location.hash);if(m&&DESIGNS[m[1]])localStorage.setItem('lifeDesign',m[1])}catch(e){}
