@@ -3,7 +3,7 @@
 import { zoned, isAsleep, TZ } from '../core/api.js';
 import { answers } from './quiz.js';
 
-const MOODS = ['missing you', 'in class', 'at work', 'out with friends', 'tired', 'happy', 'busy', 'sleeping'];
+const MOODS = ['Missing you', 'In class', 'At work', 'Out with friends', 'Tired', 'Happy', 'Busy', 'Sleeping'];
 const DAY = 86400000;
 const utcDay = (ts = Date.now()) => Math.floor(ts / DAY);
 const clean = (s, n) => (typeof s === 'string' ? s.slice(0, n) : '');
@@ -29,7 +29,7 @@ export default {
     const NS = 'http://www.w3.org/2000/svg';
     const svg = (tag, attrs) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); return n; };
 
-    const today = el('span.kicker');
+    const today = el('span.logo-mini');
     root.appendChild(el('div.us-top', {}, today, el('button.icon-btn', { onclick: () => api.openSettings(), 'aria-label': 'Settings' }, icon('settings'))));
     const page = el('div.us');
     root.appendChild(page);
@@ -50,30 +50,11 @@ export default {
           : el('button.btn.primary.block', { onclick: async () => { try { await api.pairing.create(); paintInvite(); } catch (e) { toast(e.message, { error: true }); } } }, 'New code'));
     }
 
-    // ---------- nickname prompt (until set) ----------
-    const nickCard = el('div.us-invite.paper', { hidden: true });
-    page.appendChild(nickCard);
-    function paintNick() {
-      if (api.me.nick) { nickCard.hidden = true; return; }
-      nickCard.hidden = false;
-      if (nickCard.firstChild) return; // built once; never wipe what's being typed
-      const inp = el('input.input', { placeholder: 'Muffy, Guppy…', maxlength: 30 });
-      refill(nickCard,
-        el('div.kicker', { text: 'What do you call them?' }),
-        inp,
-        el('button.btn.primary.block', { onclick: async () => {
-          const nick = inp.value.trim().slice(0, 30);
-          if (!nick) return;
-          const prof = { ...((await api.fields.get(`profile.${M().person}`)) || {}), nick };
-          await api.fields.set(`profile.${M().person}`, prof);
-        } }, 'Use this name'));
-    }
-
     // ---------- hero ----------
-    const heroWhere = el('div.kicker');
+    const heroWhere = el('div.meta');
     const heroName = el('h1.us-name');
     const heroState = el('div.us-state', {}, el('span.dot'), el('span'));
-    page.appendChild(el('header.us-hero', {}, heroWhere, heroName, heroState));
+    page.appendChild(el('header.us-hero', {}, heroName, heroWhere, heroState));
     function paintHero() {
       const p = P();
       const z = zoned(p.tz || TZ);
@@ -83,7 +64,7 @@ export default {
       const asleep = paired() && isAsleep(p);
       heroState.firstChild.className = `dot${on ? ' on' : asleep ? ' sleep' : ''}`;
       heroState.lastChild.textContent = !paired() ? 'Send the code above' : on ? 'Here now' : asleep ? 'Probably asleep' : 'Away';
-      today.textContent = new Date().toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' });
+      
     }
 
     // ---------- heart ----------
@@ -92,8 +73,8 @@ export default {
     const fill = el('span.heart-fill');
     const heart = el('button.heart-btn', { 'aria-label': 'Hold to send a heartbeat' }, fill, blob, el('span.heart-ring'), icon('heart', 'lg'));
     const hint = el('div.heart-hint', { text: 'Hold to send a heartbeat' });
-    const lastTap = el('div.cap.center');
-    page.appendChild(el('section.us-heart', {}, heart, hint, lastTap));
+    const lastTap = el('div.meta');
+    page.appendChild(el('section.us-heart', {}, heart, el('div.heart-text', {}, el('div.heart-title', { text: 'Heartbeat' }), hint, lastTap)));
     let holdStart = 0, raf = 0;
     const tick = () => { const t = Math.min(1, (Date.now() - holdStart) / 3000); fill.style.transform = `scale(${0.2 + t * 0.8})`; fill.style.opacity = String(0.12 + t * 0.25); hint.textContent = `${((Date.now() - holdStart) / 1000).toFixed(1)} s`; raf = requestAnimationFrame(tick); };
     heart.addEventListener('pointerdown', (e) => { e.preventDefault(); heart.setPointerCapture?.(e.pointerId); holdStart = Date.now(); heart.classList.add('holding'); haptic(); raf = requestAnimationFrame(tick); });
@@ -106,6 +87,7 @@ export default {
       fill.style.transform = 'scale(0)'; fill.style.opacity = '0';
       if (ms < 250) { hint.textContent = 'Hold a little longer'; return; }
       await api.items.put('tap', { ms }, { notice: `is thinking of you (held ${Math.round(ms / 1000) || 1} s)` });
+      api.sfx?.beat();
       hint.textContent = 'Sent';
       haptic();
     };
@@ -117,18 +99,49 @@ export default {
       lastTap.textContent = t ? `From ${P().name} · ${relTime(t.ts)}` : '';
     }
     api.items.on('tap', ({ item, local }) => {
+      paintJar(true);
       if (local || item.person !== P().person) return;
       heart.classList.remove('pulse'); void heart.offsetWidth; heart.classList.add('pulse');
       toast(`${P().name} is thinking of you`);
       paintLastTap();
     });
 
+    // ---------- our jar: every heartbeat this week drops a little heart in ----------
+    const jarSvg = svg('svg', { viewBox: '0 0 200 220', class: 'jar', 'aria-hidden': 'true' });
+    const hearts = svg('g', {});
+    jarSvg.append(
+      svg('path', { class: 'jar-body', d: 'M62 30h76v14c0 6 8 10 14 18 10 14 16 34 16 62 0 54-30 84-68 84s-68-30-68-84c0-28 6-48 16-62 6-8 14-12 14-18z' }),
+      hearts,
+      svg('path', { class: 'jar-lid', d: 'M54 18h92a6 6 0 0 1 0 12H54a6 6 0 0 1 0-12z' }));
+    const jarCount = el('div.jar-n.num');
+    const jarMeta = el('div.meta');
+    page.appendChild(el('section.section.us-jar', {}, jarSvg, el('div.jar-text', {}, el('div.kicker', { text: 'Our jar' }), jarCount, jarMeta)));
+    const HEART = 'M0 3c-3-5-10-5-10 1 0 5 6 8 10 12 4-4 10-7 10-12 0-6-7-6-10-1z';
+    let shown = 0;
+    async function paintJar(dropNew = false) {
+      const since = Date.now() - 7 * DAY;
+      const taps = (await api.items.list('tap')).filter((t) => t.ts > since);
+      const mine = taps.filter((t) => t.person === M().person).length;
+      jarCount.textContent = String(taps.length);
+      jarMeta.textContent = taps.length ? `heartbeats this week · ${mine} from you, ${taps.length - mine} from ${P().name}` : 'Fills up with every heartbeat this week';
+      const n = Math.min(taps.length, 42);
+      while (hearts.firstChild) hearts.removeChild(hearts.firstChild);
+      for (let i = 0; i < n; i++) {
+        const row = Math.floor(i / 6), col = i % 6;
+        const x = 54 + col * 18 + (row % 2 ? 9 : 0), y = 184 - row * 17;
+        const t = taps[taps.length - n + i];
+        const h = svg('path', { d: HEART, transform: `translate(${x} ${y}) rotate(${((i * 37) % 30) - 15})`, class: `jar-heart${t.person === M().person ? ' mine' : ''}` });
+        if (dropNew && i >= shown) { const g = svg('g', { class: 'drop' }); g.appendChild(h); hearts.appendChild(g); } else hearts.appendChild(h);
+      }
+      shown = n;
+    }
+
     // ---------- times ----------
     const times = el('section.section.us-times');
     page.appendChild(times);
     const tzOffset = (tz) => { try { new Intl.DateTimeFormat('en-US', { timeZone: tz }); } catch { tz = TZ; } const d = new Date(); return (new Date(d.toLocaleString('en-US', { timeZone: tz })) - new Date(d.toLocaleString('en-US', { timeZone: 'UTC' }))) / 3600000; };
     function paintTimes() {
-      const cell = (label, prof, cls) => { const z = zoned(prof.tz || TZ); return el(`div.ut.${cls}`, {}, el('div.kicker', { text: label }), el('div.ut-time.num', { text: z.label }), el('div.cap', { text: prof.city || z.date })); };
+      const cell = (label, prof, cls) => { const z = zoned(prof.tz || TZ); return el(`div.ut.${cls}`, {}, el('div.meta', { text: label }), el('div.ut-time.num', { text: z.label }), el('div.cap', { text: prof.city || z.date })); };
       const kids = [cell('You', M(), 'me')];
       if (paired()) {
         kids.push(cell(P().name, P(), 'them'));
@@ -251,9 +264,13 @@ export default {
     async function send(type) { await api.items.put(type, { tz: TZ }); haptic(); }
 
     // ---------- wiring ----------
-    const paintAll = () => { paintNick(); paintInvite(); paintHero(); paintTimes(); paintMood(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
+    const paintAll = () => { paintJar(); paintInvite(); paintHero(); paintTimes(); paintMood(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
     paintAll();
     const timer = setInterval(() => { paintHero(); paintTimes(); }, 15000);
+    let sraf = 0;
+    const onScroll = () => { cancelAnimationFrame(sraf); sraf = requestAnimationFrame(() => { const y = Math.min(160, window.scrollY); heroName.style.transform = `translateY(${y * 0.25}px) scale(${1 - y / 900})`; heroName.style.opacity = String(1 - y / 260); }); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    api.onCleanup(() => window.removeEventListener('scroll', onScroll));
     api.pairing.on(paintAll);
     api.presence.on(paintHero);
     api.fields.on('mood.*', paintMood);

@@ -198,7 +198,7 @@ def main():
         mime = pb.evaluate("""async () => { const m = await import('/js/core/sync.js'); return (await m.list('voice'))[0].body.mime; }""")
         print(f'  B audio duration {dur:.2f}s, mime {mime}')
         assert dur > 0
-        expect(row_b).to_contain_text('Ishir')
+        expect(row_b).to_contain_text('Guppy')
         row_b.locator('.vn-play').click()
         pb.wait_for_timeout(700)
         assert pb.evaluate("document.querySelector('.vn-row audio').currentTime") > 0, 'B playback did not start'

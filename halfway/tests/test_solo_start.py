@@ -37,7 +37,7 @@ with sync_playwright() as p:
     assert pa.locator('.card.raised').inner_text() == pb.locator('.card.raised').inner_text()
     pa.get_by_role('button', name='They match').click(); pb.get_by_role('button', name='They match').click()
     pb.locator('.note-text', has_text='Made this before you joined').wait_for(timeout=10000)
-    pa.locator('.us-name', has_text='Maya').wait_for(timeout=10000)
+    pa.locator('.us-name', has_text='Muffy').wait_for(timeout=10000)
     assert pa.locator('.us-invite', has_text='Invite your person').is_hidden()
     print('paired from Us tab; pre-pairing note reached her; invite card gone')
     pb.screenshot(path='/tmp/solo_b.png')

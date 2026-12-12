@@ -30,7 +30,7 @@ with paired() as (pa, pb, errors):
     shot(pa, 'hub_empty')
     # quiz status reads the partner's quiz items (quiz.js is built separately; seed one item directly)
     pb.evaluate("async () => { const m = await import('/js/core/sync.js'); for (let i = 0; i < 3; i++) await m.putItem('quiz', { q: i, a: 1 }, { notice: null }); }")
-    pa.locator('.tg-entry[data-id="quiz"] .tg-status', has_text='Maya answered 3').wait_for(timeout=10000)
+    pa.locator('.tg-entry[data-id="quiz"] .tg-status', has_text='Muffy answered 3').wait_for(timeout=10000)
     assert 'due' in pa.locator('.tg-entry[data-id="quiz"]').get_attribute('class')
     pb.locator('.tg-entry[data-id="quiz"] .tg-status', has_text='You answered 3').wait_for(timeout=10000)
     print('hub OK: quiz entry first, status from partner quiz items')
@@ -44,7 +44,7 @@ with paired() as (pa, pb, errors):
     pa.get_by_placeholder('Your answer').fill('The shawarma from the place by the metro.')
     pa.get_by_role('button', name='Answer', exact=True).click()
     pa.locator('.tg-ans.me p', has_text='shawarma').wait_for(timeout=8000)
-    pb.locator('.tg-wait', has_text='Ishir answered. Answer to see theirs.').wait_for(timeout=10000)
+    pb.locator('.tg-wait', has_text='Guppy answered. Answer to see theirs.').wait_for(timeout=10000)
     assert pb.locator('text=shawarma').count() == 0, 'partner answer leaked before answering'
     shot(pb, 'daily_hidden')
     pb.get_by_placeholder('Your answer').fill('Churros at San Gines, obviously.')
@@ -61,8 +61,8 @@ with paired() as (pa, pb, errors):
     b_picks = [0, 1, 0, 1, 1, 0, 0, 1, 0, 1]   # differs at 3, 5, 9 -> 7 matches
     for x in a_picks:
         pa.locator('.tg-opt').nth(x).click(); time.sleep(0.08)
-    pa.locator('text=Waiting for Maya to finish').wait_for(timeout=8000)
-    pb.locator('.tg-wait', has_text='Ishir finished. Your turn.').wait_for(timeout=10000)
+    pa.locator('text=Waiting for Muffy to finish').wait_for(timeout=8000)
+    pb.locator('.tg-wait', has_text='Guppy finished. Your turn.').wait_for(timeout=10000)
     shot(pa, 'tot_waiting')
     for x in b_picks:
         pb.locator('.tg-opt').nth(x).click(); time.sleep(0.08)
@@ -73,12 +73,12 @@ with paired() as (pa, pb, errors):
     shot(pa, 'tot_result')
     print('this or that OK: matched on 7 of 10 on both')
 
-    # ---- 3. tic-tac-toe: full game, Ishir wins on the diagonal ----
+    # ---- 3. tic-tac-toe: full game, Guppy wins on the diagonal ----
     open_(pa, 'ttt'); open_(pb, 'ttt')
     shot(pa, 'ttt_empty')
     pa.get_by_role('button', name='Start a game').click()
     pa.locator('.tg-ttt-status', has_text='Your move').wait_for(timeout=8000)
-    pb.locator('.tg-ttt-status', has_text='Waiting for Ishir').wait_for(timeout=10000)
+    pb.locator('.tg-ttt-status', has_text='Waiting for Guppy').wait_for(timeout=10000)
     cell = lambda pg, i: pg.locator('.tg-cell').nth(i)
     # out-of-turn tap by B is ignored (button disabled, and no move is stored)
     assert cell(pb, 4).is_disabled()
@@ -91,13 +91,13 @@ with paired() as (pa, pb, errors):
         if n == 2:
             shot(pb, 'ttt_mid')
     pa.locator('.tg-ttt-status', has_text='You won').wait_for(timeout=8000)
-    pb.locator('.tg-ttt-status', has_text='Ishir won').wait_for(timeout=10000)
+    pb.locator('.tg-ttt-status', has_text='Guppy won').wait_for(timeout=10000)
     assert pa.locator('.tg-cell.win').count() == 3 and pb.locator('.tg-cell.win').count() == 3
     assert pb.locator('.tg-winline line').count() == 1
     shot(pa, 'ttt_won'); shot(pb, 'ttt_lost')
     pb.get_by_role('button', name='Rematch').click()
-    pb.locator('.tg-ttt-status', has_text='Your move').wait_for(timeout=8000)  # Maya goes first in the rematch
-    pa.locator('.tg-ttt-status', has_text='Waiting for Maya').wait_for(timeout=10000)
+    pb.locator('.tg-ttt-status', has_text='Your move').wait_for(timeout=8000)  # Muffy goes first in the rematch
+    pa.locator('.tg-ttt-status', has_text='Waiting for Muffy').wait_for(timeout=10000)
     pa.locator('.tg-scoreline', has_text='You 1').wait_for()
     print('tic-tac-toe OK: full game synced, win line on both, rematch alternates first player')
 
@@ -130,7 +130,7 @@ with paired() as (pa, pb, errors):
     pb.locator('.tg-bk', has_text='Desert camping').wait_for(timeout=10000)
     pb.locator('.tg-bk', has_text='Cook paella').get_by_role('button', name='Mark done').click()
     pa.locator('.tg-bk.done', has_text='Cook paella').wait_for(timeout=10000)
-    pa.locator('.tg-bk.done .cap', has_text='Done by Maya').wait_for()
+    pa.locator('.tg-bk.done .cap', has_text='Done by Muffy').wait_for()
     shot(pa, 'bucket_ticked')
     pa.locator('.tg-bk.done', has_text='Cook paella').get_by_role('button', name='Mark not done').click()
     pb.locator('.tg-bk:not(.done)', has_text='Cook paella').wait_for(timeout=10000)
@@ -172,7 +172,7 @@ with paired() as (pa, pb, errors):
     pb.reload(); pb.locator('nav.dock').wait_for(); hub(pb)
     pb.locator('.tg-entry[data-id="geo"] .tg-status', has_text='km apart').wait_for(timeout=10000)
     st = {s: status(pb, s) for s in ('daily', 'tot', 'ttt', 'date', 'bucket', 'geo')}
-    print('hub statuses (Maya):', st)
+    print('hub statuses (Muffy):', st)
     assert st['daily'] == 'You both answered' and st['tot'] == 'You matched on 7 of 10'
     assert st['ttt'] == 'Your move' and st['bucket'] == '2 to do, 0 done'
     shot(pa, 'hub'); shot(pb, 'hub_b')

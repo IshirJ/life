@@ -65,8 +65,8 @@ with paired() as (pa, pb, errors):
     for p in (pa, pb):
         p.locator('nav.dock button[aria-label="Draw"]').click()
         p.locator('canvas.draw-ink').wait_for()
-    pb.locator('.draw-pres', has_text='Ishir is here').wait_for(timeout=10000)
-    pa.locator('.draw-pres', has_text='Maya is here').wait_for(timeout=10000)
+    pb.locator('.draw-pres', has_text='Guppy is here').wait_for(timeout=10000)
+    pa.locator('.draw-pres', has_text='Muffy is here').wait_for(timeout=10000)
     # both sides agree on the canvas id
     time.sleep(1.0)
     ca = pa.evaluate("async () => (await import('/js/core/sync.js')).field('draw.canvas')")
@@ -79,9 +79,9 @@ with paired() as (pa, pb, errors):
     pa.locator('.draw-swatch[aria-label="Red"]').click()
     stroke(pa, wave(0.3), lift=False)
     n_live = wait_ink(pb, lambda n: n > 50)
-    assert pb.locator('.draw-activity.on').count() == 1, 'B should show "Ishir is drawing"'
+    assert pb.locator('.draw-activity.on').count() == 1, 'B should show "Guppy is drawing"'
     assert pb.locator('.draw-ring.on').count() == 1
-    assert 'Ishir is drawing' in pb.locator('.draw-activity').inner_text()
+    assert 'Guppy is drawing' in pb.locator('.draw-activity').inner_text()
     pb.screenshot(path='/tmp/draw_live_b.png'); pb.screenshot(path='/tmp/v2_draw_live.png')
     print('live OK: B pixels before A lifted =', n_live)
     pa.mouse.up()
@@ -179,7 +179,7 @@ with paired() as (pa, pb, errors):
     ba, bb = pa.locator('.touch-pad').bounding_box(), pb.locator('.touch-pad').bounding_box()
     pa.mouse.move(ba['x'] + ba['width'] / 2, ba['y'] + ba['height'] / 2); pa.mouse.down()
     pb.wait_for_selector('.touch-ring.them.on', timeout=5000)
-    assert 'Ishir is holding on' in pb.locator('.touch-text').inner_text()
+    assert 'Guppy is holding on' in pb.locator('.touch-text').inner_text()
     pa.screenshot(path='/tmp/draw_touch_waiting.png'); pb.screenshot(path='/tmp/v2_draw_touch_partner.png')
     pb.mouse.move(bb['x'] + bb['width'] / 2, bb['y'] + bb['height'] / 2); pb.mouse.down()
     pa.wait_for_selector('.touch-pad.both', timeout=5000)
@@ -197,13 +197,13 @@ with paired() as (pa, pb, errors):
     print('touch glow OK')
     pb.mouse.up()
     pa.wait_for_selector('.touch-pad:not(.both)', timeout=3000)
-    assert 'Waiting for Maya' in pa.locator('.touch-text').inner_text()
+    assert 'Waiting for Muffy' in pa.locator('.touch-text').inner_text()
     pa.mouse.up()
     print('touch release OK')
 
     # 7. partner offline in Touch mode
     pb.goto('about:blank')
-    pa.locator('.touch-text', has_text="Maya isn't in the app right now").wait_for(timeout=10000)
+    pa.locator('.touch-text', has_text="Muffy isn't in the app right now").wait_for(timeout=10000)
     pa.screenshot(path='/tmp/draw_touch_offline.png')
     print('offline copy OK')
 

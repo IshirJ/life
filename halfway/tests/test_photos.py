@@ -218,18 +218,18 @@ with paired() as (pa, pb, errors):
     pv = pb.locator('.pv')
     pv.wait_for()
     assert 'Sunset from the balcony' in pv.locator('.pv-caption').inner_text()
-    assert 'Ishir' in pv.locator('.pv-meta').inner_text()
+    assert 'Guppy' in pv.locator('.pv-meta').inner_text()
     assert pv.get_by_role('button', name='Delete').count() == 0, 'partner photo must not be deletable'
     assert pv.get_by_role('button', name='Draw on this').count() == 1
     pv.get_by_role('button', name='miss you').click()
     pa.locator(f'.ph-grid .ph-tile[data-f="{f1}"]').click()
     pa.locator('.pv').wait_for()
-    poll(pa, "() => /Maya · miss you/.test(document.querySelector('.pv-rx')?.textContent || '')", timeout=15)
+    poll(pa, "() => /Muffy · miss you/.test(document.querySelector('.pv-rx')?.textContent || '')", timeout=15)
     pa.locator('.pv').get_by_role('button', name='love').click()
-    poll(pb, "() => /Ishir · love/.test(document.querySelector('.pv-rx').textContent) && /You · miss you/.test(document.querySelector('.pv-rx').textContent)", timeout=15)
+    poll(pb, "() => /Guppy · love/.test(document.querySelector('.pv-rx').textContent) && /You · miss you/.test(document.querySelector('.pv-rx').textContent)", timeout=15)
     # latest wins: B changes its reaction
     pv.get_by_role('button', name='beautiful').click()
-    poll(pa, "() => { const t = document.querySelector('.pv-rx').textContent; return /Maya · beautiful/.test(t) && !/miss you/.test(t); }", timeout=15)
+    poll(pa, "() => { const t = document.querySelector('.pv-rx').textContent; return /Muffy · beautiful/.test(t) && !/miss you/.test(t); }", timeout=15)
     time.sleep(0.4)
     shot(pa, 'viewer_a'); shot(pb, 'viewer_b'); v2(pb, 'viewer')
     print('ok reactions sync both ways, one per person, latest wins')

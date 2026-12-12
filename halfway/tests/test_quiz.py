@@ -4,14 +4,9 @@ sys.path.insert(0, '/home/claude/life/halfway/tests')
 from harness import paired, URL
 
 with paired() as (pa, pb, errors):
-    # Ishir sets his nickname for her
-    pa.locator('.icon-btn[aria-label=Settings]').click()
-    pa.locator('.sheet button.card').first.click()
-    pa.get_by_placeholder('What you call them').fill('Muffy')
-    pa.get_by_role('button', name='Save').click()
-    pa.locator('nav.dock').wait_for()
     pa.locator('.us-name', has_text='Muffy').wait_for(timeout=8000)
-    print('nickname OK: Ishir sees', pa.locator('.us-name').inner_text())
+    pb.locator('.us-name', has_text='Guppy').wait_for(timeout=8000)
+    print('names OK: Muffy / Guppy')
     # Maya takes "About you": birthday + colour
     pb.evaluate("() => { location.hash = 'quiz'; }")
     pb.locator('.quiz-round').first.wait_for(timeout=8000)

@@ -3,6 +3,7 @@ import * as sync from './core/sync.js';
 import * as db from './core/db.js';
 import { makeApi, TZ } from './core/api.js';
 import { el, clear, icon, toast, sheet, confirm, haptic, inviteCode } from './core/ui.js';
+import { sfx, reveal, intro, soundOn, setSound } from './core/fx.js';
 
 const FEATURES = [
   { id: 'us', title: 'Us', icon: 'us', load: () => import('./features/us.js') },
@@ -87,12 +88,11 @@ function sleepSelect(value) {
 function profileForm(mode, existing) {
   const p = existing || { name: '', city: '', tz: TZ, sleepFrom: 23, sleepTo: 7 };
   const name = el('input.input', { placeholder: 'Your first name', value: p.name, maxlength: 30, autocomplete: 'given-name' });
-  const nick = el('input.input', { placeholder: 'What you call them', value: p.nick || '', maxlength: 30 });
   const city = el('input.input', { placeholder: 'City you\'re in now', value: p.city, maxlength: 40 });
   const from = sleepSelect(p.sleepFrom), to = sleepSelect(p.sleepTo);
   const go = el('button.btn.primary.block', {}, mode === 'create' ? 'Create space' : 'Save');
   go.onclick = async () => {
-    const prof = { name: name.value.trim().slice(0, 30), nick: nick.value.trim().slice(0, 30), city: city.value.trim().slice(0, 40), tz: TZ, sleepFrom: Number(from.value), sleepTo: Number(to.value) };
+    const prof = { name: name.value.trim().slice(0, 30), city: city.value.trim().slice(0, 40), tz: TZ, sleepFrom: Number(from.value), sleepTo: Number(to.value) };
     if (!prof.name) { toast('Add your name', { error: true }); return; }
     go.disabled = true;
     try {
@@ -104,7 +104,6 @@ function profileForm(mode, existing) {
     el('h1.screen-title', { text: mode === 'create' ? 'About you' : 'Almost there' }),
     el('p.muted', { text: 'Shared only with your partner, encrypted.' }),
     el('label.cap.label', { text: 'Name' }), name,
-    el('label.cap.label', { text: 'Their nickname, as you say it' }), nick,
     el('label.cap.label', { text: 'City' }), city,
     el('div.cap', { text: `Time zone: ${TZ} (from this phone)` }),
     el('div.grid2', {}, el('div', {}, el('label.cap.label', { text: 'Usually asleep from' }), from), el('div', {}, el('label.cap.label', { text: 'Until' }), to)),
@@ -205,28 +204,83 @@ async function shell() {
   clear(root);
   const main = el('main', { id: 'main' });
   statusEl = el('div.status-strip', { hidden: true });
-  dock = el('nav.dock', { 'aria-label': 'Sections' }, FEATURES.filter((f) => !f.hidden).map((f) => el('button', { dataset: { id: f.id }, onclick: () => go(f.id), 'aria-label': f.title }, icon(f.icon), el('span', { text: f.title }))));
-  root.append(statusEl, main, dock);
+  const tabs = FEATURES.filter((f) => !f.hidden);
+  const ind = el('span.dock-ind', { 'aria-hidden': 'true' });
+  dock = el('nav.dock', { 'aria-label': 'Sections' }, ind, tabs.map((f) => el('button', { dataset: { id: f.id }, onclick: () => go(f.id), 'aria-label': f.title }, icon(f.icon), el('span', { text: f.title }))));
+  const bg = el('div.bg-glaze', { 'aria-hidden': 'true' }, el('span.g1'), el('span.g2'), el('span.g3'));
+  root.append(bg, statusEl, main, dock);
   const showStatus = (s) => { statusEl.hidden = s === 'online'; clear(statusEl).append(el(`span.dot${s === 'connecting' ? '.sleep' : ''}`), el('span', { text: s === 'connecting' ? 'Connecting…' : 'Offline. Changes send when you\'re back.' })); };
   sync.on('status', showStatus);
   showStatus(sync.S.status);
+  enableSwipe(main, tabs);
+  intro();
   const [tab, ...rest] = (location.hash.slice(1) || 'us').split('/');
   const sub = rest.join('/') || undefined;
   if (FEATURES.some((f) => f.id === tab)) go(tab, sub); else go('us');
 }
 
-async function go(id, sub) {
+/** Slide the dock's pill to the active tab. */
+function moveIndicator(id, drag = 0) {
+  if (!dock) return;
+  const btn = dock.querySelector(`button[data-id="${id}"]`);
+  const ind = dock.querySelector('.dock-ind');
+  if (!ind) return;
+  if (!btn) { ind.style.opacity = '0'; return; }
+  ind.style.opacity = '1';
+  ind.style.width = `${btn.offsetWidth}px`;
+  ind.style.transform = `translateX(${btn.offsetLeft + drag * btn.offsetWidth}px)`;
+}
+window.addEventListener('resize', () => current && moveIndicator(current.id));
+
+/** Swipe left/right anywhere on a screen to move between tabs (not on canvases, inputs, sliders or sheets). */
+function enableSwipe(main, tabs) {
+  let sx = 0, sy = 0, active = false, locked = null, t0 = 0;
+  const ignore = (t) => !!t.closest('canvas, input, textarea, select, .seg, .no-swipe, [data-noswipe], .sheet, .heart-btn, .ttt, .quiz-input');
+  main.addEventListener('pointerdown', (e) => {
+    if (e.pointerType === 'mouse' || ignore(e.target)) return;
+    sx = e.clientX; sy = e.clientY; active = true; locked = null; t0 = Date.now();
+  }, { passive: true });
+  main.addEventListener('pointermove', (e) => {
+    if (!active) return;
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (locked === null && (Math.abs(dx) > 12 || Math.abs(dy) > 12)) locked = Math.abs(dx) > Math.abs(dy) * 1.4 ? 'x' : 'y';
+    if (locked !== 'x') return;
+    const i = tabs.findIndex((f) => f.id === current?.id);
+    const scr = main.firstChild;
+    if (scr && i >= 0) { const edge = (dx > 0 && i === 0) || (dx < 0 && i === tabs.length - 1); scr.style.transform = `translateX(${edge ? dx * 0.2 : dx * 0.6}px)`; scr.style.opacity = String(1 - Math.min(0.4, Math.abs(dx) / 800)); moveIndicator(current.id, Math.max(-1, Math.min(1, -dx / 320))); }
+  }, { passive: true });
+  const end = (e) => {
+    if (!active) return;
+    active = false;
+    const scr = main.firstChild;
+    const dx = (e.clientX ?? sx) - sx;
+    const i = tabs.findIndex((f) => f.id === current?.id);
+    const fast = Math.abs(dx) > 40 && Date.now() - t0 < 300;
+    if (locked === 'x' && i >= 0 && (Math.abs(dx) > 90 || fast)) {
+      const j = dx < 0 ? i + 1 : i - 1;
+      if (j >= 0 && j < tabs.length) { sfx.swish(); go(tabs[j].id, undefined, dx < 0 ? 'left' : 'right'); return; }
+    }
+    if (scr) { scr.style.transition = 'transform 220ms var(--ease), opacity 220ms'; scr.style.transform = ''; scr.style.opacity = ''; setTimeout(() => { scr.style.transition = ''; }, 240); }
+    if (current) moveIndicator(current.id);
+  };
+  main.addEventListener('pointerup', end);
+  main.addEventListener('pointercancel', end);
+}
+
+async function go(id, sub, dir) {
   const f = FEATURES.find((x) => x.id === id);
   if (!f) return;
   if (current) { current.api._destroy(); try { current.handle?.unmount?.(); } catch {} current = null; }
-  for (const b of dock.children) b.classList.toggle('on', b.dataset.id === id);
+  for (const b of dock.querySelectorAll('button')) b.classList.toggle('on', b.dataset.id === id);
+  moveIndicator(f.hidden ? null : id);
   history.replaceState(null, '', `#${id}${sub ? `/${sub}` : ''}`);
   const main = clear(document.getElementById('main'));
-  const screen = el('div.screen');
+  const screen = el(`div.screen${dir ? `.enter-${dir}` : ''}`);
   main.appendChild(screen);
   const api = makeApi((tab, s) => go(tab, s));
   api.openSettings = openSettings;
   api.sub = sub;
+  api.sfx = sfx;
   await api._loadProfiles();
   try {
     const mod = (await f.load()).default;
@@ -237,6 +291,8 @@ async function go(id, sub) {
     current = { id, api };
   }
   window.scrollTo(0, 0);
+  setTimeout(() => reveal(screen), 60);
+  setTimeout(() => reveal(screen), 600); // content that paints after async reads
 }
 
 // ---------- settings ----------
@@ -252,6 +308,7 @@ async function openSettings() {
   sheet('Settings', (close) => el('div.stack',
     row('us', prof.name || 'Your profile', `${prof.city || 'No city'} · asleep ${prof.sleepFrom ?? 23}:00–${prof.sleepTo ?? 7}:00`, () => { close(); profileSheet(prof); }),
     row('bell', 'Notifications', typeof Notification === 'undefined' ? 'Open Halfway from your home screen to enable' : Notification.permission === 'granted' ? 'On' : 'Off', async () => { try { await sync.enablePush(); toast('Notifications on'); close(); } catch (e) { toast(e.message, { error: true }); } }),
+    row('bell', 'Sounds', soundOn() ? 'On' : 'Off', () => { setSound(!soundOn()); close(); toast(soundOn() ? 'Sounds on' : 'Sounds off'); if (soundOn()) sfx.done(); }),
     row('lock', 'App lock', lock ? 'On: 6-digit PIN, locks after 5 minutes away' : 'Off', () => { close(); lock ? clearPinSheet() : setPinSheet(); }),
     row('shield', 'Safety code', sync.needsVerify() ? 'Not checked yet' : 'Checked', () => { close(); safetyScreen(); }),
     el('div.cap', { text: 'Devices', style: { marginTop: '8px' } }),
@@ -308,6 +365,12 @@ window.addEventListener('hashchange', () => {
   if (FEATURES.some((f) => f.id === tab) && (tab !== current?.id || (sub || undefined) !== current?.api?.sub)) go(tab, sub);
 });
 sync.on('paired', (e) => { if (dock && e.type === 'partner') { haptic(); safetyScreen(); } });
+sync.on('item', ({ item, local }) => {
+  if (local || item.deleted) return;
+  if (item.type === 'tap') sfx.beat();
+  else if (['letter', 'photo', 'voice', 'drawing'].includes(item.type) || (item.type === 'field' && /^note\./.test(item.body?.k || ''))) sfx.arrive();
+});
+sync.on('field', ({ k, local }) => { if (!local && /^note\./.test(k)) sfx.arrive(); });
 sync.on('removed', async () => { toast('This device was removed from your space.', { error: true }); });
 sync.on('reload', () => current && go(current.id));
 sync.on('members', () => { if (sync.needsVerify() && dock) toast('Devices changed. Check your safety code again in Settings.', { ms: 6000 }); });

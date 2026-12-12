@@ -6,13 +6,13 @@ with paired() as (pa, pb, errors):
     pa.goto(URL + '#us'); pb.goto(URL + '#us')
     pa.locator('.us-name').wait_for()
     time.sleep(1.5)
-    assert pa.locator('.us-name').inner_text() == 'Maya', pa.locator('.us-name').inner_text()
-    assert pb.locator('.us-name').inner_text() == 'Ishir'
+    assert pa.locator('.us-name').inner_text() == 'Muffy', pa.locator('.us-name').inner_text()
+    assert pb.locator('.us-name').inner_text() == 'Guppy'
     pb.locator('.us-state', has_text='Here now').wait_for(timeout=8000)
     # heartbeat: hold 1.2 s
     box = pa.locator('.heart-btn').bounding_box()
     pa.mouse.move(box['x'] + 60, box['y'] + 60); pa.mouse.down(); time.sleep(1.2); pa.mouse.up()
-    pb.wait_for_selector('.toast:has-text("Ishir is thinking of you")', timeout=8000)
+    pb.wait_for_selector('.toast:has-text("Guppy is thinking of you")', timeout=8000)
     print('heartbeat OK:', pb.locator('.toast').inner_text())
     # mood
     pb.get_by_role('button', name='Set yours').click()

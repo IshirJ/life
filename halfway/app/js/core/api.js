@@ -2,6 +2,7 @@
 import * as sync from './sync.js';
 import * as ui from './ui.js';
 
+export const NICK = { A: 'Muffy', B: 'Guppy' };
 export const TZ = Intl.DateTimeFormat().resolvedOptions().timeZone;
 
 export function makeApi(nav) {
@@ -11,8 +12,8 @@ export function makeApi(nav) {
 
   const api = {
     get me() { return { person: sync.me(), ...profileOf(sync.me()) }; },
-    // The partner shows under the nickname *I* gave them (Muffy, Guppy), falling back to their own name.
-    get partner() { const p = profileOf(sync.partner()); const nick = profileOf(sync.me()).nick; return { person: sync.partner(), ...p, realName: p.name, name: (typeof nick === 'string' && nick.trim()) ? nick.trim().slice(0, 30) : p.name }; },
+    // Names are fixed: Ishir created the space (person A) and calls her Muffy; she (person B) calls him Guppy.
+    get partner() { const p = profileOf(sync.partner()); return { person: sync.partner(), ...p, realName: p.name, name: NICK[sync.me()] || p.name }; },
     nameOf: (person) => (person === sync.me() ? profileOf(person).name : api.partner.name),
     items: {
       list: (type) => sync.list(type),
