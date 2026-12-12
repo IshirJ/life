@@ -1,5 +1,5 @@
 // Halfway service worker: offline app shell + encrypted push notifications.
-const VERSION = 'hw-v2';
+const VERSION = 'hw-v3';
 const SHELL = [
   '/', '/index.html', '/manifest.webmanifest', '/css/app.css',
   '/fonts/geist.woff2', '/fonts/instrument-serif.woff2', '/fonts/instrument-serif-italic.woff2',

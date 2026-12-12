@@ -37,9 +37,9 @@ def paired(headless=True):
         pa.get_by_role('button', name='Create our space').click()
         fill_profile(pa, 'Ishir', 'Dubai')
         pa.get_by_role('button', name='Create space').click()
-        code_el = pa.locator('.big-sm.mono-num')
+        code_el = pa.locator('.invite-code')
         code_el.wait_for(timeout=15000)
-        code = code_el.inner_text().strip()
+        code = code_el.get_attribute('aria-label').strip()
         assert re.match(r'^HW-[A-Z2-7]{6}-[A-Z2-7]{7}-[A-Z2-7]{7}$', code), code
         pb.goto(URL)
         pb.get_by_role('button', name='I have a code').click()

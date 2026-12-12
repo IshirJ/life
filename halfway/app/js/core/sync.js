@@ -170,6 +170,12 @@ async function handleJoinRequest(jr) {
   emit('paired', { dev: jr.dev, person: jr.person, type: jr.type });
 }
 
+export const isPaired = () => !!S.session && Object.values(S.session.members).some((m) => m.person !== S.session.person);
+/** The live partner invite code, if one hasn't expired yet. */
+export async function currentInvite(type = 'partner') {
+  const inv = ((await db.kvGet('invites')) || []).filter((x) => x.exp > now() + 60_000 && x.type === type).at(-1);
+  return inv ? `HW-${inv.lookup}-${inv.secret.slice(0, 7)}-${inv.secret.slice(7)}` : null;
+}
 export async function safetyWords() { return C.safetyWords(S.session.members); }
 const memberPrint = () => Object.entries(S.session.members).map(([id, d]) => `${id}:${d.person}:${d.sig}:${d.ecdh}`).sort().join('|');
 export async function markVerified() { S.session.verified = true; S.session.verifiedSet = memberPrint(); await saveSession(); emit('members', S.session.members); }

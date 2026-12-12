@@ -5,13 +5,14 @@ import { zoned, isAsleep, TZ } from '../core/api.js';
 const MOODS = ['missing you', 'in class', 'at work', 'out with friends', 'tired', 'happy', 'busy', 'sleeping'];
 const DAY = 86400000;
 const utcDay = (ts = Date.now()) => Math.floor(ts / DAY);
+const refill = (node, ...kids) => { while (node.firstChild) node.removeChild(node.firstChild); node.append(...kids.flat().filter((k) => k != null && k !== false)); return node; };
 const clean = (s, n) => (typeof s === 'string' ? s.slice(0, n) : '');
 
 export default {
   async mount(root, api) {
     const { el, icon, clear, toast, sheet, haptic, relTime } = api.ui;
     root.appendChild(el('link', { rel: 'stylesheet', href: '/css/us.css' }));
-    const P = () => api.partner, M = () => api.me;
+    const P = () => (api.pairing.paired() ? api.partner : { ...api.partner, name: 'Your person' }), M = () => api.me;
 
     // ---------- header ----------
     const presence = el('span.pill', {}, el('span.dot'), el('span', { text: '' }));
@@ -19,6 +20,7 @@ export default {
       el('div.brand', { text: 'Halfway' }),
       el('div.row', { style: { gap: '8px' } }, presence, el('button.icon-btn', { onclick: () => api.openSettings(), 'aria-label': 'Settings' }, icon('settings')))));
     const paintPresence = () => {
+      if (!api.pairing.paired()) { presence.firstChild.className = 'dot'; presence.lastChild.textContent = 'Not paired yet'; return; }
       const on = api.presence.partnerOnline();
       presence.firstChild.className = `dot${on ? ' on' : isAsleep(P()) ? ' sleep' : ''}`;
       presence.lastChild.textContent = on ? `${P().name} is here` : isAsleep(P()) ? `${P().name} is probably asleep` : `${P().name} is away`;
@@ -26,6 +28,24 @@ export default {
 
     const stack = el('div.stack');
     root.appendChild(stack);
+
+    // ---------- not paired yet: keep the invite one tap away ----------
+    const inviteCard = el('div.card.raised.stack', { hidden: true });
+    stack.appendChild(inviteCard);
+    const paintInvite = async () => {
+      if (api.pairing.paired()) { inviteCard.hidden = true; return; }
+      inviteCard.hidden = false;
+      const code = await api.pairing.current();
+      refill(inviteCard, 
+        el('div.h2', { text: 'Invite your person' }),
+        el('p.muted', { text: code ? 'She opens Halfway from her home screen, taps "I have a code" and pastes this. You can keep using the app meanwhile; everything you make is sent to her when you pair.' : 'Your last code expired. Make a new one and send it to her.' }),
+        code ? api.ui.inviteCode(code) : null,
+        code ? el('div.grid2', {},
+          el('button.btn.sm', { onclick: async () => { await navigator.clipboard?.writeText(code); toast('Copied'); } }, icon('note', 'sm'), 'Copy'),
+          el('button.btn.sm', { onclick: () => navigator.share?.({ text: `Our Halfway code: ${code}\nOpen Halfway from your home screen and tap "I have a code".` }).catch(() => {}) }, icon('share', 'sm'), 'Share'))
+          : el('button.btn.primary.block', { onclick: async () => { try { await api.pairing.create(); paintInvite(); } catch (e) { toast(e.message, { error: true }); } } }, 'New code'));
+    };
+    api.pairing.on(() => { paintInvite(); paintAll(); });
 
     // ---------- clocks ----------
     const clockCard = el('div.card.raised.clocks');
@@ -48,6 +68,14 @@ export default {
     const tzOffset = (tz) => { try { new Intl.DateTimeFormat('en-US', { timeZone: tz }); } catch { tz = TZ; } const d = new Date(); const s = d.toLocaleString('en-US', { timeZone: tz }); return (new Date(s) - new Date(d.toLocaleString('en-US', { timeZone: 'UTC' }))) / 3600000; };
     const paintClocks = () => {
       paintClock(cMe, M(), true); paintClock(cThem, P(), false);
+      if (!api.pairing.paired()) {
+        cThem.querySelector('.time').textContent = '--:--';
+        cThem.querySelector('.dt').textContent = 'Shows her time';
+        cThem.querySelector('.st').textContent = 'once she joins';
+        foot.querySelector('.diff').textContent = ''; foot.querySelector('.mid').textContent = '';
+        paintPresence();
+        return;
+      }
       const diff = tzOffset(P().tz || TZ) - tzOffset(M().tz || TZ);
       const h = Math.abs(diff), hs = Number.isInteger(h) ? `${h}` : h.toFixed(1);
       foot.querySelector('.diff').textContent = diff === 0 ? 'Same time zone' : `${P().name} is ${hs} h ${diff > 0 ? 'ahead' : 'behind'}`;
@@ -100,7 +128,7 @@ export default {
     const paintMoods = async () => {
       const mine = await api.fields.get(`mood.${M().person}`);
       const theirs = await api.fields.get(`mood.${P().person}`);
-      clear(moodCard).append(
+      refill(moodCard, 
         el('div.row.between', {}, el('div.h2', { text: 'Right now' }), el('button.btn.sm.ghost', { onclick: moodSheet }, 'Set mine')),
         el('div.mood-line', {}, el('span.dot', { style: { background: 'var(--accent)' } }), el('span.label', { text: P().name }), el('span.muted', { text: theirs ? `${clean(theirs.text, 80)}${theirs.ts ? ` · ${relTime(theirs.ts)}` : ''}` : 'No status yet' })),
         el('div.mood-line', {}, el('span.dot', { style: { background: 'var(--me)' } }), el('span.label', { text: 'You' }), el('span.muted', { text: mine ? clean(mine.text, 80) : 'Tap Set mine' })));
@@ -119,7 +147,7 @@ export default {
     const paintNote = async () => {
       const theirs = await api.fields.get(`note.${P().person}`);
       const mine = await api.fields.get(`note.${M().person}`);
-      clear(noteCard).append(
+      refill(noteCard, 
         el('div.row.between', {}, el('div.cap', { text: theirs?.text ? `A note from ${P().name}` : 'Sticky note' }), el('button.btn.sm.ghost', { onclick: () => noteSheet(mine) }, mine?.text ? 'Edit yours' : `Leave one for ${P().name}`)),
         theirs?.text ? el('div.note-text', { text: clean(theirs.text, 280) }) : el('p.muted', { text: `Nothing pinned yet. Your note stays on ${P().name}'s screen until you change it.` }),
         theirs?.ts ? el('div.cap', { text: relTime(theirs.ts) }) : null);
@@ -156,7 +184,7 @@ export default {
         const toAnniv = Math.round((anniv - new Date(n.getFullYear(), n.getMonth(), n.getDate())) / DAY);
         kids.push(el('div.divider'), el('div.row.between', {}, el('span.muted', { text: `${days.toLocaleString()} days together` }), el('span.cap', { text: toAnniv === 0 ? 'Happy anniversary' : toAnniv <= 14 ? `Anniversary in ${toAnniv} days` : '' })));
       }
-      clear(countCard).append(...kids);
+      refill(countCard, ...kids);
     };
     async function meetSheet() {
       const meet = (await api.fields.get('meet.next')) || {};
@@ -191,7 +219,7 @@ export default {
       const gnMe = sentToday(gn, M().person), gmMe = sentToday(gm, M().person);
       const theirGn = gn.filter((x) => x.person === P().person).at(-1), theirGm = gm.filter((x) => x.person === P().person).at(-1);
       const theirLast = [theirGn, theirGm].filter(Boolean).sort((x, y) => y.ts - x.ts)[0];
-      clear(ritualCard).append(
+      refill(ritualCard, 
         el('div.row.between', {}, el('div.h2', { text: 'Morning and night' }), el('div.streak', {}, el('span.count-num', { text: String(streak), style: { fontSize: '28px' } }), el('span.cap', { text: streak === 1 ? 'night in a row' : 'nights in a row' }))),
         el('div.ritual', {},
           el(`button.btn${gmMe ? '.done' : ''}`, { onclick: () => send('goodmorning') }, icon('sun', 'sm'), gmMe ? 'Morning sent' : 'Good morning'),
@@ -201,7 +229,7 @@ export default {
     async function send(type) { await api.items.put(type, { tz: TZ }); haptic(); toast(type === 'goodnight' ? 'Goodnight sent' : 'Good morning sent'); }
 
     // ---------- wiring ----------
-    const paintAll = () => { paintClocks(); paintMoods(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
+    const paintAll = () => { paintInvite(); paintClocks(); paintMoods(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
     paintAll();
     const timer = setInterval(() => { paintClocks(); }, 15000);
     api.presence.on(paintPresence);

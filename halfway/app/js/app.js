@@ -2,7 +2,7 @@
 import * as sync from './core/sync.js';
 import * as db from './core/db.js';
 import { makeApi, TZ } from './core/api.js';
-import { el, clear, icon, toast, sheet, confirm, haptic } from './core/ui.js';
+import { el, clear, icon, toast, sheet, confirm, haptic, inviteCode } from './core/ui.js';
 
 const FEATURES = [
   { id: 'us', title: 'Us', icon: 'us', load: () => import('./features/us.js') },
@@ -82,19 +82,20 @@ function profileForm(mode, existing) {
 }
 
 async function inviteScreen(type) {
-  let code;
-  try { code = await sync.createInvite(type); } catch (e) { toast(e.message, { error: true }); return; }
+  let code = type === 'partner' ? await sync.currentInvite('partner') : null;
+  try { code ||= await sync.createInvite(type); } catch (e) { toast(e.message, { error: true }); return; }
   const who = type === 'device' ? 'your other device' : type === 'restore' ? 'their new phone' : 'her';
   const off = sync.on('paired', () => { off(); haptic(); if (type === 'partner') safetyScreen(); else { toast('Device added'); shell(); } });
   frame(el('div.stack', {},
     el('h1.screen-title', { text: type === 'partner' ? 'Invite your person' : 'Add a device' }),
     el('p.muted', { text: `Send this code to ${who}. It works once, for 24 hours. They open Halfway from the home screen, tap "I have a code" and paste it.` }),
-    el('div.card.raised.center', {}, el('div.big-sm.mono-num', { text: code, style: { fontSize: '30px', letterSpacing: '0.04em', wordBreak: 'break-all' } })),
+    el('div.card.raised.center', { style: { padding: '22px 16px' } }, inviteCode(code)),
     el('div.grid2', {},
       el('button.btn', { onclick: async () => { await navigator.clipboard?.writeText(code); toast('Copied'); } }, icon('note', 'sm'), 'Copy'),
       el('button.btn', { onclick: () => navigator.share?.({ text: `Our Halfway code: ${code}\nOpen Halfway from your home screen and tap "I have a code".` }).catch(() => {}) }, icon('share', 'sm'), 'Share')),
     el('div.row.center', { style: { justifyContent: 'center' } }, el('span.dot.on'), el('span.muted', { text: 'Waiting for them to enter it…' })),
-    type !== 'partner' ? el('button.btn.ghost.block', { onclick: () => { off(); shell(); } }, 'Done') : null));
+    el('button.btn.ghost.block', { onclick: () => { off(); shell(); } }, type === 'partner' ? 'Start using Halfway' : 'Done'),
+    type === 'partner' ? el('p.cap.center', { text: 'You can use the app now. When she enters the code, your phone pairs automatically the next time Halfway is open, and everything you made so far is sent to her.' }) : null));
 }
 
 function joinForm() {
@@ -276,6 +277,7 @@ window.addEventListener('hashchange', () => {
   const sub = rest.join('/') || undefined;
   if (FEATURES.some((f) => f.id === tab) && (tab !== current?.id || (sub || undefined) !== current?.api?.sub)) go(tab, sub);
 });
+sync.on('paired', (e) => { if (dock && e.type === 'partner') { haptic(); safetyScreen(); } });
 sync.on('removed', async () => { toast('This device was removed from your space.', { error: true }); });
 sync.on('reload', () => current && go(current.id));
 sync.on('members', () => { if (sync.needsVerify() && dock) toast('Devices changed. Check your safety code again in Settings.', { ms: 6000 }); });

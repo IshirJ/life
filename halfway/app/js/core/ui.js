@@ -118,3 +118,8 @@ export async function resizeImage(file, maxEdge = 2048, quality = 0.82) {
   const blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', quality));
   return { blob, w, h };
 }
+
+/** An invite code broken into groups that wrap at the dashes, never mid-group. */
+export function inviteCode(code) {
+  return el('div.invite-code', { 'aria-label': code }, code.split('-').map((g, i, a) => el('span', { text: i < a.length - 1 ? `${g}-` : g })));
+}

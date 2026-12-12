@@ -43,6 +43,12 @@ export function makeApi(nav) {
       blob: (f) => sync.fileBlob(f),
       on: (cb) => track(sync.on('blob', cb)),
     },
+    pairing: {
+      paired: () => sync.isPaired(),
+      current: () => sync.currentInvite('partner'),
+      create: () => sync.createInvite('partner'),
+      on: (cb) => { track(sync.on('paired', cb)); track(sync.on('members', cb)); },
+    },
     timelock: { seal: sync.tlSeal, open: sync.tlOpen },
     ui,
     nav,
