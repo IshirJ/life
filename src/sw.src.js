@@ -28,7 +28,11 @@ self.addEventListener('fetch',e=>{
       return;
     }
     /* other files never fall back to index.html (a script that comes back as HTML breaks more than a clean failure) */
-    e.respondWith(net.catch(()=>caches.match(req,{ignoreSearch:true}).then(r=>r||Response.error())));
+    /* weak Wi-Fi: if the network hasn't answered in 3.5 s and a saved copy exists, use the saved copy (the fresh one is still saved when it arrives) */
+    e.respondWith((async()=>{const saved=caches.match(req,{ignoreSearch:true});let to;
+      const slow=new Promise(res=>{to=setTimeout(async()=>{const s=await saved;if(s)res(s)},3500)});
+      try{const r=await Promise.race([net,slow]);clearTimeout(to);e.waitUntil(net.catch(()=>{}));return r}
+      catch(x){clearTimeout(to);return (await saved)||Response.error()}})());
     return;
   }
   if(CDN.some(p=>req.url.startsWith(p))){
@@ -39,6 +43,13 @@ self.addEventListener('fetch',e=>{
   }
   /* everything else (food lookups) goes straight to the network and is never cached */
 });
+
+/* keep the whole food database on the phone so food search works offline (asked for once by the app, after it has been open a while) */
+self.addEventListener('message',e=>{if(!e.data||e.data.t!=='warm-fdb')return;
+  e.waitUntil((async()=>{try{const c=await caches.open('life-fdb-2'),base=new URL('./fdb/',self.registration.scope).href;
+    const mr=await fetch(base+'meta.json',{cache:'no-cache'});if(!mr.ok)return;const m=await mr.clone().json();await c.put(base+'meta.json',mr);
+    for(let i=0;i<(m.bfiles||0);i++){const u=base+'b'+i+'.txt';if(await c.match(u))continue;const r=await fetch(u);if(!r.ok)return;await c.put(u,r)}
+    const cs=await self.clients.matchAll();cs.forEach(x=>x.postMessage({t:'fdb-warm-done'}))}catch(x){}})())});
 
 /* the end-to-end key lives in IndexedDB as a non-extractable CryptoKey (written by the app) */
 function e2eKey(){return new Promise(res=>{try{const r=indexedDB.open('life-keys',1);
