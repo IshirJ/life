@@ -36,6 +36,12 @@ jobs:
         run: npm ci
       - name: Test relay + crypto
         run: npm test
+      - name: Stamp version
+        run: |
+          V="${GITHUB_SHA::12}"
+          echo "{\"v\":\"$V\"}" > ../app/version.json
+          sed -i "s/const VERSION = '[^']*';/const VERSION = 'hw-$V';/" ../app/sw.js
+          grep -n "VERSION =" ../app/sw.js
       - name: Deploy
         id: deploy
         run: |

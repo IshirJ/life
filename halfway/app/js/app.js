@@ -17,9 +17,36 @@ let current = null; // { id, api, mod }
 const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 
+// ---------- updates ----------
+// Every deploy writes a new version.json. When the app opens or comes back from the background,
+// it checks; if the version changed it reloads once (deferred while a sheet or recording is open).
+let loadedVersion = null;
+async function fetchVersion() {
+  try { return (await (await fetch('/version.json', { cache: 'no-store' })).json()).v; } catch { return null; }
+}
+let lastCheck = 0;
+async function checkForUpdate() {
+  if (Date.now() - lastCheck < 5000) return;
+  lastCheck = Date.now();
+  navigator.serviceWorker?.getRegistration().then((r) => r?.update()).catch(() => {});
+  const v = await fetchVersion();
+  if (!v || !loadedVersion || v === loadedVersion) return;
+  const busy = document.querySelector('.sheet') || document.querySelector('.vr-btn.rec') || document.activeElement?.matches?.('input, textarea');
+  if (busy) { pendingReload = true; return; }
+  location.reload();
+}
+let pendingReload = false;
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') checkForUpdate();
+  else if (pendingReload) location.reload(); // apply quietly while you're away
+});
+window.addEventListener('focus', checkForUpdate);
+setInterval(() => { if (document.visibilityState === 'visible') checkForUpdate(); }, 30 * 60_000);
+
 // ---------- boot ----------
 async function boot() {
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(() => {});
+  loadedVersion = await fetchVersion();
   navigator.storage?.persist?.().catch(() => {});
   const s = await sync.load();
   if (!s) {
