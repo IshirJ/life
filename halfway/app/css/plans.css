@@ -1,0 +1,7 @@
+.plans { display: flex; flex-direction: column; margin-top: 16px; }
+.plan { display: grid; grid-template-columns: 56px 1fr auto; gap: 4px 14px; align-items: start; padding: 16px 0; border-top: 1px solid var(--line); }
+.plan:last-child { border-bottom: 1px solid var(--line); }
+.plan-kind { font: 600 13px/1 var(--sans); color: var(--muted); padding-top: 6px; }
+.plan.soon .plan-kind { color: var(--accent); }
+.plan-title { font: 500 22px/1.2 var(--serif); font-variation-settings: 'SOFT' 100; margin-bottom: 4px; word-break: break-word; }
+.plan-by { grid-column: 2; }

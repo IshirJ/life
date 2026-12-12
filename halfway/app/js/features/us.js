@@ -2,6 +2,7 @@
 // the countdowns (meet-up, both anniversaries, the monthly day, birthday from the quiz) and the ritual.
 import { zoned, isAsleep, TZ } from '../core/api.js';
 import { answers } from './quiz.js';
+import { upcoming, when, timeOnly } from './plans.js';
 
 const MOODS = ['Missing you', 'In class', 'At work', 'Out with friends', 'Tired', 'Happy', 'Busy', 'Sleeping'];
 const DAY = 86400000;
@@ -54,7 +55,19 @@ export default {
     const heroWhere = el('div.meta');
     const heroName = el('h1.us-name');
     const heroState = el('div.us-state', {}, el('span.dot'), el('span'));
-    page.appendChild(el('header.us-hero', {}, heroName, heroWhere, heroState));
+    const heroBg = el('div.hero-photo', { 'aria-hidden': 'true' });
+    page.appendChild(el('header.us-hero', {}, heroBg, heroName, heroWhere, heroState));
+    // One of your shared photos behind her name, a different one each day.
+    async function paintBg() {
+      const photos = (await api.items.list('photo')).filter((p) => typeof p.body?.f === 'string');
+      if (!photos.length) { heroBg.classList.remove('on'); return; }
+      const pick = photos[Math.floor(Date.now() / DAY) % photos.length];
+      const url = await api.files.url(pick.body.f);
+      if (!url) return;
+      heroBg.style.backgroundImage = `url("${url}")`;
+      heroBg.classList.add('on');
+      heroBg.closest('.us-hero').classList.add('has-photo');
+    }
     function paintHero() {
       const p = P();
       const z = zoned(p.tz || TZ);
@@ -189,6 +202,37 @@ export default {
         el('button.btn.primary.block', { onclick: async () => { await api.items.put('field', { k: `note.${M().person}`, v: { text: ta.value.trim().slice(0, 280), ts: Date.now() } }, { id: `f:note.${M().person}`, notice: ta.value.trim() ? 'left you a note' : null }); close(); toast('Pinned'); } }, 'Pin it')));
     }
 
+    // ---------- on this day: photos from this date in earlier months ----------
+    const otd = el('section.section.us-otd', { hidden: true });
+    page.appendChild(otd);
+    async function paintOtd() {
+      const now = new Date();
+      const hits = (await api.items.list('photo')).filter((p) => { const d = new Date(p.ts); return d.getDate() === now.getDate() && (d.getMonth() !== now.getMonth() || d.getFullYear() !== now.getFullYear()) && typeof p.body?.f === 'string'; });
+      if (!hits.length) { otd.hidden = true; return; }
+      const p = hits[hits.length - 1];
+      const d = new Date(p.ts);
+      const months = (now.getFullYear() - d.getFullYear()) * 12 + now.getMonth() - d.getMonth();
+      const url = await api.files.url(p.body.f);
+      otd.hidden = false;
+      refill(otd,
+        el('div.kicker', { text: 'On this day' }),
+        el('button.otd-card', { onclick: () => api.nav('photos', `view:${p.id}`) },
+          url ? el('img', { src: url, alt: '' }) : null,
+          el('div', {}, el('div.otd-when', { text: months % 12 === 0 ? `${months / 12} year${months > 12 ? 's' : ''} ago` : `${months} month${months > 1 ? 's' : ''} ago` }), p.body.caption ? el('div.meta', { text: clean(p.body.caption, 80) }) : null)));
+    }
+
+    // ---------- plans ----------
+    const plans = el('section.section.us-plans');
+    page.appendChild(plans);
+    async function paintPlans() {
+      const next = (await upcoming(api)).slice(0, 2);
+      refill(plans,
+        el('div.row.between', {}, el('div.kicker', { text: 'Plans' }), el('button.link-btn', { onclick: () => api.nav('plans') }, next.length ? 'See all' : 'Add one')),
+        next.length ? next.map((p) => el('button.plan-mini', { onclick: () => api.nav('plans') },
+          el('span.plan-mini-t', { text: p.body.title }),
+          el('span.meta', { text: paired() ? `${when(p.body.at, M().tz)} · ${P().name} ${timeOnly(p.body.at, P().tz)}` : when(p.body.at, M().tz) }))) : el('p.meta', { text: 'Your next call, date or trip goes here' }));
+    }
+
     // ---------- counting ----------
     const count = el('section.section.us-count');
     page.appendChild(count);
@@ -264,7 +308,7 @@ export default {
     async function send(type) { await api.items.put(type, { tz: TZ }); haptic(); }
 
     // ---------- wiring ----------
-    const paintAll = () => { paintJar(); paintInvite(); paintHero(); paintTimes(); paintMood(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
+    const paintAll = () => { paintBg(); paintOtd(); paintPlans(); paintJar(); paintInvite(); paintHero(); paintTimes(); paintMood(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
     paintAll();
     const timer = setInterval(() => { paintHero(); paintTimes(); }, 15000);
     let sraf = 0;
@@ -279,6 +323,9 @@ export default {
     api.fields.on('together.*', paintCount);
     api.fields.on('profile.*', paintAll);
     api.items.on('quiz', paintCount);
+    api.items.on('plan', paintPlans);
+    api.items.on('photo', () => { paintBg(); paintOtd(); });
+    api.files.on(() => { paintBg(); paintOtd(); });
     api.items.on('goodnight', paintRitual);
     api.items.on('goodmorning', paintRitual);
     return { unmount() { clearInterval(timer); cancelAnimationFrame(raf); } };

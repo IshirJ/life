@@ -12,6 +12,7 @@ const FEATURES = [
   { id: 'together', title: 'Together', icon: 'together', load: () => import('./features/together.js') },
   { id: 'letters', title: 'Letters', icon: 'letters', load: () => import('./features/letters.js') },
   { id: 'quiz', title: 'Quiz', icon: 'question', hidden: true, load: () => import('./features/quiz.js') },
+  { id: 'plans', title: 'Plans', icon: 'calendar', hidden: true, load: () => import('./features/plans.js') },
 ];
 
 const root = document.getElementById('app');
