@@ -26,15 +26,27 @@ export const concat = (...a) => { const o = new Uint8Array(a.reduce((n, x) => n 
 export async function sha256(bytes) { return new Uint8Array(await S.digest('SHA-256', bytes)); }
 
 // ---------- device identity ----------
+// Private keys are generated extractable only long enough to export a PKCS#8 copy, which is kept
+// inside the local vault (PIN-wrapped when the app lock is on). The working copies are non-extractable.
 export async function makeDevice() {
-  const ecdh = await S.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, false, ['deriveBits']);
-  const sig = await S.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  const ecdh = await S.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveBits']);
+  const sig = await S.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign']);
+  const pk8 = { ecdh: b64u(await S.exportKey('pkcs8', ecdh.privateKey)), sig: b64u(await S.exportKey('pkcs8', sig.privateKey)) };
+  const priv = await importDevicePriv(pk8);
   return {
     id: newId(),
-    ecdhPriv: ecdh.privateKey,
-    sigPriv: sig.privateKey,
+    ecdhPriv: priv.ecdh,
+    sigPriv: priv.sig,
     ecdhPub: b64u(await S.exportKey('raw', ecdh.publicKey)),
     sigPub: b64u(await S.exportKey('raw', sig.publicKey)),
+    pk8,
+  };
+}
+/** Non-extractable working keys from the vault's PKCS#8 copies. */
+export async function importDevicePriv(pk8) {
+  return {
+    ecdh: await S.importKey('pkcs8', unb64u(pk8.ecdh), { name: 'ECDH', namedCurve: 'P-256' }, false, ['deriveBits']),
+    sig: await S.importKey('pkcs8', unb64u(pk8.sig), { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']),
   };
 }
 export async function sign(sigPriv, message) {
@@ -92,8 +104,21 @@ export function unpadJson(bytes) {
   return JSON.parse(fromUtf8(bytes.subarray(4, 4 + len)));
 }
 
-export const envelopeSigInput = (space, e) => `hw1|env|${space}|${e.id}|${e.dev}|${e.kind}|${e.nonce}|${e.ct}|${e.nt || ''}|${(e.to || []).join(',')}`;
-export const msgAad = (space, id, dev) => `hw1|msg|${space}|${id}|${dev}`;
+// `ep` (key epoch) is only present after a couple-key rotation; epoch '0' (the original key) keeps the
+// original formats so older envelopes still verify and decrypt.
+export const envelopeSigInput = (space, e) => `hw1|env|${space}|${e.id}|${e.dev}|${e.kind}|${e.nonce}|${e.ct}|${e.nt || ''}|${(e.to || []).join(',')}${e.ep ? `|${e.ep}` : ''}`;
+export const msgAad = (space, id, dev, ep) => `hw1|msg|${space}|${id}|${dev}${ep && ep !== '0' ? `|${ep}` : ''}`;
+
+// ---------- key epochs ----------
+// An epoch id is "<n>.<8 random chars>": n orders rotations, the random part keeps two devices that
+// rotate at the same moment from colliding. '0' is the couple key from pairing.
+const EPOCH_RE = /^[1-9][0-9]{0,8}\.[A-Za-z0-9_-]{8}$/;
+export const isEpoch = (ep) => ep === '0' || (typeof ep === 'string' && EPOCH_RE.test(ep));
+export const epochNum = (ep) => (ep === '0' ? 0 : Number(ep.split('.')[0]));
+export const newEpoch = (n) => `${n}.${b64u(rand(6))}`;
+/** true if epoch a should replace epoch b as the current one (higher number; ties by id, so every device agrees). */
+export const epochNewer = (a, b) => epochNum(a) > epochNum(b) || (epochNum(a) === epochNum(b) && a > b);
+export const rekeyTarget = (ep, dev) => `rekey|${ep}|${dev}`;
 
 // ---------- pairing ----------
 const B32 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';

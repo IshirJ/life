@@ -45,6 +45,7 @@ export const put = (store, v) => tx(store, 'readwrite', (s) => { s.put(v); });
 export const del = (store, k) => tx(store, 'readwrite', (s) => { s.delete(k); });
 export const all = (store) => tx(store, 'readonly', (s) => req(s.getAll()));
 export const byType = (type) => tx('items', 'readonly', (s) => req(s.index('type').getAll(type)));
+export const keys = (store) => tx(store, 'readonly', (s) => req(s.getAllKeys()));
 export const count = (store) => tx(store, 'readonly', (s) => req(s.count()));
 export const clearAll = async () => { const d = await open(); d.close(); dbp = null; await req(indexedDB.deleteDatabase(NAME)); };
 

@@ -61,8 +61,10 @@ export async function verifySig(pub, sigB64u, message) {
 
 /** The exact bytes a device signs for a durable envelope. Clients use the identical function. */
 export function envelopeSigInput(space, e) {
-  return `hw1|env|${space}|${e.id}|${e.dev}|${e.kind}|${e.nonce}|${e.ct}|${e.nt || ''}|${(e.to || []).join(',')}`;
+  return `hw1|env|${space}|${e.id}|${e.dev}|${e.kind}|${e.nonce}|${e.ct}|${e.nt || ''}|${(e.to || []).join(',')}${e.ep ? `|${e.ep}` : ''}`;
 }
+/** Key epoch tag on envelopes sent after a couple-key rotation ("<n>.<8 chars>"). Opaque to the relay. */
+export const isEpochTag = (s) => typeof s === 'string' && /^[1-9][0-9]{0,8}\.[A-Za-z0-9_-]{8}$/.test(s);
 
 export function json(data, status = 200, headers = {}) {
   return new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...headers } });

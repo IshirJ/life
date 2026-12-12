@@ -1,7 +1,7 @@
 // Space: one Durable Object per couple. Holds the member device list (public keys only), the
 // encrypted store-and-forward queue, push subscriptions and time-lock shares. It never holds the
 // couple key and cannot read any item.
-import { json, err, isId, isPub, isB64u, isFresh, verifySig, envelopeSigInput, randomHex, validPushSub } from './util.js';
+import { json, err, isId, isPub, isB64u, isFresh, verifySig, envelopeSigInput, isEpochTag, randomHex, validPushSub } from './util.js';
 import { makeVapid, sendPush } from './webpush.js';
 
 const DAY = 86400_000;
@@ -260,7 +260,7 @@ export class Space {
 
   async put(ws, a, m, e) {
     if (!e || e.dev !== a.dev || !isId(e.id, 16, 40) || (e.kind !== 'durable') || !isB64u(e.nonce, 24) || !isB64u(e.ct, MAX_CT)
-      || (e.nt != null && !isB64u(e.nt, 600)) || (e.to != null && (!Array.isArray(e.to) || e.to.length > MAX_DEVICES || !e.to.every((x) => isId(x))))) {
+      || (e.nt != null && !isB64u(e.nt, 600)) || (e.ep != null && !isEpochTag(e.ep)) || (e.to != null && (!Array.isArray(e.to) || e.to.length > MAX_DEVICES || !e.to.every((x) => isId(x))))) {
       this.send(ws, { t: 'error', error: 'bad envelope', id: e?.id }); return;
     }
     if (!(await verifySig(m.members[a.dev].sig, e.s, envelopeSigInput(m.space, e)))) { this.send(ws, { t: 'error', error: 'bad signature', id: e.id }); return; }
@@ -268,7 +268,7 @@ export class Space {
     const recips = Object.keys(m.members).filter((d) => d !== a.dev && (!e.to || e.to.includes(d)));
     m.ctr = (m.ctr || 0) + 1;
     const ctr = m.ctr;
-    const env = { v: 1, id: e.id, dev: e.dev, kind: e.kind, nonce: e.nonce, ct: e.ct, s: e.s, ...(e.nt ? { nt: e.nt } : {}), ...(e.to ? { to: e.to } : {}) };
+    const env = { v: 1, id: e.id, dev: e.dev, kind: e.kind, nonce: e.nonce, ct: e.ct, s: e.s, ...(e.nt ? { nt: e.nt } : {}), ...(e.to ? { to: e.to } : {}), ...(e.ep ? { ep: e.ep } : {}) };
     const now = Date.now();
     const size = e.ct.length;
     if (recips.length && ((m.qBytes || 0) + size > MAX_QUEUE_BYTES || (m.qItems || 0) >= MAX_QUEUE_ITEMS)) { this.send(ws, { t: 'error', error: 'relay full', id: e.id }); return; }
@@ -290,7 +290,7 @@ export class Space {
       if (recips.includes(sa.dev)) { onlineDevs.add(sa.dev); try { s.send(msgOut); sa.sent = Math.max(sa.sent || 0, ctr); s.serializeAttachment(sa); } catch {} }
     }
     const offline = recips.filter((d) => !onlineDevs.has(d));
-    if (offline.length) await this.pushTo(offline, { k: 'msg', i: e.id, f: e.dev, ...(e.nt ? { nt: e.nt } : {}) });
+    if (offline.length) await this.pushTo(offline, { k: 'msg', i: e.id, f: e.dev, ...(e.nt ? { nt: e.nt } : {}), ...(e.ep ? { e: e.ep } : {}) });
   }
 
   /** Delete a message record and its index entry, and give its bytes back to the quota. */

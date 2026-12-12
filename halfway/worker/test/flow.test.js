@@ -283,3 +283,147 @@ test('websocket message budget drops floods', async () => {
   for (let i = 0; i < 130; i++) await a.send({ t: 'live', e: { nonce: 'AAAAAAAAAAAAAAAA', ct: 'AAAA' } });
   assert.ok(a.sws.take().some((m) => m.t === 'error' && m.error === 'slow down'));
 });
+
+// ---------- key epochs + device removal ----------
+async function sealEp(keys, space, dev, item, ep, extra = {}) {
+  const id = C.newId();
+  const { iv, ct } = await C.aesEncrypt(keys.msg, C.padJson(item), C.msgAad(space, id, dev.id, ep));
+  const e = { v: 1, id, dev: dev.id, kind: 'durable', nonce: iv, ct, ep, ...extra };
+  e.s = await C.sign(dev.sigPriv, C.envelopeSigInput(space, e));
+  return e;
+}
+
+/** Add another device of person A through a 'device' invite, approved by A. */
+async function addDevice(env, space, A, a) {
+  const inv = C.makeInviteCode();
+  const r = await call(env, '/api/invite', { ...(await signedMember(A, space, 'invite', `${inv.lookup}|device`)), lookup: inv.lookup, type: 'device' });
+  assert.equal(r.status, 200, JSON.stringify(r.body));
+  const D = await C.makeDevice();
+  const mac = await C.inviteMac(inv.secret, inv.lookup, C.joinMacInput(inv.lookup, D.id, D.ecdhPub, D.sigPub));
+  const t = ts();
+  const j = await call(env, '/api/join', { lookup: inv.lookup, dev: { id: D.id, ecdh: D.ecdhPub, sig: D.sigPub }, mac, ts: t, s: await C.sign(D.sigPriv, `hw1|join|${inv.lookup}|${D.id}|${D.ecdhPub}|${D.sigPub}|${mac}|${t}`) }, { 'CF-Connecting-IP': '7.7.7.7' });
+  assert.equal(j.status, 200, JSON.stringify(j.body));
+  assert.equal(j.body.person, 'A');
+  const wrap = { iv: 'AAAAAAAAAAAAAAAA', ct: 'AAAA', mac: 'x' };
+  const ok = await call(env, '/api/approve', { ...(await signedMember(A, space, 'approve', D.id)), target: D.id, wrap });
+  assert.equal(ok.status, 200, JSON.stringify(ok.body));
+  a.sws.take();
+  return D;
+}
+
+test('epoch-tagged envelopes are validated, signed over the tag, forwarded and pushed with it', async () => {
+  const env = await makeEnv();
+  const { space, A, B, a } = await pair(env);
+  const b = await connect(env, space, B);
+  b.sws.take(); a.sws.take();
+  const ep = C.newEpoch(1);
+  assert.ok(C.isEpoch(ep) && C.isEpoch('0') && !C.isEpoch('1') && !C.isEpoch('0.abcdefgh'));
+  const keys1 = await C.deriveKeys(C.makeCoupleKey(), space);
+  const e = await sealEp(keys1, space, A, { id: 'ep1', type: 'tap', ts: 1, body: {} }, ep);
+  await a.send({ t: 'put', e });
+  assert.ok(a.sws.take().some((m) => m.t === 'stored' && m.id === e.id));
+  const got = b.sws.take().find((m) => m.t === 'msg');
+  assert.equal(got.e.ep, ep, 'relay forwards the epoch tag');
+  assert.ok(await C.verify(A.sigPub, got.e.s, C.envelopeSigInput(space, got.e)));
+  const item = C.unpadJson(await C.aesDecrypt(keys1.msg, got.e.nonce, got.e.ct, C.msgAad(space, got.e.id, got.e.dev, got.e.ep)));
+  assert.equal(item.id, 'ep1');
+  // the epoch is bound into the AAD: decrypting as epoch 0 fails
+  await assert.rejects(C.aesDecrypt(keys1.msg, got.e.nonce, got.e.ct, C.msgAad(space, got.e.id, got.e.dev)));
+  // stripping or changing the tag breaks the signature
+  const e2 = await sealEp(keys1, space, A, { id: 'ep2', type: 'tap', ts: 2, body: {} }, ep);
+  const { ep: _drop, ...stripped } = e2;
+  await a.send({ t: 'put', e: stripped });
+  assert.ok(a.sws.take().some((m) => m.t === 'error' && m.error === 'bad signature'));
+  await a.send({ t: 'put', e: { ...e2, ep: C.newEpoch(2) } });
+  assert.ok(a.sws.take().some((m) => m.t === 'error' && m.error === 'bad signature'));
+  // malformed tags are refused before anything is stored
+  for (const bad of ['0', 'x', '1.short', 5, '1.abcdefgh/']) {
+    await a.send({ t: 'put', e: { ...e2, ep: bad } });
+    assert.ok(a.sws.take().some((m) => m.t === 'error' && m.error === 'bad envelope'), `ep ${bad}`);
+  }
+  assert.equal(a.obj.ctx.storage.m.has(`m:${e2.id}`), false);
+  // offline recipient: the push payload carries the tag so the notification worker picks the right key
+  b.sws.close(1000, 'bye');
+  await b.obj.webSocketClose(b.sws);
+  const pushed = [];
+  a.obj.pushTo = async (devs, payload) => { pushed.push({ devs, payload }); };
+  const e3 = await sealEp(keys1, space, A, { id: 'ep3', type: 'tap', ts: 3, body: {} }, ep, { nt: 'A'.repeat(40) });
+  e3.s = await C.sign(A.sigPriv, C.envelopeSigInput(space, e3));
+  await a.send({ t: 'put', e: e3 });
+  assert.equal(pushed.length, 1);
+  assert.deepEqual(pushed[0].devs, [B.id]);
+  assert.equal(pushed[0].payload.e, ep);
+  assert.equal(pushed[0].payload.i, e3.id);
+});
+
+test('removing a device: it is cut off, and a rotated key wrapped to the rest never reaches it', async () => {
+  const env = await makeEnv();
+  const { space, A, B, a, keys } = await pair(env);
+  const A2 = await addDevice(env, space, A, a);
+  const b = await connect(env, space, B);
+  const a2 = await connect(env, space, A2);
+  b.sws.take(); a2.sws.take(); a.sws.take();
+  // something queued for the laptop before removal is dropped with it
+  b.sws.close(1000, 'x'); await b.obj.webSocketClose(b.sws);
+  a2.sws.close(1000, 'x'); await a2.obj.webSocketClose(a2.sws);
+  const pre = await seal(keys, space, A, { id: 'pre', type: 'tap', ts: 1, body: {} });
+  await a.send({ t: 'put', e: pre });
+  const st = a.obj.ctx.storage;
+  assert.ok([...st.m.keys()].some((k) => k.startsWith(`q:${A2.id}:`)));
+  const a2b = await connect(env, space, A2);
+  a2b.sws.take();
+
+  await a.send({ t: 'remove-dev', target: A2.id });
+  assert.equal(a2b.sws.closed?.code, 4003, 'removed device is disconnected');
+  assert.ok(!st.m.get('meta').members[A2.id]);
+  assert.equal([...st.m.keys()].filter((k) => k.startsWith(`q:${A2.id}:`)).length, 0, 'its queue is dropped');
+  assert.ok(a.sws.take().some((m) => m.t === 'members' && !m.members[A2.id]));
+
+  // rotate: new key wrapped per remaining device, sent under the old key, addressed to them
+  const ep = C.newEpoch(1);
+  const ck1 = C.makeCoupleKey();
+  const allKeys = { 0: 'old', [ep]: C.b64u(ck1) };
+  const wraps = { [B.id]: await C.wrapFor(A.ecdhPriv, B.ecdhPub, space, C.rekeyTarget(ep, B.id), { space, ep, keys: allKeys }) };
+  const rk = await seal(keys, space, A, { id: 'rk', type: 'rekey', ts: 2, body: { ep, wraps, removed: A2.id } }, { to: [B.id, A2.id] });
+  await a.send({ t: 'put', e: rk });
+  assert.ok(a.sws.take().some((m) => m.t === 'stored' && m.id === rk.id));
+  assert.equal([...st.m.keys()].filter((k) => k.startsWith(`q:${A2.id}:`)).length, 0, 'removed device is never a recipient, even if addressed');
+  const b2 = await connect(env, space, B);
+  const msgs = b2.sws.take().filter((m) => m.t === 'msg');
+  const rkGot = msgs.find((m) => m.e.id === rk.id);
+  assert.ok(rkGot, 'B receives the rekey item');
+  const body = C.unpadJson(await C.aesDecrypt(keys.msg, rkGot.e.nonce, rkGot.e.ct, C.msgAad(space, rk.id, A.id))).body;
+  const p = await C.unwrapFrom(B.ecdhPriv, A.ecdhPub, space, C.rekeyTarget(ep, B.id), body.wraps[B.id]);
+  assert.deepEqual(C.unb64u(p.keys[ep]), ck1);
+  // even holding the old key and the item, the removed device can't open a wrap meant for B
+  await assert.rejects(C.unwrapFrom(A2.ecdhPriv, A.ecdhPub, space, C.rekeyTarget(ep, A2.id), body.wraps[B.id]));
+  await assert.rejects(C.unwrapFrom(A2.ecdhPriv, A.ecdhPub, space, C.rekeyTarget(ep, B.id), body.wraps[B.id]));
+  // a wrap can't be replayed as a pairing wrap or for another epoch
+  await assert.rejects(C.unwrapFrom(B.ecdhPriv, A.ecdhPub, space, B.id, body.wraps[B.id]));
+  await assert.rejects(C.unwrapFrom(B.ecdhPriv, A.ecdhPub, space, C.rekeyTarget(C.newEpoch(1), B.id), body.wraps[B.id]));
+
+  // traffic under the new epoch flows to B; the removed device can't connect at all
+  const keys1 = await C.deriveKeys(ck1, space);
+  const e = await sealEp(keys1, space, A, { id: 'after', type: 'note', ts: 3, body: { text: 'hi' } }, ep);
+  await a.send({ t: 'put', e });
+  const live = b2.sws.take().find((m) => m.t === 'msg' && m.e.id === e.id);
+  assert.equal(C.unpadJson(await C.aesDecrypt(keys1.msg, live.e.nonce, live.e.ct, C.msgAad(space, e.id, A.id, ep))).body.text, 'hi');
+  await assert.rejects(C.aesDecrypt(keys.msg, live.e.nonce, live.e.ct, C.msgAad(space, e.id, A.id, ep)), 'old key cannot read new-epoch items');
+  const r = await worker.fetch(new Request(`${ORIGIN}/api/ws?space=${space}&dev=${A2.id}`, { headers: { Upgrade: 'websocket', Origin: ORIGIN } }), env);
+  assert.equal(r.status, 403);
+  // and a member can't remove itself or a non-member
+  await a.send({ t: 'remove-dev', target: A.id });
+  assert.ok(st.m.get('meta').members[A.id]);
+});
+
+test('device keys: non-extractable working copies, PKCS#8 copy restores the same identity', async () => {
+  const D = await C.makeDevice();
+  assert.equal(D.sigPriv.extractable, false);
+  assert.equal(D.ecdhPriv.extractable, false);
+  const again = await C.importDevicePriv(D.pk8);
+  const s = await C.sign(again.sig, 'hello');
+  assert.ok(await C.verify(D.sigPub, s, 'hello'));
+  const X = await C.makeDevice();
+  const w = await C.wrapFor(X.ecdhPriv, D.ecdhPub, 'sp', 't', { k: 1 });
+  assert.deepEqual(await C.unwrapFrom(again.ecdh, X.ecdhPub, 'sp', 't', w), { k: 1 });
+});

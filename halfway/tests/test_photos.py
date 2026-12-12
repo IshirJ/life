@@ -38,11 +38,13 @@ LIB = 'input[type=file][multiple]'
 CAM = 'input[type=file][capture]'
 GRID_TILES = '.ph-grid .ph-tile'
 
-# Read a stored blob straight from IndexedDB (test-only; the app itself never does this from a feature).
+# Read a stored blob through the sync layer (test-only; blobs are encrypted at rest, so the raw IndexedDB
+# record holds only ciphertext; the app itself never does this from a feature).
 READ_BLOB = """async (f) => {
-  const d = await new Promise((res, rej) => { const r = indexedDB.open('halfway'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
-  const rec = await new Promise((res) => { const r = d.transaction('blobs').objectStore('blobs').get(f); r.onsuccess = () => res(r.result); });
-  if (!rec) return null;
+  const sync = await import('/js/core/sync.js');
+  const blob = await sync.fileBlob(f);
+  if (!blob) return null;
+  const rec = { blob };
   const u8 = new Uint8Array(await rec.blob.arrayBuffer());
   const has = (s) => { const n = [...s].map((c) => c.charCodeAt(0)); outer: for (let i = 0; i + n.length <= u8.length; i++) { for (let j = 0; j < n.length; j++) if (u8[i + j] !== n[j]) continue outer; return true; } return false; };
   let app1 = false; for (let i = 2; i + 1 < u8.length && i < 64; i++) if (u8[i] === 0xFF && u8[i + 1] === 0xE1) app1 = true;

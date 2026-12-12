@@ -36,7 +36,7 @@ Import helpers only from `../core/ui.js` (or use `api.ui`) and `../core/api.js` 
 | `api.openSettings()` | open the settings sheet |
 | `api.onCleanup(fn)` | run on unmount |
 
-Item types already used by core: `field, del, ctl, chunk, file`. Pick your own clear type names (e.g. `stroke`, `drawing`, `photo`, `answer`).
+Item types already used by core: `field, del, ctl, chunk, file, member, rekey`. Pick your own clear type names (e.g. `stroke`, `drawing`, `photo`, `answer`).
 
 ## Hard rules (security + design)
 

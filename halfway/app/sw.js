@@ -4,7 +4,7 @@ const SHELL = [
   '/', '/index.html', '/manifest.webmanifest', '/css/app.css',
   '/fonts/geist.woff2', '/fonts/instrument-serif.woff2', '/fonts/instrument-serif-italic.woff2',
   '/icons/icon-192.png', '/icons/apple-touch-icon.png',
-  '/js/app.js', '/js/core/api.js', '/js/core/crypto.js', '/js/core/db.js', '/js/core/icons.js', '/js/core/sync.js', '/js/core/ui.js', '/js/core/words.js',
+  '/js/app.js', '/js/core/api.js', '/js/core/crypto.js', '/js/core/db.js', '/js/core/icons.js', '/js/core/store.js', '/js/core/sync.js', '/js/core/ui.js', '/js/core/words.js',
   '/css/us.css', '/css/draw.css', '/css/photos.css', '/css/together.css', '/css/letters.css',
   '/js/features/data/questions.js', '/js/features/data/thisorthat.js', '/js/features/data/cities.js',
   '/js/features/us.js', '/js/features/draw.js', '/js/features/photos.js', '/js/features/together.js', '/js/features/letters.js',
@@ -40,15 +40,23 @@ async function noticeText(p) {
   if (p.k !== 'msg' || !p.nt) return fallback;
   try {
     const d = await idb();
-    const key = await get(d, 'kv', 'ntKey');
+    // Notice keys exist only while the app is unlocked (removed on lock), so a locked phone shows the generic text.
+    const cur = await get(d, 'kv', 'ntKey');
+    const byEp = (await get(d, 'kv', 'ntKeys')) || {};
+    const key = byEp[p.e || '0'] || cur;
     const members = (await get(d, 'kv', 'members')) || {};
     if (!key) return fallback;
     const iv = unb64u(p.nt.slice(0, 16));
     const ct = unb64u(p.nt.slice(16));
     const n = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv, additionalData: new TextEncoder().encode(`nt|${p.i}`) }, key, ct)));
     const person = members[p.f];
-    const prof = person ? (await get(d, 'items', `f:profile.${person}`))?.body?.v : null;
-    const name = prof?.name || 'Your person';
+    let name = 'Your person';
+    try {
+      // Local items are encrypted at rest; the app keeps the two first names under the notice key for this.
+      const w = await get(d, 'kv', 'ntNames');
+      const names = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64u(w.iv), additionalData: new TextEncoder().encode('nt-names') }, cur, unb64u(w.ct))));
+      if (person && typeof names[person] === 'string' && names[person]) name = names[person];
+    } catch { /* keep the generic name */ }
     return { title: 'Halfway', body: `${name} ${String(n.text).slice(0, 120)}`, tag: n.type === 'tap' ? 'tap' : undefined };
   } catch { return fallback; }
 }

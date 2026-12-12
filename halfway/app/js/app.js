@@ -253,7 +253,7 @@ async function openSettings() {
     row('shield', 'Safety code', sync.needsVerify() ? 'Not checked yet' : 'Checked', () => { close(); safetyScreen(); }),
     el('div.cap', { text: 'Devices', style: { marginTop: '8px' } }),
     ...members.map(([id, m]) => el('div.card.row', {}, icon('device'), el('div.spacer', {}, el('div', { text: `${m.person === me ? 'Yours' : 'Partner\'s'}${id === sync.S.session.dev ? ' · this device' : ''}`, style: { fontWeight: '600' } }), el('div.cap', { text: `Added ${new Date(m.added || Date.now()).toLocaleDateString()}` })),
-      id !== sync.S.session.dev ? el('button.btn.sm.ghost.danger', { onclick: async () => { if (await confirm('Remove this device?', 'It will stop receiving anything. Use this for a lost phone.', 'Remove', true)) { sync.removeDevice(id); toast('Removed'); close(); } } }, 'Remove') : null)),
+      id !== sync.S.session.dev ? el('button.btn.sm.ghost.danger', { onclick: async () => { if (await confirm('Remove this device?', 'It will stop receiving anything. Use this for a lost phone.', 'Remove', true)) { const ok = await sync.removeDevice(id).catch((e) => { console.warn(e); return false; }); toast(ok ? 'Removed. New keys sent to your other devices.' : 'You\'re offline. Try again when connected.', { error: !ok }); if (ok) close(); } } }, 'Remove') : null)),
     row('device', 'Add another of my devices', 'Laptop or iPad', () => { close(); inviteScreen('device'); }),
     row('refresh', 'Partner got a new phone', 'Let it back in and re-send your shared history to it', () => { close(); inviteScreen('restore'); }),
     el('div.cap', { text: 'Storage and backup', style: { marginTop: '8px' } }),
