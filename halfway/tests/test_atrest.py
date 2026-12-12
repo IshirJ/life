@@ -106,14 +106,14 @@ def press_pin(page, pin):
 def main():
     with paired() as (pa, pb, errors):
         # ---- content from Maya: a sticky note and a photo ----
-        pb.get_by_role('button', name='Leave one for Ishir').click()
+        pb.get_by_role('button', name='Leave one').click()
         pb.locator('.sheet textarea').fill(NOTE)
         pb.get_by_role('button', name='Pin it').click()
         pa.locator('.note-text', has_text=NOTE).wait_for(timeout=10000)
         f = pb.evaluate(PUT_PHOTO)
         poll(pa, HAS_SOI, f, 20)
         names = pa.evaluate(NAMES)
-        assert names == {'A': 'Ishir', 'B': 'Maya'}, names
+        assert names == {'A': 'Guppy', 'B': 'Muffy'}, names
         print('ok note + photo arrived; notice names readable with the notice key while unlocked:', names)
 
         # Even without a PIN, records are encrypted (under the non-extractable vault key).
@@ -170,7 +170,7 @@ def main():
         print('ok unlocked: note and photo render, sync continues')
 
         # ---- lockNow drops keys; notification keys go, so pushes fall back to generic text ----
-        assert pa.evaluate(NAMES) == {'A': 'Ishir', 'B': 'Maya'}
+        assert pa.evaluate(NAMES) == {'A': 'Guppy', 'B': 'Muffy'}
         st = pa.evaluate("""async () => { const s = await import('/js/core/sync.js'); const st = await import('/js/core/store.js'); await s.lockNow();
             return { keys: !!s.S.keys, vault: !!s.S.vault, ck: !!s.S.coupleKey, pin: !!s.S.pinKey, dev: !!s.S.dev, store: st.ready(), eps: s.S.epKeys.size, list: (await s.list('field')).length }; }""")
         assert st == {'keys': False, 'vault': False, 'ck': False, 'pin': False, 'dev': False, 'store': False, 'eps': 0, 'list': 0}, st
@@ -182,7 +182,7 @@ def main():
         pa.get_by_text('Enter your PIN').wait_for(timeout=10000)
         press_pin(pa, PIN)
         pa.locator('.note-text', has_text='8pm').wait_for(timeout=15000)
-        assert pa.evaluate(NAMES) == {'A': 'Ishir', 'B': 'Maya'}
+        assert pa.evaluate(NAMES) == {'A': 'Guppy', 'B': 'Muffy'}
 
         # ---- turning the lock off keeps data readable and keeps it encrypted ----
         pa.locator('.icon-btn[aria-label=Settings]').click()

@@ -25,7 +25,7 @@ def status(pg, sub):
 
 with paired() as (pa, pb, errors):
     hub(pa); hub(pb)
-    assert pa.locator('.tg-entry').first.get_attribute('data-id') == 'quiz'
+    assert pa.locator('.tg-entry').nth(1).get_attribute('data-id') == 'quiz'
     assert status(pa, 'quiz') == 'Not started', status(pa, 'quiz')
     shot(pa, 'hub_empty')
     # quiz status reads the partner's quiz items (quiz.js is built separately; seed one item directly)

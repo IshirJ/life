@@ -100,8 +100,8 @@ async function writeNoticeKeys() {
 }
 async function writeNoticeNames() {
   if (!S.keys) return;
-  const names = {};
-  for (const p of ['A', 'B']) { const v = await field(`profile.${p}`); if (typeof v?.name === 'string') names[p] = v.name.slice(0, 40); }
+  // Fixed names, as in the app: A is Guppy, B is Muffy (each phone calls the other by these).
+  const names = { A: 'Guppy', B: 'Muffy' };
   await db.kvSet('ntNames', await C.aesEncrypt(S.keys.nt, C.utf8(JSON.stringify(names)), 'nt-names'));
 }
 async function saveSession() { await db.kvSet('session', S.session); await db.kvSet('members', memberPersons()); }
@@ -417,6 +417,8 @@ export async function flushOutbox() {
 }
 export const pendingCount = () => db.count('outbox');
 
+// Where tapping the notification opens (a #route inside the app).
+const NOTICE_ROUTE = { tap: 'us', photo: 'photos', drawing: 'photos', note: 'us', mood: 'us', letter: 'letters', voice: 'letters', hold: 'draw/touch', plan: 'plans', quiz: 'quiz', tot: 'together/tot', ttt: 'together/ttt', tttnew: 'together/ttt', answer: 'together/daily', bucket: 'together/bucket' };
 const DEFAULT_NOTICE = { tap: 'is thinking of you', photo: 'sent a photo', stroke: null, drawing: 'saved a drawing', mood: 'updated their mood', note: 'left you a note', letter: 'wrote you a letter', voice: 'sent a voice note', answer: 'answered today\'s question', goodnight: 'said goodnight', goodmorning: 'said good morning', move: 'made a move', bucket: 'added to the bucket list', reaction: null, field: null };
 
 /** Create, store and send a durable item. Returns the stored item. */
@@ -425,7 +427,8 @@ export async function putItem(type, body, opts = {}) {
   const item = { id: opts.id || C.newId(), type, ts: opts.ts || now(), person: me(), dev: S.session.dev, body, ...(opts.ref ? { ref: opts.ref } : {}) };
   await applyItem(item, true);
   const noticeText = opts.notice !== undefined ? opts.notice : DEFAULT_NOTICE[type];
-  const e = await sealItem(item, { to: opts.to, notice: noticeText ? { type, text: noticeText } : null });
+  const url = typeof opts.url === 'string' ? opts.url.slice(0, 80) : (NOTICE_ROUTE[type] || 'us');
+  const e = await sealItem(item, { to: opts.to, notice: noticeText ? { type, text: String(noticeText).slice(0, 160), url } : null });
   await enqueue(e);
   return item;
 }

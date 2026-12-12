@@ -239,7 +239,14 @@ export default {
     const touchTitle = el('div.title-serif.center.touch-title', {});
     const touchSub = el('p.muted.center.touch-sub', {});
     const touchAction = el('button.btn.sm', { onclick: () => api.nav('us'), hidden: true }, icon('heart', 'sm'), 'Send a tap from Us');
-    const touchView = el('div.touch-body', { hidden: true }, touchPad, el('div.touch-text', {}, touchTitle, touchSub, touchAction));
+    const touchFx = el('div.touch-fx', { 'aria-hidden': 'true' });
+    const touchClock = el('div.touch-clock', { hidden: true });
+    const touchBest = el('p.meta.touch-best');
+    let micOn = (() => { try { return localStorage.getItem('hw.holdmic') !== '0'; } catch { return true; } })();
+    const micBtn = el('button.chip.touch-mic', { onclick: () => { micOn = !micOn; try { localStorage.setItem('hw.holdmic', micOn ? '1' : '0'); } catch {} paintMic(); if (!micOn) dropStream(); } });
+    const recDot = el('span.touch-rec', { hidden: true }, el('i'), 'Recording');
+    const listen = el('div.touch-listen', { hidden: true });
+    const touchView = el('div.touch-body', { hidden: true }, touchFx, touchClock, touchPad, el('div.touch-text', {}, touchTitle, touchSub, touchAction, recDot), touchBest, micBtn, listen);
 
     root.append(drawView, touchView);
 
@@ -261,6 +268,7 @@ export default {
       segTouch.classList.toggle('on', m === 'touch'); segTouch.setAttribute('aria-selected', String(m === 'touch'));
       drawView.hidden = m !== 'draw';
       touchView.hidden = m !== 'touch';
+      if (m !== 'touch' && typeof dropStream === 'function') dropStream();
       if (m === 'draw') layout(); else { releaseTouch(); renderTouch(); }
     }
 
@@ -362,6 +370,7 @@ export default {
       sortStrokes();
       live.clear();
       renderCommitted();
+      maybeArchive();
     }
     function addCommitted(s) {
       if (strokes.some((x) => x.id === s.id)) return;
@@ -570,31 +579,59 @@ export default {
       hint.hidden = false;
       await api.fields.set('draw.canvas', c);
     }
+    async function renderBlob(list) {
+      const c = document.createElement('canvas');
+      c.width = EXPORT_W; c.height = EXPORT_H;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = THEME.paper;
+      ctx.fillRect(0, 0, EXPORT_W, EXPORT_H);
+      if (bgImg) drawCover(ctx, bgImg, EXPORT_W, EXPORT_H);
+      const ink = document.createElement('canvas');
+      ink.width = EXPORT_W; ink.height = EXPORT_H;
+      const ictx = ink.getContext('2d');
+      for (const s of list) drawStroke(ictx, s, EXPORT_W, EXPORT_H);
+      ctx.drawImage(ink, 0, 0);
+      const blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.9));
+      if (!blob) throw new Error('encode');
+      return blob;
+    }
+    const span = (list) => ({ from: list[0].ts, to: list[list.length - 1].ts });
     async function save() {
       if (!strokes.length) { toast('Draw something first'); return; }
       saveBtn.disabled = true;
       try {
-        const c = document.createElement('canvas');
-        c.width = EXPORT_W; c.height = EXPORT_H;
-        const ctx = c.getContext('2d');
-        ctx.fillStyle = THEME.paper;
-        ctx.fillRect(0, 0, EXPORT_W, EXPORT_H);
-        if (bgImg) drawCover(ctx, bgImg, EXPORT_W, EXPORT_H);
-        const ink = document.createElement('canvas');
-        ink.width = EXPORT_W; ink.height = EXPORT_H;
-        const ictx = ink.getContext('2d');
-        for (const s of strokes) drawStroke(ictx, s, EXPORT_W, EXPORT_H);
-        ctx.drawImage(ink, 0, 0);
-        const blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.9));
-        if (!blob) throw new Error('encode');
+        const blob = await renderBlob(strokes);
         const f = await api.files.put(blob, { kind: 'drawing' });
-        await api.items.put('drawing', { f, w: EXPORT_W, h: EXPORT_H }, { notice: 'saved a drawing' });
+        await api.items.put('drawing', { f, w: EXPORT_W, h: EXPORT_H, cid, ...span(strokes) }, { notice: 'saved your drawing to the gallery', url: 'photos' });
         haptic();
         toast('Saved to the gallery');
       } catch (e) {
         console.warn('save failed', e);
         toast('Could not save the drawing', { error: true });
       } finally { saveBtn.disabled = false; }
+    }
+    // A canvas keeps going for 24 hours from its first line. After that it is saved to the gallery
+    // with its date and time, and a fresh canvas starts. Whichever phone opens Draw first does it.
+    const ARCHIVE_MS = 24 * 3600_000;
+    let archiving = false;
+    async function maybeArchive() {
+      if (photoF || archiving || !strokes.length || Date.now() - strokes[0].ts < ARCHIVE_MS) return;
+      archiving = true;
+      try {
+        const done = (await api.items.list('drawing')).some((d) => d.body?.cid === cid && d.body?.auto);
+        if (!done) {
+          const list = strokes.slice();
+          const blob = await renderBlob(list);
+          const f = await api.files.put(blob, { kind: 'drawing' });
+          await api.items.put('drawing', { f, w: EXPORT_W, h: EXPORT_H, cid, auto: true, ...span(list) }, { notice: null });
+        }
+        if (destroyed) return;
+        const c = `c-${newId()}`;
+        cid = c; mine = null; strokes = []; committedSids.clear(); live.clear();
+        renderCommitted(); hint.hidden = false; syncTools();
+        await api.fields.set('draw.canvas', c);
+        toast('Yesterday\'s canvas is saved in Photos');
+      } catch (e) { console.warn('archive', e); } finally { archiving = false; }
     }
 
     // ----- touch mode -----
@@ -606,6 +643,7 @@ export default {
       try { touchPad.setPointerCapture(e.pointerId); } catch {}
       holding = true;
       haptic();
+      ensureStream();
       sendTouch(true);
       touchTimer = every(() => sendTouch(true), TOUCH_SEND_MS);
       renderTouch();
@@ -663,13 +701,138 @@ export default {
         touchTitle.textContent = 'Hold your thumb on the circle';
         touchSub.textContent = `When ${n} does the same, it glows.`;
       }
-      if (both && !wasBoth) haptic();
+      if (both && !wasBoth) { haptic(); startBoth(); }
+      if (!both && wasBoth) endBoth();
       wasBoth = both;
     }
 
+    // ----- holding together: it grows, fills with hearts and sparkles, keeps a record, and records voices -----
+    const fmtHold = (ms) => { const t = Math.floor(ms / 1000); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`; };
+    let bothStart = 0, growRaf = 0, nextFx = 0, lastMark = 0;
+    const SHAPES = ['heart', 'spark', 'heart', 'dot'];
+    function puff(t) {
+      const p = document.createElement('span');
+      const k = SHAPES[Math.floor(Math.random() * SHAPES.length)];
+      p.className = `fx fx-${k}`;
+      const r = touchPad.getBoundingClientRect(), v = touchView.getBoundingClientRect();
+      const a = Math.random() * Math.PI * 2, rad = r.width * (0.3 + Math.random() * 0.25);
+      p.style.left = `${r.left - v.left + r.width / 2 + Math.cos(a) * rad}px`;
+      p.style.top = `${r.top - v.top + r.height / 2 + Math.sin(a) * rad}px`;
+      p.style.setProperty('--dx', `${(Math.random() - 0.5) * 120}px`);
+      p.style.setProperty('--s', String(0.6 + Math.random() * 0.8 + Math.min(1, t / 60)));
+      p.style.animationDuration = `${1.8 + Math.random() * 1.6}s`;
+      p.addEventListener('animationend', () => p.remove(), { once: true });
+      touchFx.appendChild(p);
+    }
+    function growLoop() {
+      const ms = Date.now() - bothStart, t = ms / 1000;
+      touchPad.style.setProperty('--grow', String(1 + Math.min(0.2, t / 50)));
+      touchView.style.setProperty('--heat', String(Math.min(1, t / 40)));
+      touchClock.textContent = fmtHold(ms);
+      const now = performance.now();
+      if (now > nextFx && touchFx.childElementCount < 60) { puff(t); nextFx = now + Math.max(70, 520 - t * 18); }
+      if (Math.floor(t / 10) > lastMark) { lastMark = Math.floor(t / 10); haptic(); }
+      growRaf = requestAnimationFrame(growLoop);
+    }
+    function startBoth() {
+      bothStart = Date.now(); lastMark = 0; nextFx = 0;
+      touchClock.hidden = false;
+      cancelAnimationFrame(growRaf); growRaf = requestAnimationFrame(growLoop);
+      startRec();
+    }
+    async function endBoth() {
+      cancelAnimationFrame(growRaf);
+      const ms = bothStart ? Date.now() - bothStart : 0;
+      bothStart = 0;
+      touchPad.style.setProperty('--grow', '1');
+      touchView.style.setProperty('--heat', '0');
+      setTimeout(() => { if (!bothStart) touchClock.hidden = true; }, 2500);
+      stopRec();
+      if (ms < 2000) return;
+      const prev = await bestHold();
+      try { await api.items.put('hold', { ms: Math.min(ms, 6 * 3600_000) }, { notice: null }); } catch {}
+      if (ms > (prev?.ms || 0)) toast(`Longest hold yet: ${fmtHold(ms)}`);
+      paintBest();
+    }
+    async function bestHold() {
+      const list = (await api.items.list('hold')).filter((h) => Number.isFinite(h.body?.ms) && h.body.ms > 0 && h.body.ms < 6 * 3600_000);
+      return list.reduce((b, h) => (!b || h.body.ms > b.ms ? { ms: h.body.ms, ts: h.ts } : b), null);
+    }
+    async function paintBest() {
+      const b = await bestHold();
+      touchBest.textContent = b ? `Longest together: ${fmtHold(b.ms)} · ${new Date(b.ts).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}` : 'Hold on together. The longer you do, the bigger it gets.';
+    }
+    api.items.on('hold', () => paintBest());
+
+    // Voice: while both thumbs are down, each phone records its side and sends it when you let go.
+    let stream = null, rec = null, chunks = [], recAt = 0, recCap = 0;
+    function paintMic() { micBtn.replaceChildren(icon('mic', 'sm'), micOn ? 'Voices on while holding' : 'Voices off'); micBtn.classList.toggle('on', micOn); }
+    async function ensureStream() {
+      if (!micOn || stream || !navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') return;
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); if (bothStart && !rec) startRec(); }
+      catch { micOn = false; paintMic(); toast('Microphone is off for Halfway. Turn it on in Settings to send voices.'); }
+    }
+    function dropStream() { if (rec) stopRec(); if (stream) { for (const t of stream.getTracks()) t.stop(); stream = null; } }
+    const pickMime = () => { for (const m of ['audio/mp4', 'audio/webm;codecs=opus']) if (MediaRecorder.isTypeSupported?.(m)) return m; return ''; };
+    function startRec() {
+      if (!micOn || !stream || rec) return;
+      const mime = pickMime();
+      try { rec = new MediaRecorder(stream, mime ? { mimeType: mime, audioBitsPerSecond: 64000 } : undefined); } catch { rec = null; return; }
+      chunks = []; recAt = Date.now();
+      rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+      const r = rec;
+      rec.onstop = () => sendVoice(r, chunks.slice(), (Date.now() - recAt) / 1000);
+      rec.start(1000);
+      recDot.hidden = false;
+      recCap = setTimeout(() => stopRec(), 180_000);
+    }
+    function stopRec() {
+      clearTimeout(recCap);
+      recDot.hidden = true;
+      if (rec && rec.state !== 'inactive') { try { rec.stop(); } catch {} }
+      rec = null;
+    }
+    async function sendVoice(r, parts, dur) {
+      if (dur < 1.5 || !parts.length) return;
+      const blob = new Blob(parts, { type: (r.mimeType || 'audio/mp4').split(';')[0] });
+      if (blob.size > 8_000_000) return;
+      try {
+        const f = await api.files.put(blob, { kind: 'voice' });
+        await api.items.put('voice', { f, dur: Math.round(dur * 10) / 10, mime: blob.type.slice(0, 60), hold: true }, { notice: `held your thumb and left you a ${Math.round(dur)} s voice note`, url: 'draw/touch' });
+        toast('Your voice is on its way');
+      } catch (e) { console.warn('voice', e); }
+    }
+    // Listen: the newest voice from them, played only when you tap.
+    const heardKey = 'hw.heard';
+    const heard = () => { try { return new Set(JSON.parse(localStorage.getItem(heardKey) || '[]')); } catch { return new Set(); } };
+    let player = null;
+    async function paintListen() {
+      const v = (await api.items.list('voice')).filter((x) => x.person !== me && x.body?.hold && typeof x.body.f === 'string').sort((a, b) => b.ts - a.ts)[0];
+      if (!v) { listen.hidden = true; return; }
+      const fresh = !heard().has(v.id);
+      listen.hidden = false;
+      const btn = el('button.btn.primary.sm', { onclick: async () => {
+        const url = await api.files.url(v.body.f);
+        if (!url) { toast('Still arriving. Try again in a moment.'); return; }
+        player?.pause();
+        player = new Audio(url);
+        player.play().catch(() => toast('Could not play it', { error: true }));
+        const h = heard(); h.add(v.id); try { localStorage.setItem(heardKey, JSON.stringify([...h].slice(-100))); } catch {}
+        paintListen();
+      } }, icon('play', 'sm'), fresh ? 'Listen' : 'Play again');
+      listen.replaceChildren(
+        el('div', {}, el('div.touch-listen-t', { text: fresh ? `${partnerName()} left you a voice` : `${partnerName()}'s last voice` }),
+          el('div.meta', { text: `${Math.round(v.body.dur || 0)} s · ${new Date(v.ts).toLocaleString(undefined, { weekday: 'short', hour: 'numeric', minute: '2-digit' })}` })),
+        btn);
+      listen.classList.toggle('fresh', fresh);
+    }
+    api.items.on('voice', () => paintListen());
+    api.onCleanup(() => { player?.pause(); dropStream(); cancelAnimationFrame(growRaf); });
+    paintMic(); paintBest(); paintListen();
+
     // ----- boot -----
     syncTools();
-    setMode('draw');
+    setMode(sub === 'touch' ? 'touch' : 'draw');
     await initCanvasId();
     if (destroyed) return {};
     await loadCanvas();

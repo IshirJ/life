@@ -89,3 +89,25 @@
   .touch-text { align-items: flex-start; }
   .touch-text .center, .touch-text.center, .touch-title, .touch-sub { text-align: left; }
 }
+.touch-body.both .touch-title { font: 400 44px/1.1 var(--script); color: var(--accent); }
+
+/* ---------- holding together ---------- */
+.touch-body { position: relative; }
+.touch-pad.both { transform: scale(var(--grow, 1)); transition: transform 600ms var(--ease); }
+.touch-pad.both .touch-glow { box-shadow: 0 0 calc(60px + 80px * var(--heat, 0)) calc(26px + 30px * var(--heat, 0)) var(--accent-soft); }
+.touch-fx { position: absolute; inset: 0; pointer-events: none; overflow: visible; z-index: 3; }
+.fx { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; transform: scale(var(--s, 1)); animation: fx-rise 2.4s var(--ease) forwards; }
+.fx-heart { background: var(--accent); clip-path: path('M7 13 C 2 9, 0 6, 0 4 A 3.5 3.5 0 0 1 7 2.6 A 3.5 3.5 0 0 1 14 4 C 14 6, 12 9, 7 13 Z'); }
+.fx-spark { background: color-mix(in srgb, var(--accent) 55%, #fff); clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%); }
+.fx-dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--accent); opacity: 0.7; }
+@keyframes fx-rise { 0% { opacity: 0; transform: translate(0, 0) scale(calc(var(--s, 1) * 0.3)) rotate(0); } 15% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx, 0), -180px) scale(var(--s, 1)) rotate(40deg); } }
+.touch-clock { font: 650 44px/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -0.03em; color: var(--accent); margin-bottom: 26px; position: relative; z-index: 4; animation: fade-in 300ms var(--ease); }
+.touch-best { text-align: center; margin: -8px 0 0; }
+.touch-mic { gap: 6px; }
+.touch-rec { display: inline-flex; align-items: center; gap: 6px; font: 600 13px/1 var(--sans); color: var(--accent); margin-top: 6px; }
+.touch-rec i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: rec-blink 1s ease-in-out infinite; }
+@keyframes rec-blink { 50% { opacity: 0.25; } }
+.touch-listen { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; max-width: 380px; padding: 14px 16px; border-radius: 22px; background: var(--raised); border: 1px solid var(--line); }
+.touch-listen.fresh { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.touch-listen-t { font: 650 16px/1.25 var(--sans); }
+@media (prefers-reduced-motion: reduce) { .fx { display: none; } }

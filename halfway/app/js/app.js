@@ -48,7 +48,11 @@ setInterval(() => { if (document.visibilityState === 'visible') checkForUpdate()
 
 // ---------- boot ----------
 async function boot() {
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(() => {});
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(() => {});
+    // A tapped notification sends its section here; the hash router takes it from there.
+    navigator.serviceWorker.addEventListener('message', (e) => { const r = e.data && e.data.nav; if (typeof r === 'string' && /^[a-z]+(\/[A-Za-z0-9:_-]+)?$/.test(r)) location.hash = r; });
+  }
   loadedVersion = await fetchVersion();
   navigator.storage?.persist?.().catch(() => {});
   const s = await sync.load();
@@ -207,17 +211,46 @@ async function shell() {
   statusEl = el('div.status-strip', { hidden: true });
   const tabs = FEATURES.filter((f) => !f.hidden);
   const ind = el('span.dock-ind', { 'aria-hidden': 'true' });
-  dock = el('nav.dock', { 'aria-label': 'Sections' }, ind, tabs.map((f) => el('button', { dataset: { id: f.id }, onclick: () => go(f.id), 'aria-label': f.title }, icon(f.icon), el('span', { text: f.title }))));
+  dock = el('nav.dock', { 'aria-label': 'Sections' }, ind, tabs.map((f) => el('button', { dataset: { id: f.id }, onclick: () => { if (dockDragged) { dockDragged = false; return; } go(f.id); }, 'aria-label': f.title }, icon(f.icon), el('span', { text: f.title }))));
   const bg = el('div.bg-glaze', { 'aria-hidden': 'true' }, el('span.g1'), el('span.g2'), el('span.g3'));
   root.append(bg, statusEl, main, dock);
   const showStatus = (s) => { statusEl.hidden = s === 'online'; clear(statusEl).append(el(`span.dot${s === 'connecting' ? '.sleep' : ''}`), el('span', { text: s === 'connecting' ? 'Connecting…' : 'Offline. Changes send when you\'re back.' })); };
   sync.on('status', showStatus);
   showStatus(sync.S.status);
   enableSwipe(main, tabs);
+  enableDockDrag();
   intro();
   const [tab, ...rest] = (location.hash.slice(1) || 'us').split('/');
   const sub = rest.join('/') || undefined;
   if (FEATURES.some((f) => f.id === tab)) go(tab, sub); else go('us');
+}
+
+/** Drag a finger along the dock: the glass pill follows it, and letting go opens that tab. */
+let dockDragged = false;
+function enableDockDrag() {
+  let sx = 0, on = false, moved = false, last = null;
+  const under = (x) => [...dock.querySelectorAll('button')].find((b) => { const r = b.getBoundingClientRect(); return x >= r.left && x <= r.right; });
+  dock.addEventListener('pointerdown', (e) => { on = true; moved = false; sx = e.clientX; last = null; }, { passive: true });
+  dock.addEventListener('pointermove', (e) => {
+    if (!on) return;
+    if (!moved && Math.abs(e.clientX - sx) < 8) return;
+    moved = true;
+    dock.classList.add('dragging');
+    const b = under(e.clientX);
+    const ind = dock.querySelector('.dock-ind');
+    const dr = dock.getBoundingClientRect();
+    if (ind && b) { const w = b.offsetWidth; ind.style.transform = `translateX(${Math.max(6, Math.min(dr.width - w - 6, e.clientX - dr.left - w / 2))}px)`; }
+    if (b && b !== last) { last = b; haptic(); sfx.tick(); }
+  }, { passive: true });
+  const end = () => {
+    if (!on) return;
+    on = false;
+    dock.classList.remove('dragging');
+    if (moved && last) { dockDragged = true; setTimeout(() => { dockDragged = false; }, 400); go(last.dataset.id); }
+    else if (moved && current) moveIndicator(current.id);
+  };
+  dock.addEventListener('pointerup', end);
+  dock.addEventListener('pointercancel', end);
 }
 
 /** Slide the dock's pill to the active tab. */

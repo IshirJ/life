@@ -15,7 +15,7 @@ URL = 'http://127.0.0.1:8787/'
 def _ctx(p, browser, tz):
     dev = dict(p.devices['iPhone 14'])
     dev.pop('default_browser_type', None)
-    return browser.new_context(**dev, timezone_id=tz, permissions=['clipboard-read', 'clipboard-write'])
+    return browser.new_context(**dev, timezone_id=tz, permissions=['clipboard-read', 'clipboard-write', 'microphone'])
 
 
 def fill_profile(page, name, city):
@@ -27,7 +27,7 @@ def fill_profile(page, name, city):
 def paired(headless=True):
     errors = []
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=headless)
+        browser = p.chromium.launch(headless=headless, args=['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'])
         ca, cb = _ctx(p, browser, 'Asia/Dubai'), _ctx(p, browser, 'Europe/Madrid')
         pa, pb = ca.new_page(), cb.new_page()
         for tag, pg in (('A', pa), ('B', pb)):

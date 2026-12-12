@@ -2,7 +2,7 @@
 // the countdowns (meet-up, both anniversaries, the monthly day, birthday from the quiz) and the ritual.
 import { zoned, isAsleep, TZ } from '../core/api.js';
 import { answers } from './quiz.js';
-import { upcoming, when, timeOnly } from './plans.js';
+import { upcoming, onDay, dayKey, when, clock } from './plans.js';
 
 const MOODS = ['Missing you', 'In class', 'At work', 'Out with friends', 'Tired', 'Happy', 'Busy', 'Sleeping'];
 const DAY = 86400000;
@@ -168,6 +168,8 @@ export default {
     // ---------- right now ----------
     const mood = el('section.section.us-mood');
     page.appendChild(mood);
+    // Mood goes out with a notification that says what it is.
+    const setMood = (text) => api.items.put('field', { k: `mood.${M().person}`, v: { text, ts: Date.now() } }, { id: `f:mood.${M().person}`, notice: `is feeling: ${text}`, url: 'us' });
     async function paintMood() {
       const mine = await api.fields.get(`mood.${M().person}`);
       const theirs = await api.fields.get(`mood.${P().person}`);
@@ -179,9 +181,9 @@ export default {
     function moodSheet() {
       const custom = el('input.input', { placeholder: 'Or your own words', maxlength: 80 });
       sheet('Right now', (close) => el('div.stack',
-        el('div.chips', {}, MOODS.map((m) => el('button.chip', { onclick: async () => { await api.fields.set(`mood.${M().person}`, { text: m, ts: Date.now() }); close(); } }, m))),
+        el('div.chips', {}, MOODS.map((m) => el('button.chip', { onclick: async () => { await setMood(m); close(); } }, m))),
         custom,
-        el('button.btn.primary.block', { onclick: async () => { const t = custom.value.trim(); if (!t) return; await api.fields.set(`mood.${M().person}`, { text: t.slice(0, 80), ts: Date.now() }); close(); } }, 'Share')));
+        el('button.btn.primary.block', { onclick: async () => { const t = custom.value.trim(); if (!t) return; await setMood(t.slice(0, 80)); close(); } }, 'Share')));
     }
 
     // ---------- note ----------
@@ -199,7 +201,7 @@ export default {
       const ta = el('textarea.textarea', { maxlength: 280 });
       ta.value = mine?.text || '';
       sheet('Note', (close) => el('div.stack', ta,
-        el('button.btn.primary.block', { onclick: async () => { await api.items.put('field', { k: `note.${M().person}`, v: { text: ta.value.trim().slice(0, 280), ts: Date.now() } }, { id: `f:note.${M().person}`, notice: ta.value.trim() ? 'left you a note' : null }); close(); toast('Pinned'); } }, 'Pin it')));
+        el('button.btn.primary.block', { onclick: async () => { await api.items.put('field', { k: `note.${M().person}`, v: { text: ta.value.trim().slice(0, 280), ts: Date.now() } }, { id: `f:note.${M().person}`, notice: ta.value.trim() ? `left you a note: “${ta.value.trim().slice(0, 90)}”` : null }); close(); toast('Pinned'); } }, 'Pin it')));
     }
 
     // ---------- on this day: photos from this date in earlier months ----------
@@ -225,12 +227,19 @@ export default {
     const plans = el('section.section.us-plans');
     page.appendChild(plans);
     async function paintPlans() {
-      const next = (await upcoming(api)).slice(0, 2);
+      const today = await onDay(api, dayKey(Date.now(), M().tz));
+      const next = today.length ? [] : (await upcoming(api)).slice(0, 1);
+      const line = (p) => {
+        const b = p.body, mine = p.person === M().person;
+        const t = b.d ? 'All day' : clock(b.at, M().tz);
+        return el(`button.plan-mini${mine ? '' : '.theirs'}`, { onclick: () => api.nav('plans') },
+          el('span.plan-mini-who', { text: mine ? 'You' : P().name }),
+          el('span.plan-mini-t', { text: b.title }),
+          el('span.meta', { text: today.length ? t : when(b.at, M().tz) }));
+      };
       refill(plans,
-        el('div.row.between', {}, el('div.kicker', { text: 'Plans' }), el('button.link-btn', { onclick: () => api.nav('plans') }, next.length ? 'See all' : 'Add one')),
-        next.length ? next.map((p) => el('button.plan-mini', { onclick: () => api.nav('plans') },
-          el('span.plan-mini-t', { text: p.body.title }),
-          el('span.meta', { text: paired() ? `${when(p.body.at, M().tz)} · ${P().name} ${timeOnly(p.body.at, P().tz)}` : when(p.body.at, M().tz) }))) : el('p.meta', { text: 'Your next call, date or trip goes here' }));
+        el('div.row.between', {}, el('div.kicker', { text: today.length ? 'Today' : 'Calendar' }), el('button.link-btn', { onclick: () => api.nav('plans') }, 'Open')),
+        today.length ? today.slice(0, 4).map(line) : next.length ? [el('p.meta', { text: 'Nothing on today. Next up:' }), ...next.map(line)] : el('p.meta', { text: `Add what you're up to so ${P().name} can see your day` }));
     }
 
     // ---------- counting ----------
@@ -312,7 +321,8 @@ export default {
     paintAll();
     const timer = setInterval(() => { paintHero(); paintTimes(); }, 15000);
     let sraf = 0;
-    const onScroll = () => { cancelAnimationFrame(sraf); sraf = requestAnimationFrame(() => { const y = Math.min(160, window.scrollY); heroName.style.transform = `translateY(${y * 0.25}px) scale(${1 - y / 900})`; heroName.style.opacity = String(1 - y / 260); }); };
+    // Scrolling fades the whole hero together (name, place, presence) so nothing slides over anything.
+    const onScroll = () => { cancelAnimationFrame(sraf); sraf = requestAnimationFrame(() => { const hero = heroName.parentNode; if (!hero) return; const y = Math.max(0, Math.min(220, window.scrollY)); hero.style.opacity = String(1 - y / 280); hero.style.transform = `scale(${1 - y / 1600})`; }); };
     window.addEventListener('scroll', onScroll, { passive: true });
     api.onCleanup(() => window.removeEventListener('scroll', onScroll));
     api.pairing.on(paintAll);

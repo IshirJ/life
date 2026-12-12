@@ -43,20 +43,40 @@ export function reveal(root) {
   for (const n of root.querySelectorAll('.section, .paper, .reveal')) { if (!n.classList.contains('in')) { n.classList.add('rv'); io.observe(n); } }
 }
 
-/** Opening animation: the monogram blooms, then the app slides up. Once per day, skippable by tapping. */
+/** Opening animation, each time the app opens: the logo blooms on a soft glow with the name under it,
+ *  then flies into the small logo at the top of the page while the glow fades away. Tap to skip. */
 export function intro() {
   try {
-    const today = new Date().toDateString();
-    if (reduced() || localStorage.getItem('hw.intro') === today) return;
-    localStorage.setItem('hw.intro', today);
+    if (reduced() || sessionStorage.getItem('hw.intro')) return;
+    sessionStorage.setItem('hw.intro', '1');
   } catch { return; }
   const o = document.createElement('div');
   o.className = 'intro';
-  const m = document.createElement('div');
-  m.className = 'intro-mark';
-  o.appendChild(m);
+  o.setAttribute('aria-hidden', 'true');
+  const arc = document.createElement('div'); arc.className = 'intro-arc';
+  const m = document.createElement('div'); m.className = 'intro-mark';
+  const w = document.createElement('div'); w.className = 'intro-word'; w.textContent = 'Halfway';
+  o.append(arc, m, w);
   document.body.appendChild(o);
-  const end = () => { o.classList.add('out'); setTimeout(() => o.remove(), 500); };
-  o.addEventListener('pointerdown', end, { once: true });
-  setTimeout(end, 1300);
+  let done = false;
+  const finish = () => { if (done) return; done = true; o.classList.add('out'); setTimeout(() => o.remove(), 560); };
+  const fly = () => {
+    if (done) return;
+    const target = document.querySelector('.logo-mini');
+    const r = target && target.getBoundingClientRect();
+    o.classList.add('fly');
+    if (r && r.width) {
+      const s = r.width / 148;
+      const dx = r.left + r.width / 2 - window.innerWidth / 2;
+      const dy = r.top + r.height / 2 - window.innerHeight / 2;
+      m.style.animation = 'none';
+      m.style.transform = `translate(${dx}px, ${dy}px) scale(${s})`;
+      m.style.borderRadius = '50%';
+      m.style.boxShadow = 'none';
+      target.style.opacity = '0';
+      setTimeout(() => { target.style.transition = 'opacity 200ms'; target.style.opacity = ''; finish(); }, 700);
+    } else finish();
+  };
+  o.addEventListener('pointerdown', fly, { once: true });
+  setTimeout(fly, 1250);
 }

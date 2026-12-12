@@ -225,6 +225,7 @@ function subHead(c, title, right) {
 
 // ---------- hub ----------
 const ENTRIES = [
+  { id: 'calendar', title: 'Our calendar' },
   { id: 'quiz', title: 'Our quiz' },
   { id: 'daily', title: 'Daily question' },
   { id: 'tot', title: 'This or that' },
@@ -241,7 +242,7 @@ async function hub(c) {
   const rows = {};
   const list = el('nav.tg-hub', { 'aria-label': 'Activities' }, ENTRIES.map((e) => {
     const status = el('span.tg-status', { text: '\u00a0' });
-    const row = el('button.tg-entry', { onclick: () => (e.id === 'quiz' ? api.nav('quiz') : api.nav('together', e.id)), dataset: { id: e.id } },
+    const row = el('button.tg-entry', { onclick: () => (e.id === 'quiz' ? api.nav('quiz') : e.id === 'calendar' ? api.nav('plans') : api.nav('together', e.id)), dataset: { id: e.id } },
       el('span.tg-entry-name', { text: e.title }),
       status,
       arrow());

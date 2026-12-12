@@ -2,7 +2,7 @@
 const VERSION = 'hw-v3';
 const SHELL = [
   '/', '/index.html', '/manifest.webmanifest', '/css/app.css',
-  '/fonts/dm-sans.woff2', '/fonts/fraunces.woff2', '/fonts/fraunces-italic.woff2', '/icons/grain.png',
+  '/fonts/great-vibes.woff2', '/icons/grain.png',
   '/icons/icon-192.png', '/icons/apple-touch-icon.png',
   '/js/app.js', '/js/core/api.js', '/js/core/crypto.js', '/js/core/db.js', '/js/core/icons.js', '/js/core/store.js', '/js/core/sync.js', '/js/core/ui.js', '/js/core/words.js', '/js/core/fx.js', '/icons/mark.svg',
   '/css/us.css', '/css/draw.css', '/css/photos.css', '/css/together.css', '/css/letters.css',
@@ -57,16 +57,21 @@ async function noticeText(p) {
       const names = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64u(w.iv), additionalData: new TextEncoder().encode('nt-names') }, cur, unb64u(w.ct))));
       if (person && typeof names[person] === 'string' && names[person]) name = names[person];
     } catch { /* keep the generic name */ }
-    return { title: 'Halfway', body: `${name} ${String(n.text).slice(0, 120)}`, tag: n.type === 'tap' ? 'tap' : undefined };
+    const url = typeof n.url === 'string' && /^[a-z]+(\/[A-Za-z0-9:_-]+)?$/.test(n.url) ? n.url : 'us';
+    return { title: name, body: `${name} ${String(n.text).slice(0, 160)}`, tag: n.type === 'tap' ? 'tap' : undefined, url };
   } catch { return fallback; }
 }
 
 self.addEventListener('push', (e) => {
   let p = {};
   try { p = e.data ? e.data.json() : {}; } catch {}
-  e.waitUntil(noticeText(p).then((n) => self.registration.showNotification(n.title, { body: n.body, tag: n.tag, icon: '/icons/icon-192.png', badge: '/icons/icon-192.png', data: { url: '/' } })));
+  e.waitUntil(noticeText(p).then((n) => self.registration.showNotification(n.title, { body: n.body, tag: n.tag, icon: '/icons/icon-192.png', badge: '/icons/icon-192.png', data: { url: n.url || 'us' } })));
 });
 self.addEventListener('notificationclick', (e) => {
   e.notification.close();
-  e.waitUntil(self.clients.matchAll({ type: 'window' }).then((cs) => { for (const c of cs) if ('focus' in c) return c.focus(); return self.clients.openWindow('/'); }));
+  const route = (e.notification.data && e.notification.data.url) || 'us';
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((cs) => {
+    for (const c of cs) { c.postMessage({ nav: route }); if ('focus' in c) return c.focus(); }
+    return self.clients.openWindow(`/#${route}`);
+  }));
 });

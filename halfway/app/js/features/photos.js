@@ -30,8 +30,20 @@ function clean(item) {
   if (item.type === 'photo') {
     if (typeof b.caption === 'string' && b.caption.length <= MAX_CAPTION) out.caption = b.caption.trim();
     if (typeof b.thumb === 'string' && b.thumb.length <= 4000 && b.thumb.startsWith('data:image/jpeg;base64,')) out.thumb = b.thumb;
+  } else {
+    if (Number.isFinite(b.from) && Number.isFinite(b.to) && b.from <= b.to) { out.from = b.from; out.to = b.to; }
+    if (typeof b.cid === 'string' && b.cid.length <= 80) out.cid = b.cid;
+    out.auto = b.auto === true;
   }
   return out;
+}
+const stamp = (t) => new Date(t).toLocaleString(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+const hm = (t) => new Date(t).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+/** "Our canvas · Sat 12 Dec, 9:40 PM to 11:02 PM" for drawings, with the time span of their lines. */
+function drewWhen(it) {
+  if (!it.from) return `drew this · ${stamp(it.ts)}`;
+  const same = new Date(it.from).toDateString() === new Date(it.to).toDateString();
+  return `${it.auto ? 'Our canvas' : 'drew this'} · ${stamp(it.from)}${it.to - it.from > 60000 ? ` to ${same ? hm(it.to) : stamp(it.to)}` : ''}`;
 }
 function cleanReaction(item) {
   const b = item?.body;
@@ -288,7 +300,7 @@ export default {
             const f = await api.files.put(p.blob, { kind: 'photo' });
             const bodyObj = { f, w: p.w, h: p.h, caption: i === 0 ? text : '' };
             if (p.thumb) bodyObj.thumb = p.thumb;
-            await api.items.put('photo', bodyObj, { notice: 'sent a photo' });
+            await api.items.put('photo', bodyObj, { notice: bodyObj.caption ? `sent a photo: “${bodyObj.caption.slice(0, 80)}”` : 'sent a photo' });
           }
           haptic();
           s.close();
@@ -383,7 +395,7 @@ export default {
         clear(meta).append(
           el(`span.ph-dot.${it.person === me ? 'me' : 'them'}`),
           el('span.pv-who', { text: whoName(it.person) }),
-          el('span.cap', { text: `${it.type === 'drawing' ? 'drew this' : 'sent this'} ${relTime(it.ts)}`, title: new Date(it.ts).toLocaleString() }));
+          el('span.cap', { text: it.type === 'drawing' ? drewWhen(it) : `sent this ${relTime(it.ts)}`, title: new Date(it.ts).toLocaleString() }));
         fillReactions();
         clear(acts);
         acts.append(el('button.btn.sm.ghost', { type: 'button', onclick: () => share(it) }, icon('share', 'sm'), 'Save'));
@@ -515,7 +527,8 @@ export default {
 
     // ---------- data ----------
     const [photos, drawings, rx] = await Promise.all([api.items.list('photo'), api.items.list('drawing'), api.items.list('reaction')]);
-    for (const raw of [...photos, ...drawings]) { const c = clean(raw); if (c) items.set(c.id, c); }
+    const autoSeen = new Set();
+    for (const raw of [...photos, ...drawings].sort((a, b) => a.ts - b.ts)) { const c = clean(raw); if (!c) continue; if (c.auto && c.cid) { if (autoSeen.has(c.cid)) continue; autoSeen.add(c.cid); } items.set(c.id, c); }
     for (const raw of rx) addReaction(cleanReaction(raw));
     // Prime URLs for blobs already stored so the first paint shows real images.
     await Promise.all([...items.values()].map((it) => api.files.url(it.f).then((u) => { if (u) urls.set(it.f, u); }).catch(() => {})));

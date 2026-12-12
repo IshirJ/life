@@ -1,8 +1,7 @@
 /* Halfway design system v2 — three colours on the 60-30-10 rule.
    Main (60%): porcelain cream. Secondary (30%): wine ink. Highlight (10%): her deep red with a hint of magenta.
    Everything else is a tint or opacity of these three. Dark mode swaps main and secondary. */
-@font-face { font-family: 'Fraunces'; src: url('../fonts/fraunces.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: 'Fraunces'; src: url('../fonts/fraunces-italic.woff2') format('woff2'); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Great Vibes'; src: url('../fonts/great-vibes.woff2') format('woff2'); font-weight: 400; font-display: swap; }
 @font-face { font-family: 'DM Sans'; src: url('../fonts/dm-sans.woff2') format('woff2'); font-weight: 100 1000; font-display: swap; }
 
 :root {
@@ -30,8 +29,10 @@
   --shadow: 0 1px 2px rgba(59, 30, 42, 0.06), 0 10px 30px -12px rgba(59, 30, 42, 0.18);
   --spring: cubic-bezier(0.2, 0.9, 0.25, 1.05);
   --ease: cubic-bezier(0.25, 0.8, 0.25, 1);
-  --serif: 'Fraunces', Georgia, serif;
-  --sans: 'DM Sans', -apple-system, system-ui, sans-serif;
+  /* One standard family (the iPhone's own SF Pro), plus a calligraphy face for names and titles. */
+  --serif: -apple-system, 'SF Pro Display', system-ui, 'Segoe UI', Roboto, 'DM Sans', sans-serif;
+  --sans: -apple-system, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, 'DM Sans', sans-serif;
+  --script: 'Great Vibes', 'Snell Roundhand', cursive;
   --safe-t: env(safe-area-inset-top, 0px);
   --safe-b: env(safe-area-inset-bottom, 0px);
   --dock-h: 64px;
@@ -199,3 +200,36 @@ svg.i.lg { width: 28px; height: 28px; }
 .intro-mark { width: 140px; height: 140px; background: url('../icons/mark.svg') center / contain no-repeat; animation: bloom 1000ms var(--spring) both; }
 @keyframes bloom { 0% { transform: scale(0.4) rotate(-20deg); opacity: 0; } 60% { transform: scale(1.06) rotate(4deg); opacity: 1; } 100% { transform: scale(1) rotate(0); } }
 @media (prefers-reduced-motion: reduce) { .bg-glaze span { animation: none; } }
+
+/* ---------- glass dock: a floating pill over the page ---------- */
+:root { --dock-h: 72px; --glass: rgba(255, 252, 249, 0.62); --glass-edge: rgba(255, 255, 255, 0.7); --glass-line: rgba(59, 30, 42, 0.08); --glass-pill: rgba(255, 255, 255, 0.85); }
+@media (prefers-color-scheme: dark) { :root { --glass: rgba(46, 27, 36, 0.58); --glass-edge: rgba(255, 255, 255, 0.10); --glass-line: rgba(255, 255, 255, 0.06); --glass-pill: rgba(255, 255, 255, 0.12); } }
+.dock { left: 12px; right: 12px; bottom: calc(var(--safe-b) + 10px); padding: 6px; border: 1px solid var(--glass-line); border-radius: 30px; background: var(--glass); -webkit-backdrop-filter: blur(22px) saturate(1.8); backdrop-filter: blur(22px) saturate(1.8); box-shadow: inset 0 1px 0 var(--glass-edge), 0 12px 32px -10px rgba(59, 30, 42, 0.35), 0 2px 6px rgba(59, 30, 42, 0.08); max-width: 520px; margin: 0 auto; touch-action: none; }
+.dock button { height: 56px; max-width: none; color: var(--muted); font-size: 11px; }
+.dock button.on { color: var(--accent); }
+.dock button.on svg.i { transform: translateY(-1px) scale(1.08); }
+.dock button svg.i { transition: transform 300ms var(--spring); }
+.dock-ind { top: 6px; height: 56px; border-radius: 24px; background: var(--glass-pill); box-shadow: inset 0 1px 0 var(--glass-edge), 0 4px 14px -6px rgba(59, 30, 42, 0.35); }
+.dock.dragging .dock-ind { transition: transform 90ms linear, width 90ms linear; transform-origin: center; }
+.dock.dragging .dock-ind { scale: 1.06; }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .dock { background: var(--raised); } }
+
+/* ---------- opening: the logo blooms, then flies into its place on the page ---------- */
+.intro { background: radial-gradient(120% 80% at 50% 40%, color-mix(in srgb, var(--accent) 22%, var(--bg)), var(--bg) 70%); transition: opacity 520ms var(--ease); }
+.intro.out { transform: none; }
+.intro-mark { position: fixed; left: 50%; top: 50%; width: 148px; height: 148px; margin: -74px 0 0 -74px; border-radius: 34px; box-shadow: 0 20px 50px -18px rgba(168, 18, 74, 0.6); transition: transform 720ms cubic-bezier(.2, .9, .1, 1), border-radius 720ms var(--ease), box-shadow 720ms var(--ease); }
+.intro-word { position: fixed; left: 0; right: 0; top: calc(50% + 96px); text-align: center; font: 400 34px/1 var(--serif); font-variation-settings: 'SOFT' 100, 'WONK' 1; color: var(--accent); letter-spacing: -0.02em; opacity: 0; animation: word-in 700ms 260ms var(--ease) forwards; transition: opacity 300ms; }
+.intro-arc { position: fixed; left: 50%; top: 50%; width: 260px; height: 260px; margin: -130px 0 0 -130px; border-radius: 50%; border: 2px dashed color-mix(in srgb, var(--accent) 45%, transparent); opacity: 0; animation: arc-in 1200ms var(--ease) forwards; }
+.intro.fly .intro-word, .intro.fly .intro-arc { opacity: 0 !important; animation: none; }
+.intro.fly { background: transparent; }
+@keyframes word-in { from { opacity: 0; transform: translateY(10px); letter-spacing: 0.08em; } to { opacity: 1; transform: none; } }
+@keyframes arc-in { 0% { opacity: 0; transform: scale(0.6) rotate(-40deg); } 50% { opacity: 1; } 100% { opacity: 0.7; transform: scale(1) rotate(20deg); } }
+
+/* ---------- type: standard system faces, calligraphy only where it means something ---------- */
+* { font-variation-settings: normal !important; }
+h1, h2, h3, .title-serif, .kicker, .heart-title, .plan-title, .cal-day-title, .otd-when, .plan-mini-t, .num, .ut-time, .cal-num { font-weight: 650; letter-spacing: -0.015em; }
+.ut-time, .num, .cal-num { font-variant-numeric: tabular-nums; letter-spacing: -0.03em; }
+.mood-text, .note-text { font-family: var(--sans); font-style: normal; font-weight: 500; }
+.screen-title { font: 400 50px/1.1 var(--script); letter-spacing: 0; color: var(--accent); padding-top: 4px; }
+.intro-word { font: 400 56px/1.1 var(--script); letter-spacing: 0; }
+.intro.fly { pointer-events: none; }
