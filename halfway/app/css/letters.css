@@ -182,3 +182,30 @@
 .vn-player.arriving { opacity: 0.55; }
 .vn-del { color: var(--faint); }
 .vr-preview .vn-player { padding: 4px 0; }
+
+/* ---------- type ---------- */
+.lt-paper-title { font: 650 30px/1.15 var(--sans) !important; letter-spacing: -0.02em; }
+.lt-sign { font: 400 46px/1.1 var(--script) !important; margin-top: 26px; }
+.lt-env-when { font-family: var(--sans) !important; font-style: normal !important; font-weight: 600 !important; }
+.lt-env.unread::after { content: ''; position: absolute; top: 12px; right: 12px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+
+/* ---------- replies: notes pinned under the letter, joined by a stitched thread ---------- */
+.lt-thread { max-width: 640px; margin: 22px auto 40px; position: relative; }
+.lt-thread-head { display: flex; align-items: center; gap: 10px; margin: 0 0 10px 2px; }
+.lt-thread-title { font: 400 34px/1.1 var(--script); color: var(--accent); }
+.lt-thread-list { position: relative; display: flex; flex-direction: column; gap: 14px; padding-left: 26px; }
+.lt-thread-list::before { content: ''; position: absolute; left: 9px; top: -24px; bottom: 10px; border-left: 2px dashed color-mix(in srgb, var(--accent) 45%, transparent); }
+.lt-thread.empty .lt-thread-list::before { display: none; }
+.lt-reply { position: relative; animation: reply-in 360ms var(--spring) both; animation-delay: calc(var(--i, 0) * 40ms); }
+.lt-reply-knot { position: absolute; left: -23px; top: 18px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2.5px solid var(--text); }
+.lt-reply.them .lt-reply-knot { border-color: var(--accent); background: var(--accent); }
+.lt-reply-card { padding: 12px 14px 12px; border-radius: 18px; background: var(--raised); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.lt-reply.them .lt-reply-card { border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); background: color-mix(in srgb, var(--accent) 7%, var(--raised)); }
+.lt-reply-head { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 4px; }
+.lt-reply-who { font: 650 14px/1.2 var(--sans); }
+.lt-reply.them .lt-reply-who { color: var(--accent); }
+.lt-reply-text { font: 400 16px/1.5 var(--sans); white-space: pre-wrap; overflow-wrap: anywhere; }
+.lt-reply-seen { margin-top: 6px; font: 600 12px/1 var(--sans); color: var(--muted); text-align: right; }
+.lt-reply-box { display: flex; gap: 10px; align-items: flex-end; margin-top: 16px; }
+.lt-reply-box .textarea { flex: 1; min-height: 50px; resize: none; }
+@keyframes reply-in { from { opacity: 0; transform: translateY(8px) scale(0.98); } to { opacity: 1; transform: none; } }

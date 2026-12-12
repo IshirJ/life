@@ -418,7 +418,7 @@ export async function flushOutbox() {
 export const pendingCount = () => db.count('outbox');
 
 // Where tapping the notification opens (a #route inside the app).
-const NOTICE_ROUTE = { tap: 'us', photo: 'photos', drawing: 'photos', note: 'us', mood: 'us', letter: 'letters', voice: 'letters', hold: 'draw/touch', plan: 'plans', quiz: 'quiz', tot: 'together/tot', ttt: 'together/ttt', tttnew: 'together/ttt', answer: 'together/daily', bucket: 'together/bucket' };
+const NOTICE_ROUTE = { tap: 'us', photo: 'photos', drawing: 'photos', note: 'us', mood: 'us', letter: 'letters', lreply: 'letters', voice: 'letters', hold: 'draw/touch', plan: 'plans', quiz: 'quiz', tot: 'together/tot', ttt: 'together/ttt', tttnew: 'together/ttt', answer: 'together/daily', bucket: 'together/bucket' };
 const DEFAULT_NOTICE = { tap: 'is thinking of you', photo: 'sent a photo', stroke: null, drawing: 'saved a drawing', mood: 'updated their mood', note: 'left you a note', letter: 'wrote you a letter', voice: 'sent a voice note', answer: 'answered today\'s question', goodnight: 'said goodnight', goodmorning: 'said good morning', move: 'made a move', bucket: 'added to the bucket list', reaction: null, field: null };
 
 /** Create, store and send a durable item. Returns the stored item. */

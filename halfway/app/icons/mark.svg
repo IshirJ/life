@@ -1,16 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><clipPath id="b"><path d="M512 70c160 0 300 60 372 196s76 332 0 470-220 228-372 228-292-82-370-226S64 400 140 266 352 70 512 70z"/></clipPath><path fill="#a8124a" d="M512 70c160 0 300 60 372 196s76 332 0 470-220 228-372 228-292-82-370-226S64 400 140 266 352 70 512 70z"/><g clip-path="url(#b)"><g transform="translate(512 470) scale(0.8) translate(-512 -540)">
-<circle cx="512" cy="1290" r="640" fill="#fbf7f3" opacity=".16"/>
-<path d="M290 610 Q512 250 734 610" fill="none" stroke="#fbf7f3" stroke-width="20" stroke-linecap="round" stroke-dasharray="1 40"/>
-<g transform="translate(512 470) scale(1.45)"><path fill="#fbf7f3" stroke="#a8124a" stroke-width="18" paint-order="stroke" d="M0 -6c-14-26-56-26-56 8 0 28 34 48 56 66 22-18 56-38 56-66 0-34-42-34-56-8z"/></g>
-<g transform="translate(272 590) scale(1.55)">
-  <rect x="-34" y="-10" width="68" height="16" rx="8" fill="#fbf7f3"/>
-  <path fill="#fbf7f3" d="M-26 0h52v16c0 10 34 30 34 74 0 46-30 72-60 72s-60-26-60-72c0-44 34-64 34-74z"/>
-  <path fill="none" stroke="#a8124a" stroke-width="7" stroke-linecap="round" d="M-40 88c26 10 54 10 80 0"/>
-</g>
-<g transform="translate(744 690) scale(-1.5 1.5)">
-  <path fill="#fbf7f3" d="M-62 0c18-30 56-44 92-36 26 6 44 20 44 36s-18 30-44 36c-36 8-74-6-92-36z"/>
-  <path fill="#fbf7f3" d="M-56 0c-26-40-64-56-96-50 14 24 16 74 0 100 32 6 70-10 96-50z"/>
-  <path fill="none" stroke="#a8124a" stroke-width="6" stroke-linecap="round" d="M-112-22c12 16 12 30 0 44"/>
-  <circle cx="44" cy="-6" r="8" fill="#a8124a"/>
-</g>
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c2185b"/><stop offset="0.55" stop-color="#a8124a"/><stop offset="1" stop-color="#6e0a33"/></linearGradient>
+    <path id="h" d="M50 90 C 18 69, 3 50, 3 30.5 A 23.5 23.5 0 0 1 50 21.5 A 23.5 23.5 0 0 1 97 30.5 C 97 50, 82 69, 50 90 Z"/>
+    <clipPath id="a"><use href="#h" transform="translate(4.1 5.7) scale(0.62)"/></clipPath>
+  </defs>
+  <rect width="100" height="100" fill="url(#bg)"/>
+  <use href="#h" transform="translate(4.1 5.7) scale(0.62)" fill="#f6eee8"/>
+  <use href="#h" transform="translate(38.4 38.1) scale(0.55)" fill="#ff9dbd"/>
+  <g clip-path="url(#a)"><use href="#h" transform="translate(38.4 38.1) scale(0.55)" fill="#ffd7e4"/></g>
+</svg>

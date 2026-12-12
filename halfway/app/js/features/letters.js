@@ -32,6 +32,7 @@ function validLetter(it) {
   }
   return false;
 }
+function validReply(it) { const b = it && it.body; return !!b && typeof b.lid === 'string' && b.lid.length <= 80 && typeof b.text === 'string' && b.text.trim().length > 0 && b.text.length <= 2000 && Number.isFinite(it.ts); }
 function validVoice(it) {
   const b = it && it.body;
   return !!b && b64(b.f, 8, 40) && Number.isFinite(b.dur) && b.dur > 0 && b.dur <= MAX_REC + 2 && (b.mime === undefined || str(b.mime, 60));
@@ -107,6 +108,8 @@ export default {
     let letters = [];
     let opened = {};
     let voices = [];
+    let replies = [];   // letter thread replies, oldest first
+    let seen = {};      // lthread.seen.<lid>.<person> -> ts
     let seg = lastSeg;
     let countdowns = []; // { node, at, card }
     let view = null; // open letter overlay
@@ -139,6 +142,8 @@ export default {
     async function loadLetters() {
       const all = await api.items.list('letter');
       const f = await api.fields.prefix('letter.opened.');
+      replies = (await api.items.list('lreply')).filter(validReply).sort((a, b) => a.ts - b.ts);
+      seen = await api.fields.prefix('lthread.seen.');
       if (!alive) return;
       letters = all.filter(validLetter);
       opened = {};
@@ -185,8 +190,12 @@ export default {
     function envelopeCard(l) {
       const mine = l.person === me;
       const o = opened[l.body.lid];
-      const status = mine ? (o ? `Opened ${relTime(o.ts)}` : 'Not opened yet') : (o ? 'Opened' : null);
-      const card = el(`button.lt-env${mine ? '.mine' : ''}${o ? '.opened' : ''}`, {
+      const th = replies.filter((r) => r.body.lid === l.body.lid);
+      const mySeen = seen[`lthread.seen.${l.body.lid}.${me}`] || 0;
+      const unread = th.some((r) => r.person !== me && r.ts > mySeen);
+      const base = mine ? (o ? `Opened ${relTime(o.ts)}` : 'Not opened yet') : (o ? 'Opened' : null);
+      const status = [base, th.length ? `${th.length} repl${th.length === 1 ? 'y' : 'ies'}` : null].filter(Boolean).join(' · ') || null;
+      const card = el(`button.lt-env${unread ? '.unread' : ''}${mine ? '.mine' : ''}${o ? '.opened' : ''}`, {
         onclick: () => openWhen(l),
         'aria-label': `Open when ${l.body.when}${status ? `. ${status}` : ''}`,
         dataset: { lid: l.body.lid },
@@ -307,14 +316,68 @@ export default {
           title ? el('h1.lt-paper-title', { text: title }) : el('div.lt-paper-gap'),
           el('div.lt-paper-text', { text }),
           el(`div.lt-sign${mine ? '.me' : ''}`, { text: mine ? api.nameOf(item.person) : api.partner.name }),
-          meta ? el('div.cap.lt-paper-meta', { text: meta }) : null));
+          meta ? el('div.cap.lt-paper-meta', { text: meta }) : null),
+        item.body?.lid ? thread(item) : null);
       view.querySelector('.lt-paper').style.setProperty('--tilt', tilt(item.id));
       document.body.appendChild(view);
       document.addEventListener('keydown', onKey);
       close.focus({ preventScroll: true });
     }
+    // ----- replies: a thread under each letter, like notes pinned below it -----
+    function thread(item) {
+      const lid = item.body.lid;
+      const wrap = el('section.lt-thread', { 'aria-label': 'Replies' });
+      const list = el('div.lt-thread-list');
+      const ta = el('textarea.textarea.lt-reply-input', { placeholder: `Write back to ${item.person === me ? api.partner.name : api.partner.name}…`, maxlength: 2000, rows: 2, 'aria-label': 'Reply' });
+      const send = el('button.btn.primary.sm', { onclick: async () => {
+        const text = ta.value.trim();
+        if (!text) return;
+        send.disabled = true;
+        try {
+          await api.items.put('lreply', { lid, text }, { notice: `replied to your letter: “${text.slice(0, 80)}”`, url: `letters/l:${lid}` });
+          ta.value = ''; api.sfx?.done(); haptic();
+        } catch (e) { toast('Could not send', { error: true }); } finally { send.disabled = false; }
+      } }, icon('send', 'sm'), 'Reply');
+      const paint = () => {
+        const th = replies.filter((r) => r.body.lid === lid);
+        const theirSeen = seen[`lthread.seen.${lid}.${api.partner.person}`] || 0;
+        const lastMine = [...th].reverse().find((r) => r.person === me);
+        list.replaceChildren(...th.map((r, i) => {
+          const mine = r.person === me;
+          const node = el(`div.lt-reply${mine ? '.me' : '.them'}`, {},
+            el('span.lt-reply-knot', { 'aria-hidden': 'true' }),
+            el('div.lt-reply-card', {},
+              el('div.lt-reply-head', {}, el('span.lt-reply-who', { text: mine ? 'You' : api.partner.name }), el('span.meta', { text: relTime(r.ts) })),
+              el('div.lt-reply-text', { text: r.body.text }),
+              r === lastMine ? el('div.lt-reply-seen', { text: theirSeen >= r.ts ? `Seen by ${api.partner.name}` : 'Delivered' }) : null));
+          node.style.setProperty('--i', String(Math.min(i, 10)));
+          return node;
+        }));
+        wrap.classList.toggle('empty', !th.length);
+      };
+      wrap.append(
+        el('div.lt-thread-head', {}, el('span.lt-thread-title', { text: 'Replies' })),
+        list,
+        el('div.lt-reply-box', {}, ta, send));
+      paint();
+      threadPaint = paint;
+      api.fields.set(`lthread.seen.${lid}.${me}`, Date.now()).catch(() => {});
+      openLid = lid;
+      return wrap;
+    }
+    let threadPaint = null, openLid = null;
+    async function refreshThreads() {
+      replies = (await api.items.list('lreply')).filter(validReply).sort((a, b) => a.ts - b.ts);
+      seen = await api.fields.prefix('lthread.seen.');
+      if (!alive) return;
+      if (view && threadPaint) { threadPaint(); if (openLid && replies.some((r) => r.body.lid === openLid && r.person !== me && r.ts > (seen[`lthread.seen.${openLid}.${me}`] || 0))) api.fields.set(`lthread.seen.${openLid}.${me}`, Date.now()).catch(() => {}); }
+      renderLetters();
+    }
+    api.items.on('lreply', () => refreshThreads());
+    api.fields.on('lthread.seen.*', () => refreshThreads());
+
     function onKey(e) { if (e.key === 'Escape') closeView(); }
-    function closeView() { if (view) { view.remove(); view = null; document.removeEventListener('keydown', onKey); } }
+    function closeView() { if (view) { view.remove(); view = null; threadPaint = null; openLid = null; document.removeEventListener('keydown', onKey); renderLetters(); } }
 
     function removeLetter(item) {
       hidden.add(item.id);
@@ -694,6 +757,10 @@ export default {
 
     drawRec();
     await Promise.all([loadLetters(), loadVoices()]);
+    if (typeof api.sub === 'string' && api.sub.startsWith('l:')) {
+      const l = letters.find((x) => x.body.lid === api.sub.slice(2));
+      if (l && l.body.mode === 'when') openWhen(l);
+    }
 
     return {
       unmount() {

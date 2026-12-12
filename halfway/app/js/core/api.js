@@ -14,7 +14,8 @@ export function makeApi(nav) {
     get me() { return { person: sync.me(), ...profileOf(sync.me()) }; },
     // Names are fixed: Ishir created the space (person A) and calls her Muffy; she (person B) calls him Guppy.
     get partner() { const p = profileOf(sync.partner()); return { person: sync.partner(), ...p, realName: p.name, name: NICK[sync.me()] || p.name }; },
-    nameOf: (person) => (person === sync.me() ? profileOf(person).name : api.partner.name),
+    // Fixed names everywhere: person A is Guppy, person B is Muffy (NICK is keyed by the viewer).
+    nameOf: (person) => (person === 'A' ? NICK.B : person === 'B' ? NICK.A : api.partner.name),
     items: {
       list: (type) => sync.list(type),
       put: (type, body, opts) => sync.putItem(type, body, opts),

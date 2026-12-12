@@ -71,7 +71,7 @@ export function intro() {
       const dy = r.top + r.height / 2 - window.innerHeight / 2;
       m.style.animation = 'none';
       m.style.transform = `translate(${dx}px, ${dy}px) scale(${s})`;
-      m.style.borderRadius = '50%';
+      m.style.borderRadius = `${12 / s}px`;
       m.style.boxShadow = 'none';
       target.style.opacity = '0';
       setTimeout(() => { target.style.transition = 'opacity 200ms'; target.style.opacity = ''; finish(); }, 700);
