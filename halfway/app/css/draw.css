@@ -1,0 +1,71 @@
+/* Draw tab */
+.draw-head { margin-bottom: 14px; }
+.draw-title { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.draw-pres { gap: 7px; white-space: nowrap; }
+.draw-pres .dot { width: 7px; height: 7px; }
+.draw-pres .dot.on { box-shadow: 0 0 0 3px rgba(143, 185, 150, 0.15); }
+.draw-seg { flex: none; width: 164px; }
+.draw-seg button { min-height: 36px; font-size: 14px; }
+
+.draw-body { display: flex; flex-direction: column; gap: 12px; }
+.draw-stage-wrap { display: flex; justify-content: center; width: 100%; }
+.draw-stage {
+  position: relative; overflow: hidden; border-radius: var(--r-card);
+  background: #141211; border: 1px solid var(--line);
+  box-shadow: 0 1px 0 rgba(255,255,255,0.03) inset, 0 10px 30px rgba(0,0,0,0.35);
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+.draw-stage canvas { position: absolute; inset: 0; display: block; touch-action: none; }
+.draw-ink { cursor: crosshair; }
+.draw-hint { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; pointer-events: none; color: var(--faint); font: 400 26px/1.2 var(--serif); font-style: italic; padding: 0 24px; }
+.draw-hint .cap { font-style: normal; color: var(--faint); margin-top: 8px; }
+.draw-stage.has-photo .draw-hint { color: rgba(238, 231, 226, 0.8); text-shadow: 0 1px 8px rgba(0,0,0,0.6); }
+.draw-stage.has-photo .draw-hint .cap { color: rgba(238, 231, 226, 0.7); }
+
+.draw-ring { position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); pointer-events: none; opacity: 0; transition: opacity 400ms var(--ease); will-change: transform; }
+.draw-ring.on { opacity: 1; transition-duration: 120ms; }
+.draw-activity { position: absolute; left: 12px; top: 12px; pointer-events: none; opacity: 0; transform: translateY(-4px); transition: opacity 300ms var(--ease), transform 300ms var(--ease); background: rgba(28, 25, 23, 0.92); color: var(--text); }
+.draw-activity.on { opacity: 1; transform: none; }
+.draw-activity-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+
+.draw-toolbar { display: flex; flex-direction: column; gap: 6px; padding: 6px 8px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-card); width: 100%; max-width: 480px; margin: 0 auto; }
+.draw-tool-row { display: flex; align-items: center; gap: 2px; min-height: 44px; }
+.draw-swatches, .draw-widths { display: flex; align-items: center; gap: 2px; }
+.draw-swatches { flex: 1; justify-content: space-between; }
+.draw-sep { width: 1px; height: 24px; background: var(--line-2); margin: 0 6px; flex: none; }
+.draw-swatch { width: 44px; height: 44px; border: 0; padding: 0; background: transparent; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex: none; transition: transform 140ms var(--ease); }
+.draw-swatch span { width: 24px; height: 24px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(0,0,0,0.35) inset; transition: transform 180ms var(--spring); }
+.draw-swatch.on span { transform: scale(1.08); box-shadow: 0 0 0 2.5px var(--card), 0 0 0 4px rgba(238, 231, 226, 0.85); }
+.draw-swatch:active { transform: scale(0.92); }
+.draw-tool { background: transparent; border-color: transparent; color: var(--muted); transition: color 140ms, background 140ms, transform 140ms; }
+.draw-tool.on { background: var(--raised); border-color: var(--line-2); color: var(--text); }
+.draw-tool:disabled { opacity: 0.35; pointer-events: none; }
+.draw-width span { display: block; border-radius: 50%; background: var(--me); }
+.draw-swatch.on { color: var(--text); }
+
+/* landscape phones: canvas left (clear of the centred dock), compact tool grid beside it */
+.draw-body.side { flex-direction: row; align-items: flex-start; gap: 16px; }
+.draw-body.side .draw-stage-wrap { width: auto; flex: none; }
+.draw-body.side .draw-toolbar { display: grid; grid-template-columns: repeat(4, 44px); gap: 2px 4px; width: auto; max-width: none; margin: 0; padding: 8px; }
+.draw-body.side .draw-tool-row, .draw-body.side .draw-swatches, .draw-body.side .draw-widths { display: contents; }
+.draw-body.side .draw-sep, .draw-body.side .spacer { display: none; }
+
+/* ---------- touch ---------- */
+.touch-body { display: flex; flex-direction: column; align-items: center; gap: 28px; padding-top: 4vh; }
+.touch-pad { position: relative; width: min(72vw, 300px); height: min(72vw, 300px); border-radius: 50%; border: 1px solid var(--line-2); background: var(--card); padding: 0; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; display: flex; align-items: center; justify-content: center; color: var(--faint); transition: transform 300ms var(--spring); }
+.touch-pad.held { transform: scale(0.98); }
+.touch-core { position: relative; z-index: 2; width: 38%; height: 38%; border-radius: 50%; background: var(--raised); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; transition: color 300ms; }
+.touch-pad.held .touch-core { color: var(--me); }
+.touch-pad.both .touch-core { color: var(--text); }
+.touch-ring { position: absolute; border-radius: 50%; pointer-events: none; opacity: 0; transform: scale(0.55); transition: opacity 500ms var(--ease), transform 700ms var(--spring); }
+.touch-ring.me { inset: 22%; background: var(--me-soft); border: 2px solid var(--me); }
+.touch-ring.them { inset: 9%; border: 2px solid var(--accent); background: var(--accent-soft); }
+.touch-ring.on { opacity: 1; transform: none; }
+.touch-glow { position: absolute; inset: -18%; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, rgba(217, 145, 127, 0.38), rgba(203, 184, 157, 0.16) 55%, rgba(217, 145, 127, 0) 100%); opacity: 0; transform: scale(0.85); transition: opacity 900ms var(--ease), transform 1200ms var(--ease); z-index: 0; }
+.touch-pad.both .touch-glow { opacity: 1; transform: scale(1); animation: touch-breathe 3.2s ease-in-out 1s infinite; }
+@keyframes touch-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+.touch-text { max-width: 320px; gap: 6px; }
+.touch-body .h2 { font-size: 19px; }
+.touch-body.both .h2 { font: 400 30px/1.15 var(--serif); }
+.touch-sub { margin: 0; }
+.touch-text .btn { margin-top: 10px; }

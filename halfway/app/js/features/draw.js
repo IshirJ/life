@@ -1,0 +1,664 @@
+// Draw tab: a live shared canvas (both draw at once, strokes stream over the live channel and are
+// stored as durable `stroke` items on lift) and a "Touch" mode (hold your thumbs on the same circle).
+import { ICONS } from '../core/icons.js';
+
+ICONS.canvasNew = 'M5 4h9l5 5v11H5z|M14 4v5h5|M12 12v6|M9 15h6';
+ICONS.fingerprint = 'M6.5 6.2A8 8 0 0 1 20 12v1|M4 12a8 8 0 0 1 1-3.9|M8 12a4 4 0 0 1 8 0v1.5a12 12 0 0 1-1.3 5.5|M12 12v2a8 8 0 0 1-1.6 4.8|M8 15.5a6 6 0 0 1-1.6 3|M19.6 16.5a14 14 0 0 1-.9 3';
+
+const ASPECT = 3 / 4;                 // width / height (portrait)
+const WIDTHS = [0.006, 0.014, 0.03];  // fraction of canvas width
+const WIDTH_NAMES = ['Thin', 'Medium', 'Thick'];
+const ERASE_MULT = 2.4;
+const SEND_MS = 40;                   // draw batches: 25 msg/s
+const CURSOR_MS = 200;                // cursor: 5 msg/s (draw batches also move the ring)
+const MAX_PTS = 1500;
+const LIVE_MAX_PTS = 6000;
+const BG = '#141211';
+const EXPORT_W = 1200, EXPORT_H = 1600;
+const TOUCH_SEND_MS = 400, TOUCH_STALE_MS = 1500;
+
+const HEX = /^#[0-9a-fA-F]{6}$/;
+const ID = /^[A-Za-z0-9_-]{1,80}$/;
+
+// ---------- geometry ----------
+const r4 = (n) => Math.round(n * 10000) / 10000;
+const clamp01 = (n) => Math.min(1.05, Math.max(-0.05, n));
+
+/** Iterative Ramer–Douglas–Peucker on [[x,y],...]. */
+function rdp(pts, eps) {
+  if (pts.length < 3) return pts.slice();
+  const keep = new Uint8Array(pts.length);
+  keep[0] = keep[pts.length - 1] = 1;
+  const stack = [[0, pts.length - 1]];
+  const e2 = eps * eps;
+  while (stack.length) {
+    const [a, b] = stack.pop();
+    const [ax, ay] = pts[a], [bx, by] = pts[b];
+    const dx = bx - ax, dy = by - ay, len2 = dx * dx + dy * dy;
+    let best = -1, bi = -1;
+    for (let i = a + 1; i < b; i++) {
+      const [px, py] = pts[i];
+      let d2;
+      if (len2 === 0) d2 = (px - ax) ** 2 + (py - ay) ** 2;
+      else {
+        const t = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / len2));
+        d2 = (px - ax - t * dx) ** 2 + (py - ay - t * dy) ** 2;
+      }
+      if (d2 > best) { best = d2; bi = i; }
+    }
+    if (best > e2 && bi > 0) { keep[bi] = 1; stack.push([a, bi], [bi, b]); }
+  }
+  return pts.filter((_, i) => keep[i]);
+}
+function simplify(pts) {
+  let eps = 0.0007, out = rdp(pts, eps);
+  while (out.length > MAX_PTS) { eps *= 1.6; out = rdp(pts, eps); }
+  return out.map(([x, y]) => [r4(x), r4(y)]);
+}
+const flat = (pts) => pts.flatMap((p) => p);
+function unflat(arr) { const out = []; for (let i = 0; i + 1 < arr.length; i += 2) out.push([arr[i], arr[i + 1]]); return out; }
+
+// ---------- validation of partner data ----------
+function validPts(a, max) {
+  if (!Array.isArray(a) || a.length < 2 || a.length % 2 || a.length > max * 2) return null;
+  for (const n of a) if (typeof n !== 'number' || !Number.isFinite(n) || n < -0.2 || n > 1.2) return null;
+  return unflat(a);
+}
+function validStyle(b) {
+  return b && typeof b.color === 'string' && HEX.test(b.color)
+    && typeof b.w === 'number' && Number.isFinite(b.w) && b.w > 0 && b.w <= 0.2
+    && (b.mode === 'draw' || b.mode === 'erase');
+}
+function parseStroke(item) {
+  const b = item?.body;
+  if (!b || typeof b.cid !== 'string' || !ID.test(b.cid) || typeof b.sid !== 'string' || !ID.test(b.sid) || !validStyle(b)) return null;
+  const pts = validPts(b.pts, MAX_PTS);
+  if (!pts) return null;
+  return { id: item.id, ts: Number(item.ts) || 0, person: item.person, cid: b.cid, sid: b.sid, pts, color: b.color, w: b.w, mode: b.mode };
+}
+
+// ---------- rendering ----------
+function drawStroke(ctx, s, W, H) {
+  const { pts } = s;
+  if (!pts.length) return;
+  ctx.save();
+  ctx.globalCompositeOperation = s.mode === 'erase' ? 'destination-out' : 'source-over';
+  ctx.strokeStyle = ctx.fillStyle = s.mode === 'erase' ? '#000' : s.color;
+  const lw = Math.max(1, s.w * W * (s.mode === 'erase' ? ERASE_MULT : 1));
+  ctx.lineWidth = lw;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+  if (pts.length === 1) {
+    ctx.beginPath();
+    ctx.arc(pts[0][0] * W, pts[0][1] * H, lw / 2, 0, Math.PI * 2);
+    ctx.fill();
+  } else {
+    ctx.beginPath();
+    ctx.moveTo(pts[0][0] * W, pts[0][1] * H);
+    // Catmull-Rom through every point: the simplified stored stroke keeps the exact shape
+    // the live (dense) stroke had, so nothing shifts when a line is committed.
+    for (let i = 0; i < pts.length - 1; i++) {
+      const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+      ctx.bezierCurveTo(
+        (p1[0] + (p2[0] - p0[0]) / 6) * W, (p1[1] + (p2[1] - p0[1]) / 6) * H,
+        (p2[0] - (p3[0] - p1[0]) / 6) * W, (p2[1] - (p3[1] - p1[1]) / 6) * H,
+        p2[0] * W, p2[1] * H);
+    }
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+function drawCover(ctx, img, W, H) {
+  const iw = img.naturalWidth || img.width, ih = img.naturalHeight || img.height;
+  if (!iw || !ih) return;
+  const s = Math.max(W / iw, H / ih);
+  const dw = iw * s, dh = ih * s;
+  ctx.drawImage(img, (W - dw) / 2, (H - dh) / 2, dw, dh);
+}
+const newId = () => {
+  const b = crypto.getRandomValues(new Uint8Array(12));
+  return Array.from(b, (x) => x.toString(36).padStart(2, '0')).join('').slice(0, 20);
+};
+
+export default {
+  async mount(root, api) {
+    const { el, icon, toast, sheet, haptic } = api.ui;
+    // Local confirm: core ui.confirm() resolves false on OK because close() fires onClose first.
+    const confirm = (title, body, okText) => new Promise((resolve) => {
+      let done = false;
+      const finish = (v) => { if (!done) { done = true; resolve(v); } };
+      sheet(title, (close) => el('div.stack', {},
+        el('p.muted', { text: body }),
+        el('button.btn.block.primary', { onclick: () => { finish(true); close(); } }, okText),
+        el('button.btn.block.ghost', { onclick: () => { finish(false); close(); } }, 'Cancel')), { onClose: () => finish(false) });
+    });
+    root.classList.add('draw-screen');
+    root.appendChild(el('link', { rel: 'stylesheet', href: '/css/draw.css' }));
+
+    const css = getComputedStyle(document.documentElement);
+    const v = (name, fb) => (css.getPropertyValue(name).trim() || fb);
+    const toHex = (c, fb) => (HEX.test(c) ? c.toLowerCase() : fb);
+    const PALETTE = [
+      { c: toHex(v('--me', '#cbb89d'), '#cbb89d'), n: 'Sand' },
+      { c: toHex(v('--accent', '#d9917f'), '#d9917f'), n: 'Rose' },
+      { c: '#f2ede8', n: 'White' },
+      { c: '#8d9cb0', n: 'Blue-grey' },
+      { c: '#93ad94', n: 'Sage' },
+      { c: '#a63d36', n: 'Deep red' },
+    ];
+
+    const partnerName = () => api.partner.name || 'Your person';
+    const me = api.me.person;
+
+    // ----- route: plain canvas or drawing over a photo -----
+    const sub = typeof api.sub === 'string' ? api.sub : '';
+    const photoF = sub.startsWith('photo:') && ID.test(sub.slice(6)) ? sub.slice(6) : null;
+
+    // ----- state -----
+    let cid = photoF ? `p-${photoF}` : null;
+    let strokes = [];                 // committed strokes of current canvas, render order
+    const committedSids = new Set();
+    const live = new Map();           // sid -> { chunks: [[i, pts]], pts, color, w, mode, at }
+    let mine = null;                  // my in-progress stroke { sid, pts, color, w, mode, sent }
+    let color = PALETTE[0].c, wIdx = 1, erasing = false;
+    let mode = 'draw';
+    let W = 0, H = 0, dpr = 1;
+    let bgImg = null;
+    let dirty = false, raf = 0;
+    let lastTs = 0;
+    let destroyed = false;
+    let holding = false, touchTimer = 0, touchPointer = null;
+    let partnerHoldAt = 0, partnerHolding = false, wasBoth = false;
+    const timers = new Set();
+    const every = (fn, ms) => { const t = setInterval(fn, ms); timers.add(t); return t; };
+    const stop = (t) => { clearInterval(t); timers.delete(t); };
+
+    // ----- header -----
+    const presDot = el('span.dot');
+    const presText = el('span', {});
+    const seg = el('div.seg.draw-seg', { role: 'tablist' });
+    const segDraw = el('button', { role: 'tab', onclick: () => setMode('draw') }, 'Draw');
+    const segTouch = el('button', { role: 'tab', onclick: () => setMode('touch') }, 'Touch');
+    seg.append(segDraw, segTouch);
+    const head = el('div.screen-head.draw-head', {},
+      photoF ? el('button.icon-btn.plain', { onclick: () => api.nav('photos'), 'aria-label': 'Back to Photos' }, icon('back')) : null,
+      el('div.draw-title', {},
+        el('h1.screen-title', { text: 'Draw' }),
+        el('div.cap.row.draw-pres', {}, presDot, presText)),
+      el('div.spacer'),
+      seg);
+    root.appendChild(head);
+
+    // ----- draw view -----
+    const bgC = el('canvas.draw-bg', { 'aria-hidden': 'true' });
+    const inkC = el('canvas.draw-ink', { role: 'img', 'aria-label': 'Shared drawing' });
+    const committed = document.createElement('canvas');
+    const ring = el('div.draw-ring', { 'aria-hidden': 'true' });
+    const activity = el('div.pill.draw-activity', { 'aria-live': 'polite' }, el('span.draw-activity-dot'), el('span', {}));
+    const hint = el('div.draw-hint', {}, el('div', { text: 'Draw something.' }), el('div.cap', { text: `${partnerName()} sees every line as you make it.` }));
+    const stage = el('div.draw-stage', {}, bgC, inkC, hint, ring, activity);
+    const stageWrap = el('div.draw-stage-wrap', {}, stage);
+
+    const swatches = PALETTE.map((p) => el('button.draw-swatch', {
+      'aria-label': p.n, dataset: { c: p.c },
+      onclick: () => { color = p.c; erasing = false; syncTools(); },
+    }, el('span', { style: { background: p.c } })));
+    const eraserBtn = el('button.icon-btn.draw-tool', { 'aria-label': 'Eraser', onclick: () => { erasing = !erasing; syncTools(); } }, icon('eraser'));
+    const widthBtns = WIDTHS.map((w, i) => el('button.icon-btn.draw-tool.draw-width', {
+      'aria-label': `${WIDTH_NAMES[i]} line`, onclick: () => { wIdx = i; syncTools(); },
+    }, el('span', { style: { width: `${[4, 8, 14][i]}px`, height: `${[4, 8, 14][i]}px` } })));
+    const undoBtn = el('button.icon-btn.draw-tool', { 'aria-label': 'Undo my last line', onclick: () => undo() }, icon('undo'));
+    const saveBtn = el('button.icon-btn.draw-tool', { 'aria-label': 'Save to gallery', onclick: () => save() }, icon('download'));
+    const newBtn = photoF ? null : el('button.icon-btn.draw-tool', { 'aria-label': 'New canvas', onclick: () => newCanvas() }, icon('canvasNew'));
+    const toolbar = el('div.draw-toolbar', {},
+      el('div.draw-tool-row', {}, el('div.draw-swatches', {}, swatches), el('span.draw-sep'), eraserBtn),
+      el('div.draw-tool-row', {}, el('div.draw-widths', {}, widthBtns), el('div.spacer'), undoBtn, saveBtn, newBtn));
+    const drawView = el('div.draw-body', {}, stageWrap, toolbar);
+
+    // ----- touch view -----
+    const myRing = el('div.touch-ring.me');
+    const theirRing = el('div.touch-ring.them');
+    const glow = el('div.touch-glow');
+    const touchPad = el('button.touch-pad', { 'aria-label': 'Hold your thumb here' }, glow, theirRing, myRing, el('div.touch-core', {}, icon('fingerprint', 'lg')));
+    const touchTitle = el('div.h2.center', {});
+    const touchSub = el('p.muted.center.touch-sub', {});
+    const touchAction = el('button.btn.sm', { onclick: () => api.nav('us'), hidden: true }, icon('heart', 'sm'), 'Send a tap from Us');
+    const touchView = el('div.touch-body', { hidden: true }, touchPad, el('div.stack.touch-text', {}, touchTitle, touchSub, el('div.center', {}, touchAction)));
+
+    root.append(drawView, touchView);
+
+    function syncTools() {
+      for (const s of swatches) s.classList.toggle('on', !erasing && s.dataset.c === color);
+      eraserBtn.classList.toggle('on', erasing);
+      eraserBtn.setAttribute('aria-pressed', String(erasing));
+      widthBtns.forEach((b, i) => { b.classList.toggle('on', i === wIdx); b.firstChild.style.background = erasing ? 'var(--muted)' : color; });
+      const hasMine = strokes.some((s) => s.person === me);
+      undoBtn.disabled = !hasMine;
+    }
+    function setMode(m) {
+      mode = m;
+      segDraw.classList.toggle('on', m === 'draw'); segDraw.setAttribute('aria-selected', String(m === 'draw'));
+      segTouch.classList.toggle('on', m === 'touch'); segTouch.setAttribute('aria-selected', String(m === 'touch'));
+      drawView.hidden = m !== 'draw';
+      touchView.hidden = m !== 'touch';
+      if (m === 'draw') layout(); else { releaseTouch(); renderTouch(); }
+    }
+
+    // ----- presence -----
+    function renderPresence() {
+      const on = api.presence.partnerOnline();
+      presDot.classList.toggle('on', on);
+      presText.textContent = on ? `${partnerName()} is here` : `${partnerName()} is away`;
+      renderTouch();
+    }
+    renderPresence();
+    api.presence.on(renderPresence);
+
+    // ----- sizing -----
+    function layout() {
+      if (destroyed || drawView.hidden) return;
+      const landscape = window.innerWidth > window.innerHeight && window.innerHeight < 560;
+      drawView.classList.toggle('side', landscape);
+      const availW = stageWrap.clientWidth;
+      if (!availW || !stageWrap.isConnected) return;
+      const top = stageWrap.getBoundingClientRect().top + window.scrollY;
+      const padB = parseFloat(getComputedStyle(root).paddingBottom) || 0;
+      // Portrait: toolbar sits under the canvas, above the dock. Landscape: toolbar is beside it,
+      // but the canvas still has to stop above the fixed dock.
+      const below = landscape ? Math.max(16, padB - 20) : toolbar.offsetHeight + 12 + padB;
+      const availH = Math.max(landscape ? 180 : 260, window.innerHeight - top - below);
+      const cw = Math.floor(Math.min(availW, availH * ASPECT));
+      const ch = Math.floor(cw / ASPECT);
+      stage.style.width = `${cw}px`;
+      stage.style.height = `${ch}px`;
+      const nd = Math.min(3, window.devicePixelRatio || 1);
+      if (cw === W && ch === H && nd === dpr) return;
+      W = cw; H = ch; dpr = nd;
+      for (const c of [bgC, inkC, committed]) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); }
+      for (const c of [bgC, inkC]) { c.style.width = `${W}px`; c.style.height = `${H}px`; }
+      renderBg();
+      renderCommitted();
+    }
+    const ro = new ResizeObserver(() => layout());
+    ro.observe(stageWrap);
+    const onResize = () => layout();
+    // The shell's "Connecting…" strip above <main> shifts us down/up without changing our width.
+    api.presence.onStatus(() => requestAnimationFrame(() => layout()));
+    window.addEventListener('resize', onResize);
+    api.onCleanup(() => { ro.disconnect(); window.removeEventListener('resize', onResize); });
+
+    function renderBg() {
+      const ctx = bgC.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.fillStyle = BG;
+      ctx.fillRect(0, 0, W, H);
+      if (bgImg) drawCover(ctx, bgImg, W, H);
+    }
+    function renderCommitted() {
+      const ctx = committed.getContext('2d');
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, committed.width, committed.height);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      for (const s of strokes) drawStroke(ctx, s, W, H);
+      lastTs = strokes.length ? strokes[strokes.length - 1].ts : 0;
+      hint.hidden = strokes.length > 0 || live.size > 0 || !!mine;
+      syncTools();
+      invalidate();
+    }
+    function invalidate() {
+      if (dirty || destroyed) return;
+      dirty = true;
+      raf = requestAnimationFrame(paint);
+    }
+    function paint() {
+      dirty = false;
+      if (!committed.width || !committed.height) return;
+      const ctx = inkC.getContext('2d');
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, inkC.width, inkC.height);
+      ctx.drawImage(committed, 0, 0);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      for (const s of live.values()) drawStroke(ctx, s, W, H);
+      if (mine) drawStroke(ctx, mine, W, H);
+    }
+    api.onCleanup(() => cancelAnimationFrame(raf));
+
+    // ----- canvas data -----
+    const sortStrokes = () => strokes.sort((a, b) => a.ts - b.ts || (a.id < b.id ? -1 : 1));
+    async function loadCanvas() {
+      const all = await api.items.list('stroke');
+      if (destroyed) return;
+      strokes = [];
+      committedSids.clear();
+      for (const it of all) {
+        const s = parseStroke(it);
+        if (s && s.cid === cid) { strokes.push(s); committedSids.add(s.sid); }
+      }
+      sortStrokes();
+      live.clear();
+      renderCommitted();
+    }
+    function addCommitted(s) {
+      if (strokes.some((x) => x.id === s.id)) return;
+      committedSids.add(s.sid);
+      live.delete(s.sid);
+      if (s.ts >= lastTs) {
+        strokes.push(s);
+        drawStroke(committed.getContext('2d'), s, W, H);
+        lastTs = s.ts;
+        hint.hidden = true;
+        syncTools();
+        invalidate();
+      } else {
+        strokes.push(s);
+        sortStrokes();
+        renderCommitted();
+      }
+    }
+
+    api.items.on('stroke', ({ item, deleted }) => {
+      if (deleted) {
+        const n = strokes.length;
+        strokes = strokes.filter((s) => s.id !== item.id);
+        if (strokes.length !== n) renderCommitted();
+        return;
+      }
+      if (item.deleted) return;
+      const s = parseStroke(item);
+      if (!s || s.cid !== cid) return;
+      if (mine && mine.sid === s.sid) return;
+      addCommitted(s);
+    });
+
+    async function initCanvasId() {
+      if (photoF) return;
+      let c = await api.fields.get('draw.canvas');
+      if (typeof c !== 'string' || !ID.test(c)) {
+        c = `c-${newId()}`;
+        await api.fields.set('draw.canvas', c);
+      }
+      cid = c;
+    }
+    if (!photoF) {
+      api.fields.on('draw.canvas', ({ v: val }) => {
+        if (typeof val !== 'string' || !ID.test(val) || val === cid) return;
+        cid = val;
+        mine = null;
+        loadCanvas();
+      });
+    }
+
+    // ----- photo background -----
+    async function loadPhoto() {
+      if (!photoF) return;
+      const url = await api.files.url(photoF);
+      if (!url) {
+        hint.firstChild.textContent = 'The photo is still arriving.';
+        return;
+      }
+      const img = new Image();
+      img.src = url;
+      try { await img.decode(); } catch { return; }
+      if (destroyed) return;
+      bgImg = img;
+      stage.classList.add('has-photo');
+      hint.firstChild.textContent = 'Draw on this photo.';
+      renderBg();
+    }
+    if (photoF) api.files.on(({ f }) => { if (f === photoF && !bgImg) loadPhoto(); });
+
+    // ----- my drawing -----
+    let sendTimer = 0, lastCursor = 0, pointerId = null;
+    const pos = (e) => {
+      const r = inkC.getBoundingClientRect();
+      return [clamp01((e.clientX - r.left) / r.width), clamp01((e.clientY - r.top) / r.height)];
+    };
+    function flush() {
+      if (!mine) return;
+      if (mine.sent < mine.pts.length) {
+        const batch = mine.pts.slice(mine.sent);
+        const i = mine.sent;
+        mine.sent = mine.pts.length;
+        api.live.send('draw', { sid: mine.sid, i, pts: flat(batch.map(([x, y]) => [r4(x), r4(y)])), color: mine.color, w: mine.w, mode: mine.mode });
+      }
+    }
+    inkC.addEventListener('pointerdown', (e) => {
+      if (pointerId !== null || mode !== 'draw' || !cid) return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      e.preventDefault();
+      pointerId = e.pointerId;
+      try { inkC.setPointerCapture(e.pointerId); } catch {}
+      mine = { sid: newId(), pts: [pos(e)], color, w: WIDTHS[wIdx], mode: erasing ? 'erase' : 'draw', sent: 0 };
+      hint.hidden = true;
+      flush();
+      sendTimer = every(flush, SEND_MS);
+      invalidate();
+    });
+    inkC.addEventListener('pointermove', (e) => {
+      if (e.pointerId !== pointerId || !mine) return;
+      e.preventDefault();
+      const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e];
+      for (const ev of (evs.length ? evs : [e])) {
+        const p = pos(ev);
+        const q = mine.pts[mine.pts.length - 1];
+        if (Math.abs(p[0] - q[0]) + Math.abs(p[1] - q[1]) > 0.0008) mine.pts.push(p);
+      }
+      if (mine.pts.length > 8000) mine.pts.length = 8000;
+      const now = performance.now();
+      if (now - lastCursor > CURSOR_MS) {
+        lastCursor = now;
+        const p = mine.pts[mine.pts.length - 1];
+        api.live.send('cursor', { x: r4(p[0]), y: r4(p[1]) });
+      }
+      invalidate();
+    });
+    const finish = (e) => {
+      if (e.pointerId !== pointerId) return;
+      pointerId = null;
+      stop(sendTimer);
+      if (!mine) return;
+      flush();
+      const s = mine;
+      const pts = simplify(s.pts);
+      const body = { cid, sid: s.sid, pts: flat(pts), color: s.color, w: s.w, mode: s.mode };
+      mine = null;
+      committedSids.add(s.sid);
+      api.items.put('stroke', body, { notice: null }).then((item) => {
+        if (destroyed) return;
+        const st = parseStroke(item);
+        if (st && st.cid === cid) addCommitted(st);
+      }).catch((err) => { console.warn('stroke not saved', err); toast('That line could not be saved', { error: true }); invalidate(); });
+    };
+    inkC.addEventListener('pointerup', finish);
+    inkC.addEventListener('pointercancel', finish);
+    inkC.addEventListener('lostpointercapture', finish);
+    inkC.addEventListener('contextmenu', (e) => e.preventDefault());
+
+    // ----- partner live strokes + cursor -----
+    let partnerActiveAt = 0, ringTimer = 0;
+    function showRing(x, y) {
+      if (!(Number.isFinite(x) && Number.isFinite(y))) return;
+      ring.style.transform = `translate(${clamp01(x) * W}px, ${clamp01(y) * H}px) translate(-50%, -50%)`;
+      ring.classList.add('on');
+      partnerActiveAt = Date.now();
+      activity.lastChild.textContent = `${partnerName()} is drawing`;
+      activity.classList.add('on');
+      clearTimeout(ringTimer);
+      ringTimer = setTimeout(() => { ring.classList.remove('on'); activity.classList.remove('on'); }, 1500);
+    }
+    api.onCleanup(() => clearTimeout(ringTimer));
+    api.live.on('draw', ({ data, person }) => {
+      if (person === me || mode !== 'draw' || !data || typeof data.sid !== 'string' || !ID.test(data.sid)) return;
+      if (committedSids.has(data.sid) || !validStyle(data)) return;
+      const i = Number.isInteger(data.i) && data.i >= 0 && data.i < LIVE_MAX_PTS ? data.i : null;
+      const pts = validPts(data.pts, 400);
+      if (i === null || !pts) return;
+      let s = live.get(data.sid);
+      if (!s) {
+        if (live.size > 8) return;
+        s = { chunks: [], pts: [], color: data.color, w: data.w, mode: data.mode, at: 0 };
+        live.set(data.sid, s);
+      }
+      if (s.pts.length + pts.length > LIVE_MAX_PTS) return;
+      s.chunks.push([i, pts]);
+      if (s.chunks.length > 1 && s.chunks[s.chunks.length - 2][0] > i) s.chunks.sort((a, b) => a[0] - b[0]);
+      s.pts = s.chunks.flatMap((c) => c[1]);
+      s.at = Date.now();
+      hint.hidden = true;
+      const last = pts[pts.length - 1];
+      showRing(last[0], last[1]);
+      invalidate();
+    });
+    api.live.on('cursor', ({ data, person }) => {
+      if (person === me || mode !== 'draw' || !data) return;
+      if (typeof data.x === 'number' && typeof data.y === 'number') showRing(data.x, data.y);
+    });
+    // Drop live strokes whose durable item never came (partner closed the app mid-line).
+    every(() => {
+      const t = Date.now();
+      let changed = false;
+      for (const [sid, s] of live) if (t - s.at > 10000) { live.delete(sid); changed = true; }
+      if (changed) invalidate();
+    }, 2000);
+
+    // ----- actions -----
+    async function undo() {
+      const mineStrokes = strokes.filter((s) => s.person === me);
+      const last = mineStrokes.sort((a, b) => a.ts - b.ts)[mineStrokes.length - 1];
+      if (!last) return;
+      haptic();
+      undoBtn.disabled = true;
+      try { await api.items.remove(last.id); } catch (e) { toast('Could not undo', { error: true }); syncTools(); }
+    }
+    async function newCanvas() {
+      if (!strokes.length) { toast('This canvas is already empty'); return; }
+      const ok = await confirm('Start a new canvas?', `This clears the canvas for you and ${partnerName()}. Save it to the gallery first if you want to keep it.`, 'New canvas');
+      if (!ok || destroyed) return;
+      const c = `c-${newId()}`;
+      cid = c;
+      mine = null;
+      strokes = [];
+      committedSids.clear();
+      live.clear();
+      renderCommitted();
+      hint.hidden = false;
+      await api.fields.set('draw.canvas', c);
+    }
+    async function save() {
+      if (!strokes.length) { toast('Draw something first'); return; }
+      saveBtn.disabled = true;
+      try {
+        const c = document.createElement('canvas');
+        c.width = EXPORT_W; c.height = EXPORT_H;
+        const ctx = c.getContext('2d');
+        ctx.fillStyle = BG;
+        ctx.fillRect(0, 0, EXPORT_W, EXPORT_H);
+        if (bgImg) drawCover(ctx, bgImg, EXPORT_W, EXPORT_H);
+        const ink = document.createElement('canvas');
+        ink.width = EXPORT_W; ink.height = EXPORT_H;
+        const ictx = ink.getContext('2d');
+        for (const s of strokes) drawStroke(ictx, s, EXPORT_W, EXPORT_H);
+        ctx.drawImage(ink, 0, 0);
+        const blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.9));
+        if (!blob) throw new Error('encode');
+        const f = await api.files.put(blob, { kind: 'drawing' });
+        await api.items.put('drawing', { f, w: EXPORT_W, h: EXPORT_H }, { notice: 'saved a drawing' });
+        haptic();
+        toast('Saved to the gallery');
+      } catch (e) {
+        console.warn('save failed', e);
+        toast('Could not save the drawing', { error: true });
+      } finally { saveBtn.disabled = false; }
+    }
+
+    // ----- touch mode -----
+    const sendTouch = (on) => api.live.send('touch', { on });
+    function holdStart(e) {
+      if (holding) return;
+      e.preventDefault();
+      touchPointer = e.pointerId;
+      try { touchPad.setPointerCapture(e.pointerId); } catch {}
+      holding = true;
+      haptic();
+      sendTouch(true);
+      touchTimer = every(() => sendTouch(true), TOUCH_SEND_MS);
+      renderTouch();
+    }
+    function releaseTouch() {
+      if (!holding) return;
+      holding = false;
+      touchPointer = null;
+      stop(touchTimer);
+      sendTouch(false);
+      renderTouch();
+    }
+    touchPad.addEventListener('pointerdown', holdStart);
+    for (const ev of ['pointerup', 'pointercancel', 'lostpointercapture']) touchPad.addEventListener(ev, (e) => { if (e.pointerId === touchPointer) releaseTouch(); });
+    touchPad.addEventListener('contextmenu', (e) => e.preventDefault());
+    touchPad.addEventListener('keydown', (e) => { if ((e.key === ' ' || e.key === 'Enter') && !holding && !e.repeat) { holding = true; sendTouch(true); touchTimer = every(() => sendTouch(true), TOUCH_SEND_MS); renderTouch(); e.preventDefault(); } });
+    touchPad.addEventListener('keyup', (e) => { if (e.key === ' ' || e.key === 'Enter') releaseTouch(); });
+    const onVis = () => { if (document.visibilityState === 'hidden') releaseTouch(); };
+    document.addEventListener('visibilitychange', onVis);
+    api.onCleanup(() => document.removeEventListener('visibilitychange', onVis));
+
+    api.live.on('touch', ({ data, person }) => {
+      if (person === me || !data || typeof data.on !== 'boolean') return;
+      partnerHoldAt = data.on ? Date.now() : 0;
+      if (partnerHolding !== data.on) { partnerHolding = data.on; renderTouch(); }
+    });
+    every(() => {
+      if (partnerHolding && Date.now() - partnerHoldAt > TOUCH_STALE_MS) { partnerHolding = false; renderTouch(); }
+    }, 300);
+
+    function renderTouch() {
+      const online = api.presence.partnerOnline();
+      const them = partnerHolding && online;
+      const both = holding && them;
+      myRing.classList.toggle('on', holding);
+      theirRing.classList.toggle('on', them);
+      touchPad.classList.toggle('both', both);
+      touchPad.classList.toggle('held', holding);
+      touchView.classList.toggle('both', both);
+      const n = partnerName();
+      touchAction.hidden = online;
+      if (!online) {
+        touchTitle.textContent = `${n} isn't in the app right now`;
+        touchSub.textContent = holding ? 'You can keep holding, but they won\'t feel it until they open Halfway. A tap from Us reaches them anywhere.' : 'Touch works when you\'re both here. Send a tap from Us instead.';
+      } else if (both) {
+        touchTitle.textContent = 'You\'re both here';
+        touchSub.textContent = `Your thumb and ${n}'s, on the same spot.`;
+      } else if (holding) {
+        touchTitle.textContent = `Waiting for ${n}`;
+        touchSub.textContent = `They'll see your ring. Keep holding.`;
+      } else if (them) {
+        touchTitle.textContent = `${n} is holding on`;
+        touchSub.textContent = 'Put your thumb on the circle.';
+      } else {
+        touchTitle.textContent = 'Hold your thumb on the circle';
+        touchSub.textContent = `When ${n} does the same, it glows.`;
+      }
+      if (both && !wasBoth) haptic();
+      wasBoth = both;
+    }
+
+    // ----- boot -----
+    syncTools();
+    setMode('draw');
+    await initCanvasId();
+    if (destroyed) return {};
+    await loadCanvas();
+    loadPhoto();
+    layout();
+
+    return {
+      unmount() {
+        destroyed = true;
+        if (holding) sendTouch(false);
+        holding = false;
+        for (const t of timers) clearInterval(t);
+        timers.clear();
+        cancelAnimationFrame(raf);
+      },
+    };
+  },
+};

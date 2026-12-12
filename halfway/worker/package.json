@@ -1,0 +1,17 @@
+{
+  "name": "halfway",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Halfway: end-to-end encrypted relay + static app for two people",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.148.0"
+  },
+  "engines": { "node": ">=20" }
+}

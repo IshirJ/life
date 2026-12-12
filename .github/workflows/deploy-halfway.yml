@@ -1,0 +1,55 @@
+name: Deploy Halfway
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'halfway/**'
+      - '.github/workflows/deploy-halfway.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-halfway
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: halfway/worker
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: halfway/worker/package-lock.json
+      - name: Install
+        run: npm ci
+      - name: Test relay + crypto
+        run: npm test
+      - name: Deploy
+        id: deploy
+        run: |
+          set -o pipefail
+          npx wrangler deploy 2>&1 | tee deploy.log
+          URL="$(grep -oE 'https://[a-zA-Z0-9._-]+\.workers\.dev' deploy.log | head -n1 || true)"
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "### Halfway deployed: $URL" >> "$GITHUB_STEP_SUMMARY"
+      - name: Check live security headers
+        run: |
+          U="${{ steps.deploy.outputs.url }}"
+          [ -z "$U" ] && exit 0
+          sleep 5
+          H=$(curl -sI "$U/" | tr -d '\r')
+          echo "$H"
+          echo "$H" | grep -qi "content-security-policy: default-src 'self'" || { echo "::error::CSP missing"; exit 1; }
+          echo "$H" | grep -qi "strict-transport-security" || { echo "::error::HSTS missing"; exit 1; }

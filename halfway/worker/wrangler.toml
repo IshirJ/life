@@ -1,0 +1,25 @@
+name = "halfway"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+workers_dev = true
+
+[assets]
+directory = "../app"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[[durable_objects.bindings]]
+name = "SPACE"
+class_name = "Space"
+
+[[durable_objects.bindings]]
+name = "DIR"
+class_name = "Directory"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Space", "Directory"]
+
+[observability]
+enabled = false

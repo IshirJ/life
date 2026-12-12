@@ -1,0 +1,37 @@
+/* Us tab */
+.us-head { display: flex; align-items: center; justify-content: space-between; min-height: 44px; margin-bottom: 12px; }
+.us-head .brand { font: 400 28px/1 var(--serif); letter-spacing: -0.01em; }
+.clocks { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; overflow: hidden; }
+.clock { padding: 18px 16px 16px; position: relative; min-width: 0; }
+.clock + .clock { border-left: 1px solid var(--line); }
+.clock .who { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.clock .who .sw { width: 8px; height: 8px; border-radius: 50%; }
+.clock.me .who .sw { background: var(--me); }
+.clock.them .who .sw { background: var(--accent); }
+.clock .time { font: 400 48px/1 var(--serif); margin: 14px 0 6px; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.clock .sub { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.clock .sky { position: absolute; top: 16px; right: 14px; color: var(--faint); }
+.clock.night .sky { color: var(--sleep); }
+.clock.day .sky { color: var(--me); }
+.clocks-foot { grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 10px 16px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+
+.heart-card { display: flex; flex-direction: column; align-items: center; padding: 24px 16px 18px; gap: 12px; }
+.heart-btn { position: relative; width: 132px; height: 132px; border-radius: 50%; border: 1px solid rgba(217,145,127,0.35); background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; transition: transform 220ms var(--spring); }
+.heart-btn svg { width: 52px; height: 52px; stroke-width: 1.4; fill: rgba(217,145,127,0.18); }
+.heart-btn.holding { transform: scale(0.94); }
+.heart-btn .fill { position: absolute; inset: 0; border-radius: 50%; background: var(--accent); opacity: 0.22; transform: scale(0); transition: transform 120ms linear; }
+.heart-btn .ring { position: absolute; inset: -2px; border-radius: 50%; border: 2px solid var(--accent); opacity: 0; pointer-events: none; }
+.heart-btn.pulse .ring { animation: pulse-ring 1.4s var(--ease) 3; }
+.heart-hint { font-size: 13px; color: var(--muted); text-align: center; min-height: 18px; }
+
+.mood-line { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.mood-line .label { font-weight: 600; }
+.note-card { border-color: rgba(217,145,127,0.28); }
+.note-card .note-text { font: 400 22px/1.3 var(--serif); margin: 8px 0 4px; white-space: pre-wrap; word-break: break-word; }
+.count-num { font: 400 44px/1 var(--serif); font-variant-numeric: tabular-nums; }
+.ritual { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ritual .btn { min-height: 52px; }
+.ritual .btn.done { border-color: var(--me); color: var(--me); }
+.streak { display: flex; align-items: baseline; gap: 8px; }
+@media (max-width: 360px) { .clock .time { font-size: 40px; } }
+.ritual .btn { font-size: 14px; white-space: nowrap; padding: 0 12px; }

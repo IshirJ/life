@@ -1,0 +1,756 @@
+// Together tab: a hub of small couple activities that work across time zones.
+// Daily question, this or that, tic-tac-toe, date night timer, bucket list, halfway point.
+import { ICONS } from '../core/icons.js';
+import { QUESTIONS } from './data/questions.js';
+import { PAIRS } from './data/thisorthat.js';
+import { CITIES } from './data/cities.js';
+
+ICONS.versus = 'M8 4v16|M16 4v16|M4 8l4-4 4 4|M12 16l4 4 4-4';
+ICONS.hash = 'M9 4v16|M15 4v16|M4 9h16|M4 15h16';
+ICONS.chevron = 'M9 5l7 7-7 7';
+ICONS.search = 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z|M20 20l-4-4';
+
+// ---------- time ----------
+const DAY = 86_400_000;
+const EPOCH_DAY = Date.UTC(2026, 0, 1) / DAY;
+const utcDay = () => Math.floor(Date.now() / DAY);
+const mod = (a, n) => ((a % n) + n) % n;
+const todayQ = () => utcDay() - EPOCH_DAY;
+const questionFor = (q) => QUESTIONS[mod(q, QUESTIONS.length)];
+const utcWeek = () => Math.floor((utcDay() + 3) / 7); // weeks start Monday 00:00 UTC
+const msToNextDay = () => (utcDay() + 1) * DAY - Date.now();
+const msToNextWeek = () => ((utcWeek() + 1) * 7 - 3) * DAY - Date.now();
+function fmtLeft(ms) {
+  const m = Math.max(1, Math.ceil(ms / 60_000));
+  if (m < 60) return `${m}m`;
+  const h = Math.floor(m / 60);
+  if (h < 24) return `${h}h`;
+  const d = Math.floor(h / 24);
+  return `${d}d ${h % 24}h`;
+}
+const dayLabel = (q) => new Date((EPOCH_DAY + q) * DAY).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
+
+// ---------- validation (partner bodies are untrusted) ----------
+const isP = (p) => p === 'A' || p === 'B';
+const other = (p) => (p === 'A' ? 'B' : 'A');
+const isInt = (n, lo, hi) => Number.isInteger(n) && n >= lo && n <= hi;
+const isNum = (n, lo, hi) => typeof n === 'number' && Number.isFinite(n) && n >= lo && n <= hi;
+const isStr = (s, lo, hi) => typeof s === 'string' && s.length >= lo && s.length <= hi;
+const isObj = (o) => !!o && typeof o === 'object' && !Array.isArray(o);
+const okItem = (it) => isObj(it) && isP(it.person) && isObj(it.body) && isNum(it.ts, 0, 1e15) && typeof it.id === 'string';
+
+const V = {
+  answer: (b) => isInt(b.q, -1000, 100000) && isStr(b.text, 1, 1000) && b.text.trim().length > 0,
+  tot: (b) => isInt(b.week, 0, 1e6) && Array.isArray(b.picks) && b.picks.length === 10 && b.picks.every((x) => x === 0 || x === 1),
+  ttt: (b) => isStr(b.g, 1, 40) && isInt(b.i, 0, 8) && (b.n === undefined || isInt(b.n, 0, 8)),
+  tttnew: (b) => isStr(b.g, 1, 40) && isP(b.first),
+  bucket: (b) => isStr(b.text, 1, 140) && b.text.trim().length > 0,
+  datenight: (v) => isObj(v) && isNum(v.at, Date.now() - DAY, Date.now() + 15 * 60_000) && isP(v.by) && (v.label === undefined || isStr(v.label, 0, 80)),
+  done: (v) => isObj(v) && isP(v.by) && isNum(v.ts, 0, 1e15),
+  geo: (v) => isObj(v) && isStr(v.name, 1, 60) && isStr(v.country, 0, 60) && isNum(v.lat, -90, 90) && isNum(v.lon, -180, 180),
+};
+const byTs = (a, b) => a.ts - b.ts || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+async function validItems(api, type) {
+  return (await api.items.list(type)).filter((it) => okItem(it) && V[type](it.body)).sort(byTs);
+}
+
+// ---------- data ----------
+async function loadAnswers(api) {
+  const m = new Map(); // `${q}:${person}` -> item (first answer wins)
+  for (const it of await validItems(api, 'answer')) { const k = `${it.body.q}:${it.person}`; if (!m.has(k)) m.set(k, it); }
+  return m;
+}
+async function loadTot(api, week) {
+  const out = {};
+  for (const it of await validItems(api, 'tot')) if (it.body.week === week && !out[it.person]) out[it.person] = it;
+  return out;
+}
+function rng(seed) { // mulberry32
+  let a = seed >>> 0;
+  return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+/** 10 pair indices for a week. Every 12 weeks cycles through all 120 pairs in a fresh order. */
+function roundPairs(week) {
+  const per = Math.floor(PAIRS.length / 10);
+  const r = rng(0x9e37 + Math.floor(week / per) * 7919);
+  const idx = PAIRS.map((_, i) => i);
+  for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+  const s = (week % per) * 10;
+  return idx.slice(s, s + 10);
+}
+
+const LINES = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]];
+/** Derive a board from ordered moves. Each turn takes the earliest legal move by the right player for that turn number. */
+function deriveGame(game, allMoves) {
+  const first = game.body.first, g = game.body.g;
+  const moves = allMoves.filter((m) => m.body.g === g);
+  const cells = Array(9).fill(null);
+  const used = new Set();
+  let n = 0, winner = null, line = null;
+  for (; n < 9; n++) {
+    const player = n % 2 === 0 ? first : other(first);
+    const m = moves.find((x) => !used.has(x.id) && x.person === player && (x.body.n === undefined || x.body.n === n) && cells[x.body.i] === null);
+    if (!m) break;
+    used.add(m.id);
+    cells[m.body.i] = player;
+    const w = LINES.find((l) => l.every((c) => cells[c] === player));
+    if (w) { winner = player; line = w; n++; break; }
+  }
+  const draw = !winner && n === 9;
+  const over = !!winner || draw;
+  return { g, first, cells, n, winner, line, draw, over, turn: over ? null : (n % 2 === 0 ? first : other(first)) };
+}
+async function loadTtt(api) {
+  const games = await validItems(api, 'tttnew');
+  const moves = await validItems(api, 'ttt');
+  const all = games.map((gm) => deriveGame(gm, moves));
+  return { all, cur: all[all.length - 1] || null };
+}
+
+async function loadBucket(api) {
+  const items = await validItems(api, 'bucket');
+  const raw = await api.fields.prefix('bucket.done.');
+  const done = {};
+  for (const [k, v] of Object.entries(raw)) if (V.done(v)) done[k.slice(12)] = v;
+  return { items, done };
+}
+
+async function loadDate(api) {
+  const v = await api.fields.get('datenight');
+  if (!V.datenight(v)) return null;
+  if (Date.now() > v.at + 30_000) return null;
+  return v;
+}
+
+async function loadGeo(api, person) { const v = await api.fields.get(`geo.${person}`); return V.geo(v) ? v : null; }
+
+// ---------- geography ----------
+const RAD = Math.PI / 180;
+const EARTH_KM = 6371.0088;
+function haversine(a, b) {
+  const p1 = a.lat * RAD, p2 = b.lat * RAD, dp = p2 - p1, dl = (b.lon - a.lon) * RAD;
+  const h = Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2;
+  return 2 * EARTH_KM * Math.asin(Math.min(1, Math.sqrt(h)));
+}
+function midpoint(a, b) {
+  const p1 = a.lat * RAD, p2 = b.lat * RAD, l1 = a.lon * RAD, dl = (b.lon - a.lon) * RAD;
+  const bx = Math.cos(p2) * Math.cos(dl), by = Math.cos(p2) * Math.sin(dl);
+  const lat = Math.atan2(Math.sin(p1) + Math.sin(p2), Math.sqrt((Math.cos(p1) + bx) ** 2 + by ** 2));
+  const lon = l1 + Math.atan2(by, Math.cos(p1) + bx);
+  return { lat: lat / RAD, lon: mod(lon / RAD + 540, 360) - 180 };
+}
+/** Points along the great circle from a to b (spherical linear interpolation). */
+function greatCircle(a, b, steps = 64) {
+  const v = (p) => [Math.cos(p.lat * RAD) * Math.cos(p.lon * RAD), Math.cos(p.lat * RAD) * Math.sin(p.lon * RAD), Math.sin(p.lat * RAD)];
+  const A = v(a), B = v(b);
+  const d = Math.acos(Math.max(-1, Math.min(1, A[0] * B[0] + A[1] * B[1] + A[2] * B[2])));
+  const out = [];
+  for (let i = 0; i <= steps; i++) {
+    const t = i / steps;
+    const s1 = d < 1e-9 ? 1 - t : Math.sin((1 - t) * d) / Math.sin(d), s2 = d < 1e-9 ? t : Math.sin(t * d) / Math.sin(d);
+    const x = s1 * A[0] + s2 * B[0], y = s1 * A[1] + s2 * B[1], z = s1 * A[2] + s2 * B[2];
+    out.push({ lat: Math.atan2(z, Math.hypot(x, y)) / RAD, lon: Math.atan2(y, x) / RAD });
+  }
+  for (let i = 1; i < out.length; i++) { // unwrap across the antimeridian so the path stays continuous
+    while (out[i].lon - out[i - 1].lon > 180) out[i].lon -= 360;
+    while (out[i].lon - out[i - 1].lon < -180) out[i].lon += 360;
+  }
+  return out;
+}
+// Rough boxes, smallest first. Only used when no listed city is within 300 km.
+const SEAS = [
+  ['the Persian Gulf', 24, 30.5, 48, 56.4], ['the Gulf of Oman', 22.5, 26, 56.4, 61], ['the Red Sea', 12.5, 28, 32.5, 43.5],
+  ['the Black Sea', 40.9, 46.6, 27.6, 41.7], ['the Caspian Sea', 36.6, 47, 46.8, 54.8], ['the Aegean Sea', 35.2, 40.9, 22.6, 27.8],
+  ['the Adriatic Sea', 40.2, 45.7, 12.3, 19.6], ['the Tyrrhenian Sea', 37.8, 43, 9.5, 15.8], ['the Baltic Sea', 53.8, 65.8, 10, 30],
+  ['the North Sea', 51, 61, -3.5, 8.5], ['the Bay of Biscay', 43.4, 47.8, -9.5, -1.3], ['the Mediterranean Sea', 31.5, 44, -5.5, 36],
+  ['the Gulf of Mexico', 18.5, 30.3, -97.5, -81], ['the Caribbean Sea', 9.5, 21.5, -87.5, -61], ['the Arabian Sea', 1, 24.5, 51, 73.5],
+  ['the Bay of Bengal', 5, 22, 80.5, 94.5], ['the South China Sea', 0, 22.5, 103, 120.5], ['the Sea of Japan', 34, 51, 128, 141.5],
+  ['the Tasman Sea', -47, -29, 148, 172], ['the Arctic Ocean', 75, 90, -180, 180], ['the Southern Ocean', -90, -60, -180, 180],
+  ['the North Atlantic', 0, 70, -75, -10], ['the South Atlantic', -60, 0, -55, 12], ['the Indian Ocean', -60, 10, 40, 115],
+  ['the Pacific Ocean', -60, 55, 125, 180], ['the Pacific Ocean', -60, 20, -180, -82], ['the Pacific Ocean', 20, 60, -180, -126],
+];
+function describePlace(p) {
+  let best = null, bd = Infinity;
+  for (const c of CITIES) { const d = haversine(p, c); if (d < bd) { bd = d; best = c; } }
+  if (bd <= 300) return { text: bd < 30 ? `Right by ${best.name}` : `Near ${best.name}, ${best.country}`, sub: `${Math.round(bd)} km from ${best.name}` };
+  const sea = SEAS.find(([, a, b, c, d]) => p.lat >= a && p.lat <= b && p.lon >= c && p.lon <= d);
+  if (sea) return { text: `Over ${sea[0]}`, sub: `Nearest listed city: ${best.name}, ${Math.round(bd).toLocaleString()} km` };
+  return { text: `Somewhere quiet`, sub: `Nearest listed city: ${best.name}, ${Math.round(bd).toLocaleString()} km` };
+}
+const fmtCoord = (p) => `${Math.abs(p.lat).toFixed(2)}° ${p.lat >= 0 ? 'N' : 'S'}, ${Math.abs(p.lon).toFixed(2)}° ${p.lon >= 0 ? 'E' : 'W'}`;
+
+// ---------- SVG ----------
+const NS = 'http://www.w3.org/2000/svg';
+function s(tag, attrs = {}, ...kids) {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null) n.setAttribute(k, String(v));
+  for (const c of kids.flat()) if (c != null) n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+  return n;
+}
+const MARK = {
+  A: ['M29 31 Q50 51 71 71', 'M71 29 Q49 51 30 72'], // X, slightly hand-drawn
+  B: ['M51 25 C67 24 76 37 75 51 C74 66 62 76 49 75 C35 74 25 63 26 49 C27 36 37 26 53 27'], // O, not quite closed
+};
+function markSvg(person, mine) {
+  return s('svg', { viewBox: '0 0 100 100', class: `tg-mark ${mine ? 'mine' : 'theirs'}`, 'aria-hidden': 'true' }, MARK[person].map((d) => s('path', { d })));
+}
+
+// ---------- module ----------
+export default {
+  async mount(root, api) {
+    const { el, clear, icon } = api.ui;
+    root.classList.add('tg');
+    root.appendChild(el('link', { rel: 'stylesheet', href: '/css/together.css' }));
+    let alive = true;
+    const timers = [];
+    const every = (fn, ms) => { const t = setInterval(() => { if (alive) fn(); }, ms); timers.push(t); return t; };
+    const debounce = (fn, ms = 60) => { let t; return () => { clearTimeout(t); t = setTimeout(() => { if (alive) fn(); }, ms); }; };
+    const me = api.me.person, them = api.partner.person;
+    const P = () => api.partner.name || 'Them';
+    const nameOf = (p) => (p === me ? 'You' : P());
+    const ctx = { root, api, el, clear, icon, every, debounce, me, them, P, nameOf, alive: () => alive };
+
+    const sub = VIEWS[api.sub] ? api.sub : null;
+    try { await (sub ? VIEWS[sub](ctx) : hub(ctx)); } catch (e) { console.warn(e); }
+    return { unmount() { alive = false; timers.forEach(clearInterval); } };
+  },
+};
+
+function subHead(c, title, right) {
+  const { el, icon, api } = c;
+  return el('div.screen-head', {},
+    el('div.row', {}, el('button.icon-btn', { onclick: () => api.nav('together'), 'aria-label': 'Back to Together' }, icon('back')), el('h1.screen-title', { text: title })),
+    right || null);
+}
+
+// ---------- hub ----------
+const ENTRIES = [
+  { id: 'daily', icon: 'question', title: 'Daily question' },
+  { id: 'tot', icon: 'versus', title: 'This or that' },
+  { id: 'ttt', icon: 'hash', title: 'Tic-tac-toe' },
+  { id: 'date', icon: 'film', title: 'Date night timer' },
+  { id: 'bucket', icon: 'star', title: 'Bucket list' },
+  { id: 'geo', icon: 'globe', title: 'Halfway point' },
+];
+
+async function hub(c) {
+  const { root, api, el, icon, P, me, them } = c;
+  root.appendChild(el('div.screen-head', {}, el('h1.screen-title', { text: 'Together' })));
+  const dn = el('div', { hidden: true });
+  const cards = {};
+  const list = el('div.stack.tg-hub', {}, ENTRIES.map((e) => {
+    const status = el('div.tg-status', { text: ' ' });
+    cards[e.id] = status;
+    return el('button.card.tap.tg-entry', { onclick: () => api.nav('together', e.id), dataset: { id: e.id } },
+      el('span.tg-ic', {}, icon(e.icon)),
+      el('span.tg-entry-txt', {}, el('span.tg-entry-title', { text: e.title }), status),
+      icon('chevron', 'sm tg-chev'));
+  }));
+  root.append(dn, list);
+
+  const set = (id, text, due = false) => { cards[id].textContent = text; cards[id].classList.toggle('due', due); };
+  let dnVal = null;
+  async function refresh() {
+    const q = todayQ();
+    const ans = await loadAnswers(api);
+    const a = ans.get(`${q}:${me}`), b = ans.get(`${q}:${them}`);
+    if (a && b) set('daily', 'You both answered');
+    else if (b) set('daily', `${P()} answered, your turn`, true);
+    else if (a) set('daily', `Waiting for ${P()}`);
+    else set('daily', questionFor(q));
+
+    const week = utcWeek();
+    const tot = await loadTot(api, week);
+    if (tot[me] && tot[them]) set('tot', `You matched on ${tot[me].body.picks.filter((x, i) => x === tot[them].body.picks[i]).length} of 10`);
+    else if (tot[them]) set('tot', `${P()} finished, your turn`, true);
+    else if (tot[me]) set('tot', `Waiting for ${P()}`);
+    else set('tot', 'New round of 10 this week');
+
+    const { cur } = await loadTtt(api);
+    if (!cur) set('ttt', 'Start a game');
+    else if (cur.winner) set('ttt', cur.winner === me ? 'You won. Rematch?' : `${P()} won. Rematch?`);
+    else if (cur.draw) set('ttt', 'Draw. Rematch?');
+    else if (cur.turn === me) set('ttt', 'Your move', true);
+    else set('ttt', `Waiting for ${P()}`);
+
+    dnVal = await loadDate(api);
+    set('date', dnVal ? 'Counting down now' : 'Press play at the same moment');
+
+    const bk = await loadBucket(api);
+    const nDone = bk.items.filter((it) => bk.done[it.id]).length;
+    set('bucket', bk.items.length ? `${bk.items.length - nDone} to do, ${nDone} done` : 'Add the first thing');
+
+    const ga = await loadGeo(api, me), gb = await loadGeo(api, them);
+    if (ga && gb) set('geo', `${Math.round(haversine(ga, gb)).toLocaleString()} km apart`);
+    else if (gb) set('geo', `${P()} picked a city, your turn`, true);
+    else set('geo', ga ? `Waiting for ${P()}` : 'Pick your cities');
+    tickDn();
+  }
+
+  // Date night countdown banner on the hub too, so both screens see it wherever they are.
+  const dnNum = el('div.big.mono-num.tg-dn-num');
+  const dnLabel = el('div.cap');
+  dn.className = 'card raised tg-dn';
+  dn.append(el('div.row.between', {}, el('div.cap', { text: 'Date night' }), dnLabel), dnNum);
+  dn.addEventListener('click', () => api.nav('together', 'date'));
+  function tickDn() {
+    if (!dnVal || Date.now() > dnVal.at + 30_000) { dn.hidden = true; return; }
+    dn.hidden = false;
+    const left = dnVal.at - Date.now();
+    dnNum.textContent = left > 0 ? fmtCountdown(left) : 'Press play now';
+    dn.classList.toggle('zero', left <= 0);
+    dnLabel.textContent = dnVal.label || '';
+  }
+  c.every(tickDn, 200);
+  const later = c.debounce(refresh);
+  api.items.on('*', later);
+  api.fields.on('datenight', later);
+  api.fields.on('geo.*', later);
+  api.fields.on('bucket.done.*', later);
+  c.every(later, 60_000);
+  await refresh();
+}
+
+function fmtCountdown(ms) {
+  const t = Math.ceil(ms / 1000);
+  return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
+}
+
+// ---------- 1. daily question ----------
+async function daily(c) {
+  const { root, api, el, clear, me, them, P } = c;
+  const q = todayQ();
+  const nextIn = el('span.cap');
+  root.appendChild(subHead(c, 'Daily question'));
+  const qCard = el('div.card.raised.tg-qcard', {},
+    el('div.row.between', {}, el('span.cap', { text: `${dayLabel(q)} · No. ${mod(q, 365) + 1}` }), nextIn),
+    el('p.tg-question', { text: questionFor(q) }));
+  const body = el('div.stack');
+  const past = el('div.stack');
+  root.append(el('div.stack', {}, qCard, body, past));
+
+  const ta = el('textarea.textarea', { maxlength: 1000, placeholder: 'Your answer', rows: 4, 'aria-label': 'Your answer' });
+  const count = el('span.cap', { text: '0 / 1000' });
+  ta.addEventListener('input', () => { count.textContent = `${ta.value.length} / 1000`; });
+  const send = el('button.btn.primary', {}, 'Answer');
+  send.addEventListener('click', async () => {
+    const text = ta.value.trim().slice(0, 1000);
+    if (!text) { api.ui.toast('Write an answer first', { error: true }); return; }
+    send.disabled = true;
+    try { await api.items.put('answer', { q, text }); api.ui.haptic(); ta.value = ''; } catch (e) { api.ui.toast(e.message, { error: true }); }
+    send.disabled = false;
+  });
+
+  const ansBlock = (person, text, label) => el(`div.tg-ans.${person === me ? 'me' : 'them'}`, {}, el('div.cap', { text: label }), el('p', { text }));
+
+  async function render() {
+    const ans = await loadAnswers(api);
+    const mine = ans.get(`${q}:${me}`), theirs = ans.get(`${q}:${them}`);
+    const hadFocus = document.activeElement === ta;
+    clear(body);
+    if (!mine) {
+      body.append(
+        el('div.card.stack', {}, ta, el('div.row.between', {}, count, send)),
+        el('div.tg-wait', {}, el(`span.dot${theirs ? '.on' : ''}`), el('span', { text: theirs ? `${P()} answered. Answer to see theirs.` : `${P()} hasn't answered yet.` })));
+      if (hadFocus) ta.focus();
+    } else {
+      body.append(el('div.card.stack', {},
+        ansBlock(me, mine.body.text, 'You'),
+        theirs ? ansBlock(them, theirs.body.text, P()) : el('div.tg-wait', {}, el('span.dot'), el('span', { text: `Waiting for ${P()}. You'll see their answer here.` }))));
+    }
+    clear(past);
+    const rows = [];
+    for (let d = q - 1; d >= q - 30; d--) {
+      const a = ans.get(`${d}:${me}`), b = ans.get(`${d}:${them}`);
+      if (!a && !b) continue;
+      rows.push(el('div.card.stack.tg-past', {},
+        el('div.cap', { text: dayLabel(d) }),
+        el('p.tg-past-q', { text: questionFor(d) }),
+        a ? ansBlock(me, a.body.text, 'You') : el('div.cap.faint', { text: 'You skipped this one' }),
+        b ? ansBlock(them, b.body.text, P()) : el('div.cap.faint', { text: `${P()} skipped this one` })));
+    }
+    if (rows.length) past.append(el('div.tg-section', { text: 'Earlier' }), ...rows);
+  }
+  const tick = () => {
+    nextIn.textContent = `New question in ${fmtLeft(msToNextDay())}`;
+    if (todayQ() !== q) api.nav('together', 'daily');
+  };
+  tick();
+  c.every(tick, 30_000);
+  const later = c.debounce(render);
+  api.items.on('answer', later);
+  await render();
+}
+
+// ---------- 2. this or that ----------
+async function tot(c) {
+  const { root, api, el, clear, me, them, P } = c;
+  const week = utcWeek();
+  const pairs = roundPairs(week);
+  const key = `hw.tot.${week}`;
+  let picks = [];
+  try { const saved = JSON.parse(localStorage.getItem(key) || '[]'); if (Array.isArray(saved) && saved.every((x) => x === 0 || x === 1)) picks = saved.slice(0, 10); } catch {}
+  const nextIn = el('span.cap');
+  root.appendChild(subHead(c, 'This or that'));
+  const body = el('div.stack');
+  root.appendChild(body);
+  let saving = false;
+
+  async function choose(x) {
+    if (saving || picks.length >= 10) return;
+    api.ui.haptic();
+    picks.push(x);
+    try { localStorage.setItem(key, JSON.stringify(picks)); } catch {}
+    if (picks.length === 10) {
+      saving = true;
+      try { await api.items.put('tot', { week, picks: picks.slice() }, { notice: 'finished this week\'s this or that' }); localStorage.removeItem(key); } catch (e) { api.ui.toast(e.message, { error: true }); picks.pop(); }
+      saving = false;
+    }
+    render();
+  }
+
+  async function render() {
+    const t = await loadTot(api, week);
+    const mine = t[me], theirs = t[them];
+    clear(body);
+    body.appendChild(el('div.row.between', {}, el('span.cap', { text: 'This week\'s round' }), nextIn));
+    if (!mine && picks.length < 10) {
+      const i = picks.length;
+      const [l, r] = PAIRS[pairs[i]];
+      body.append(
+        el('div.tg-progress', { 'aria-label': `${i + 1} of 10` }, Array.from({ length: 10 }, (_, k) => el(`span${k < i ? '.done' : k === i ? '.cur' : ''}`))),
+        el('div.card.raised.tg-pair', {},
+          el('div.cap.center', { text: `${i + 1} of 10` }),
+          el('button.tg-opt', { onclick: () => choose(0) }, l),
+          el('div.tg-or', { text: 'or' }),
+          el('button.tg-opt', { onclick: () => choose(1) }, r)),
+        el('div.tg-wait', {}, el(`span.dot${theirs ? '.on' : ''}`), el('span', { text: theirs ? `${P()} finished. Your turn.` : 'Pick fast. No overthinking.' })),
+        el('div', { hidden: i === 0 }, el('button.btn.ghost.sm', { onclick: () => { picks.pop(); try { localStorage.setItem(key, JSON.stringify(picks)); } catch {} render(); } }, api.ui.icon('undo', 'sm'), 'Back one')));
+      return;
+    }
+    const my = mine ? mine.body.picks : picks;
+    if (!theirs) {
+      body.append(el('div.card.raised.center.stack', {},
+        el('div.h2', { text: mine ? 'Done' : 'Saving' }),
+        el('p.muted', { text: `Waiting for ${P()} to finish. You'll see how many you matched on.` })));
+      body.append(resultList(my, null));
+      return;
+    }
+    const th = theirs.body.picks;
+    const n = my.filter((x, k) => x === th[k]).length;
+    body.append(el('div.card.raised.center.tg-score', {},
+      el('div.big', { text: `${n}` }, el('span.tg-of', { text: ' / 10' })),
+      el('div.h2', { text: `You matched on ${n} of 10` }),
+      el('p.cap', { text: n >= 8 ? 'Practically the same person.' : n >= 5 ? 'Enough in common, enough to argue about.' : 'Opposites, apparently.' })));
+    body.append(resultList(my, th));
+  }
+  function resultList(my, th) {
+    return el('div.stack', {}, el('div.tg-section', { text: th ? 'Every pair' : 'Your picks' }), pairs.map((pi, k) => {
+      const opt = (x) => el(`div.tg-res-opt${my[k] === x ? '.me' : ''}${th && th[k] === x ? '.them' : ''}`, {},
+        el('span', { text: PAIRS[pi][x] }),
+        el('span.tg-who', {}, my[k] === x ? el('span.tg-tag.me', { text: 'You' }) : null, th && th[k] === x ? el('span.tg-tag.them', { text: P() }) : null));
+      const matched = th && my[k] === th[k];
+      return el(`div.card.tg-res${matched ? '.match' : ''}`, {}, opt(0), opt(1));
+    }));
+  }
+  const tick = () => { nextIn.textContent = `Next round in ${fmtLeft(msToNextWeek())}`; if (utcWeek() !== week) api.nav('together', 'tot'); };
+  tick();
+  c.every(tick, 60_000);
+  api.items.on('tot', c.debounce(render));
+  await render();
+}
+
+// ---------- 3. tic-tac-toe ----------
+async function ttt(c) {
+  const { root, api, el, clear, me, them, P } = c;
+  root.appendChild(subHead(c, 'Tic-tac-toe'));
+  const score = el('div.tg-scoreline');
+  const status = el('div.tg-ttt-status');
+  const board = el('div.tg-board', { role: 'grid', 'aria-label': 'Board' });
+  const lineSvg = s('svg', { class: 'tg-winline', viewBox: '0 0 300 300', 'aria-hidden': 'true' });
+  const actions = el('div.stack');
+  root.append(el('div.stack', {}, score, el('div.card.raised.tg-ttt', {}, status, el('div.tg-board-wrap', {}, board, lineSvg)), actions));
+  const cellBtns = Array.from({ length: 9 }, (_, i) => {
+    const b = el('button.tg-cell', { 'aria-label': `Cell ${i + 1}`, onclick: () => play(i) });
+    board.appendChild(b);
+    return b;
+  });
+  let state = null;
+  let busy = false;
+
+  async function newGame(first) {
+    const g = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
+    await api.items.put('tttnew', { g, first }, { notice: 'started a game of tic-tac-toe' });
+    api.ui.haptic();
+  }
+  async function play(i) {
+    if (busy || !state || state.over || state.turn !== me || state.cells[i]) return;
+    busy = true;
+    try { await api.items.put('ttt', { g: state.g, i, n: state.n }, { notice: 'made a move' }); api.ui.haptic(); } catch (e) { api.ui.toast(e.message, { error: true }); }
+    busy = false;
+  }
+
+  async function render() {
+    const { all, cur } = await loadTtt(api);
+    state = cur;
+    let w = 0, l = 0, d = 0;
+    for (const gm of all) { if (gm.winner === me) w++; else if (gm.winner) l++; else if (gm.draw) d++; }
+    clear(score).append(
+      el('span', {}, el('span.tg-tag.me', { text: 'You' }), ` ${w}`),
+      el('span', {}, el('span.tg-tag.them', { text: P() }), ` ${l}`),
+      ...(d ? [el('span.cap', { text: `${d} draw${d === 1 ? '' : 's'}` })] : []));
+    clear(actions);
+    clear(lineSvg);
+    if (!cur) {
+      cellBtns.forEach((b) => { clear(b); b.className = 'tg-cell'; b.disabled = true; });
+      status.textContent = 'No game yet';
+      actions.append(el('button.btn.primary.block', { onclick: () => newGame(me) }, 'Start a game'), el('p.cap.center', { text: 'Moves sync whenever you both open the app. No rush.' }));
+      return;
+    }
+    cur.cells.forEach((p, i) => {
+      const b = cellBtns[i];
+      const had = b.dataset.p || '';
+      if (had !== (p || '')) { clear(b); if (p) b.appendChild(markSvg(p, p === me)); b.dataset.p = p || ''; }
+      b.className = `tg-cell${cur.line && cur.line.includes(i) ? ' win' : ''}${cur.line && !cur.line.includes(i) ? ' dim' : ''}`;
+      b.disabled = cur.over || cur.turn !== me || !!p;
+      b.setAttribute('aria-label', `Cell ${i + 1}${p ? `, ${p === me ? 'yours' : `${P()}'s`}` : ''}`);
+    });
+    if (cur.line) {
+      const ctr = (k) => [50 + (k % 3) * 100, 50 + Math.floor(k / 3) * 100];
+      const [x1, y1] = ctr(cur.line[0]), [x2, y2] = ctr(cur.line[2]);
+      const ex = (x2 - x1) * 0.12, ey = (y2 - y1) * 0.12;
+      lineSvg.appendChild(s('line', { x1: x1 - ex, y1: y1 - ey, x2: x2 + ex, y2: y2 + ey, class: cur.winner === me ? 'mine' : 'theirs' }));
+    }
+    if (cur.winner) status.textContent = cur.winner === me ? 'You won' : `${P()} won`;
+    else if (cur.draw) status.textContent = 'Draw';
+    else status.textContent = cur.turn === me ? 'Your move' : `Waiting for ${P()}`;
+    status.classList.toggle('due', !cur.over && cur.turn === me);
+    if (cur.over) actions.append(el('button.btn.primary.block', { onclick: () => newGame(other(cur.first)) }, 'Rematch'), el('p.cap.center', { text: `${other(cur.first) === me ? 'You go' : `${P()} goes`} first next.` }));
+    else actions.append(el('button.btn.ghost.block.sm', { onclick: async () => { if (await api.ui.confirm('Start over?', 'This game will be left unfinished.', 'Start over')) newGame(other(cur.first)); } }, 'Start over'));
+  }
+  api.items.on('ttt', c.debounce(render, 30));
+  api.items.on('tttnew', c.debounce(render, 30));
+  await render();
+}
+
+// ---------- 4. date night timer ----------
+async function date(c) {
+  const { root, api, el, clear, me, P } = c;
+  root.appendChild(subHead(c, 'Date night timer'));
+  const body = el('div.stack');
+  root.appendChild(body);
+  const label = el('input.input', { placeholder: 'Past Lives, episode 3', maxlength: 80, 'aria-label': 'What are you watching' });
+  const delays = [[10_000, '10 s'], [30_000, '30 s'], [60_000, '1 min']];
+  let delay = 10_000;
+  const seg = el('div.seg', { role: 'radiogroup' }, delays.map(([ms, t]) => el(`button${ms === delay ? '.on' : ''}`, { role: 'radio', 'aria-checked': String(ms === delay), onclick: (e) => { delay = ms; for (const b of seg.children) { b.classList.toggle('on', b === e.currentTarget); b.setAttribute('aria-checked', String(b === e.currentTarget)); } } }, t)));
+  let val = null, shownAt = null, clearing = false;
+  const num = el('div.tg-count.mono-num');
+  const sub = el('div.cap.center');
+
+  async function render() {
+    val = await loadDate(api);
+    clear(body);
+    shownAt = val ? val.at : null;
+    if (!val) {
+      body.append(
+        el('div.card.raised.stack', {},
+          el('p.muted', { text: 'Both phones count down together. When it hits zero, press play at the same moment.' }),
+          el('label.cap.label', { text: 'What are you watching (optional)' }), label,
+          el('label.cap.label', { text: 'Count down from' }), seg,
+          el('button.btn.primary.block', { onclick: start }, api.ui.icon('play', 'sm'), 'Start countdown')),
+        el('p.cap.center', { text: api.presence.partnerOnline() ? `${P()} has the app open.` : `${P()} sees it when they open Halfway.` }));
+      return;
+    }
+    body.append(el('div.card.raised.tg-dn-face', {},
+      el('div.cap.center', { text: val.by === me ? 'You started it' : `${P()} started it` }),
+      val.label ? el('div.tg-dn-label', { text: val.label }) : null,
+      num, sub),
+    el('button.btn.ghost.block', { onclick: () => api.fields.set('datenight', null) }, 'Cancel'));
+    tick();
+  }
+  async function start() {
+    const v = { at: Date.now() + delay, by: me, label: label.value.trim().slice(0, 80) };
+    await api.fields.set('datenight', v);
+    api.ui.haptic();
+  }
+  function tick() {
+    if (!val) return;
+    const left = val.at - Date.now();
+    if (left > 0) { num.textContent = fmtCountdown(left); num.classList.remove('zero'); sub.textContent = 'Get ready'; }
+    else { num.textContent = 'Press play now'; num.classList.add('zero'); sub.textContent = `Clears in ${Math.max(0, Math.ceil((val.at + 30_000 - Date.now()) / 1000))} s`; }
+    if (Date.now() > val.at + 30_000 && !clearing) {
+      clearing = true;
+      const at = val.at;
+      api.fields.get('datenight').then((cur) => (cur && cur.at === at ? api.fields.set('datenight', null) : null)).finally(() => { clearing = false; render(); });
+    }
+  }
+  c.every(tick, 100);
+  api.fields.on('datenight', c.debounce(render, 20));
+  await render();
+}
+
+// ---------- 5. bucket list ----------
+async function bucket(c) {
+  const { root, api, el, clear, me, P, nameOf } = c;
+  root.appendChild(subHead(c, 'Bucket list'));
+  const input = el('input.input', { placeholder: 'Somewhere to go, something to try', maxlength: 140, 'aria-label': 'New bucket list item', enterkeyhint: 'done' });
+  const add = el('button.icon-btn.tg-add', { 'aria-label': 'Add' }, api.ui.icon('plus'));
+  const doAdd = async () => {
+    const text = input.value.trim().slice(0, 140);
+    if (!text) return;
+    add.disabled = true;
+    try { await api.items.put('bucket', { text }); input.value = ''; api.ui.haptic(); } catch (e) { api.ui.toast(e.message, { error: true }); }
+    add.disabled = false;
+  };
+  add.addEventListener('click', doAdd);
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); doAdd(); } });
+  const body = el('div.stack');
+  root.append(el('div.stack', {}, el('div.row.tg-addrow', {}, input, add), body));
+  const hidden = new Set();
+
+  async function render() {
+    const { items, done } = await loadBucket(api);
+    const vis = items.filter((it) => !hidden.has(it.id));
+    const todo = vis.filter((it) => !done[it.id]).reverse();
+    const fin = vis.filter((it) => done[it.id]).sort((a, b) => done[b.id].ts - done[a.id].ts);
+    clear(body);
+    if (!vis.length) { body.appendChild(el('div.empty', {}, api.ui.icon('star'), el('p', { text: 'Nothing yet. Add the first place, meal or adventure you want to share.' }))); return; }
+    const row = (it) => {
+      const d = done[it.id];
+      const meta = d ? `Done by ${nameOf(d.by).replace('You', 'you')}, ${api.ui.fmtDate(d.ts)}` : `Added by ${nameOf(it.person).replace('You', 'you')}`;
+      return el(`div.card.tg-bk${d ? '.done' : ''}`, { dataset: { id: it.id } },
+        el('button.tg-check', { 'aria-label': d ? 'Mark not done' : 'Mark done', 'aria-pressed': String(!!d), onclick: () => toggle(it, d) }, d ? api.ui.icon('check', 'sm') : null),
+        el('div.tg-bk-txt', {}, el('div', { text: it.body.text }), el('div.cap', { text: meta })),
+        el('button.icon-btn.plain.tg-del', { 'aria-label': 'Delete', onclick: () => del(it) }, api.ui.icon('trash', 'sm')));
+    };
+    body.append(el('div.tg-section', { text: `To do · ${todo.length}` }));
+    if (todo.length) body.append(...todo.map(row)); else body.append(el('p.cap', { text: 'All done. Add the next one.' }));
+    if (fin.length) body.append(el('div.tg-section', { text: `Done · ${fin.length}` }), ...fin.map(row));
+  }
+  async function toggle(it, d) {
+    api.ui.haptic();
+    await api.fields.set(`bucket.done.${it.id}`, d ? null : { by: me, ts: Date.now() });
+  }
+  function del(it) {
+    hidden.add(it.id);
+    render();
+    api.ui.withUndo('Removed from the list', () => api.items.remove(it.id), () => { hidden.delete(it.id); if (c.alive()) render(); });
+  }
+  const later = c.debounce(render);
+  api.items.on('bucket', later);
+  api.fields.on('bucket.done.*', later);
+  await render();
+}
+
+// ---------- 6. halfway point ----------
+async function geo(c) {
+  const { root, api, el, clear, me, them, P } = c;
+  root.appendChild(subHead(c, 'Halfway point'));
+  const body = el('div.stack');
+  root.appendChild(body);
+
+  function picker() {
+    const q = el('input.input', { placeholder: 'Search cities', autocomplete: 'off', spellcheck: false, 'aria-label': 'Search cities' });
+    const results = el('div.stack.tg-results');
+    const sh = api.ui.sheet('Where are you now', (close) => {
+      const draw = () => {
+        const term = q.value.trim().toLowerCase();
+        const scored = CITIES.map((ct) => {
+          const n = ct.name.toLowerCase(), co = ct.country.toLowerCase();
+          const sc = !term ? 3 : n.startsWith(term) ? 0 : n.includes(term) ? 1 : co.startsWith(term) ? 2 : -1;
+          return [sc, ct];
+        }).filter(([sc]) => sc >= 0).sort((a, b) => a[0] - b[0] || a[1].name.localeCompare(b[1].name)).slice(0, 8);
+        clear(results);
+        if (!scored.length) results.appendChild(el('p.cap', { text: 'Not in the list. Try the nearest big city.' }));
+        for (const [, ct] of scored) {
+          results.appendChild(el('button.card.tap.tg-city', { onclick: async () => { close(); await api.fields.set(`geo.${me}`, { name: ct.name, country: ct.country, lat: ct.lat, lon: ct.lon }); api.ui.haptic(); } },
+            el('span', { text: ct.name }), el('span.cap', { text: ct.country })));
+        }
+      };
+      q.addEventListener('input', draw);
+      draw();
+      return el('div.stack', {}, el('p.cap', { text: 'Pick from the list. Halfway never uses GPS.' }), q, results);
+    });
+    setTimeout(() => q.focus(), 50);
+    return sh;
+  }
+
+  async function render() {
+    const a = await loadGeo(api, me), b = await loadGeo(api, them);
+    clear(body);
+    const prof = api.me.city ? CITIES.find((ct) => ct.name.toLowerCase() === String(api.me.city).trim().toLowerCase()) : null;
+    const who = (label, g, mine) => el(`${mine ? 'button.card.tap' : 'div.card'}.tg-who-row`, mine ? { onclick: picker, 'aria-label': g ? `Change your city, now ${g.name}` : 'Choose your city' } : {},
+      el('div.tg-who-top', {}, el(`span.tg-pin.${mine ? 'me' : 'them'}`), el('span.cap', { text: label }), mine ? el('span.cap.tg-who-act', { text: g ? 'Change' : 'Choose' }) : null),
+      el(`div.tg-who-city${g ? '' : '.none'}`, { text: g ? g.name : mine ? 'Your city' : 'Not yet' }),
+      el('div.cap.tg-who-co', { text: g ? g.country : mine ? 'Tap to pick' : `Waiting for ${P()}` }));
+    body.append(el('div.grid2.tg-who-grid', {}, who('You', a, true), who(P(), b, false)));
+    if (!a && prof) body.append(el('button.btn.block', { onclick: () => api.fields.set(`geo.${me}`, { name: prof.name, country: prof.country, lat: prof.lat, lon: prof.lon }) }, api.ui.icon('pin', 'sm'), `Use ${prof.name}`));
+    if (!a || !b) {
+      body.append(el('div.empty', {}, api.ui.icon('globe'), el('p', { text: !a ? 'Pick the city you are in now to find the point halfway between you.' : `Waiting for ${P()} to pick their city.` })));
+      return;
+    }
+    const km = haversine(a, b);
+    if (km < 1) {
+      body.append(el('div.card.raised.center.stack', {}, el('div.big-sm', { text: 'Same city' }), el('p.muted', { text: 'No halfway needed. Go and find each other.' })));
+      return;
+    }
+    const mid = midpoint(a, b);
+    const place = describePlace(mid);
+    body.append(
+      el('div.card.raised.tg-dist', {},
+        el('div.cap', { text: 'Apart' }),
+        el('div.big.mono-num', { text: `${Math.round(km).toLocaleString()}` }, el('span.tg-unit', { text: ' km' })),
+        el('div.muted.mono-num', { text: `${Math.round(km * 0.621371).toLocaleString()} miles` })),
+      el('div.card.tg-map', {}, arcSvg(a, b)),
+      el('div.card.stack.tg-mid', {},
+        el('div.cap', { text: 'Your halfway point' }),
+        el('div.h2', { text: place.text }),
+        el('div.cap.mono-num', { text: `${fmtCoord(mid)} · ${place.sub}` })));
+  }
+  api.fields.on('geo.*', c.debounce(render));
+  await render();
+}
+
+function arcSvg(a, b) {
+  const W = 340, H = 200, pad = 34;
+  const pts = greatCircle(a, b, 72);
+  const lats = pts.map((p) => p.lat), lons = pts.map((p) => p.lon);
+  let minLat = Math.min(...lats), maxLat = Math.max(...lats), minLon = Math.min(...lons), maxLon = Math.max(...lons);
+  const k = Math.cos(((minLat + maxLat) / 2) * RAD) || 0.2;
+  const spanX = Math.max((maxLon - minLon) * k, 4), spanY = Math.max(maxLat - minLat, 4);
+  const scale = Math.min((W - pad * 2) / spanX, (H - pad * 2) / spanY);
+  const cx = (minLon + maxLon) / 2, cy = (minLat + maxLat) / 2;
+  const X = (lon) => W / 2 + (lon - cx) * k * scale, Y = (lat) => H / 2 - (lat - cy) * scale;
+  const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, class: 'tg-arc', role: 'img', 'aria-label': `Arc from ${a.name} to ${b.name}` });
+  // graticule
+  const lonMin = cx - (W / 2) / (k * scale), lonMax = cx + (W / 2) / (k * scale), latMin = cy - (H / 2) / scale, latMax = cy + (H / 2) / scale;
+  const step = Math.max(lonMax - lonMin, latMax - latMin) > 90 ? 30 : Math.max(lonMax - lonMin, latMax - latMin) > 30 ? 10 : 5;
+  const grid = s('g', { class: 'tg-grat' });
+  for (let lo = Math.ceil(lonMin / step) * step; lo <= lonMax; lo += step) grid.appendChild(s('line', { x1: X(lo), x2: X(lo), y1: 0, y2: H }));
+  for (let la = Math.ceil(latMin / step) * step; la <= latMax; la += step) if (la > -90 && la < 90) grid.appendChild(s('line', { x1: 0, x2: W, y1: Y(la), y2: Y(la) }));
+  svg.appendChild(grid);
+  const grad = s('linearGradient', { id: 'tg-grad', gradientUnits: 'userSpaceOnUse', x1: X(pts[0].lon), y1: Y(pts[0].lat), x2: X(pts[pts.length - 1].lon), y2: Y(pts[pts.length - 1].lat) });
+  const st1 = s('stop', { offset: '0' }), st2 = s('stop', { offset: '1' });
+  st1.style.stopColor = 'var(--me)'; st2.style.stopColor = 'var(--accent)';
+  grad.append(st1, st2);
+  svg.appendChild(s('defs', {}, grad));
+  const d = pts.map((p, i) => `${i ? 'L' : 'M'}${X(p.lon).toFixed(1)} ${Y(p.lat).toFixed(1)}`).join(' ');
+  svg.appendChild(s('path', { d, class: 'tg-arc-path', stroke: 'url(#tg-grad)' }));
+  // midpoint: nearest sample to the true midpoint keeps it on the unwrapped path
+  const m = pts[Math.floor(pts.length / 2)];
+  const mx = X(m.lon), my = Y(m.lat);
+  svg.append(s('circle', { cx: mx, cy: my, r: 9, class: 'tg-mid-halo' }), s('circle', { cx: mx, cy: my, r: 4, class: 'tg-mid-dot' }));
+  svg.appendChild(s('text', { x: mx, y: my - 14, class: 'tg-svg-lbl mid', 'text-anchor': 'middle' }, 'Halfway'));
+  const end = (p, cls, name) => {
+    const x = X(p.lon), y = Y(p.lat);
+    const anchor = x < W * 0.3 ? 'start' : x > W * 0.7 ? 'end' : 'middle';
+    const i = p === pts[0] ? 1 : pts.length - 2;
+    const below = Y(pts[i].lat) <= y + 1; // put the label on the side away from the arc
+    return s('g', {}, s('circle', { cx: x, cy: y, r: 10, class: `tg-end-halo ${cls}` }), s('circle', { cx: x, cy: y, r: 5, class: `tg-end ${cls}` }),
+      s('text', { x: anchor === 'start' ? x - 6 : anchor === 'end' ? x + 6 : x, y: below ? y + 24 : y - 16, class: 'tg-svg-lbl', 'text-anchor': anchor }, name));
+  };
+  svg.append(end(pts[0], 'me', a.name), end(pts[pts.length - 1], 'them', b.name));
+  return svg;
+}
+
+const VIEWS = { daily, tot, ttt, date, bucket, geo };

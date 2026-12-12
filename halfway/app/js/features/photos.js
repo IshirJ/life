@@ -1,0 +1,513 @@
+// Photos tab: send still photos, shared gallery (grid + memory timeline), full-screen viewer with reactions.
+import { ICONS } from '../core/icons.js';
+
+ICONS.fwd = 'M9 5l7 7-7 7';
+
+const REACTIONS = [
+  { r: 'love', label: 'love' },
+  { r: 'laugh', label: 'laugh' },
+  { r: 'wow', label: 'wow' },
+  { r: 'miss', label: 'miss you' },
+  { r: 'beautiful', label: 'beautiful' },
+];
+const R_LABEL = Object.fromEntries(REACTIONS.map((x) => [x.r, x.label]));
+const MAX_CAPTION = 300;
+const MAX_BATCH = 10;
+const THUMB_W = 24;
+const THUMB_MAX = 1500;
+
+// ---------- validation (partner content is untrusted) ----------
+const isId = (s) => typeof s === 'string' && s.length > 0 && s.length <= 40;
+const isDim = (n) => typeof n === 'number' && Number.isFinite(n) && n > 0 && n <= 20000;
+function clean(item) {
+  if (!item || (item.type !== 'photo' && item.type !== 'drawing')) return null;
+  const b = item.body;
+  if (!b || typeof b !== 'object' || !isId(b.f) || !isDim(b.w) || !isDim(b.h)) return null;
+  if (typeof item.ts !== 'number' || !Number.isFinite(item.ts) || !isId(item.id)) return null;
+  const out = { id: item.id, type: item.type, ts: item.ts, person: item.person, f: b.f, w: b.w, h: b.h, caption: '', thumb: null };
+  if (item.type === 'photo') {
+    if (typeof b.caption === 'string' && b.caption.length <= MAX_CAPTION) out.caption = b.caption.trim();
+    if (typeof b.thumb === 'string' && b.thumb.length <= 4000 && b.thumb.startsWith('data:image/jpeg;base64,')) out.thumb = b.thumb;
+  }
+  return out;
+}
+function cleanReaction(item) {
+  const b = item?.body;
+  if (!b || !isId(b.target)) return null;
+  if (b.r !== null && !(typeof b.r === 'string' && R_LABEL[b.r])) return null;
+  return { target: b.target, r: b.r, ts: item.ts, person: item.person };
+}
+
+// ---------- image helpers ----------
+async function makeThumb(blob, w, h) {
+  const tw = THUMB_W;
+  const th = Math.max(8, Math.min(48, Math.round((THUMB_W * h) / w)));
+  const bmp = await createImageBitmap(blob);
+  const c = document.createElement('canvas');
+  c.width = tw; c.height = th;
+  const ctx = c.getContext('2d');
+  ctx.imageSmoothingQuality = 'high';
+  ctx.drawImage(bmp, 0, 0, tw, th);
+  bmp.close?.();
+  let q = 0.7, url = c.toDataURL('image/jpeg', q);
+  while (url.length > THUMB_MAX && q > 0.2) { q -= 0.15; url = c.toDataURL('image/jpeg', q); }
+  return url.length <= 4000 ? url : null;
+}
+
+const monthKey = (ts) => { const d = new Date(ts); return `${d.getFullYear()}-${d.getMonth()}`; };
+const monthLabel = (ts) => new Date(ts).toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
+function countLabel(list) {
+  const p = list.filter((x) => x.type === 'photo').length, d = list.length - p;
+  const parts = [];
+  if (p) parts.push(`${p} photo${p === 1 ? '' : 's'}`);
+  if (d) parts.push(`${d} drawing${d === 1 ? '' : 's'}`);
+  return parts.join(' · ');
+}
+
+export default {
+  async mount(root, api) {
+    const { el, clear, icon, toast, sheet, haptic, relTime, fmtDate, withUndo, resizeImage } = api.ui;
+    const me = api.me.person;
+
+    // Load module CSS before first paint so tiles never flash unstyled.
+    const css = el('link', { rel: 'stylesheet', href: '/css/photos.css' });
+    await new Promise((res) => { css.onload = res; css.onerror = res; root.appendChild(css); setTimeout(res, 1500); });
+
+    // ---------- state ----------
+    const items = new Map();     // id -> clean item
+    const hidden = new Set();    // ids hidden while an undo is pending
+    const reactions = new Map(); // target -> { A: {r, ts}, B: {r, ts} }
+    const urls = new Map();      // f -> object URL (owned by core, never revoked here)
+    const resolving = new Map(); // f -> Promise
+    let view = 'grid';
+    let viewer = null;
+    let alive = true;
+
+    const visible = () => [...items.values()].filter((x) => !hidden.has(x.id)).sort((a, b) => b.ts - a.ts);
+    const whoName = (person) => (person === me ? 'You' : api.nameOf(person));
+
+    function addReaction(rx) {
+      if (!rx) return;
+      const m = reactions.get(rx.target) || {};
+      const cur = m[rx.person];
+      if (!cur || rx.ts >= cur.ts) m[rx.person] = { r: rx.r, ts: rx.ts };
+      reactions.set(rx.target, m);
+    }
+
+    // ---------- file urls ----------
+    function resolve(f) {
+      if (urls.has(f)) return Promise.resolve(urls.get(f));
+      if (resolving.has(f)) return resolving.get(f);
+      const p = api.files.url(f).then((u) => {
+        resolving.delete(f);
+        if (u && alive) { urls.set(f, u); swapIn(f, u); }
+        return u;
+      }).catch(() => { resolving.delete(f); return null; });
+      resolving.set(f, p);
+      return p;
+    }
+    function swapIn(f, u) {
+      for (const t of root.querySelectorAll(`[data-f="${CSS.escape(f)}"]`)) setTileImage(t, u);
+      if (viewer && viewer.item()?.f === f) viewer.refresh();
+    }
+    function setTileImage(tile, u, instant = false) {
+      if (tile.dataset.ready === '1') return;
+      tile.dataset.ready = '1';
+      const img = el('img.ph-img', { alt: '', decoding: 'async', draggable: false });
+      if (instant) {
+        // Already stored locally: no placeholder, no fade (avoids a flash on every re-render).
+        img.classList.add('in');
+        tile.querySelector('.ph-ph')?.remove();
+        img.src = u;
+        tile.insertBefore(img, tile.querySelector('.ph-mark'));
+        return;
+      }
+      img.onload = () => { img.classList.add('in'); setTimeout(() => { tile.querySelector('.ph-ph')?.remove(); tile.querySelector('.ph-arriving')?.remove(); }, 260); };
+      img.src = u;
+      tile.insertBefore(img, tile.querySelector('.ph-mark'));
+    }
+
+    // ---------- tiles ----------
+    function tile(it, cls = '') {
+      const mine = it.person === me;
+      const t = el(`button.ph-tile${cls}`, {
+        type: 'button',
+        dataset: { f: it.f, id: it.id },
+        'aria-label': `${it.type === 'drawing' ? 'Drawing' : 'Photo'} from ${whoName(it.person)}, ${fmtDate(it.ts)}`,
+        onclick: () => openViewer(it.id),
+      });
+      const u = urls.get(it.f);
+      if (!u) t.appendChild(it.thumb ? el('img.ph-ph', { src: it.thumb, alt: '', draggable: false }) : el('div.ph-ph.blank'));
+      t.appendChild(el(`span.ph-mark.${mine ? 'me' : 'them'}`));
+      if (it.type === 'drawing') t.appendChild(el('span.ph-kind', {}, icon('draw', 'sm')));
+      if (u) setTileImage(t, u, true);
+      else {
+        t.appendChild(el('span.ph-arriving', { text: 'arriving' }));
+        resolve(it.f);
+      }
+      return t;
+    }
+
+    // ---------- layout ----------
+    const head = el('div.screen-head', {},
+      el('div', {}, el('h1.screen-title', { text: 'Photos' }), el('div.cap.ph-sub')),
+    );
+    const camInput = el('input', { type: 'file', accept: 'image/*', capture: 'environment', hidden: true, 'aria-hidden': 'true', tabindex: '-1' });
+    const libInput = el('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true, 'aria-hidden': 'true', tabindex: '-1' });
+    const actions = el('div.grid2.ph-actions', {},
+      el('button.btn', { type: 'button', onclick: () => camInput.click() }, icon('camera', 'sm'), 'Camera'),
+      el('button.btn', { type: 'button', onclick: () => libInput.click() }, icon('image', 'sm'), 'Library'));
+    const segGrid = el('button', { type: 'button', onclick: () => setView('grid') }, 'Grid');
+    const segTime = el('button', { type: 'button', onclick: () => setView('timeline') }, 'Timeline');
+    const seg = el('div.seg.ph-seg', { role: 'tablist' }, segGrid, segTime);
+    const body = el('div.ph-body');
+    root.append(head, actions, camInput, libInput, seg, body);
+
+    camInput.addEventListener('change', () => { const fs = [...camInput.files]; camInput.value = ''; if (fs.length) compose(fs); });
+    libInput.addEventListener('change', () => { const fs = [...libInput.files]; libInput.value = ''; if (fs.length) compose(fs); });
+
+    function setView(v) { view = v; render(); }
+
+    function render() {
+      segGrid.classList.toggle('on', view === 'grid');
+      segTime.classList.toggle('on', view === 'timeline');
+      segGrid.setAttribute('aria-selected', String(view === 'grid'));
+      segTime.setAttribute('aria-selected', String(view === 'timeline'));
+      const list = visible();
+      head.querySelector('.ph-sub').textContent = list.length ? countLabel(list) : 'Just the two of you';
+      seg.hidden = !list.length;
+      clear(body);
+      if (!list.length) {
+        body.appendChild(el('div.empty.ph-empty', {}, icon('photos'), el('p', { text: 'Your first photo will start your shared gallery' })));
+        return;
+      }
+      const months = [];
+      for (const it of list) {
+        const k = monthKey(it.ts);
+        if (!months.length || months[months.length - 1].k !== k) months.push({ k, label: monthLabel(it.ts), items: [] });
+        months[months.length - 1].items.push(it);
+      }
+      if (view === 'grid') {
+        for (const m of months) {
+          body.appendChild(el('section.ph-month', {},
+            el('div.ph-month-head', {}, el('h2.ph-month-title', { text: m.label }), el('span.cap', { text: countLabel(m.items) })),
+            el('div.ph-grid', {}, m.items.map((it) => tile(it)))));
+        }
+      } else {
+        const tl = el('div.ph-tl');
+        for (const m of months) {
+          const firstCap = [...m.items].reverse().find((x) => x.caption);
+          tl.appendChild(el('section.ph-tl-entry', {},
+            el('div.ph-tl-head', {}, el('h2.ph-month-title', { text: m.label }), el('span.cap', { text: countLabel(m.items) })),
+            el('div.ph-strip', {}, m.items.map((it) => tile(it, '.small'))),
+            firstCap ? el('button.ph-tl-cap', { type: 'button', onclick: () => openViewer(firstCap.id) },
+              el('p.ph-caption', { text: firstCap.caption }),
+              el('span.cap', { text: `${whoName(firstCap.person)} · ${fmtDate(firstCap.ts, { month: 'long', day: 'numeric' })}` })) : null));
+        }
+        body.appendChild(tl);
+      }
+    }
+
+    // ---------- compose + send ----------
+    async function compose(files) {
+      let picked = files.filter((f) => !f.type || f.type.startsWith('image/'));
+      if (!picked.length) { toast('That file isn\'t a photo', { error: true }); return; }
+      if (picked.length > MAX_BATCH) { toast(`Up to ${MAX_BATCH} at a time. Using the first ${MAX_BATCH}.`); picked = picked.slice(0, MAX_BATCH); }
+
+      document.querySelector('.toast')?.remove(); // an earlier "Photo sent" toast would sit over the Send button
+      const ownUrls = [];
+      const strip = el('div.ph-compose-strip');
+      const status = el('div.cap.ph-compose-status', { role: 'status', text: picked.length > 1 ? `Preparing ${picked.length} photos…` : 'Preparing photo…' });
+      const caption = el('textarea.textarea.ph-compose-caption', { placeholder: 'Add a caption (optional)', maxlength: MAX_CAPTION, rows: 2 });
+      const counter = el('span.cap', { text: `0 / ${MAX_CAPTION}` });
+      caption.addEventListener('input', () => { counter.textContent = `${caption.value.length} / ${MAX_CAPTION}`; });
+      const send = el('button.btn.primary.block', { type: 'button', disabled: true }, icon('send', 'sm'), 'Send');
+      let prepared = [];
+      let sending = false;
+      const s = sheet(picked.length > 1 ? `Send ${picked.length} photos` : 'Send a photo', (close) => el('div.stack.ph-compose',
+        strip, status, caption,
+        el('div.row.between', {}, el('span.cap', { text: picked.length > 1 ? 'The caption goes with the first photo' : 'Location and camera details are removed' }), counter),
+        send,
+        el('button.btn.block.ghost', { type: 'button', onclick: () => { if (!sending) close(); } }, 'Cancel')),
+      { onClose: () => { for (const u of ownUrls) URL.revokeObjectURL(u); } });
+      if (picked.length === 1) strip.classList.add('single');
+
+      try {
+        for (const file of picked) {
+          const { blob, w, h } = await resizeImage(file, 2048, 0.82);
+          if (!blob) throw new Error('encode');
+          const thumb = await makeThumb(blob, w, h).catch(() => null);
+          const u = URL.createObjectURL(blob);
+          ownUrls.push(u);
+          const img = el('img', { src: u, alt: 'Preview', draggable: false });
+          if (picked.length === 1) img.style.aspectRatio = `${w} / ${h}`;
+          strip.appendChild(el('div.ph-compose-item', {}, img));
+          prepared.push({ blob, w, h, thumb });
+        }
+      } catch (e) {
+        console.warn('photo prepare failed', e);
+        s.close();
+        toast('Couldn\'t read that photo. Try another one.', { error: true });
+        return;
+      }
+      status.textContent = '';
+      status.hidden = true;
+      send.disabled = false;
+
+      send.addEventListener('click', async () => {
+        if (sending) return;
+        sending = true;
+        send.disabled = true;
+        caption.disabled = true;
+        status.hidden = false;
+        const text = caption.value.trim().slice(0, MAX_CAPTION);
+        try {
+          for (let i = 0; i < prepared.length; i++) {
+            status.textContent = prepared.length > 1 ? `Sending ${i + 1} of ${prepared.length}…` : 'Sending…';
+            const p = prepared[i];
+            const f = await api.files.put(p.blob, { kind: 'photo' });
+            const bodyObj = { f, w: p.w, h: p.h, caption: i === 0 ? text : '' };
+            if (p.thumb) bodyObj.thumb = p.thumb;
+            await api.items.put('photo', bodyObj, { notice: 'sent a photo' });
+          }
+          haptic();
+          s.close();
+          const offline = api.presence.status?.() && api.presence.status() !== 'online';
+          toast(offline ? 'Saved. It sends when you\'re back online.' : prepared.length > 1 ? `${prepared.length} photos sent` : 'Photo sent');
+        } catch (e) {
+          console.warn('photo send failed', e);
+          sending = false;
+          send.disabled = false;
+          caption.disabled = false;
+          status.textContent = 'Couldn\'t send. Try again.';
+        }
+      });
+    }
+
+    // ---------- viewer ----------
+    function openViewer(id) {
+      if (viewer) viewer.close();
+      let list = visible();
+      let idx = Math.max(0, list.findIndex((x) => x.id === id));
+      if (!list.length) return;
+
+      const img = el('img.pv-img', { alt: '', draggable: false });
+      const ph = el('img.pv-ph', { alt: '', draggable: false });
+      const arriving = el('span.ph-arriving.pv-arriving', { text: 'arriving' });
+      const frame = el('div.pv-frame', {}, ph, img, arriving);
+      const prev = el('button.icon-btn.pv-nav.prev', { type: 'button', 'aria-label': 'Previous', onclick: () => step(-1) }, icon('back'));
+      const next = el('button.icon-btn.pv-nav.next', { type: 'button', 'aria-label': 'Next', onclick: () => step(1) }, icon('fwd'));
+      const stage = el('div.pv-stage', {}, frame, prev, next);
+      const counter = el('span.cap.pv-count');
+      const closeBtn = el('button.icon-btn.pv-close', { type: 'button', 'aria-label': 'Close', onclick: () => close() }, icon('close'));
+      const top = el('div.pv-top', {}, closeBtn, counter, el('span.pv-top-spacer'));
+      const caption = el('p.ph-caption.pv-caption');
+      const meta = el('div.row.pv-meta');
+      const rxSummary = el('div.pv-rx');
+      const rxButtons = el('div.chips.pv-react', { role: 'group', 'aria-label': 'React' });
+      const acts = el('div.pv-actions');
+      const info = el('div.pv-info', {}, caption, meta, rxSummary, rxButtons, acts);
+      const overlay = el('div.pv', { role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Photo' }, top, stage, info);
+      document.body.appendChild(overlay);
+      document.body.classList.add('pv-open');
+
+      const cur = () => list[idx];
+
+      function fill() {
+        const it = cur();
+        if (!it) { close(); return; }
+        counter.textContent = list.length > 1 ? `${idx + 1} of ${list.length}` : '';
+        prev.hidden = idx <= 0;
+        next.hidden = idx >= list.length - 1;
+        overlay.setAttribute('aria-label', it.type === 'drawing' ? 'Drawing' : 'Photo');
+        const u = urls.get(it.f);
+        if (u) {
+          if (img.dataset.f !== it.f) { const fresh = !img.dataset.f; img.classList.toggle('in', !fresh); img.onload = () => img.classList.add('in'); img.src = u; img.dataset.f = it.f; }
+          ph.hidden = true; arriving.hidden = true; img.hidden = false;
+        } else {
+          img.hidden = true; img.removeAttribute('src'); img.dataset.f = '';
+          ph.hidden = !it.thumb; if (it.thumb) ph.src = it.thumb;
+          arriving.hidden = false;
+          resolve(it.f);
+        }
+        caption.textContent = it.caption;
+        caption.hidden = !it.caption;
+        clear(meta).append(
+          el(`span.ph-dot.${it.person === me ? 'me' : 'them'}`),
+          el('span.pv-who', { text: whoName(it.person) }),
+          el('span.cap', { text: `${it.type === 'drawing' ? 'drew this' : 'sent this'} ${relTime(it.ts)}`, title: new Date(it.ts).toLocaleString() }));
+        fillReactions();
+        clear(acts);
+        acts.append(el('button.btn.sm.ghost', { type: 'button', onclick: () => share(it) }, icon('share', 'sm'), 'Save'));
+        if (it.type === 'photo') acts.append(el('button.btn.sm.ghost', { type: 'button', onclick: () => { close(); api.nav('draw', `photo:${it.f}`); } }, icon('draw', 'sm'), 'Draw on this'));
+        if (it.person === me) acts.append(el('button.btn.sm.ghost.danger', { type: 'button', onclick: () => del(it) }, icon('trash', 'sm'), 'Delete'));
+      }
+      function fillReactions() {
+        const it = cur();
+        const m = reactions.get(it.id) || {};
+        clear(rxSummary);
+        for (const p of [me, api.partner.person]) {
+          const x = m[p];
+          if (x && x.r) rxSummary.appendChild(el(`span.pill.pv-rx-chip.${p === me ? 'me' : 'them'}`, {}, el(`span.ph-dot.${p === me ? 'me' : 'them'}`), el('span', { text: `${whoName(p)} · ${R_LABEL[x.r]}` })));
+        }
+        rxSummary.hidden = !rxSummary.firstChild;
+        clear(rxButtons);
+        const mine = m[me]?.r || null;
+        for (const { r, label } of REACTIONS) {
+          rxButtons.appendChild(el(`button.chip${mine === r ? '.on' : ''}`, {
+            type: 'button', 'aria-pressed': String(mine === r), dataset: { r },
+            onclick: () => react(it, mine === r ? null : r),
+          }, label));
+        }
+      }
+      async function react(it, r) {
+        haptic();
+        const item = await api.items.put('reaction', { target: it.id, r }, { notice: null });
+        addReaction(cleanReaction(item));
+        if (viewer && cur()?.id === it.id) fillReactions();
+      }
+      function step(d) {
+        const n = idx + d;
+        if (n < 0 || n >= list.length) { bounce(d); return; }
+        idx = n;
+        fill();
+      }
+      function bounce(d) {
+        frame.style.transition = 'transform 220ms var(--spring)';
+        frame.style.transform = `translateX(${-d * 18}px)`;
+        setTimeout(() => { frame.style.transform = ''; }, 120);
+      }
+
+      // swipe
+      let sx = null, sy = 0, dx = 0, pid = null;
+      stage.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('button')) return;
+        sx = e.clientX; sy = e.clientY; dx = 0; pid = e.pointerId;
+        frame.style.transition = 'none';
+      });
+      stage.addEventListener('pointermove', (e) => {
+        if (sx == null || e.pointerId !== pid) return;
+        dx = e.clientX - sx;
+        if (Math.abs(e.clientY - sy) > Math.abs(dx) * 1.5 && Math.abs(dx) < 10) return;
+        const edge = (dx > 0 && idx === 0) || (dx < 0 && idx === list.length - 1);
+        frame.style.transform = `translateX(${edge ? dx * 0.3 : dx}px)`;
+      });
+      const endSwipe = (e) => {
+        if (sx == null || (e && e.pointerId !== pid)) return;
+        sx = null;
+        frame.style.transition = 'transform 260ms var(--ease), opacity 200ms';
+        frame.style.transform = '';
+        if (Math.abs(dx) > 60) step(dx < 0 ? 1 : -1);
+        dx = 0;
+      };
+      stage.addEventListener('pointerup', endSwipe);
+      stage.addEventListener('pointercancel', endSwipe);
+
+      const onKey = (e) => {
+        if (document.querySelector('.sheet')) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowLeft') step(-1);
+        else if (e.key === 'ArrowRight') step(1);
+      };
+      document.addEventListener('keydown', onKey);
+
+      function close() {
+        document.removeEventListener('keydown', onKey);
+        overlay.remove();
+        document.body.classList.remove('pv-open');
+        if (viewer === handle) viewer = null;
+      }
+      const handle = {
+        item: cur,
+        refresh: fill,
+        reactions: () => fillReactions(),
+        close,
+        // Re-sync the list after items change (new arrivals, deletes) while open.
+        relist() {
+          const curId = cur()?.id;
+          list = visible();
+          if (!list.length) { close(); return; }
+          const i = list.findIndex((x) => x.id === curId);
+          idx = i >= 0 ? i : Math.min(idx, list.length - 1);
+          fill();
+        },
+      };
+      viewer = handle;
+      fill();
+      closeBtn.focus({ preventScroll: true });
+    }
+
+    async function share(it) {
+      const blob = await api.files.blob(it.f);
+      if (!blob) { toast('Still arriving. Try again in a moment.'); return; }
+      const type = blob.type || 'image/jpeg';
+      const name = type === 'image/png' ? 'halfway.png' : 'halfway.jpg';
+      const file = new File([blob], name, { type });
+      if (navigator.share && (!navigator.canShare || navigator.canShare({ files: [file] }))) {
+        try { await navigator.share({ files: [file] }); return; } catch (e) { if (e?.name === 'AbortError') return; }
+      }
+      const u = urls.get(it.f) || (await api.files.url(it.f));
+      if (!u) return;
+      const a = el('a', { href: u, download: name, hidden: true });
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }
+
+    function del(it) {
+      hidden.add(it.id);
+      haptic();
+      if (viewer) viewer.relist();
+      render();
+      withUndo(it.type === 'drawing' ? 'Drawing deleted' : 'Photo deleted',
+        () => { api.items.remove(it.id).catch((e) => console.warn('delete failed', e)); },
+        () => { hidden.delete(it.id); if (alive) { render(); viewer?.relist(); } });
+    }
+
+    // ---------- data ----------
+    const [photos, drawings, rx] = await Promise.all([api.items.list('photo'), api.items.list('drawing'), api.items.list('reaction')]);
+    for (const raw of [...photos, ...drawings]) { const c = clean(raw); if (c) items.set(c.id, c); }
+    for (const raw of rx) addReaction(cleanReaction(raw));
+    // Prime URLs for blobs already stored so the first paint shows real images.
+    await Promise.all([...items.values()].map((it) => api.files.url(it.f).then((u) => { if (u) urls.set(it.f, u); }).catch(() => {})));
+
+    let renderQueued = false;
+    const queueRender = () => {
+      if (renderQueued) return;
+      renderQueued = true;
+      requestAnimationFrame(() => { renderQueued = false; if (alive) { render(); viewer?.relist(); } });
+    };
+    const onItem = ({ item, deleted }) => {
+      if (deleted) {
+        if (items.delete(item.id)) { hidden.delete(item.id); queueRender(); }
+        return;
+      }
+      const c = clean(item);
+      if (!c || items.has(c.id)) return;
+      items.set(c.id, c);
+      queueRender();
+    };
+    api.items.on('photo', onItem);
+    api.items.on('drawing', onItem);
+    api.items.on('reaction', ({ item, deleted }) => {
+      if (deleted) return;
+      addReaction(cleanReaction(item));
+      if (viewer && viewer.item()?.id === item.body?.target) viewer.reactions();
+    });
+    api.files.on(({ f }) => { if (typeof f === 'string' && [...items.values()].some((x) => x.f === f)) resolve(f); });
+
+    render();
+
+    if (typeof api.sub === 'string' && api.sub.startsWith('view:')) {
+      const id = api.sub.slice(5);
+      if (items.has(id)) openViewer(id);
+    }
+
+    return {
+      unmount() {
+        alive = false;
+        viewer?.close();
+      },
+    };
+  },
+};
