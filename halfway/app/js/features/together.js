@@ -206,7 +206,7 @@ export default {
     const every = (fn, ms) => { const t = setInterval(() => { if (alive) fn(); }, ms); timers.push(t); return t; };
     const debounce = (fn, ms = 60) => { let t; return () => { clearTimeout(t); t = setTimeout(() => { if (alive) fn(); }, ms); }; };
     const me = api.me.person, them = api.partner.person;
-    const P = () => api.partner.name || 'Them';
+    const P = () => api.partner.name || 'your person';
     const nameOf = (p) => (p === me ? 'You' : P());
     const ctx = { root, api, el, clear, icon, every, debounce, me, them, P, nameOf, alive: () => alive };
 

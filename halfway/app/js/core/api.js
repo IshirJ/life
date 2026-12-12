@@ -57,7 +57,7 @@ export function makeApi(nav) {
     _destroy: () => { while (offs.length) { try { offs.pop()(); } catch {} } },
   };
 
-  function profileOf(person) { return profileCache[person] || { name: person === sync.me() ? 'You' : 'Them', tz: TZ, sleepFrom: 23, sleepTo: 7 }; }
+  function profileOf(person) { return profileCache[person] || { name: person === sync.me() ? 'You' : 'your person', tz: TZ, sleepFrom: 23, sleepTo: 7 }; }
   api._loadProfiles = async () => {
     for (const p of ['A', 'B']) { const v = await sync.field(`profile.${p}`); if (v) profileCache[p] = v; }
   };

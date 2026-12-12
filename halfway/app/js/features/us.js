@@ -24,7 +24,7 @@ export default {
     const { el, icon, toast, sheet, haptic, relTime } = api.ui;
     root.appendChild(el('link', { rel: 'stylesheet', href: '/css/us.css' }));
     const paired = () => api.pairing.paired();
-    const P = () => (paired() ? api.partner : { ...api.partner, name: 'Your person' });
+    const P = () => api.partner; // nickname I gave them, else their name, else 'your person'
     const M = () => api.me;
     const NS = 'http://www.w3.org/2000/svg';
     const svg = (tag, attrs) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); return n; };
@@ -48,6 +48,25 @@ export default {
           el('button.btn.sm', { onclick: async () => { await navigator.clipboard?.writeText(code); toast('Copied'); } }, 'Copy'),
           el('button.btn.sm', { onclick: () => navigator.share?.({ text: code }).catch(() => {}) }, 'Share'))
           : el('button.btn.primary.block', { onclick: async () => { try { await api.pairing.create(); paintInvite(); } catch (e) { toast(e.message, { error: true }); } } }, 'New code'));
+    }
+
+    // ---------- nickname prompt (until set) ----------
+    const nickCard = el('div.us-invite.paper', { hidden: true });
+    page.appendChild(nickCard);
+    function paintNick() {
+      if (api.me.nick) { nickCard.hidden = true; return; }
+      nickCard.hidden = false;
+      if (nickCard.firstChild) return; // built once; never wipe what's being typed
+      const inp = el('input.input', { placeholder: 'Muffy, Guppy…', maxlength: 30 });
+      refill(nickCard,
+        el('div.kicker', { text: 'What do you call them?' }),
+        inp,
+        el('button.btn.primary.block', { onclick: async () => {
+          const nick = inp.value.trim().slice(0, 30);
+          if (!nick) return;
+          const prof = { ...((await api.fields.get(`profile.${M().person}`)) || {}), nick };
+          await api.fields.set(`profile.${M().person}`, prof);
+        } }, 'Use this name'));
     }
 
     // ---------- hero ----------
@@ -232,7 +251,7 @@ export default {
     async function send(type) { await api.items.put(type, { tz: TZ }); haptic(); }
 
     // ---------- wiring ----------
-    const paintAll = () => { paintInvite(); paintHero(); paintTimes(); paintMood(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
+    const paintAll = () => { paintNick(); paintInvite(); paintHero(); paintTimes(); paintMood(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
     paintAll();
     const timer = setInterval(() => { paintHero(); paintTimes(); }, 15000);
     api.pairing.on(paintAll);
