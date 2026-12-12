@@ -87,6 +87,16 @@ def shot(page, name):
     page.screenshot(path=f'/tmp/photos_{name}.png')
 
 
+def v2(page, name, dark_too=True):
+    """Design v2 screenshots in light and dark."""
+    page.emulate_media(color_scheme='light'); time.sleep(0.35)
+    page.screenshot(path=f'/tmp/v2_photos_{name}_light.png')
+    if dark_too:
+        page.emulate_media(color_scheme='dark'); time.sleep(0.35)
+        page.screenshot(path=f'/tmp/v2_photos_{name}_dark.png')
+        page.emulate_media(color_scheme='light'); time.sleep(0.2)
+
+
 def wait_tiles(page, n, timeout=25):
     end = time.time() + timeout
     while time.time() < end:
@@ -109,7 +119,8 @@ with paired() as (pa, pb, errors):
     for pg in (pa, pb):
         pg.locator('.ph-empty').wait_for(timeout=15000)
     assert 'Your first photo will start your shared gallery' in pb.locator('.ph-empty').inner_text()
-    shot(pa, 'empty_a')
+    shot(pa, 'empty_a'); v2(pa, 'empty')
+    assert pa.locator('.ph-empty svg.ph-vase').count() == 1
     print('ok empty state on both')
 
     # ---- A sends a captioned photo from Library ----
@@ -118,7 +129,7 @@ with paired() as (pa, pb, errors):
     sheet.locator('.ph-compose-item img').wait_for(timeout=15000)
     poll(pa, "() => !document.querySelector('.sheet .btn.primary').disabled")
     pa.locator('.ph-compose-caption').fill('Sunset from the balcony, thinking of you')
-    shot(pa, 'compose_a')
+    shot(pa, 'compose_a'); v2(pa, 'compose')
     sheet.get_by_role('button', name='Send').click()
     pa.locator('.sheet').wait_for(state='detached', timeout=20000)
     wait_tiles(pa, 1)
@@ -151,7 +162,7 @@ with paired() as (pa, pb, errors):
     poll(pa, "() => { const b = document.querySelector('.sheet .btn.primary'); return b && !b.disabled && document.querySelectorAll('.sheet .ph-compose-item').length === 2; }", timeout=20)
     assert 'Send 2 photos' in pa.locator('.sheet-title').inner_text()
     pa.locator('.ph-compose-caption').fill('Two from the weekend')
-    shot(pa, 'compose_multi_a')
+    shot(pa, 'compose_multi_a'); v2(pa, 'compose_multi', dark_too=False)
     pa.locator('.sheet').get_by_role('button', name='Send').click()
     pa.locator('.sheet').wait_for(state='detached', timeout=30000)
     wait_tiles(pa, 4)
@@ -186,17 +197,18 @@ with paired() as (pa, pb, errors):
     # wait until every image is in on B, then screenshots of grid
     for f in pb.eval_on_selector_all(GRID_TILES, 'ts => ts.map((t) => t.dataset.f)'):
         full_loaded(pb, f)
-    shot(pa, 'grid_a'); shot(pb, 'grid_b')
+    shot(pa, 'grid_a'); shot(pb, 'grid_b'); v2(pb, 'grid')
 
     # ---- timeline ----
     for pg in (pa, pb):
         pg.locator('.seg button', has_text='Timeline').click()
         pg.locator('.ph-tl-entry').first.wait_for()
     tl = pb.locator('.ph-tl-entry').first.inner_text()
-    assert '4 photos · 1 drawing' in tl, tl
+    assert '4 photos · 1 drawing' in tl.lower(), tl
+    assert pb.locator('.ph-tl-entry .ph-polaroid').count() >= 1
     assert 'Sunset from the balcony, thinking of you' in tl, tl
     time.sleep(0.4)
-    shot(pa, 'timeline_a'); shot(pb, 'timeline_b')
+    shot(pa, 'timeline_a'); shot(pb, 'timeline_b'); v2(pb, 'timeline')
     print('ok timeline shows month, counts and first caption')
     for pg in (pa, pb):
         pg.locator('.seg button', has_text='Grid').click()
@@ -219,7 +231,7 @@ with paired() as (pa, pb, errors):
     pv.get_by_role('button', name='beautiful').click()
     poll(pa, "() => { const t = document.querySelector('.pv-rx').textContent; return /Maya · beautiful/.test(t) && !/miss you/.test(t); }", timeout=15)
     time.sleep(0.4)
-    shot(pa, 'viewer_a'); shot(pb, 'viewer_b')
+    shot(pa, 'viewer_a'); shot(pb, 'viewer_b'); v2(pb, 'viewer')
     print('ok reactions sync both ways, one per person, latest wins')
 
     # navigation: arrow key and swipe
@@ -290,8 +302,11 @@ with paired() as (pa, pb, errors):
     shot(pb, 'viewer_b2')
     pb.set_viewport_size({'width': 844, 'height': 390})
     time.sleep(0.4)
-    shot(pb, 'viewer_landscape_b')
+    shot(pb, 'viewer_landscape_b'); v2(pb, 'viewer_landscape')
     pb.keyboard.press('Escape')
+    time.sleep(0.3); v2(pb, 'grid_landscape')
+    pb.locator('.seg button', has_text='Timeline').click(); time.sleep(0.3); v2(pb, 'timeline_landscape', dark_too=False)
+    pb.locator('.seg button', has_text='Grid').click()
     pb.set_viewport_size({'width': 390, 'height': 664})
 
     # ---- placeholder look: drop one received blob on B and reopen, so its tile waits on the thumb ----

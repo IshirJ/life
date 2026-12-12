@@ -1,37 +1,39 @@
-/* Us tab */
-.us-head { display: flex; align-items: center; justify-content: space-between; min-height: 44px; margin-bottom: 12px; }
-.us-head .brand { font: 400 28px/1 var(--serif); letter-spacing: -0.01em; }
-.clocks { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; overflow: hidden; }
-.clock { padding: 18px 16px 16px; position: relative; min-width: 0; }
-.clock + .clock { border-left: 1px solid var(--line); }
-.clock .who { display: flex; align-items: center; gap: 8px; font-weight: 600; }
-.clock .who .sw { width: 8px; height: 8px; border-radius: 50%; }
-.clock.me .who .sw { background: var(--me); }
-.clock.them .who .sw { background: var(--accent); }
-.clock .time { font: 400 48px/1 var(--serif); margin: 14px 0 6px; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
-.clock .sub { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.clock .sky { position: absolute; top: 16px; right: 14px; color: var(--faint); }
-.clock.night .sky { color: var(--sleep); }
-.clock.day .sky { color: var(--me); }
-.clocks-foot { grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 10px 16px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+/* Us — editorial home: type first, few surfaces */
+.us-top { display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
+.us-invite { padding: 18px; margin: 8px 0 4px; display: flex; flex-direction: column; gap: 14px; }
+.us-hero { padding: 18px 0 4px; }
+.us-name { font: 400 64px/0.95 var(--serif); font-variation-settings: 'SOFT' 100, 'WONK' 1; letter-spacing: -0.03em; margin: 8px 0 10px; color: var(--accent); word-break: break-word; }
+.us-state { display: flex; align-items: center; gap: 8px; color: var(--muted); font-weight: 500; }
 
-.heart-card { display: flex; flex-direction: column; align-items: center; padding: 24px 16px 18px; gap: 12px; }
-.heart-btn { position: relative; width: 132px; height: 132px; border-radius: 50%; border: 1px solid rgba(217,145,127,0.35); background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; transition: transform 220ms var(--spring); }
-.heart-btn svg { width: 52px; height: 52px; stroke-width: 1.4; fill: rgba(217,145,127,0.18); }
+.us-heart { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 26px 0 22px; }
+.heart-btn { position: relative; width: 168px; height: 168px; border: 0; background: none; padding: 0; display: grid; place-items: center; color: var(--accent-ink); touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; transition: transform 260ms var(--spring); isolation: isolate; }
+.heart-btn > * { grid-area: 1 / 1; }
+.heart-blob { width: 168px; height: 168px; fill: var(--accent); transition: transform 600ms var(--spring); }
+.heart-btn svg.i.lg { width: 46px; height: 46px; stroke-width: 1.6; position: relative; }
 .heart-btn.holding { transform: scale(0.94); }
-.heart-btn .fill { position: absolute; inset: 0; border-radius: 50%; background: var(--accent); opacity: 0.22; transform: scale(0); transition: transform 120ms linear; }
-.heart-btn .ring { position: absolute; inset: -2px; border-radius: 50%; border: 2px solid var(--accent); opacity: 0; pointer-events: none; }
-.heart-btn.pulse .ring { animation: pulse-ring 1.4s var(--ease) 3; }
-.heart-hint { font-size: 13px; color: var(--muted); text-align: center; min-height: 18px; }
+.heart-btn.holding .heart-blob { transform: rotate(-8deg) scale(1.02); }
+.heart-fill { width: 210px; height: 210px; border-radius: 50%; background: var(--accent); opacity: 0; transform: scale(0); transition: transform 120ms linear; z-index: -1; }
+.heart-ring { width: 168px; height: 168px; border-radius: 46%; border: 2px solid var(--accent); opacity: 0; pointer-events: none; }
+.heart-btn.pulse .heart-ring { animation: pulse-ring 1.4s var(--ease) 3; }
+.heart-hint { font-size: 14px; color: var(--muted); min-height: 20px; }
 
-.mood-line { display: flex; align-items: center; gap: 10px; min-height: 44px; }
-.mood-line .label { font-weight: 600; }
-.note-card { border-color: rgba(217,145,127,0.28); }
-.note-card .note-text { font: 400 22px/1.3 var(--serif); margin: 8px 0 4px; white-space: pre-wrap; word-break: break-word; }
-.count-num { font: 400 44px/1 var(--serif); font-variant-numeric: tabular-nums; }
-.ritual { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.ritual .btn { min-height: 52px; }
-.ritual .btn.done { border-color: var(--me); color: var(--me); }
-.streak { display: flex; align-items: baseline; gap: 8px; }
-@media (max-width: 360px) { .clock .time { font-size: 40px; } }
+.us-times { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+.ut-time { font-size: 40px; line-height: 1.05; margin: 6px 0 2px; }
+.ut.them .ut-time { color: var(--accent); }
+.ut-diff { grid-column: 1 / -1; margin-top: 6px; }
+
+.mood-them { margin: 10px 0 6px; }
+.mood-text { font: italic 400 28px/1.2 var(--serif); font-variation-settings: 'SOFT' 100; }
+.note-text { margin: 12px 0 8px; padding: 0 0 0 16px; border-left: 3px solid var(--accent); font: italic 400 24px/1.3 var(--serif); font-variation-settings: 'SOFT' 100; white-space: pre-wrap; word-break: break-word; }
+
+.cnt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 12px 0 8px; }
+.cnt-num { font-size: 52px; line-height: 1; }
+.cnt-lines { display: flex; flex-direction: column; }
+.cnt-line { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-top: 1px dashed var(--line-2); }
+.cnt-line.hi { font: italic 500 20px/1.2 var(--serif); border-top: 0; }
+
+.ritual { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 8px; }
 .ritual .btn { font-size: 14px; white-space: nowrap; padding: 0 12px; }
+.ritual .btn.done { background: var(--me-soft); border-color: transparent; color: var(--muted); }
+.streak-n { color: var(--accent); font-size: 18px; }
+@media (max-width: 360px) { .us-name { font-size: 52px; } .ut-time { font-size: 34px; } }

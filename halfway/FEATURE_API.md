@@ -61,3 +61,15 @@ with paired() as (pa, pb, errors):
     assert not errors, errors
 ```
 Write your test as `halfway/tests/test_<id>.py`. It must prove the feature syncs between the two pages (and for durable items, that a page opened later still gets them), produce screenshots of each state to `/tmp/<id>_*.png` and look at them, and end with zero console errors.
+
+## Design v2 (Dec 12) — read before touching any UI
+
+Owner's brief: very cute couple app, three colours only, no AI-slop look. Her favourite colour is a deep red with a hint of magenta; she loves ceramics.
+
+- **Three colours, 60-30-10:** main = porcelain cream `--c-main` (backgrounds, 60%), secondary = wine ink `--c-ink` (text, icons, lines, 30%), highlight = her red-magenta `--c-hi` (10%: the primary action, the partner's presence/strokes/marks, the heart). Everything else is a tint/opacity of these via the existing variables (`--bg --card --raised --line --line-2 --text --muted --faint --accent --accent-soft --accent-ink --me --me-soft`). Never hard-code another hue. Dark mode swaps main/ink automatically (prefers-color-scheme) — always use variables so both work; test both with `page.emulate_media(color_scheme='dark')`.
+- **Type:** Fraunces (soft, handmade serif; use `font-variation-settings: 'SOFT' 100` and optionally `'WONK' 1`) for screen titles, names and big numbers; DM Sans for everything else. Helpers: `.screen-title` (34px serif), `.title-serif`, `.num`, `.kicker` (small caps label), `.big`.
+- **Fewer boxes:** do not wrap every block in a `.card`. Sections are separated by whitespace and `.section` hairlines. Use a surface (`.paper` or `.card`) only for real objects (a photo, a letter, an envelope, a game board, the canvas) or a single primary panel.
+- **Banned AI-slop patterns:** repeated "icon in a tinted circle + bold title + grey subtitle" rows; gradient fills; glass/blur; drop shadows on everything; centred hero text with a subtitle; emoji; sparkles; filler sentences explaining the UI. Keep the existing short strings (the owner will rewrite all copy) but cut explanatory paragraphs to one short line or remove them.
+- **Cute, handmade touches allowed:** soft irregular blob shapes, slightly rotated polaroid/envelope objects (±1.5°), hand-drawn-feeling SVG strokes with round caps, a little ceramic vase/cup motif for empty states (simple line SVG, ink colour). Corners are soft (20–28px) and buttons are pills.
+- Highlight is precious: one highlighted thing per screen region at most.
+- The partner's display name is now the nickname the viewer gave them (`api.partner.name`, e.g. "Muffy"); `api.partner.realName` is their own name.

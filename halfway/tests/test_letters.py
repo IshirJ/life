@@ -9,7 +9,7 @@ import harness
 from harness import URL, fill_profile
 from playwright.sync_api import sync_playwright, expect
 
-SHOT = '/tmp/letters_{}.png'
+SHOT = '/tmp/v2_letters_{}.png'
 LETTER = "Put on the grey hoodie I left.\n\nNow breathe out slowly, four counts. I'm right here, halfway."
 CAPSULE = 'If you are reading this, the week is over.\nI hope it went the way you wanted.'
 
@@ -81,7 +81,7 @@ def main():
             pg.locator('nav.dock button[data-id=letters]').click()
             pg.locator('.screen-title', has_text='Letters').wait_for()
             online(pg)
-        expect(pa.locator('.lt-empty')).to_be_visible()
+        expect(pa.locator('.lt-pane .lt-empty').first).to_be_visible()
         shot(pa, '01_empty')
 
         # ---------- 1. open-when letter ----------
@@ -233,7 +233,53 @@ def main():
         shot(pd, '20_mic_denied')
         pd.close()
 
-        # ---------- 6. landscape / desktop sanity ----------
+        # ---------- 6. more envelopes, then dark mode ----------
+        def write(pg, chip, title, text):
+            pg.locator('.seg[role=tablist] button', has_text='Letters').click()
+            pg.get_by_role('button', name='Write a letter').click()
+            pg.locator('.sheet .seg button', has_text='Open when').click()
+            pg.get_by_role('button', name=chip).click()
+            pg.get_by_label('Title').fill(title)
+            pg.get_by_label('Letter', exact=True).fill(text)
+            pg.get_by_role('button', name='Seal letter').click()
+            expect(pg.locator('.sheet')).to_have_count(0)
+        write(pb, 'you miss me', 'Read this slowly', 'Count the days on your fingers. Then stop, because it is fewer than you think.')
+        write(pb, 'you had a bad day', '', 'Tea, the blanket, and one episode. That is the whole plan.')
+        write(pa, 'you need a laugh', 'The pigeon story', 'Remember the pigeon at the station that stole the entire croissant.')
+        pa.locator('.lt-env:not(.mine)', has_text='you miss me').wait_for(timeout=15000)
+        pa.locator('.lt-env:not(.mine)', has_text='bad day').wait_for(timeout=15000)
+        pa.evaluate('window.scrollTo(0, 0)')
+        assert pa.locator('.lt-env:not(.mine) .lt-seal').count() == 2
+        shot(pa, '23_light_many')
+        pa.screenshot(path=SHOT.format('23_light_many_full'), full_page=True)
+        for pg in (pa, pb):
+            pg.emulate_media(color_scheme='dark')
+        shot(pa, '24_dark_letters')
+        pa.screenshot(path=SHOT.format('24_dark_letters_full'), full_page=True)
+        pa.locator('.lt-env:not(.mine)', has_text='you miss me').click()
+        expect(pa.locator('.lt-view')).to_be_visible()
+        pa.wait_for_timeout(700)
+        shot(pa, '25_dark_letter_open')
+        pa.get_by_role('button', name='Close letter').click()
+        pb.locator('.lt-capsule').click()
+        expect(pb.locator('.lt-view')).to_be_visible(timeout=10000)
+        pb.wait_for_timeout(700)
+        shot(pb, '26_dark_capsule_open')
+        pb.get_by_role('button', name='Close letter').click()
+        pa.locator('.seg[role=tablist] button', has_text='Voice').click()
+        shot(pa, '27_dark_voice')
+        pb.locator('.seg[role=tablist] button', has_text='Voice').click()
+        pb.locator('.vn-row .vn-play').click()
+        pb.wait_for_timeout(900)
+        shot(pb, '28_dark_voice_playing')
+        pa.locator('.seg[role=tablist] button', has_text='Letters').click()
+        pa.set_viewport_size({'width': 844, 'height': 390})
+        shot(pa, '29_dark_landscape')
+        pa.set_viewport_size({'width': 390, 'height': 844})
+        for pg in (pa, pb):
+            pg.emulate_media(color_scheme='light')
+
+        # ---------- 7. landscape / desktop sanity ----------
         pa.set_viewport_size({'width': 1200, 'height': 800})
         pa.locator('.seg[role=tablist] button', has_text='Letters').click()
         shot(pa, '21_desktop')

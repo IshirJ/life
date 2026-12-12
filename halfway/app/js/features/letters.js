@@ -60,21 +60,45 @@ function fromLocalInput(v) {
   return new Date(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +(m[6] || 0)).getTime();
 }
 
-/** Envelope flap: a lighter triangle with a hairline edge, stretched to the card. */
-function flap() {
-  const svg = document.createElementNS(NS, 'svg');
-  svg.setAttribute('viewBox', '0 0 100 100');
-  svg.setAttribute('preserveAspectRatio', 'none');
-  svg.setAttribute('class', 'lt-flap');
-  svg.setAttribute('aria-hidden', 'true');
-  for (const [cls, d] of [['fill', 'M0 0 L50 100 L100 0 Z'], ['edge', 'M0 0 L50 100 L100 0']]) {
-    const p = document.createElementNS(NS, 'path');
-    p.setAttribute('d', d);
-    p.setAttribute('class', cls);
-    svg.appendChild(p);
-  }
-  return svg;
+function svgEl(tag, attrs = {}, ...kids) {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
+  for (const c of kids.flat()) if (c) n.appendChild(c);
+  return n;
 }
+/** Envelope flap: one ink line, stretched to the envelope. */
+function flap() {
+  return svgEl('svg', { viewBox: '0 0 100 100', preserveAspectRatio: 'none', class: 'lt-flap', 'aria-hidden': 'true' },
+    svgEl('path', { d: 'M3 4 L50 96 L97 4', class: 'edge' }));
+}
+/** A lidded ceramic jar, line drawing. The lid lifts when the capsule is ready. */
+function jar() {
+  return svgEl('svg', { viewBox: '0 0 64 72', class: 'lt-jar', 'aria-hidden': 'true' },
+    svgEl('g', { class: 'lid' },
+      svgEl('path', { d: 'M29.5 9.5 a2.5 2.5 0 1 1 5 0' }),
+      svgEl('path', { d: 'M19 18.5 C19 13 25 11.5 32 11.5 C39 11.5 45 13 45 18.5' }),
+      svgEl('path', { d: 'M16.5 18.5 H47.5' })),
+    svgEl('path', { d: 'M20.5 21.5 C13 29 10.5 40 13 50 C15.5 60 23 65 32 65 C41 65 48.5 60 51 50 C53.5 40 51 29 43.5 21.5' }),
+    svgEl('path', { d: 'M24.5 65.5 C27 67.5 37 67.5 39.5 65.5' }),
+    svgEl('path', { d: 'M13.5 36 C24 40 40 40 50.5 36' }),
+    svgEl('path', { d: 'M16 45 C25 48 39 48 48 45', class: 'soft' }));
+}
+/** Little ceramic vase for empty states. */
+function vase() {
+  return svgEl('svg', { viewBox: '0 0 64 64', class: 'lt-vase', 'aria-hidden': 'true' },
+    svgEl('path', { d: 'M25 7 H39' }),
+    svgEl('path', { d: 'M27.5 7 C27.5 13 26.5 15 23.5 18.5 C18 24.5 15 30 15 37.5 C15 49 22.5 57 32 57 C41.5 57 49 49 49 37.5 C49 30 46 24.5 40.5 18.5 C37.5 15 36.5 13 36.5 7' }),
+    svgEl('path', { d: 'M16.5 32 C26 35.5 38 35.5 47.5 32' }),
+    svgEl('path', { d: 'M18 42 C27 45 37 45 46 42', class: 'soft' }));
+}
+/** Stable small number in [0, 1) from a string, for per-letter tilt and waveforms. */
+function hash01(str, salt = 0) {
+  let h = 2166136261 ^ salt;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  h ^= h >>> 13; h = Math.imul(h, 0x5bd1e995); h ^= h >>> 15;
+  return (h >>> 0) / 4294967296;
+}
+const tilt = (key) => `${(hash01(key) * 3 - 1.5).toFixed(2)}deg`;
 
 export default {
   async mount(root, api) {
@@ -123,7 +147,7 @@ export default {
     }
 
     function section(title, sub) {
-      return el('div.lt-sec', {}, el('h2.h2', { text: title }), sub ? el('p.cap', { text: sub }) : null);
+      return el('div.lt-sec', {}, el('h2.kicker', { text: title }), sub ? el('p.cap', { text: sub }) : null);
     }
 
     function renderLetters() {
@@ -136,10 +160,9 @@ export default {
       const sent = list.filter((l) => l.body.mode === 'when' && l.person === me).sort((a, b) => b.ts - a.ts);
 
       if (!list.length) {
-        lettersPane.appendChild(el('div.empty.lt-empty', {},
-          icon('envelope'),
+        lettersPane.appendChild(el('div.lt-empty', {},
+          vase(),
           el('p.lt-empty-title', { text: 'Nothing sealed yet' }),
-          el('p', { text: `Write ${api.partner.name} a letter for a night they can't sleep, or one that stays locked until a date you pick.` }),
           el('button.btn.primary', { onclick: () => openWrite() }, 'Write the first one')));
         return;
       }
@@ -149,7 +172,7 @@ export default {
         lettersPane.appendChild(el('div.lt-grid', {}, forMe.map(envelopeCard)));
       }
       if (capsules.length) {
-        lettersPane.appendChild(section('Time capsules', 'Halfway\'s relay holds half the key and releases it on the date. It can\'t read the letter.'));
+        lettersPane.appendChild(section('Time capsules', 'The relay holds half the key until the date.'));
         lettersPane.appendChild(el('div.lt-caps', {}, capsules.map(capsuleCard)));
       }
       if (sent.length) {
@@ -169,11 +192,12 @@ export default {
         dataset: { lid: l.body.lid },
       },
       flap(),
-      !o || mine ? el(`span.lt-seal${mine ? '.me' : ''}`) : null,
+      !o ? el(`span.lt-seal${mine ? '.me' : ''}`) : null,
       el('div.lt-env-body', {},
         el('div.lt-env-cap', { text: 'Open when' }),
         el('div.lt-env-when', { text: l.body.when }),
         status ? el(`div.lt-env-status${o && mine ? '.ok' : ''}`, { text: status }) : null));
+      card.style.setProperty('--tilt', tilt(l.body.lid));
       return card;
     }
 
@@ -183,13 +207,13 @@ export default {
       const count = el('div.lt-cap-count.mono-num');
       const o = opened[lid];
       const card = el(`button.lt-capsule${mine ? '.mine' : ''}`, { onclick: () => openCapsule(l, card), dataset: { lid } },
-        flap(),
-        el(`span.lt-seal${mine ? '.me' : ''}`),
+        jar(),
         el('div.lt-cap-body', {},
           el('div.lt-env-cap', { text: `Sealed until ${whenStamp(l.body.at)}` }),
           count,
           l.body.hint ? el('div.lt-cap-hint', { text: l.body.hint }) : null,
           el('div.lt-cap-from', { text: [mine ? `From you to ${api.partner.name}` : `From ${api.partner.name}`, o ? (mine ? `opened ${relTime(o.ts)}` : 'opened') : null].filter(Boolean).join(' · ') })));
+      card.style.setProperty('--tilt', tilt(lid));
       countdowns.push({ node: count, at: l.body.at, card, lid });
       return card;
     }
@@ -199,6 +223,7 @@ export default {
       for (const c of countdowns) {
         const ready = now >= c.at;
         c.card.classList.toggle('ready', ready);
+        c.card.classList.toggle('done', plain.has(c.lid) || !!opened[c.lid]);
         const txt = plain.has(c.lid) ? 'Opened' : ready ? 'Ready to open' : `Opens in ${until(c.at - now)}`;
         if (c.node.textContent !== txt) c.node.textContent = txt;
       }
@@ -281,8 +306,9 @@ export default {
           el('div.lt-paper-cap', { text: cap }),
           title ? el('h1.lt-paper-title', { text: title }) : el('div.lt-paper-gap'),
           el('div.lt-paper-text', { text }),
-          el(`div.lt-sign${mine ? '.me' : ''}`, { text: api.nameOf(item.person) }),
+          el(`div.lt-sign${mine ? '.me' : ''}`, { text: mine ? api.nameOf(item.person) : api.partner.name }),
           meta ? el('div.cap.lt-paper-meta', { text: meta }) : null));
+      view.querySelector('.lt-paper').style.setProperty('--tilt', tilt(item.id));
       document.body.appendChild(view);
       document.addEventListener('keydown', onKey);
       close.focus({ preventScroll: true });
@@ -328,7 +354,7 @@ export default {
         custom.hidden = draft.when !== '';
       };
       drawChips();
-      whenBox.append(el('label.cap.label', { text: 'Open when…' }), chips, custom);
+      whenBox.append(el('label.kicker.label', { text: 'Open when' }), chips, custom);
 
       // date
       const dt = el('input.input.lt-date', { type: 'datetime-local', 'aria-label': 'Opens on', min: toLocalInput(Date.now() + 60_000), max: toLocalInput(Date.now() + 365 * DAY) });
@@ -336,8 +362,8 @@ export default {
       dt.addEventListener('input', () => { const t = fromLocalInput(dt.value); if (Number.isFinite(t)) draft.at = t; });
       const hint = el('input.input', { placeholder: 'A line they can read now (optional)', maxlength: MAX_HINT, value: draft.hint, 'aria-label': 'Visible line' });
       hint.addEventListener('input', () => { draft.hint = hint.value; });
-      dateBox.append(el('label.cap.label', { text: 'Opens on' }), dt, hint,
-        el('p.cap.lt-note', {}, icon('lock', 'sm'), el('span', { text: 'Halfway\'s relay holds half the key and releases it on the date. It can\'t read the letter. Sealing needs a connection.' })));
+      dateBox.append(el('label.kicker.label', { text: 'Opens on' }), dt, hint,
+        el('p.cap.lt-note', {}, icon('lock', 'sm'), el('span', { text: 'The relay holds half the key until the date. Needs a connection.' })));
 
       const drawMode = () => {
         clear(modeSeg);
@@ -387,7 +413,7 @@ export default {
     // =====================================================================
     // Voice
     // =====================================================================
-    const recBox = el('div.card.raised.vr');
+    const recBox = el('div.vr');
     const vlist = el('div.stack.vn-list');
     voicePane.append(recBox, vlist);
     const R = { phase: 'idle', stream: null, rec: null, chunks: [], t0: 0, timer: null, raf: 0, ctx: null, blob: null, url: null, dur: 0, cancelled: false, error: '' };
@@ -513,30 +539,30 @@ export default {
           unsupported: ['Recording isn\'t available here', 'Update iOS, or open Halfway from your home screen.'],
           other: ['The microphone didn\'t start', 'Close other apps using it and try again.'],
         }[R.error] || ['The microphone didn\'t start', 'Try again.'];
-        recBox.append(icon('mic', 'lg'), el('div.h2', { text: msg[0] }), el('p.muted.center.vr-help', { text: msg[1] }),
-          el('button.btn', { onclick: () => { R.phase = 'idle'; drawRec(); } }, 'Try again'));
+        recBox.append(el('div.vr-err', {}, el('div.title-serif', { text: msg[0] }), el('p.muted.vr-help', { text: msg[1] }),
+          el('button.btn.sm', { onclick: () => { R.phase = 'idle'; drawRec(); } }, 'Try again')));
         return;
       }
       if (R.phase === 'idle' || R.phase === 'asking') {
         recBox.append(
           el('button.vr-btn', { onclick: startRec, disabled: R.phase === 'asking', 'aria-label': 'Record a voice note' }, icon('mic')),
-          el('div.h2', { text: 'Record a voice note' }),
-          el('div.cap', { text: `Up to a minute. You can listen before it sends.` }));
+          el('div.vr-txt', {}, el('div.title-serif', { text: 'Say something' }), el('div.cap', { text: 'Up to a minute' })));
         return;
       }
       if (R.phase === 'recording') {
         recBox.append(
           el('button.vr-btn.rec', { onclick: stopRec, 'aria-label': 'Stop recording' }, icon('stop')),
-          el('div.vr-meter', { 'aria-hidden': 'true' }, Array.from({ length: 9 }, () => el('i'))),
-          el('div.row.vr-timer', {}, el('span.vr-time.mono-num', { text: '0:00' }), el('span.cap', { text: `of ${mmss(MAX_REC)}` })),
+          el('div.vr-txt', {},
+            el('div.row.vr-timer', {}, el('span.vr-time.num', { text: '0:00' }), el('span.cap', { text: `of ${mmss(MAX_REC)}` })),
+            el('div.vr-meter', { 'aria-hidden': 'true' }, Array.from({ length: 13 }, () => el('i')))),
           el('button.btn.sm.ghost', { onclick: cancelRec }, 'Cancel'));
         return;
       }
       // preview / sending
-      const player = makePlayer(R.url, R.dur, null);
+      const player = makePlayer(R.url, R.dur, null, `rec${Math.round(R.dur * 10)}`);
       const sendBtn = el('button.btn.primary', { onclick: () => sendVoice(sendBtn), disabled: R.phase === 'sending' }, icon('send', 'sm'), R.phase === 'sending' ? 'Sending…' : 'Send');
       recBox.append(
-        el('div.h2.vr-ptitle', { text: 'Listen back' }),
+        el('div.kicker.vr-ptitle', { text: 'Listen back' }),
         el('div.vr-preview', {}, player.node),
         el('div.grid2.vr-actions', {},
           el('button.btn.ghost', { onclick: () => { player.stop(); dropPreview(); R.phase = 'idle'; drawRec(); }, disabled: R.phase === 'sending' }, 'Discard'),
@@ -545,19 +571,36 @@ export default {
 
     // ---------- players ----------
     const players = new Set();
-    function makePlayer(src, dur, meta) {
+    function makePlayer(src, dur, meta, seed = '') {
       const audio = el('audio', { preload: 'metadata' });
       const btn = el('button.icon-btn.vn-play', { 'aria-label': 'Play' }, icon('play'));
-      const fill = el('div.vn-fill');
-      const track = el('div.vn-track', {}, fill);
+      // Waveform-ish bars: stable per note, shaped by a soft envelope so it reads like speech.
+      const N = 34;
+      const bars = Array.from({ length: N }, (_, i) => {
+        const env = Math.sin(Math.PI * (i + 0.5) / N) ** 0.6;
+        const r = hash01(seed, i + 1);
+        const v = 0.14 + 0.86 * env * (0.2 + 0.8 * r * r);
+        const b = el('i');
+        b.style.transform = `scaleY(${v.toFixed(3)})`;
+        return b;
+      });
+      const wave = el('div.vn-wave', { role: 'slider', 'aria-label': 'Position', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': '0' }, bars);
       const time = el('span.cap.mono-num.vn-dur', { text: mmss(dur) });
       const info = el('div.row.between.vn-info', {}, meta ? el('span.cap.vn-meta', { text: meta }) : el('span'), time);
-      const node = el('div.row.vn-player', {}, btn, el('div.vn-mid', {}, track, info), audio);
-      let raf = 0;
+      const node = el('div.row.vn-player', {}, btn, el('div.vn-mid', {}, wave, info), audio);
+      let raf = 0, lit = -1;
       const total = () => (Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : dur);
+      wave.addEventListener('click', (e) => {
+        if (!audio.src) return;
+        const r = wave.getBoundingClientRect();
+        const p = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+        audio.currentTime = p * total();
+        paint();
+      });
       const paint = () => {
         const p = Math.min(1, audio.currentTime / total() || 0);
-        fill.style.transform = `scaleX(${p.toFixed(4)})`;
+        const n = audio.currentTime > 0 ? Math.ceil(p * N) : 0;
+        if (n !== lit) { lit = n; bars.forEach((b, i) => b.classList.toggle('on', i < n)); wave.setAttribute('aria-valuenow', String(Math.round(p * 100))); }
         time.textContent = audio.paused && audio.currentTime === 0 ? mmss(dur) : mmss(audio.currentTime);
       };
       const loop = () => { paint(); if (!audio.paused) raf = requestAnimationFrame(loop); };
@@ -604,7 +647,7 @@ export default {
       for (const [id, r] of rows) if (!keep.has(id)) { r.player.destroy(); r.node.remove(); rows.delete(id); }
       clear(vlist);
       if (!show.length) {
-        vlist.appendChild(el('div.empty.lt-empty-sm', {}, el('p', { text: `Voice notes you and ${api.partner.name} send show up here.` })));
+        vlist.appendChild(el('div.lt-empty.sm', {}, vase(), el('p.lt-empty-title', { text: 'No voice notes yet' })));
         return;
       }
       vlist.appendChild(section('Voice notes', null));
@@ -613,8 +656,8 @@ export default {
         if (!r) {
           const mine = v.person === me;
           const who = mine ? 'You' : api.nameOf(v.person);
-          const player = makePlayer(null, v.body.dur, `${who} · ${relTime(v.ts)}`);
-          const node = el(`div.card.vn-row${mine ? '.mine' : ''}`, { dataset: { id: v.id } }, el(`span.vn-dot${mine ? '.me' : ''}`), player.node,
+          const player = makePlayer(null, v.body.dur, `${who} · ${relTime(v.ts)}`, v.body.f);
+          const node = el(`div.vn-row${mine ? '.mine' : ''}`, { dataset: { id: v.id } }, player.node,
             mine ? el('button.icon-btn.plain.vn-del', { 'aria-label': 'Delete voice note', onclick: () => removeVoice(v) }, icon('trash', 'sm')) : null);
           r = { node, player, item: v };
           rows.set(v.id, r);

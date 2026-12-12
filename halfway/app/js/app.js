@@ -10,6 +10,7 @@ const FEATURES = [
   { id: 'photos', title: 'Photos', icon: 'photos', load: () => import('./features/photos.js') },
   { id: 'together', title: 'Together', icon: 'together', load: () => import('./features/together.js') },
   { id: 'letters', title: 'Letters', icon: 'letters', load: () => import('./features/letters.js') },
+  { id: 'quiz', title: 'Quiz', icon: 'question', hidden: true, load: () => import('./features/quiz.js') },
 ];
 
 const root = document.getElementById('app');
@@ -86,11 +87,12 @@ function sleepSelect(value) {
 function profileForm(mode, existing) {
   const p = existing || { name: '', city: '', tz: TZ, sleepFrom: 23, sleepTo: 7 };
   const name = el('input.input', { placeholder: 'Your first name', value: p.name, maxlength: 30, autocomplete: 'given-name' });
+  const nick = el('input.input', { placeholder: 'What you call them', value: p.nick || '', maxlength: 30 });
   const city = el('input.input', { placeholder: 'City you\'re in now', value: p.city, maxlength: 40 });
   const from = sleepSelect(p.sleepFrom), to = sleepSelect(p.sleepTo);
   const go = el('button.btn.primary.block', {}, mode === 'create' ? 'Create space' : 'Save');
   go.onclick = async () => {
-    const prof = { name: name.value.trim().slice(0, 30), city: city.value.trim().slice(0, 40), tz: TZ, sleepFrom: Number(from.value), sleepTo: Number(to.value) };
+    const prof = { name: name.value.trim().slice(0, 30), nick: nick.value.trim().slice(0, 30), city: city.value.trim().slice(0, 40), tz: TZ, sleepFrom: Number(from.value), sleepTo: Number(to.value) };
     if (!prof.name) { toast('Add your name', { error: true }); return; }
     go.disabled = true;
     try {
@@ -102,6 +104,7 @@ function profileForm(mode, existing) {
     el('h1.screen-title', { text: mode === 'create' ? 'About you' : 'Almost there' }),
     el('p.muted', { text: 'Shared only with your partner, encrypted.' }),
     el('label.cap.label', { text: 'Name' }), name,
+    el('label.cap.label', { text: 'Their nickname, as you say it' }), nick,
     el('label.cap.label', { text: 'City' }), city,
     el('div.cap', { text: `Time zone: ${TZ} (from this phone)` }),
     el('div.grid2', {}, el('div', {}, el('label.cap.label', { text: 'Usually asleep from' }), from), el('div', {}, el('label.cap.label', { text: 'Until' }), to)),
@@ -202,7 +205,7 @@ async function shell() {
   clear(root);
   const main = el('main', { id: 'main' });
   statusEl = el('div.status-strip', { hidden: true });
-  dock = el('nav.dock', { 'aria-label': 'Sections' }, FEATURES.map((f) => el('button', { dataset: { id: f.id }, onclick: () => go(f.id), 'aria-label': f.title }, icon(f.icon), el('span', { text: f.title }))));
+  dock = el('nav.dock', { 'aria-label': 'Sections' }, FEATURES.filter((f) => !f.hidden).map((f) => el('button', { dataset: { id: f.id }, onclick: () => go(f.id), 'aria-label': f.title }, icon(f.icon), el('span', { text: f.title }))));
   root.append(statusEl, main, dock);
   const showStatus = (s) => { statusEl.hidden = s === 'online'; clear(statusEl).append(el(`span.dot${s === 'connecting' ? '.sleep' : ''}`), el('span', { text: s === 'connecting' ? 'Connecting…' : 'Offline. Changes send when you\'re back.' })); };
   sync.on('status', showStatus);

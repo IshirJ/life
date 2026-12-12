@@ -17,6 +17,18 @@ def poll(p, js, timeout=10):
     raise AssertionError('timed out waiting for: ' + js)
 
 
+BG_PX = """() => { const c = document.querySelector('canvas.draw-bg'); const d = c.getContext('2d').getImageData(Math.floor(c.width / 2), 4, 1, 1).data; return [d[0], d[1], d[2]]; }"""
+PAPER = """() => getComputedStyle(document.documentElement).getPropertyValue('--raised').trim()"""
+
+
+def hex_rgb(h):
+    h = h.strip().lstrip('#'); return [int(h[i:i + 2], 16) for i in (0, 2, 4)]
+
+
+def near(a, b, tol=6):
+    return all(abs(x - y) <= tol for x, y in zip(a, b))
+
+
 def ink(p):
     return p.evaluate(INK)
 
@@ -64,13 +76,13 @@ with paired() as (pa, pb, errors):
     assert ink(pa) == 0 and ink(pb) == 0
 
     # 1. live: A draws, B sees pixels before A lifts
-    pa.locator('.draw-swatch[aria-label="Rose"]').click()
+    pa.locator('.draw-swatch[aria-label="Red"]').click()
     stroke(pa, wave(0.3), lift=False)
     n_live = wait_ink(pb, lambda n: n > 50)
     assert pb.locator('.draw-activity.on').count() == 1, 'B should show "Ishir is drawing"'
     assert pb.locator('.draw-ring.on').count() == 1
     assert 'Ishir is drawing' in pb.locator('.draw-activity').inner_text()
-    pb.screenshot(path='/tmp/draw_live_b.png')
+    pb.screenshot(path='/tmp/draw_live_b.png'); pb.screenshot(path='/tmp/v2_draw_live.png')
     print('live OK: B pixels before A lifted =', n_live)
     pa.mouse.up()
     time.sleep(1.5)
@@ -80,13 +92,25 @@ with paired() as (pa, pb, errors):
     assert abs(na - nb) / max(na, nb) < 0.15, (na, nb)
 
     # B draws too, in sage, thick
-    pb.locator('.draw-swatch[aria-label="Sage"]').click()
+    pb.locator('.draw-swatch[aria-label="Ink"]').click()
     pb.locator('button[aria-label="Thick line"]').click()
     stroke(pb, [(0.2, 0.6), (0.35, 0.7), (0.5, 0.62), (0.65, 0.75), (0.8, 0.65)])
     time.sleep(1.5)
     assert pa.evaluate(COUNT, 'stroke') == 2
     pa.screenshot(path='/tmp/draw_two.png')
     print('B -> A OK')
+    # paper = --raised, light and dark; strokes re-ink on scheme change
+    assert near(pa.evaluate(BG_PX), hex_rgb(pa.evaluate(PAPER))), (pa.evaluate(BG_PX), pa.evaluate(PAPER))
+    pa.screenshot(path='/tmp/v2_draw_light.png')
+    pa.emulate_media(color_scheme='dark'); time.sleep(0.6)
+    dark_paper = hex_rgb(pa.evaluate(PAPER))
+    assert sum(dark_paper) < 200, dark_paper
+    poll(pa, "() => { const c = document.querySelector('canvas.draw-bg'); const d = c.getContext('2d').getImageData(Math.floor(c.width / 2), 4, 1, 1).data; return d[0] + d[1] + d[2] < 200; }")
+    assert ink(pa) > 50
+    pa.screenshot(path='/tmp/v2_draw_dark.png')
+    pa.emulate_media(color_scheme='light'); time.sleep(0.6)
+    assert near(pa.evaluate(BG_PX), hex_rgb(pa.evaluate(PAPER)))
+    print('paper follows light/dark OK')
 
     # 2. durable: B reloads and still sees both strokes
     before = ink(pb)
@@ -118,10 +142,10 @@ with paired() as (pa, pb, errors):
     print('eraser OK: A', a_before, '->', ink(pa), ' B', b_before, '->', ink(pb))
     pa.screenshot(path='/tmp/draw_erased.png')
     # draw some more so the saved picture has content
-    pa.locator('.draw-swatch[aria-label="Sand"]').click()
+    pa.locator('.draw-swatch[aria-label="Pink"]').click()
     pa.locator('button[aria-label="Medium line"]').click()
     stroke(pa, [(0.3, 0.2), (0.4, 0.12), (0.5, 0.2), (0.6, 0.12), (0.7, 0.2)])
-    pa.locator('.draw-swatch[aria-label="White"]').click()
+    pa.locator('.draw-swatch[aria-label="Ink"]').click()
     pa.locator('button[aria-label="Thin line"]').click()
     stroke(pa, [(0.5, 0.25), (0.5, 0.35), (0.48, 0.42)])
     pa.mouse.click(stage_box(pa)['x'] + 60, stage_box(pa)['y'] + 60)  # a dot
@@ -141,6 +165,9 @@ with paired() as (pa, pb, errors):
       const img = document.createElement('img'); img.src = u; img.id = 'saved-preview'; img.style.position = 'fixed'; img.style.inset = '0';
       img.style.width = '100%'; img.style.zIndex = '999'; img.style.background = '#000'; document.body.appendChild(img); await img.decode(); }}""")
     pb.screenshot(path='/tmp/draw_saved_jpeg.png')
+    px = pb.evaluate("""() => { const i = document.getElementById('saved-preview'); const c = document.createElement('canvas'); c.width = i.naturalWidth; c.height = i.naturalHeight;
+      const x = c.getContext('2d'); x.drawImage(i, 0, 0); const d = x.getImageData(c.width - 6, c.height - 6, 1, 1).data; return [d[0], d[1], d[2]]; }""")
+    assert near(px, hex_rgb(pa.evaluate(PAPER)), 8), ('saved JPEG background should be the paper colour', px)
     pb.evaluate("document.getElementById('saved-preview').remove()")
     print('save OK:', f)
 
@@ -153,7 +180,7 @@ with paired() as (pa, pb, errors):
     pa.mouse.move(ba['x'] + ba['width'] / 2, ba['y'] + ba['height'] / 2); pa.mouse.down()
     pb.wait_for_selector('.touch-ring.them.on', timeout=5000)
     assert 'Ishir is holding on' in pb.locator('.touch-text').inner_text()
-    pa.screenshot(path='/tmp/draw_touch_waiting.png')
+    pa.screenshot(path='/tmp/draw_touch_waiting.png'); pb.screenshot(path='/tmp/v2_draw_touch_partner.png')
     pb.mouse.move(bb['x'] + bb['width'] / 2, bb['y'] + bb['height'] / 2); pb.mouse.down()
     pa.wait_for_selector('.touch-pad.both', timeout=5000)
     pb.wait_for_selector('.touch-pad.both', timeout=5000)
@@ -163,7 +190,10 @@ with paired() as (pa, pb, errors):
         if st != (1, 1, 1, 1, 1, 1): print('touch state', st)
     assert pa.locator('.touch-pad.both').count() == 1 and pb.locator('.touch-pad.both').count() == 1
     assert "You're both here" in pa.locator('.touch-text').inner_text()
-    pa.screenshot(path='/tmp/draw_touch_both.png')
+    pa.screenshot(path='/tmp/draw_touch_both.png'); pa.screenshot(path='/tmp/v2_draw_touch_light.png')
+    pa.emulate_media(color_scheme='dark'); time.sleep(0.8)
+    pa.screenshot(path='/tmp/v2_draw_touch_dark.png')
+    pa.emulate_media(color_scheme='light')
     print('touch glow OK')
     pb.mouse.up()
     pa.wait_for_selector('.touch-pad:not(.both)', timeout=3000)
@@ -205,7 +235,7 @@ with paired() as (pa, pb, errors):
       const main = document.getElementById('main'); main.replaceChildren(); const s = document.createElement('div'); s.className = 'screen'; main.append(s);
       const mod = (await import('/js/features/draw.js')).default; window.__photoDraw = await mod.mount(s, api); }}""")
     pa.wait_for_selector('.draw-stage.has-photo', timeout=8000)
-    pa.locator('.draw-swatch[aria-label="White"]').click()
+    pa.locator('.draw-swatch[aria-label="Cream"]').click()
     stroke(pa, wave(0.7, amp=0.04))
     time.sleep(1.0)
     pa.screenshot(path='/tmp/draw_photo.png')
@@ -216,10 +246,15 @@ with paired() as (pa, pb, errors):
     # landscape + desktop layouts
     pb.set_viewport_size({'width': 844, 'height': 390}); time.sleep(0.6)
     pb.screenshot(path='/tmp/draw_landscape.png')
+    pb.emulate_media(color_scheme='dark'); time.sleep(0.5); pb.screenshot(path='/tmp/v2_draw_landscape_dark.png'); pb.emulate_media(color_scheme='light')
     pa.set_viewport_size({'width': 844, 'height': 390}); time.sleep(0.6)
     pa.screenshot(path='/tmp/draw_landscape_photo.png')
     pb.set_viewport_size({'width': 1280, 'height': 860}); time.sleep(0.6)
     pb.screenshot(path='/tmp/draw_desktop.png')
+    pb.set_viewport_size({'width': 844, 'height': 390}); pb.get_by_role('tab', name='Touch').click(); time.sleep(0.6)
+    pb.screenshot(path='/tmp/v2_draw_touch_landscape.png')
+    pb.emulate_media(color_scheme='dark'); time.sleep(0.4); pb.screenshot(path='/tmp/v2_draw_touch_landscape_dark.png'); pb.emulate_media(color_scheme='light')
+    pb.get_by_role('tab', name='Draw').click()
     pb.set_viewport_size({'width': 390, 'height': 664})
 
     time.sleep(0.5)

@@ -16,7 +16,7 @@ def open_(pg, sub):
 
 def shot(pg, name):
     time.sleep(0.35)
-    pg.screenshot(path=f'/tmp/together_{name}.png', full_page=True)
+    pg.screenshot(path=f'/tmp/v2_together_{name}.png', full_page=True)
 
 
 def status(pg, sub):
@@ -25,7 +25,15 @@ def status(pg, sub):
 
 with paired() as (pa, pb, errors):
     hub(pa); hub(pb)
+    assert pa.locator('.tg-entry').first.get_attribute('data-id') == 'quiz'
+    assert status(pa, 'quiz') == 'Not started', status(pa, 'quiz')
     shot(pa, 'hub_empty')
+    # quiz status reads the partner's quiz items (quiz.js is built separately; seed one item directly)
+    pb.evaluate("async () => { const m = await import('/js/core/sync.js'); for (let i = 0; i < 3; i++) await m.putItem('quiz', { q: i, a: 1 }, { notice: null }); }")
+    pa.locator('.tg-entry[data-id="quiz"] .tg-status', has_text='Maya answered 3').wait_for(timeout=10000)
+    assert 'due' in pa.locator('.tg-entry[data-id="quiz"]').get_attribute('class')
+    pb.locator('.tg-entry[data-id="quiz"] .tg-status', has_text='You answered 3').wait_for(timeout=10000)
+    print('hub OK: quiz entry first, status from partner quiz items')
 
     # ---- 1. daily question: hidden until both answered ----
     open_(pa, 'daily'); open_(pb, 'daily')
@@ -58,8 +66,9 @@ with paired() as (pa, pb, errors):
     shot(pa, 'tot_waiting')
     for x in b_picks:
         pb.locator('.tg-opt').nth(x).click(); time.sleep(0.08)
-    pb.locator('.h2', has_text='You matched on 7 of 10').wait_for(timeout=8000)
-    pa.locator('.h2', has_text='You matched on 7 of 10').wait_for(timeout=10000)
+    pb.locator('.tg-score[aria-label="You matched on 7 of 10"]').wait_for(timeout=8000)
+    pa.locator('.tg-score[aria-label="You matched on 7 of 10"]').wait_for(timeout=10000)
+    assert pa.locator('.tg-score-n').inner_text().replace('\n', '') == '7/10'
     assert pa.locator('.tg-res.match').count() == 7
     shot(pa, 'tot_result')
     print('this or that OK: matched on 7 of 10 on both')
@@ -171,6 +180,18 @@ with paired() as (pa, pb, errors):
     # desktop and landscape sanity
     pa.set_viewport_size({'width': 844, 'height': 390}); shot(pa, 'hub_landscape')
     open_(pa, 'ttt'); shot(pa, 'ttt_landscape')
+    pa.set_viewport_size({'width': 390, 'height': 844})
+
+    # dark mode pass over every view
+    for pg in (pa, pb):
+        pg.emulate_media(color_scheme='dark')
+    hub(pa); shot(pa, 'dark_hub')
+    for sub in ('daily', 'tot', 'ttt', 'date', 'bucket', 'geo'):
+        open_(pa, sub); shot(pa, f'dark_{sub}')
+    open_(pb, 'ttt'); shot(pb, 'dark_ttt_b')
+    pa.set_viewport_size({'width': 844, 'height': 390})
+    hub(pa); shot(pa, 'dark_hub_landscape')
+    open_(pa, 'ttt'); shot(pa, 'dark_ttt_landscape')
     pa.set_viewport_size({'width': 390, 'height': 844})
 
     time.sleep(0.5)

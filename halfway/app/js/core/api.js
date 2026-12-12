@@ -11,8 +11,9 @@ export function makeApi(nav) {
 
   const api = {
     get me() { return { person: sync.me(), ...profileOf(sync.me()) }; },
-    get partner() { return { person: sync.partner(), ...profileOf(sync.partner()) }; },
-    nameOf: (person) => profileOf(person).name,
+    // The partner shows under the nickname *I* gave them (Muffy, Guppy), falling back to their own name.
+    get partner() { const p = profileOf(sync.partner()); const nick = profileOf(sync.me()).nick; return { person: sync.partner(), ...p, realName: p.name, name: (typeof nick === 'string' && nick.trim()) ? nick.trim().slice(0, 30) : p.name }; },
+    nameOf: (person) => (person === sync.me() ? profileOf(person).name : api.partner.name),
     items: {
       list: (type) => sync.list(type),
       put: (type, body, opts) => sync.putItem(type, body, opts),

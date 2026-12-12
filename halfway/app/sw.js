@@ -2,12 +2,12 @@
 const VERSION = 'hw-v3';
 const SHELL = [
   '/', '/index.html', '/manifest.webmanifest', '/css/app.css',
-  '/fonts/geist.woff2', '/fonts/instrument-serif.woff2', '/fonts/instrument-serif-italic.woff2',
+  '/fonts/dm-sans.woff2', '/fonts/fraunces.woff2', '/fonts/fraunces-italic.woff2', '/icons/grain.png',
   '/icons/icon-192.png', '/icons/apple-touch-icon.png',
   '/js/app.js', '/js/core/api.js', '/js/core/crypto.js', '/js/core/db.js', '/js/core/icons.js', '/js/core/store.js', '/js/core/sync.js', '/js/core/ui.js', '/js/core/words.js',
   '/css/us.css', '/css/draw.css', '/css/photos.css', '/css/together.css', '/css/letters.css',
   '/js/features/data/questions.js', '/js/features/data/thisorthat.js', '/js/features/data/cities.js',
-  '/js/features/us.js', '/js/features/draw.js', '/js/features/photos.js', '/js/features/together.js', '/js/features/letters.js',
+  '/js/features/us.js', '/js/features/draw.js', '/js/features/photos.js', '/js/features/together.js', '/js/features/letters.js', '/js/features/quiz.js', '/css/quiz.css',
 ];
 
 self.addEventListener('install', (e) => {

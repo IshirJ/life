@@ -17,11 +17,11 @@ with sync_playwright() as p:
     pa.screenshot(path='/tmp/solo_invite.png')
     pa.get_by_role('button', name='Start using Halfway').click()
     pa.locator('nav.dock').wait_for()
-    pa.locator('.card .invite-code').wait_for(timeout=8000)
-    code = pa.locator('.card .invite-code').get_attribute('aria-label')
+    pa.locator('.us-invite .invite-code').wait_for(timeout=8000)
+    code = pa.locator('.us-invite .invite-code').get_attribute('aria-label')
     print('solo: dock + invite card shown, code', code)
     # use the app alone: pin a note and send a heartbeat before she exists
-    pa.get_by_role('button', name='Leave one for Your person').click()
+    pa.get_by_role('button', name='Leave one').click()
     pa.locator('.sheet textarea').fill('Made this before you joined')
     pa.get_by_role('button', name='Pin it').click()
     pa.screenshot(path='/tmp/solo_us.png', full_page=True)
@@ -37,8 +37,8 @@ with sync_playwright() as p:
     assert pa.locator('.card.raised').inner_text() == pb.locator('.card.raised').inner_text()
     pa.get_by_role('button', name='They match').click(); pb.get_by_role('button', name='They match').click()
     pb.locator('.note-text', has_text='Made this before you joined').wait_for(timeout=10000)
-    pa.locator('.clock.them .nm', has_text='Maya').wait_for(timeout=10000)
-    assert pa.locator('.card .invite-code').count() == 0
+    pa.locator('.us-name', has_text='Maya').wait_for(timeout=10000)
+    assert pa.locator('.us-invite').is_hidden()
     print('paired from Us tab; pre-pairing note reached her; invite card gone')
     pb.screenshot(path='/tmp/solo_b.png')
     assert not errors, errors

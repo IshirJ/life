@@ -225,32 +225,41 @@ function subHead(c, title, right) {
 
 // ---------- hub ----------
 const ENTRIES = [
-  { id: 'daily', icon: 'question', title: 'Daily question' },
-  { id: 'tot', icon: 'versus', title: 'This or that' },
-  { id: 'ttt', icon: 'hash', title: 'Tic-tac-toe' },
-  { id: 'date', icon: 'film', title: 'Date night timer' },
-  { id: 'bucket', icon: 'star', title: 'Bucket list' },
-  { id: 'geo', icon: 'globe', title: 'Halfway point' },
+  { id: 'quiz', title: 'Our quiz' },
+  { id: 'daily', title: 'Daily question' },
+  { id: 'tot', title: 'This or that' },
+  { id: 'ttt', title: 'Tic-tac-toe' },
+  { id: 'date', title: 'Date night' },
+  { id: 'bucket', title: 'Bucket list' },
+  { id: 'geo', title: 'Halfway point' },
 ];
 
 async function hub(c) {
-  const { root, api, el, icon, P, me, them } = c;
+  const { root, api, el, P, me, them } = c;
   root.appendChild(el('div.screen-head', {}, el('h1.screen-title', { text: 'Together' })));
-  const dn = el('div', { hidden: true });
-  const cards = {};
-  const list = el('div.stack.tg-hub', {}, ENTRIES.map((e) => {
-    const status = el('div.tg-status', { text: ' ' });
-    cards[e.id] = status;
-    return el('button.card.tap.tg-entry', { onclick: () => api.nav('together', e.id), dataset: { id: e.id } },
-      el('span.tg-ic', {}, icon(e.icon)),
-      el('span.tg-entry-txt', {}, el('span.tg-entry-title', { text: e.title }), status),
-      icon('chevron', 'sm tg-chev'));
+  const dn = el('button.tg-dn', { hidden: true, 'aria-label': 'Open date night' });
+  const rows = {};
+  const list = el('nav.tg-hub', { 'aria-label': 'Activities' }, ENTRIES.map((e) => {
+    const status = el('span.tg-status', { text: '\u00a0' });
+    const row = el('button.tg-entry', { onclick: () => (e.id === 'quiz' ? api.nav('quiz') : api.nav('together', e.id)), dataset: { id: e.id } },
+      el('span.tg-entry-name', { text: e.title }),
+      status,
+      arrow());
+    rows[e.id] = { row, status };
+    return row;
   }));
   root.append(dn, list);
 
-  const set = (id, text, due = false) => { cards[id].textContent = text; cards[id].classList.toggle('due', due); };
+  const set = (id, text, due = false) => { rows[id].status.textContent = text; rows[id].row.classList.toggle('due', due); };
   let dnVal = null;
   async function refresh() {
+    let quiz = [];
+    try { quiz = (await api.items.list('quiz')).filter((it) => isObj(it) && isP(it.person)); } catch {}
+    const qMine = quiz.filter((it) => it.person === me).length, qThem = quiz.length - qMine;
+    if (qThem) set('quiz', `${P()} answered ${qThem}`, qThem > qMine);
+    else if (qMine) set('quiz', `You answered ${qMine}`);
+    else set('quiz', 'Not started');
+
     const q = todayQ();
     const ans = await loadAnswers(api);
     const a = ans.get(`${q}:${me}`), b = ans.get(`${q}:${them}`);
@@ -287,11 +296,10 @@ async function hub(c) {
     tickDn();
   }
 
-  // Date night countdown banner on the hub too, so both screens see it wherever they are.
-  const dnNum = el('div.big.mono-num.tg-dn-num');
-  const dnLabel = el('div.cap');
-  dn.className = 'card raised tg-dn';
-  dn.append(el('div.row.between', {}, el('div.cap', { text: 'Date night' }), dnLabel), dnNum);
+  // Date night countdown on the hub too, so both screens see it wherever they are.
+  const dnNum = el('span.tg-dn-num.num');
+  const dnLabel = el('span.tg-dn-label');
+  dn.append(el('span.kicker', { text: 'Date night' }), dnNum, dnLabel);
   dn.addEventListener('click', () => api.nav('together', 'date'));
   function tickDn() {
     if (!dnVal || Date.now() > dnVal.at + 30_000) { dn.hidden = true; return; }
@@ -311,6 +319,20 @@ async function hub(c) {
   await refresh();
 }
 
+/** A small hand-drawn arrow, ink. */
+function arrow() {
+  return s('svg', { viewBox: '0 0 32 16', class: 'tg-arrow', 'aria-hidden': 'true' },
+    s('path', { d: 'M2 8.5 C10 7.6 18 8.4 28 8' }), s('path', { d: 'M22.5 3 L28.5 8 L22.8 13.2' }));
+}
+/** Little ceramic vase, a line drawing for empty states. */
+function vase() {
+  return s('svg', { viewBox: '0 0 64 64', class: 'tg-vase', 'aria-hidden': 'true' },
+    s('path', { d: 'M25 7 H39' }),
+    s('path', { d: 'M27.5 7 C27.5 13 26.5 15 23.5 18.5 C18 24.5 15 30 15 37.5 C15 49 22.5 57 32 57 C41.5 57 49 49 49 37.5 C49 30 46 24.5 40.5 18.5 C37.5 15 36.5 13 36.5 7' }),
+    s('path', { d: 'M16.5 32 C26 35.5 38 35.5 47.5 32' }),
+    s('path', { d: 'M18 42 C27 45 37 45 46 42', class: 'soft' }));
+}
+
 function fmtCountdown(ms) {
   const t = Math.ceil(ms / 1000);
   return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
@@ -322,8 +344,8 @@ async function daily(c) {
   const q = todayQ();
   const nextIn = el('span.cap');
   root.appendChild(subHead(c, 'Daily question'));
-  const qCard = el('div.card.raised.tg-qcard', {},
-    el('div.row.between', {}, el('span.cap', { text: `${dayLabel(q)} · No. ${mod(q, 365) + 1}` }), nextIn),
+  const qCard = el('div.tg-qcard', {},
+    el('div.row.between', {}, el('span.kicker', { text: `${dayLabel(q)} · No. ${mod(q, 365) + 1}` }), nextIn),
     el('p.tg-question', { text: questionFor(q) }));
   const body = el('div.stack');
   const past = el('div.stack');
@@ -350,26 +372,26 @@ async function daily(c) {
     clear(body);
     if (!mine) {
       body.append(
-        el('div.card.stack', {}, ta, el('div.row.between', {}, count, send)),
-        el('div.tg-wait', {}, el(`span.dot${theirs ? '.on' : ''}`), el('span', { text: theirs ? `${P()} answered. Answer to see theirs.` : `${P()} hasn't answered yet.` })));
+        el('div.stack.tg-write', {}, ta, el('div.row.between', {}, count, send)),
+        el('div.tg-wait', {}, el(`span.dot${theirs ? '.on' : ''}`), el('span', { text: theirs ? `${P()} answered. Answer to see theirs.` : `${P()} hasn't answered yet` })));
       if (hadFocus) ta.focus();
     } else {
-      body.append(el('div.card.stack', {},
+      body.append(el('div.stack.tg-answers', {},
         ansBlock(me, mine.body.text, 'You'),
-        theirs ? ansBlock(them, theirs.body.text, P()) : el('div.tg-wait', {}, el('span.dot'), el('span', { text: `Waiting for ${P()}. You'll see their answer here.` }))));
+        theirs ? ansBlock(them, theirs.body.text, P()) : el('div.tg-wait', {}, el('span.dot'), el('span', { text: `Waiting for ${P()}` }))));
     }
     clear(past);
     const rows = [];
     for (let d = q - 1; d >= q - 30; d--) {
       const a = ans.get(`${d}:${me}`), b = ans.get(`${d}:${them}`);
       if (!a && !b) continue;
-      rows.push(el('div.card.stack.tg-past', {},
-        el('div.cap', { text: dayLabel(d) }),
+      rows.push(el('div.stack.tg-past', {},
+        el('div.kicker', { text: dayLabel(d) }),
         el('p.tg-past-q', { text: questionFor(d) }),
         a ? ansBlock(me, a.body.text, 'You') : el('div.cap.faint', { text: 'You skipped this one' }),
         b ? ansBlock(them, b.body.text, P()) : el('div.cap.faint', { text: `${P()} skipped this one` })));
     }
-    if (rows.length) past.append(el('div.tg-section', { text: 'Earlier' }), ...rows);
+    if (rows.length) past.append(el('div.tg-section.kicker', { text: 'Earlier' }), ...rows);
   }
   const tick = () => {
     nextIn.textContent = `New question in ${fmtLeft(msToNextDay())}`;
@@ -413,44 +435,43 @@ async function tot(c) {
     const t = await loadTot(api, week);
     const mine = t[me], theirs = t[them];
     clear(body);
-    body.appendChild(el('div.row.between', {}, el('span.cap', { text: 'This week\'s round' }), nextIn));
+    body.appendChild(el('div.row.between', {}, el('span.kicker', { text: 'This week' }), nextIn));
     if (!mine && picks.length < 10) {
       const i = picks.length;
       const [l, r] = PAIRS[pairs[i]];
       body.append(
         el('div.tg-progress', { 'aria-label': `${i + 1} of 10` }, Array.from({ length: 10 }, (_, k) => el(`span${k < i ? '.done' : k === i ? '.cur' : ''}`))),
-        el('div.card.raised.tg-pair', {},
-          el('div.cap.center', { text: `${i + 1} of 10` }),
-          el('button.tg-opt', { onclick: () => choose(0) }, l),
+        el('div.tg-pair', {},
+          el('div.tg-pair-n.num', { text: `${i + 1}` }, el('span', { text: ' / 10' })),
+          el('button.tg-opt.a', { onclick: () => choose(0) }, l),
           el('div.tg-or', { text: 'or' }),
-          el('button.tg-opt', { onclick: () => choose(1) }, r)),
-        el('div.tg-wait', {}, el(`span.dot${theirs ? '.on' : ''}`), el('span', { text: theirs ? `${P()} finished. Your turn.` : 'Pick fast. No overthinking.' })),
+          el('button.tg-opt.b', { onclick: () => choose(1) }, r)),
+        theirs ? el('div.tg-wait', {}, el('span.dot.on'), el('span', { text: `${P()} finished. Your turn.` })) : null,
         el('div', { hidden: i === 0 }, el('button.btn.ghost.sm', { onclick: () => { picks.pop(); try { localStorage.setItem(key, JSON.stringify(picks)); } catch {} render(); } }, api.ui.icon('undo', 'sm'), 'Back one')));
       return;
     }
     const my = mine ? mine.body.picks : picks;
     if (!theirs) {
-      body.append(el('div.card.raised.center.stack', {},
-        el('div.h2', { text: mine ? 'Done' : 'Saving' }),
-        el('p.muted', { text: `Waiting for ${P()} to finish. You'll see how many you matched on.` })));
+      body.append(el('div.tg-score', {},
+        el('div.title-serif', { text: mine ? 'Done' : 'Saving' }),
+        el('div.tg-wait', {}, el('span.dot'), el('span', { text: `Waiting for ${P()} to finish` }))));
       body.append(resultList(my, null));
       return;
     }
     const th = theirs.body.picks;
     const n = my.filter((x, k) => x === th[k]).length;
-    body.append(el('div.card.raised.center.tg-score', {},
-      el('div.big', { text: `${n}` }, el('span.tg-of', { text: ' / 10' })),
-      el('div.h2', { text: `You matched on ${n} of 10` }),
-      el('p.cap', { text: n >= 8 ? 'Practically the same person.' : n >= 5 ? 'Enough in common, enough to argue about.' : 'Opposites, apparently.' })));
+    body.append(el('div.tg-score', { 'aria-label': `You matched on ${n} of 10` },
+      el('div.tg-score-n.num', { text: `${n}` }, el('span.tg-of', { text: '/10' })),
+      el('div.tg-quip', { text: n >= 8 ? 'Practically the same person.' : n >= 5 ? 'Enough in common, enough to argue about.' : 'Opposites, apparently.' })));
     body.append(resultList(my, th));
   }
   function resultList(my, th) {
-    return el('div.stack', {}, el('div.tg-section', { text: th ? 'Every pair' : 'Your picks' }), pairs.map((pi, k) => {
+    return el('div.tg-reslist', {}, el('div.tg-section.kicker', { text: th ? 'Every pair' : 'Your picks' }), pairs.map((pi, k) => {
       const opt = (x) => el(`div.tg-res-opt${my[k] === x ? '.me' : ''}${th && th[k] === x ? '.them' : ''}`, {},
         el('span', { text: PAIRS[pi][x] }),
         el('span.tg-who', {}, my[k] === x ? el('span.tg-tag.me', { text: 'You' }) : null, th && th[k] === x ? el('span.tg-tag.them', { text: P() }) : null));
       const matched = th && my[k] === th[k];
-      return el(`div.card.tg-res${matched ? '.match' : ''}`, {}, opt(0), opt(1));
+      return el(`div.tg-res${matched ? '.match' : ''}`, {}, opt(0), el('span.tg-res-or', { text: 'or' }), opt(1));
     }));
   }
   const tick = () => { nextIn.textContent = `Next round in ${fmtLeft(msToNextWeek())}`; if (utcWeek() !== week) api.nav('together', 'tot'); };
@@ -469,7 +490,9 @@ async function ttt(c) {
   const board = el('div.tg-board', { role: 'grid', 'aria-label': 'Board' });
   const lineSvg = s('svg', { class: 'tg-winline', viewBox: '0 0 300 300', 'aria-hidden': 'true' });
   const actions = el('div.stack');
-  root.append(el('div.stack', {}, score, el('div.card.raised.tg-ttt', {}, status, el('div.tg-board-wrap', {}, board, lineSvg)), actions));
+  const grid = s('svg', { class: 'tg-grid', viewBox: '0 0 300 300', 'aria-hidden': 'true' },
+    ['M100 14 C98.5 100 102.5 200 100.5 287', 'M199.5 12 C201.5 110 197.5 192 199 289', 'M13 101 C110 98 190 103.5 288 99.5', 'M11 199.5 C100 202 212 197 290 200.5'].map((d) => s('path', { d })));
+  root.append(el('div.tg-ttt', {}, status, el('div.paper.tg-sheet', {}, el('div.tg-board-wrap', {}, grid, board, lineSvg)), score, actions));
   const cellBtns = Array.from({ length: 9 }, (_, i) => {
     const b = el('button.tg-cell', { 'aria-label': `Cell ${i + 1}`, onclick: () => play(i) });
     board.appendChild(b);
@@ -496,15 +519,15 @@ async function ttt(c) {
     let w = 0, l = 0, d = 0;
     for (const gm of all) { if (gm.winner === me) w++; else if (gm.winner) l++; else if (gm.draw) d++; }
     clear(score).append(
-      el('span', {}, el('span.tg-tag.me', { text: 'You' }), ` ${w}`),
-      el('span', {}, el('span.tg-tag.them', { text: P() }), ` ${l}`),
-      ...(d ? [el('span.cap', { text: `${d} draw${d === 1 ? '' : 's'}` })] : []));
+      el('span.tg-sc.me', {}, 'You ', el('b.num', { text: `${w}` })),
+      el('span.tg-sc.them', {}, `${P()} `, el('b.num', { text: `${l}` })),
+      ...(d ? [el('span.tg-sc', {}, 'Draws ', el('b.num', { text: `${d}` }))] : []));
     clear(actions);
     clear(lineSvg);
     if (!cur) {
       cellBtns.forEach((b) => { clear(b); b.className = 'tg-cell'; b.disabled = true; });
       status.textContent = 'No game yet';
-      actions.append(el('button.btn.primary.block', { onclick: () => newGame(me) }, 'Start a game'), el('p.cap.center', { text: 'Moves sync whenever you both open the app. No rush.' }));
+      actions.append(el('button.btn.primary.block', { onclick: () => newGame(me) }, 'Start a game'));
       return;
     }
     cur.cells.forEach((p, i) => {
@@ -525,7 +548,7 @@ async function ttt(c) {
     else if (cur.draw) status.textContent = 'Draw';
     else status.textContent = cur.turn === me ? 'Your move' : `Waiting for ${P()}`;
     status.classList.toggle('due', !cur.over && cur.turn === me);
-    if (cur.over) actions.append(el('button.btn.primary.block', { onclick: () => newGame(other(cur.first)) }, 'Rematch'), el('p.cap.center', { text: `${other(cur.first) === me ? 'You go' : `${P()} goes`} first next.` }));
+    if (cur.over) actions.append(el('button.btn.primary.block', { onclick: () => newGame(other(cur.first)) }, 'Rematch'), el('p.cap.center', { text: `${other(cur.first) === me ? 'You go' : `${P()} goes`} first next` }));
     else actions.append(el('button.btn.ghost.block.sm', { onclick: async () => { if (await api.ui.confirm('Start over?', 'This game will be left unfinished.', 'Start over')) newGame(other(cur.first)); } }, 'Start over'));
   }
   api.items.on('ttt', c.debounce(render, 30));
@@ -536,16 +559,16 @@ async function ttt(c) {
 // ---------- 4. date night timer ----------
 async function date(c) {
   const { root, api, el, clear, me, P } = c;
-  root.appendChild(subHead(c, 'Date night timer'));
+  root.appendChild(subHead(c, 'Date night'));
   const body = el('div.stack');
   root.appendChild(body);
   const label = el('input.input', { placeholder: 'Past Lives, episode 3', maxlength: 80, 'aria-label': 'What are you watching' });
   const delays = [[10_000, '10 s'], [30_000, '30 s'], [60_000, '1 min']];
   let delay = 10_000;
-  const seg = el('div.seg', { role: 'radiogroup' }, delays.map(([ms, t]) => el(`button${ms === delay ? '.on' : ''}`, { role: 'radio', 'aria-checked': String(ms === delay), onclick: (e) => { delay = ms; for (const b of seg.children) { b.classList.toggle('on', b === e.currentTarget); b.setAttribute('aria-checked', String(b === e.currentTarget)); } } }, t)));
+  const seg = el('div.seg', { role: 'radiogroup' }, delays.map(([ms, t]) => el(`button${ms === delay ? '.on' : ''}`, { role: 'radio', 'aria-checked': String(ms === delay), onclick: (e) => { delay = ms; const idle = body.querySelector('.tg-dn-idle'); if (idle) idle.firstChild.textContent = `${ms / 1000}`; for (const b of seg.children) { b.classList.toggle('on', b === e.currentTarget); b.setAttribute('aria-checked', String(b === e.currentTarget)); } } }, t)));
   let val = null, shownAt = null, clearing = false;
   const num = el('div.tg-count.mono-num');
-  const sub = el('div.cap.center');
+  const sub = el('div.cap');
 
   async function render() {
     val = await loadDate(api);
@@ -553,16 +576,16 @@ async function date(c) {
     shownAt = val ? val.at : null;
     if (!val) {
       body.append(
-        el('div.card.raised.stack', {},
-          el('p.muted', { text: 'Both phones count down together. When it hits zero, press play at the same moment.' }),
-          el('label.cap.label', { text: 'What are you watching (optional)' }), label,
-          el('label.cap.label', { text: 'Count down from' }), seg,
+        el('div.tg-dn-idle.num', { 'aria-hidden': 'true' }, `${delay / 1000}`, el('span', { text: 's' })),
+        el('div.stack.tg-dn-form', {},
+          el('label.kicker', { text: 'Watching' }), label,
+          el('label.kicker', { text: 'Count down from' }), seg,
           el('button.btn.primary.block', { onclick: start }, api.ui.icon('play', 'sm'), 'Start countdown')),
-        el('p.cap.center', { text: api.presence.partnerOnline() ? `${P()} has the app open.` : `${P()} sees it when they open Halfway.` }));
+        el('div.tg-wait', {}, el(`span.dot${api.presence.partnerOnline() ? '.on' : ''}`), el('span', { text: api.presence.partnerOnline() ? `${P()} has the app open` : `${P()} sees it when they open Halfway` })));
       return;
     }
-    body.append(el('div.card.raised.tg-dn-face', {},
-      el('div.cap.center', { text: val.by === me ? 'You started it' : `${P()} started it` }),
+    body.append(el('div.tg-dn-face', {},
+      el('div.kicker', { text: val.by === me ? 'You started it' : `${P()} started it` }),
       val.label ? el('div.tg-dn-label', { text: val.label }) : null,
       num, sub),
     el('button.btn.ghost.block', { onclick: () => api.fields.set('datenight', null) }, 'Cancel'));
@@ -606,6 +629,7 @@ async function bucket(c) {
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); doAdd(); } });
   const body = el('div.stack');
   root.append(el('div.stack', {}, el('div.row.tg-addrow', {}, input, add), body));
+  const vaseEmpty = () => el('div.tg-empty', {}, vase(), el('p', { text: 'Nothing yet' }));
   const hidden = new Set();
 
   async function render() {
@@ -614,18 +638,20 @@ async function bucket(c) {
     const todo = vis.filter((it) => !done[it.id]).reverse();
     const fin = vis.filter((it) => done[it.id]).sort((a, b) => done[b.id].ts - done[a.id].ts);
     clear(body);
-    if (!vis.length) { body.appendChild(el('div.empty', {}, api.ui.icon('star'), el('p', { text: 'Nothing yet. Add the first place, meal or adventure you want to share.' }))); return; }
+    if (!vis.length) { body.appendChild(vaseEmpty()); return; }
     const row = (it) => {
       const d = done[it.id];
       const meta = d ? `Done by ${nameOf(d.by).replace('You', 'you')}, ${api.ui.fmtDate(d.ts)}` : `Added by ${nameOf(it.person).replace('You', 'you')}`;
-      return el(`div.card.tg-bk${d ? '.done' : ''}`, { dataset: { id: it.id } },
+      return el(`div.tg-bk${d ? '.done' : ''}`, { dataset: { id: it.id } },
         el('button.tg-check', { 'aria-label': d ? 'Mark not done' : 'Mark done', 'aria-pressed': String(!!d), onclick: () => toggle(it, d) }, d ? api.ui.icon('check', 'sm') : null),
         el('div.tg-bk-txt', {}, el('div', { text: it.body.text }), el('div.cap', { text: meta })),
         el('button.icon-btn.plain.tg-del', { 'aria-label': 'Delete', onclick: () => del(it) }, api.ui.icon('trash', 'sm')));
     };
-    body.append(el('div.tg-section', { text: `To do · ${todo.length}` }));
-    if (todo.length) body.append(...todo.map(row)); else body.append(el('p.cap', { text: 'All done. Add the next one.' }));
-    if (fin.length) body.append(el('div.tg-section', { text: `Done · ${fin.length}` }), ...fin.map(row));
+    const sheet = el('div.paper.tg-list');
+    sheet.append(el('div.tg-list-head', {}, el('span.kicker', { text: 'To do' }), el('span.num.tg-list-n', { text: `${todo.length}` })));
+    if (todo.length) sheet.append(...todo.map(row)); else sheet.append(el('p.cap.tg-list-none', { text: 'All done. Add the next one.' }));
+    if (fin.length) sheet.append(el('div.tg-list-head', {}, el('span.kicker', { text: 'Done' }), el('span.num.tg-list-n', { text: `${fin.length}` })), ...fin.map(row));
+    body.append(sheet);
   }
   async function toggle(it, d) {
     api.ui.haptic();
@@ -663,13 +689,13 @@ async function geo(c) {
         clear(results);
         if (!scored.length) results.appendChild(el('p.cap', { text: 'Not in the list. Try the nearest big city.' }));
         for (const [, ct] of scored) {
-          results.appendChild(el('button.card.tap.tg-city', { onclick: async () => { close(); await api.fields.set(`geo.${me}`, { name: ct.name, country: ct.country, lat: ct.lat, lon: ct.lon }); api.ui.haptic(); } },
+          results.appendChild(el('button.tg-city', { onclick: async () => { close(); await api.fields.set(`geo.${me}`, { name: ct.name, country: ct.country, lat: ct.lat, lon: ct.lon }); api.ui.haptic(); } },
             el('span', { text: ct.name }), el('span.cap', { text: ct.country })));
         }
       };
       q.addEventListener('input', draw);
       draw();
-      return el('div.stack', {}, el('p.cap', { text: 'Pick from the list. Halfway never uses GPS.' }), q, results);
+      return el('div.stack', {}, q, results);
     });
     setTimeout(() => q.focus(), 50);
     return sh;
@@ -679,32 +705,32 @@ async function geo(c) {
     const a = await loadGeo(api, me), b = await loadGeo(api, them);
     clear(body);
     const prof = api.me.city ? CITIES.find((ct) => ct.name.toLowerCase() === String(api.me.city).trim().toLowerCase()) : null;
-    const who = (label, g, mine) => el(`${mine ? 'button.card.tap' : 'div.card'}.tg-who-row`, mine ? { onclick: picker, 'aria-label': g ? `Change your city, now ${g.name}` : 'Choose your city' } : {},
-      el('div.tg-who-top', {}, el(`span.tg-pin.${mine ? 'me' : 'them'}`), el('span.cap', { text: label }), mine ? el('span.cap.tg-who-act', { text: g ? 'Change' : 'Choose' }) : null),
+    const who = (label, g, mine) => el(`${mine ? 'button' : 'div'}.tg-who-row${mine ? '.mine' : ''}`, mine ? { onclick: picker, 'aria-label': g ? `Change your city, now ${g.name}` : 'Choose your city' } : {},
+      el('div.tg-who-top', {}, el(`span.tg-pin.${mine ? 'me' : 'them'}`), el('span.kicker', { text: label }), mine ? el('span.tg-who-act', { text: g ? 'Change' : 'Choose' }) : null),
       el(`div.tg-who-city${g ? '' : '.none'}`, { text: g ? g.name : mine ? 'Your city' : 'Not yet' }),
       el('div.cap.tg-who-co', { text: g ? g.country : mine ? 'Tap to pick' : `Waiting for ${P()}` }));
     body.append(el('div.grid2.tg-who-grid', {}, who('You', a, true), who(P(), b, false)));
     if (!a && prof) body.append(el('button.btn.block', { onclick: () => api.fields.set(`geo.${me}`, { name: prof.name, country: prof.country, lat: prof.lat, lon: prof.lon }) }, api.ui.icon('pin', 'sm'), `Use ${prof.name}`));
     if (!a || !b) {
-      body.append(el('div.empty', {}, api.ui.icon('globe'), el('p', { text: !a ? 'Pick the city you are in now to find the point halfway between you.' : `Waiting for ${P()} to pick their city.` })));
+      body.append(el('div.tg-empty', {}, vase(), el('p', { text: !a ? 'Pick your city' : `Waiting for ${P()}` })));
       return;
     }
     const km = haversine(a, b);
     if (km < 1) {
-      body.append(el('div.card.raised.center.stack', {}, el('div.big-sm', { text: 'Same city' }), el('p.muted', { text: 'No halfway needed. Go and find each other.' })));
+      body.append(el('div.tg-dist', {}, el('div.big', { text: 'Same city' }), el('p.muted', { text: 'Go and find each other.' })));
       return;
     }
     const mid = midpoint(a, b);
     const place = describePlace(mid);
     body.append(
-      el('div.card.raised.tg-dist', {},
-        el('div.cap', { text: 'Apart' }),
-        el('div.big.mono-num', { text: `${Math.round(km).toLocaleString()}` }, el('span.tg-unit', { text: ' km' })),
-        el('div.muted.mono-num', { text: `${Math.round(km * 0.621371).toLocaleString()} miles` })),
-      el('div.card.tg-map', {}, arcSvg(a, b)),
-      el('div.card.stack.tg-mid', {},
-        el('div.cap', { text: 'Your halfway point' }),
-        el('div.h2', { text: place.text }),
+      el('div.tg-dist', {},
+        el('div.kicker', { text: 'Apart' }),
+        el('div.big.num', { text: `${Math.round(km).toLocaleString()}` }, el('span.tg-unit', { text: ' km' })),
+        el('div.cap.mono-num', { text: `${Math.round(km * 0.621371).toLocaleString()} miles` })),
+      el('div.paper.tg-map', {}, arcSvg(a, b)),
+      el('div.tg-mid', {},
+        el('div.kicker', { text: 'Halfway point' }),
+        el('div.title-serif', { text: place.text }),
         el('div.cap.mono-num', { text: `${fmtCoord(mid)} · ${place.sub}` })));
   }
   api.fields.on('geo.*', c.debounce(render));
@@ -729,24 +755,20 @@ function arcSvg(a, b) {
   for (let lo = Math.ceil(lonMin / step) * step; lo <= lonMax; lo += step) grid.appendChild(s('line', { x1: X(lo), x2: X(lo), y1: 0, y2: H }));
   for (let la = Math.ceil(latMin / step) * step; la <= latMax; la += step) if (la > -90 && la < 90) grid.appendChild(s('line', { x1: 0, x2: W, y1: Y(la), y2: Y(la) }));
   svg.appendChild(grid);
-  const grad = s('linearGradient', { id: 'tg-grad', gradientUnits: 'userSpaceOnUse', x1: X(pts[0].lon), y1: Y(pts[0].lat), x2: X(pts[pts.length - 1].lon), y2: Y(pts[pts.length - 1].lat) });
-  const st1 = s('stop', { offset: '0' }), st2 = s('stop', { offset: '1' });
-  st1.style.stopColor = 'var(--me)'; st2.style.stopColor = 'var(--accent)';
-  grad.append(st1, st2);
-  svg.appendChild(s('defs', {}, grad));
-  const d = pts.map((p, i) => `${i ? 'L' : 'M'}${X(p.lon).toFixed(1)} ${Y(p.lat).toFixed(1)}`).join(' ');
-  svg.appendChild(s('path', { d, class: 'tg-arc-path', stroke: 'url(#tg-grad)' }));
+  const half = Math.floor(pts.length / 2);
+  const path = (ps) => ps.map((p, i) => `${i ? 'L' : 'M'}${X(p.lon).toFixed(1)} ${Y(p.lat).toFixed(1)}`).join(' ');
+  svg.append(s('path', { d: path(pts.slice(0, half + 1)), class: 'tg-arc-path me' }), s('path', { d: path(pts.slice(half)), class: 'tg-arc-path them' }));
   // midpoint: nearest sample to the true midpoint keeps it on the unwrapped path
   const m = pts[Math.floor(pts.length / 2)];
   const mx = X(m.lon), my = Y(m.lat);
-  svg.append(s('circle', { cx: mx, cy: my, r: 9, class: 'tg-mid-halo' }), s('circle', { cx: mx, cy: my, r: 4, class: 'tg-mid-dot' }));
+  svg.append(s('circle', { cx: mx, cy: my, r: 8, class: 'tg-mid-halo' }), s('circle', { cx: mx, cy: my, r: 3, class: 'tg-mid-dot' }));
   svg.appendChild(s('text', { x: mx, y: my - 14, class: 'tg-svg-lbl mid', 'text-anchor': 'middle' }, 'Halfway'));
   const end = (p, cls, name) => {
     const x = X(p.lon), y = Y(p.lat);
     const anchor = x < W * 0.3 ? 'start' : x > W * 0.7 ? 'end' : 'middle';
     const i = p === pts[0] ? 1 : pts.length - 2;
     const below = Y(pts[i].lat) <= y + 1; // put the label on the side away from the arc
-    return s('g', {}, s('circle', { cx: x, cy: y, r: 10, class: `tg-end-halo ${cls}` }), s('circle', { cx: x, cy: y, r: 5, class: `tg-end ${cls}` }),
+    return s('g', {}, s('circle', { cx: x, cy: y, r: 5.5, class: `tg-end ${cls}` }),
       s('text', { x: anchor === 'start' ? x - 6 : anchor === 'end' ? x + 6 : x, y: below ? y + 24 : y - 16, class: 'tg-svg-lbl', 'text-anchor': anchor }, name));
   };
   svg.append(end(pts[0], 'me', a.name), end(pts[pts.length - 1], 'them', b.name));

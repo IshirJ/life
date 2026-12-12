@@ -2,6 +2,8 @@
 import { ICONS } from '../core/icons.js';
 
 ICONS.fwd = 'M9 5l7 7-7 7';
+// a little line-drawn ceramic vase with a glaze band, for the empty album
+ICONS.vase = 'M9.6 3.2h4.8|M10.2 3.2c0 1.7-.7 2.4-1.7 3.4C7.1 8 6.2 9.9 6.2 12.8c0 4.3 2.6 7.9 5.8 7.9s5.8-3.6 5.8-7.9c0-2.9-.9-4.8-2.3-6.2-1-1-1.7-1.7-1.7-3.4|M6.6 11.4c1.7.9 3.5 1.3 5.4 1.3s3.7-.4 5.4-1.3|M7.2 15.6c1.5.6 3.1.9 4.8.9s3.3-.3 4.8-.9|M10.4 20.2c1 .3 2.2.3 3.2 0';
 
 const REACTIONS = [
   { r: 'love', label: 'love' },
@@ -149,24 +151,35 @@ export default {
     }
 
     // ---------- layout ----------
-    const head = el('div.screen-head', {},
-      el('div', {}, el('h1.screen-title', { text: 'Photos' }), el('div.cap.ph-sub')),
-    );
     const camInput = el('input', { type: 'file', accept: 'image/*', capture: 'environment', hidden: true, 'aria-hidden': 'true', tabindex: '-1' });
     const libInput = el('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true, 'aria-hidden': 'true', tabindex: '-1' });
-    const actions = el('div.grid2.ph-actions', {},
-      el('button.btn', { type: 'button', onclick: () => camInput.click() }, icon('camera', 'sm'), 'Camera'),
-      el('button.btn', { type: 'button', onclick: () => libInput.click() }, icon('image', 'sm'), 'Library'));
-    const segGrid = el('button', { type: 'button', onclick: () => setView('grid') }, 'Grid');
-    const segTime = el('button', { type: 'button', onclick: () => setView('timeline') }, 'Timeline');
+    const head = el('div.screen-head', {},
+      el('h1.screen-title', { text: 'Photos' }),
+      el('div.row.ph-add', {},
+        el('button.icon-btn', { type: 'button', 'aria-label': 'Camera', onclick: () => camInput.click() }, icon('camera')),
+        el('button.icon-btn.ph-add-main', { type: 'button', 'aria-label': 'Library', onclick: () => libInput.click() }, icon('plus'))));
+    const segGrid = el('button', { type: 'button', role: 'tab', 'aria-label': 'Grid' }, 'Grid');
+    const segTime = el('button', { type: 'button', role: 'tab', 'aria-label': 'Timeline' }, 'Timeline');
+    segGrid.addEventListener('click', () => setView('grid'));
+    segTime.addEventListener('click', () => setView('timeline'));
     const seg = el('div.seg.ph-seg', { role: 'tablist' }, segGrid, segTime);
+    const bar = el('div.ph-bar', {}, seg);
     const body = el('div.ph-body');
-    root.append(head, actions, camInput, libInput, seg, body);
+    root.append(head, camInput, libInput, bar, body);
 
     camInput.addEventListener('change', () => { const fs = [...camInput.files]; camInput.value = ''; if (fs.length) compose(fs); });
     libInput.addEventListener('change', () => { const fs = [...libInput.files]; libInput.value = ''; if (fs.length) compose(fs); });
 
     function setView(v) { view = v; render(); }
+
+    // A small, stable tilt per item so polaroids look hand-placed (and stay put across renders).
+    function tilt(id, max = 1.6) {
+      let h = 0;
+      for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) | 0;
+      const mag = 0.7 + (Math.abs(h) % 7) / 6 * (max - 0.7);
+      return (h & 1 ? -1 : 1) * Math.round(mag * 10) / 10;
+    }
+    const polAspect = (it) => Math.min(1.5, Math.max(0.8, it.w / it.h));
 
     function render() {
       segGrid.classList.toggle('on', view === 'grid');
@@ -174,11 +187,10 @@ export default {
       segGrid.setAttribute('aria-selected', String(view === 'grid'));
       segTime.setAttribute('aria-selected', String(view === 'timeline'));
       const list = visible();
-      head.querySelector('.ph-sub').textContent = list.length ? countLabel(list) : 'Just the two of you';
-      seg.hidden = !list.length;
+      bar.hidden = !list.length;
       clear(body);
       if (!list.length) {
-        body.appendChild(el('div.empty.ph-empty', {}, icon('photos'), el('p', { text: 'Your first photo will start your shared gallery' })));
+        body.appendChild(el('div.ph-empty', {}, icon('vase', 'ph-vase'), el('p', { text: 'Your first photo will start your shared gallery' })));
         return;
       }
       const months = [];
@@ -190,19 +202,26 @@ export default {
       if (view === 'grid') {
         for (const m of months) {
           body.appendChild(el('section.ph-month', {},
-            el('div.ph-month-head', {}, el('h2.ph-month-title', { text: m.label }), el('span.cap', { text: countLabel(m.items) })),
+            el('div.ph-month-head', {}, el('h2.ph-month-title', { text: m.label }), el('span.kicker', { text: countLabel(m.items) })),
             el('div.ph-grid', {}, m.items.map((it) => tile(it)))));
         }
       } else {
+        // Album: each month is a page with one polaroid (its first captioned photo) and the rest tucked beside it.
         const tl = el('div.ph-tl');
         for (const m of months) {
-          const firstCap = [...m.items].reverse().find((x) => x.caption);
+          const feature = [...m.items].reverse().find((x) => x.caption) || m.items[0];
+          const rest = m.items.filter((x) => x !== feature);
+          const big = tile(feature, '.ph-pol-img');
+          big.style.aspectRatio = String(polAspect(feature));
+          const pol = el('figure.ph-polaroid', {}, big,
+            el('figcaption.ph-pol-cap', {},
+              feature.caption ? el('p.ph-pol-text', { text: feature.caption }) : null,
+              el('span.ph-pol-meta', {}, el(`span.ph-dot.${feature.person === me ? 'me' : 'them'}`), el('span', { text: `${whoName(feature.person)} · ${fmtDate(feature.ts, { month: 'long', day: 'numeric' })}` }))));
+          pol.style.transform = `rotate(${tilt(feature.id, 1.5)}deg)`;
           tl.appendChild(el('section.ph-tl-entry', {},
-            el('div.ph-tl-head', {}, el('h2.ph-month-title', { text: m.label }), el('span.cap', { text: countLabel(m.items) })),
-            el('div.ph-strip', {}, m.items.map((it) => tile(it, '.small'))),
-            firstCap ? el('button.ph-tl-cap', { type: 'button', onclick: () => openViewer(firstCap.id) },
-              el('p.ph-caption', { text: firstCap.caption }),
-              el('span.cap', { text: `${whoName(firstCap.person)} · ${fmtDate(firstCap.ts, { month: 'long', day: 'numeric' })}` })) : null));
+            el('div.ph-tl-head', {}, el('h2.ph-month-title', { text: m.label }), el('span.kicker', { text: countLabel(m.items) })),
+            pol,
+            rest.length ? el('div.ph-strip', {}, rest.map((it) => tile(it, '.small'))) : null));
         }
         body.appendChild(tl);
       }
@@ -218,15 +237,16 @@ export default {
       const ownUrls = [];
       const strip = el('div.ph-compose-strip');
       const status = el('div.cap.ph-compose-status', { role: 'status', text: picked.length > 1 ? `Preparing ${picked.length} photos…` : 'Preparing photo…' });
-      const caption = el('textarea.textarea.ph-compose-caption', { placeholder: 'Add a caption (optional)', maxlength: MAX_CAPTION, rows: 2 });
-      const counter = el('span.cap', { text: `0 / ${MAX_CAPTION}` });
-      caption.addEventListener('input', () => { counter.textContent = `${caption.value.length} / ${MAX_CAPTION}`; });
+      const caption = el('textarea.ph-compose-caption', { placeholder: 'Add a caption', 'aria-label': 'Caption', maxlength: MAX_CAPTION, rows: 2 });
+      const counter = el('span.cap.ph-compose-count', { text: '', 'aria-live': 'polite' });
+      caption.addEventListener('input', () => { const n = caption.value.length; counter.textContent = n > MAX_CAPTION - 60 ? `${MAX_CAPTION - n} left` : ''; });
+      const pol = el('div.ph-compose-pol', {}, strip, caption, counter);
+      pol.style.transform = `rotate(${picked.length > 1 ? 1 : -1.4}deg)`;
       const send = el('button.btn.primary.block', { type: 'button', disabled: true }, icon('send', 'sm'), 'Send');
       let prepared = [];
       let sending = false;
       const s = sheet(picked.length > 1 ? `Send ${picked.length} photos` : 'Send a photo', (close) => el('div.stack.ph-compose',
-        strip, status, caption,
-        el('div.row.between', {}, el('span.cap', { text: picked.length > 1 ? 'The caption goes with the first photo' : 'Location and camera details are removed' }), counter),
+        pol, status,
         send,
         el('button.btn.block.ghost', { type: 'button', onclick: () => { if (!sending) close(); } }, 'Cancel')),
       { onClose: () => { for (const u of ownUrls) URL.revokeObjectURL(u); } });
@@ -294,24 +314,47 @@ export default {
       const img = el('img.pv-img', { alt: '', draggable: false });
       const ph = el('img.pv-ph', { alt: '', draggable: false });
       const arriving = el('span.ph-arriving.pv-arriving', { text: 'arriving' });
-      const frame = el('div.pv-frame', {}, ph, img, arriving);
+      const photo = el('div.pv-photo', {}, ph, img, arriving);
+      const caption = el('p.ph-caption.pv-caption', { onclick: () => { caption.classList.toggle('full'); sizePhoto(); } });
+      const pol = el('div.pv-pol', {}, photo, caption);
+      const frame = el('div.pv-frame', {}, pol);
       const prev = el('button.icon-btn.pv-nav.prev', { type: 'button', 'aria-label': 'Previous', onclick: () => step(-1) }, icon('back'));
       const next = el('button.icon-btn.pv-nav.next', { type: 'button', 'aria-label': 'Next', onclick: () => step(1) }, icon('fwd'));
       const stage = el('div.pv-stage', {}, frame, prev, next);
       const counter = el('span.cap.pv-count');
       const closeBtn = el('button.icon-btn.pv-close', { type: 'button', 'aria-label': 'Close', onclick: () => close() }, icon('close'));
       const top = el('div.pv-top', {}, closeBtn, counter, el('span.pv-top-spacer'));
-      const caption = el('p.ph-caption.pv-caption');
       const meta = el('div.row.pv-meta');
       const rxSummary = el('div.pv-rx');
       const rxButtons = el('div.chips.pv-react', { role: 'group', 'aria-label': 'React' });
       const acts = el('div.pv-actions');
-      const info = el('div.pv-info', {}, caption, meta, rxSummary, rxButtons, acts);
+      const info = el('div.pv-info', {}, meta, rxSummary, rxButtons, acts);
       const overlay = el('div.pv', { role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Photo' }, top, stage, info);
       document.body.appendChild(overlay);
       document.body.classList.add('pv-open');
 
       const cur = () => list[idx];
+
+      // Size the photo inside its polaroid so photo + white border + caption fit the stage exactly.
+      function sizePhoto() { sizeOnce(); sizeOnce(); } // second pass: caption wraps at the photo width
+      function sizeOnce() {
+        const it = cur();
+        if (!it) return;
+        const cs = getComputedStyle(stage);
+        const sw = stage.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+        const sh = stage.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+        const pcs = getComputedStyle(pol);
+        const padX = parseFloat(pcs.paddingLeft) + parseFloat(pcs.paddingRight);
+        const padY = parseFloat(pcs.paddingTop) + parseFloat(pcs.paddingBottom);
+        const capH = caption.hidden ? 0 : caption.offsetHeight + parseFloat(getComputedStyle(caption).marginTop);
+        const aw = Math.max(80, sw - padX), ah = Math.max(80, sh - padY - capH);
+        const k = Math.min(aw / it.w, ah / it.h);
+        photo.style.width = `${Math.floor(it.w * k)}px`;
+        photo.style.height = `${Math.floor(it.h * k)}px`;
+        caption.style.maxWidth = `${Math.floor(it.w * k)}px`;
+      }
+      const onResize = () => sizePhoto();
+      window.addEventListener('resize', onResize);
 
       function fill() {
         const it = cur();
@@ -332,6 +375,11 @@ export default {
         }
         caption.textContent = it.caption;
         caption.hidden = !it.caption;
+        caption.classList.remove('full');
+        caption.style.maxWidth = '';
+        pol.style.transform = `rotate(${tilt(it.id, 1.4)}deg)`;
+        pol.classList.toggle('no-cap', !it.caption);
+        sizePhoto();
         clear(meta).append(
           el(`span.ph-dot.${it.person === me ? 'me' : 'them'}`),
           el('span.pv-who', { text: whoName(it.person) }),
@@ -413,6 +461,7 @@ export default {
 
       function close() {
         document.removeEventListener('keydown', onKey);
+        window.removeEventListener('resize', onResize);
         overlay.remove();
         document.body.classList.remove('pv-open');
         if (viewer === handle) viewer = null;
