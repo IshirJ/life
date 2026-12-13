@@ -45,7 +45,7 @@ def shot(page, name):
 
 def pin_note(page, partner, text, first=False):
     page.locator('nav.dock button[data-id=us]').click()
-    page.get_by_role('button', name=f'Leave one for {partner}' if first else 'Edit yours').click()
+    page.get_by_role('button', name='Leave one' if first else 'Edit yours').click()
     page.locator('.sheet textarea').fill(text)
     page.get_by_role('button', name='Pin it').click()
     expect(page.locator('.sheet')).to_have_count(0)

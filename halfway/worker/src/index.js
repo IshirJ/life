@@ -58,6 +58,13 @@ export async function api(request, env, url) {
   }
   if (request.method !== 'POST') return err(405, 'method');
   const b = await readJson(request);
+  // Face ID sign-in copies: opaque ciphertext under a random 43-char id; overwrite needs the token.
+  if (p === '/api/keep/put' || p === '/api/keep/get') {
+    if (!isB64u(b.id, 43) || b.id.length !== 43) return err(400, 'bad request');
+    if (p === '/api/keep/get') return post(dir(env), '/keep-get', { id: b.id, ip });
+    if (!isB64u(b.tok, 43) || typeof b.blob !== 'string' || b.blob.length > 120000 || !/^[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/.test(b.blob)) return err(400, 'bad request');
+    return post(dir(env), '/keep-put', { id: b.id, tok: b.tok, blob: b.blob, ip });
+  }
   if (!Number.isFinite(b.ts) || !isFresh(b.ts) || !isB64u(b.s, 100)) return err(400, 'bad request');
 
   switch (p) {

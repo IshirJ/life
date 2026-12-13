@@ -8,6 +8,9 @@ export const MAX_TRIES = 30;      // join attempts per invite before it burns
 const IP_JOIN_LIMIT = 10;          // join attempts per IP per hour
 const IP_CREATE_LIMIT = 5;         // new spaces per IP per hour
 const IP_INVITE_LIMIT = 20;        // invites per IP per hour
+const IP_KEEP_PUT_LIMIT = 60;      // Face ID sign-in copy updates per IP per hour
+const IP_KEEP_GET_LIMIT = 20;      // Face ID sign-in fetches per IP per hour
+const sha256hex = async (s) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map((x) => x.toString(16).padStart(2, '0')).join('');
 
 export class Directory {
   constructor(ctx, env) { this.ctx = ctx; this.env = env; }
@@ -53,6 +56,20 @@ export class Directory {
         if (inv.tries > MAX_TRIES) { await this.ctx.storage.delete(key); return err(404, 'invite not found'); }
         await this.ctx.storage.put(key, inv);
         return json({ space: inv.space, type: inv.type, person: inv.person });
+      }
+      case '/keep-put': {
+        if (!(await this.limit('kp', b.ip, IP_KEEP_PUT_LIMIT))) return err(429, 'slow down');
+        const h = await sha256hex(b.tok);
+        const cur = await this.ctx.storage.get(`k:${b.id}`);
+        if (cur && cur.h !== h) return err(403, 'not yours');
+        await this.ctx.storage.put(`k:${b.id}`, { h, blob: b.blob, at: now });
+        return json({ ok: true });
+      }
+      case '/keep-get': {
+        if (!(await this.limit('kg', b.ip, IP_KEEP_GET_LIMIT))) return err(429, 'slow down');
+        const cur = await this.ctx.storage.get(`k:${b.id}`);
+        if (!cur) return err(404, 'none');
+        return json({ blob: cur.blob });
       }
       case '/del':
         await this.ctx.storage.delete(`i:${b.lookup}`);

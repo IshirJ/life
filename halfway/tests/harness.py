@@ -9,7 +9,8 @@ Usage (wrangler dev must be running on 127.0.0.1:8787):
 import contextlib, re, time
 from playwright.sync_api import sync_playwright
 
-URL = 'http://127.0.0.1:8787/'
+import os
+URL = os.environ.get('HW_URL', 'http://127.0.0.1:8787/')
 
 
 def _ctx(p, browser, tz):

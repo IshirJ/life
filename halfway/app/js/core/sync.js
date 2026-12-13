@@ -66,6 +66,31 @@ async function saveVault() {
     if (!kek) { kek = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']); await db.kvSet('kek', kek); }
     await db.kvSet('vault', await C.aesEncrypt(kek, plain, 'vault-v2'));
   }
+  emit('secrets');
+}
+
+// ---------- Face ID sign-in (see core/keep.js) ----------
+/** What a reinstall needs to come back as this same device: session, public device record, vault. */
+export async function keepPayload() {
+  if (!S.session || !S.vault?.dev) return null;
+  const d = await db.kvGet('device');
+  if (!d) return null;
+  return { v: 1, session: S.session, device: pubOnly(d), vault: S.vault };
+}
+/** Become the saved device again on a fresh install, then ask the partner to re-send our history. */
+export async function restoreFromKeep(p) {
+  if (!p || p.v !== 1 || !p.session?.space || !p.vault?.dev || !p.device?.id || p.device.id !== p.session.dev) throw new Error('bad payload');
+  S.session = p.session;
+  S.pinKey = null;
+  await db.kvSet('device', p.device);
+  await unlockWith(p.vault);
+  if (!S.keys) throw new Error('bad payload');
+  await saveVault();
+  await saveSession();
+  connect();
+  const ask = () => putItem('ctl', { c: 'resync', to: S.session.dev }, { notice: null }).catch(() => {});
+  if (S.status === 'online') ask(); else { const off = on('status', (st) => { if (st === 'online') { off(); ask(); } }); }
+  return S.session;
 }
 
 async function unlockWith(vault) {
@@ -104,7 +129,7 @@ async function writeNoticeNames() {
   const names = { A: 'Guppy', B: 'Muffy' };
   await db.kvSet('ntNames', await C.aesEncrypt(S.keys.nt, C.utf8(JSON.stringify(names)), 'nt-names'));
 }
-async function saveSession() { await db.kvSet('session', S.session); await db.kvSet('members', memberPersons()); }
+async function saveSession() { await db.kvSet('session', S.session); await db.kvSet('members', memberPersons()); emit('secrets'); }
 function memberPersons() { const o = {}; for (const [id, d] of Object.entries(S.session?.members || {})) o[id] = d.person; return o; }
 export const me = () => S.session?.person;
 export const partner = () => partnerOf(S.session?.person);

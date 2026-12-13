@@ -4,6 +4,7 @@ import * as db from './core/db.js';
 import { makeApi, TZ } from './core/api.js';
 import { el, clear, icon, toast, sheet, confirm, haptic, inviteCode } from './core/ui.js';
 import { sfx, reveal, intro, soundOn, setSound } from './core/fx.js';
+import * as keep from './core/keep.js';
 
 const FEATURES = [
   { id: 'us', title: 'Us', icon: 'us', load: () => import('./features/us.js') },
@@ -74,14 +75,29 @@ function start() {
 function frame(...kids) { clear(root); const s = el('div.screen.full', {}, ...kids); root.appendChild(s); return s; }
 
 function welcome() {
+  const faceBtn = el('button.btn.block.face-btn', { hidden: true, onclick: () => faceRestore(faceBtn) }, icon('lock', 'sm'), 'Sign back in with Face ID');
   frame(
     el('div.stack', { style: { minHeight: '80vh', justifyContent: 'center' } },
       el('div.center', {}, el('div.big', { text: 'Halfway' }), el('p.muted', { text: 'A private space for two. Photos and drawings stay on your phones; everything in between is end-to-end encrypted.' })),
       isIOS && !standalone ? el('div.card.stack', {},
         el('div.row', {}, icon('share'), el('div.h2', { text: 'Add to your Home Screen first' })),
         el('p.muted', { text: 'In Safari tap Share, then Add to Home Screen, then open Halfway from your home screen. Pairing and notifications only work there, and its storage is separate from Safari\'s.' })) : null,
+      faceBtn,
       el('button.btn.primary.block', { onclick: () => profileForm('create') }, 'Create our space'),
       el('button.btn.block', { onclick: () => joinForm() }, 'I have a code')));
+  keep.supported().then((ok) => { faceBtn.hidden = !ok; });
+}
+/** Reinstalled? Face ID brings this phone back as the same device, with no code. */
+async function faceRestore(btn) {
+  btn.disabled = true;
+  try {
+    await keep.restore();
+    toast('Welcome back. Your history is on its way from your partner\'s phone.', { ms: 5000 });
+    haptic();
+    start();
+  } catch (e) {
+    if (e?.name !== 'NotAllowedError' && e?.name !== 'AbortError') toast(e.message || 'Could not sign in', { error: true, ms: 5000 });
+  } finally { btn.disabled = false; }
 }
 
 function sleepSelect(value) {
@@ -202,6 +218,29 @@ document.addEventListener('visibilitychange', async () => {
   else if (hiddenAt && Date.now() - hiddenAt > 5 * 60_000 && (await db.kvGet('lock'))) { await sync.lockNow(); lockScreen(); }
 });
 
+// ---------- Face ID sign-in ----------
+async function enableKeep() {
+  try {
+    await keep.enable(sync.me() === 'A' ? 'Guppy' : 'Muffy');
+    toast('Face ID sign-in is on. Re-adding the app keeps you signed in.', { ms: 5000 });
+    haptic(); sfx.done();
+    return true;
+  } catch (e) {
+    if (e?.name !== 'NotAllowedError' && e?.name !== 'AbortError') toast(e.message || 'Could not turn it on', { error: true, ms: 6000 });
+    return false;
+  }
+}
+/** Once paired, ask (at most once a day) until it's on. */
+async function offerKeep() {
+  if (!sync.isPaired?.() || !(await keep.supported()) || (await keep.enabled())) return;
+  try { const t = localStorage.getItem('hw.keepAsk'); if (t && Date.now() - Number(t) < 86400_000) return; localStorage.setItem('hw.keepAsk', String(Date.now())); } catch {}
+  sheet('Stay signed in', (close) => el('div.stack',
+    el('p', { text: 'Turn on Face ID sign-in so deleting and re-adding Halfway never logs you out or needs a new code.' }),
+    el('p.meta', { text: 'It uses a passkey saved in your iCloud Keychain. The copy of your keys on our relay is locked with it and useless without your face.' }),
+    el('button.btn.primary.block', { onclick: async () => { if (await enableKeep()) close(); } }, 'Turn on Face ID sign-in'),
+    el('button.btn.block.ghost', { onclick: () => close() }, 'Later')));
+}
+
 // ---------- shell ----------
 let dock = null;
 let statusEl = null;
@@ -223,6 +262,7 @@ async function shell() {
   const [tab, ...rest] = (location.hash.slice(1) || 'us').split('/');
   const sub = rest.join('/') || undefined;
   if (FEATURES.some((f) => f.id === tab)) go(tab, sub); else go('us');
+  setTimeout(() => offerKeep().catch(() => {}), 2500);
 }
 
 /** Drag a finger along the dock: the glass pill follows it, and letting go opens that tab. */
@@ -337,12 +377,15 @@ async function openSettings() {
   const est = await navigator.storage?.estimate?.().catch(() => null);
   const persisted = await navigator.storage?.persisted?.().catch(() => false);
   const members = Object.entries(sync.S.session.members);
+  const keepSup = await keep.supported();
+  const keepOn = await keep.enabled();
   const row = (ic, title, sub, onclick, right) => el('button.card.tap.row', { onclick, style: { width: '100%', textAlign: 'left' } }, icon(ic), el('div.spacer', {}, el('div', { text: title, style: { fontWeight: '600' } }), sub ? el('div.cap', { text: sub }) : null), right || icon('back', 'sm'));
 
   sheet('Settings', (close) => el('div.stack',
     row('us', prof.name || 'Your profile', `${prof.city || 'No city'} · asleep ${prof.sleepFrom ?? 23}:00–${prof.sleepTo ?? 7}:00`, () => { close(); profileSheet(prof); }),
     row('bell', 'Notifications', typeof Notification === 'undefined' ? 'Open Halfway from your home screen to enable' : Notification.permission === 'granted' ? 'On' : 'Off', async () => { try { await sync.enablePush(); toast('Notifications on'); close(); } catch (e) { toast(e.message, { error: true }); } }),
     row('bell', 'Sounds', soundOn() ? 'On' : 'Off', () => { setSound(!soundOn()); close(); toast(soundOn() ? 'Sounds on' : 'Sounds off'); if (soundOn()) sfx.done(); }),
+    keepSup ? row('shield', 'Face ID sign-in', keepOn ? 'On. Deleting and re-adding the app keeps you signed in.' : 'Off. Turn on so re-adding the app never needs a code.', async () => { if (keepOn) return toast('Already on'); close(); await enableKeep(); }) : null,
     row('lock', 'App lock', lock ? 'On: 6-digit PIN, locks after 5 minutes away' : 'Off', () => { close(); lock ? clearPinSheet() : setPinSheet(); }),
     row('shield', 'Safety code', sync.needsVerify() ? 'Not checked yet' : 'Checked', () => { close(); safetyScreen(); }),
     el('div.cap', { text: 'Devices', style: { marginTop: '8px' } }),
