@@ -1,0 +1,23 @@
+/* All about them: a keepsake of the quiz answers. 32 between sections, 12 under a heading. */
+.about { display: flex; flex-direction: column; gap: 32px; margin-top: 16px; }
+.about section { display: flex; flex-direction: column; gap: 12px; }
+.ab-h { font: 650 20px/1.25 var(--sans); letter-spacing: -0.015em; margin: 0; }
+.ab-val { font: 600 17px/1.35 var(--sans); margin: 0; overflow-wrap: anywhere; }
+.ab-quote { font: 500 20px/1.35 var(--sans); margin: 0; color: var(--accent); overflow-wrap: anywhere; }
+.ab-mine { font: 400 15px/1.4 var(--sans); margin: 0; color: var(--text); overflow-wrap: anywhere; }
+.ab-care { padding: 16px; border-radius: 18px; background: color-mix(in srgb, var(--accent) 8%, var(--raised)); border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--line)); }
+.ab-care-row { display: flex; flex-direction: column; gap: 4px; }
+.ab-care-row + .ab-care-row { padding-top: 12px; border-top: 1px solid var(--line); }
+.ab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ab-tile { display: flex; flex-direction: column; gap: 4px; padding: 16px; min-height: 84px; border-radius: 18px; background: var(--raised); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.ab-list { display: flex; flex-direction: column; }
+.ab-us { display: flex; flex-direction: column; gap: 4px; padding: 16px 0; border-top: 1px solid var(--line); }
+.ab-us:first-child { border-top: 0; padding-top: 0; }
+.ab-score { display: flex; align-items: baseline; gap: 12px; }
+.ab-score-n { font: 650 34px/1.1 var(--sans); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--accent); }
+.ab-guess { display: grid; grid-template-columns: 32px 1fr; gap: 12px; padding: 16px 0; border-top: 1px solid var(--line); }
+.ab-guess-main { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.ab-mark { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--me-soft); color: var(--muted); }
+.ab-guess.ok .ab-mark { background: var(--accent); color: var(--accent-ink); }
+.ab-empty { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; color: var(--muted); }
+.ab-empty p { margin: 0; font: 400 17px/1.45 var(--sans); }

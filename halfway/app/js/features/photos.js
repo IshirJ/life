@@ -156,7 +156,7 @@ export default {
       if (it.type === 'drawing') t.appendChild(el('span.ph-kind', {}, icon('draw', 'sm')));
       if (u) setTileImage(t, u, true);
       else {
-        t.appendChild(el('span.ph-arriving', { text: 'arriving' }));
+        t.appendChild(el('span.ph-arriving', { text: 'Arriving' }));
         resolve(it.f);
       }
       return t;
@@ -325,7 +325,7 @@ export default {
 
       const img = el('img.pv-img', { alt: '', draggable: false });
       const ph = el('img.pv-ph', { alt: '', draggable: false });
-      const arriving = el('span.ph-arriving.pv-arriving', { text: 'arriving' });
+      const arriving = el('span.ph-arriving.pv-arriving', { text: 'Arriving' });
       const photo = el('div.pv-photo', {}, ph, img, arriving);
       const caption = el('p.ph-caption.pv-caption', { onclick: () => { caption.classList.toggle('full'); sizePhoto(); } });
       const pol = el('div.pv-pol', {}, photo, caption);

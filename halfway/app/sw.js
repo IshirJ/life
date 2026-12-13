@@ -7,7 +7,7 @@ const SHELL = [
   '/js/app.js', '/js/core/api.js', '/js/core/crypto.js', '/js/core/db.js', '/js/core/icons.js', '/js/core/store.js', '/js/core/sync.js', '/js/core/ui.js', '/js/core/words.js', '/js/core/fx.js', '/js/core/keep.js', '/icons/mark.svg',
   '/css/us.css', '/css/draw.css', '/css/photos.css', '/css/together.css', '/css/letters.css',
   '/js/features/data/questions.js', '/js/features/data/thisorthat.js', '/js/features/data/cities.js',
-  '/js/features/us.js', '/js/features/draw.js', '/js/features/photos.js', '/js/features/together.js', '/js/features/letters.js', '/js/features/quiz.js', '/css/quiz.css', '/js/features/plans.js', '/css/plans.css',
+  '/js/features/us.js', '/js/features/draw.js', '/js/features/photos.js', '/js/features/together.js', '/js/features/letters.js', '/js/features/quiz.js', '/css/quiz.css', '/js/features/plans.js', '/css/plans.css', '/js/features/about.js', '/css/about.css',
 ];
 
 self.addEventListener('install', (e) => {
@@ -58,6 +58,9 @@ async function noticeText(p) {
       if (person && typeof names[person] === 'string' && names[person]) name = names[person];
     } catch { /* keep the generic name */ }
     const url = typeof n.url === 'string' && /^[a-z]+(\/[A-Za-z0-9:_-]+)?$/.test(n.url) ? n.url : 'us';
+    // App lock on and the app out of view for 5+ minutes: say who, not what.
+    const hiddenAt = await get(d, 'kv', 'hiddenAt');
+    if ((await get(d, 'kv', 'lock')) && (!Number.isFinite(hiddenAt) || Date.now() - hiddenAt > 300000)) return { title: name, body: `${name} sent you something`, tag: n.type === 'tap' ? 'tap' : undefined, url };
     return { title: name, body: `${name} ${String(n.text).slice(0, 160)}`, tag: n.type === 'tap' ? 'tap' : undefined, url };
   } catch { return fallback; }
 }

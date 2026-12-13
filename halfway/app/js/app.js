@@ -1,7 +1,7 @@
 // Halfway app shell: boot, onboarding and pairing, safety code, lock screen, dock, settings.
 import * as sync from './core/sync.js';
 import * as db from './core/db.js';
-import { makeApi, TZ } from './core/api.js';
+import { makeApi, TZ, NICK } from './core/api.js';
 import { el, clear, icon, toast, sheet, confirm, haptic, inviteCode } from './core/ui.js';
 import { sfx, reveal, intro, soundOn, setSound } from './core/fx.js';
 import * as keep from './core/keep.js';
@@ -13,6 +13,7 @@ const FEATURES = [
   { id: 'together', title: 'Together', icon: 'together', load: () => import('./features/together.js') },
   { id: 'letters', title: 'Letters', icon: 'letters', load: () => import('./features/letters.js') },
   { id: 'quiz', title: 'Quiz', icon: 'question', hidden: true, load: () => import('./features/quiz.js') },
+  { id: 'about', title: 'About', icon: 'heart', hidden: true, load: () => import('./features/about.js') },
   { id: 'plans', title: 'Plans', icon: 'calendar', hidden: true, load: () => import('./features/plans.js') },
 ];
 
@@ -73,18 +74,26 @@ function start() {
 
 // ---------- onboarding ----------
 function frame(...kids) { clear(root); const s = el('div.screen.full', {}, ...kids); root.appendChild(s); return s; }
+/** The name this phone uses for the other one of you (Guppy made the space, so before pairing it is Muffy). */
+const other = () => NICK[sync.me()] || NICK.A;
+const field = (label, control) => el('label.field', {}, el('span.cap', { text: label }), control);
+const backBtn = (onclick) => el('button.icon-btn.onb-back', { onclick, 'aria-label': 'Back' }, icon('back'));
 
 function welcome() {
   const faceBtn = el('button.btn.block.face-btn', { hidden: true, onclick: () => faceRestore(faceBtn) }, icon('lock', 'sm'), 'Sign back in with Face ID');
   frame(
-    el('div.stack', { style: { minHeight: '80vh', justifyContent: 'center' } },
-      el('div.center', {}, el('div.big', { text: 'Halfway' }), el('p.muted', { text: 'A private space for two. Photos and drawings stay on your phones; everything in between is end-to-end encrypted.' })),
-      isIOS && !standalone ? el('div.card.stack', {},
-        el('div.row', {}, icon('share'), el('div.h2', { text: 'Add to your Home Screen first' })),
-        el('p.muted', { text: 'In Safari tap Share, then Add to Home Screen, then open Halfway from your home screen. Pairing and notifications only work there, and its storage is separate from Safari\'s.' })) : null,
-      faceBtn,
-      el('button.btn.primary.block', { onclick: () => profileForm('create') }, 'Create our space'),
-      el('button.btn.block', { onclick: () => joinForm() }, 'I have a code')));
+    el('div.welcome', {},
+      el('div.welcome-hero', {},
+        el('span.welcome-mark', { 'aria-hidden': 'true' }),
+        el('h1.welcome-name', { text: 'Halfway' }),
+        el('p.welcome-tag', { text: 'A private space for two. Photos and drawings stay on your phones. Everything in between is end-to-end encrypted.' })),
+      isIOS && !standalone ? el('div.card.welcome-tip', {},
+        el('div.welcome-tip-h', {}, icon('share', 'sm'), el('span', { text: 'Add to your Home Screen first' })),
+        el('p', { text: 'In Safari tap Share, then Add to Home Screen, then open Halfway from there. Pairing and notifications only work from the Home Screen, and its storage is separate from Safari\'s.' })) : null,
+      el('div.stack', {},
+        faceBtn,
+        el('button.btn.primary.block', { onclick: () => profileForm('create') }, 'Create our space'),
+        el('button.btn.block', { onclick: () => joinForm() }, 'I have a code'))));
   keep.supported().then((ok) => { faceBtn.hidden = !ok; });
 }
 /** Reinstalled? Face ID brings this phone back as the same device, with no code. */
@@ -92,7 +101,7 @@ async function faceRestore(btn) {
   btn.disabled = true;
   try {
     await keep.restore();
-    toast('Welcome back. Your history is on its way from your partner\'s phone.', { ms: 5000 });
+    toast(`Welcome back. Your history is on its way from ${other()}'s phone.`, { ms: 5000 });
     haptic();
     start();
   } catch (e) {
@@ -121,51 +130,56 @@ function profileForm(mode, existing) {
       else { await sync.setField(`profile.${sync.me()}`, prof); if (sync.needsVerify()) safetyScreen(); else shell(); }
     } catch (e) { toast(e.message, { error: true }); go.disabled = false; }
   };
-  frame(el('div.stack', {},
-    el('h1.screen-title', { text: mode === 'create' ? 'About you' : 'Almost there' }),
-    el('p.muted', { text: 'Shared only with your partner, encrypted.' }),
-    el('label.cap.label', { text: 'Name' }), name,
-    el('label.cap.label', { text: 'City' }), city,
-    el('div.cap', { text: `Time zone: ${TZ} (from this phone)` }),
-    el('div.grid2', {}, el('div', {}, el('label.cap.label', { text: 'Usually asleep from' }), from), el('div', {}, el('label.cap.label', { text: 'Until' }), to)),
+  frame(el('div.onb', {},
+    mode === 'create' ? backBtn(welcome) : mode === 'edit' ? backBtn(shell) : null,
+    el('h1.screen-title', { text: mode === 'join' ? 'Almost there' : 'About you' }),
+    el('p.onb-lede', { text: `Only ${other()} sees this. It is sent encrypted.` }),
+    field('Name', name),
+    field('City', city),
+    el('div.grid2', {}, field('Usually asleep from', from), field('Until', to)),
+    el('p.cap.onb-note', { text: `Time zone: ${TZ}, from this phone.` }),
     go));
 }
 
 async function inviteScreen(type) {
   let code = type === 'partner' ? await sync.currentInvite('partner') : null;
   try { code ||= await sync.createInvite(type); } catch (e) { toast(e.message, { error: true }); return; }
-  const who = type === 'device' ? 'your other device' : type === 'restore' ? 'their new phone' : 'her';
+  const who = other();
+  const lede = type === 'device' ? 'Open Halfway on your other device, tap "I have a code" and paste this. It works once, for 24 hours.'
+    : type === 'restore' ? `Send this code to ${who}'s new phone. It works once, for 24 hours. ${who} opens Halfway from the Home Screen, taps "I have a code" and pastes it.`
+      : `Send this code to ${who}. It works once, for 24 hours. ${who} opens Halfway from the Home Screen, taps "I have a code" and pastes it.`;
   const off = sync.on('paired', () => { off(); haptic(); if (type === 'partner') safetyScreen(); else { toast('Device added'); shell(); } });
-  frame(el('div.stack', {},
-    el('h1.screen-title', { text: type === 'partner' ? 'Invite your person' : 'Add a device' }),
-    el('p.muted', { text: `Send this code to ${who}. It works once, for 24 hours. They open Halfway from the home screen, tap "I have a code" and paste it.` }),
-    el('div.card.raised.center', { style: { padding: '22px 16px' } }, inviteCode(code)),
+  frame(el('div.onb', {},
+    el('h1.screen-title', { text: type === 'partner' ? 'Invite your person' : type === 'restore' ? 'A new phone' : 'Add a device' }),
+    el('p.onb-lede', { text: lede }),
+    el('div.card.raised.code-card', {}, inviteCode(code)),
     el('div.grid2', {},
       el('button.btn', { onclick: async () => { await navigator.clipboard?.writeText(code); toast('Copied'); } }, icon('note', 'sm'), 'Copy'),
       el('button.btn', { onclick: () => navigator.share?.({ text: `Our Halfway code: ${code}\nOpen Halfway from your home screen and tap "I have a code".` }).catch(() => {}) }, icon('share', 'sm'), 'Share')),
-    el('div.row.center', { style: { justifyContent: 'center' } }, el('span.dot.on'), el('span.muted', { text: 'Waiting for them to enter it…' })),
-    el('button.btn.ghost.block', { onclick: () => { off(); shell(); } }, type === 'partner' ? 'Start using Halfway' : 'Done'),
-    type === 'partner' ? el('p.cap.center', { text: 'You can use the app now. When she enters the code, your phone pairs automatically the next time Halfway is open, and everything you made so far is sent to her.' }) : null));
+    el('div.onb-wait', {}, el('span.dot.on'), el('span', { text: type === 'device' ? 'Waiting for your other device…' : `Waiting for ${who} to enter it…` })),
+    el('button.btn.block', { onclick: () => { off(); shell(); } }, type === 'partner' ? 'Start using Halfway' : 'Done'),
+    type === 'partner' ? el('p.cap.onb-note', { text: `You can use the app now. When ${who} enters the code, your phones pair the next time Halfway is open, and everything you made so far is sent over.` }) : null));
 }
 
 function joinForm() {
-  const input = el('input.input', { placeholder: 'HW-XXXXXX-XXXXXXX-XXXXXXX', autocapitalize: 'characters', autocomplete: 'off', spellcheck: false });
+  const input = el('input.input.code-input', { placeholder: 'HW-XXXXXX-XXXXXXX-XXXXXXX', autocapitalize: 'characters', autocomplete: 'off', spellcheck: false, 'aria-label': 'Code' });
   const go = el('button.btn.primary.block', {}, 'Join');
   go.onclick = async () => {
     go.disabled = true;
     try { await sync.joinWithCode(input.value); waitForApproval(); } catch (e) { toast(e.status === 404 ? 'That code isn\'t valid or has expired.' : e.status === 429 ? 'Too many tries. Wait an hour.' : e.message, { error: true }); go.disabled = false; }
   };
-  frame(el('div.stack', {},
-    el('button.icon-btn.plain', { onclick: welcome, 'aria-label': 'Back' }, icon('back')),
+  frame(el('div.onb', {},
+    backBtn(welcome),
     el('h1.screen-title', { text: 'Enter your code' }),
-    el('p.muted', { text: 'Paste the code you were sent.' }),
+    el('p.onb-lede', { text: 'Paste the code you were sent.' }),
     input, go));
 }
 
 async function waitForApproval() {
-  frame(el('div.stack.center', { style: { minHeight: '70vh', justifyContent: 'center' } },
-    el('div.big-sm', { text: 'Connecting you' }),
-    el('p.muted', { text: 'Their phone is checking the code. Ask them to open Halfway if this takes more than a minute.' })));
+  frame(el('div.onb-hero', {},
+    el('span.welcome-mark.beating', { 'aria-hidden': 'true' }),
+    el('h1.onb-hero-title', { text: 'Connecting you' }),
+    el('p.welcome-tag', { text: 'The other phone is checking the code. Open Halfway there if this takes more than a minute.' })));
   for (;;) {
     try {
       const r = await sync.pollJoin();
@@ -180,12 +194,12 @@ async function safetyScreen() {
   const partnerHere = Object.values(sync.S.session.members).some((m) => m.person !== sync.me());
   if (!partnerHere) return shell();
   const words = await sync.safetyWords();
-  frame(el('div.stack', {},
-    el('div.row', {}, icon('shield', 'lg'), el('h1.screen-title', { text: 'Check your safety code' })),
-    el('p.muted', { text: 'Get on a call and read these 8 words to each other. If they match on both phones, nobody intercepted your pairing.' }),
-    el('div.card.raised', {}, el('div.grid2', {}, words.map((w, i) => el('div.row', {}, el('span.cap', { text: String(i + 1) }), el('span', { text: w, style: { fontSize: '19px', fontWeight: '600' } }))))),
+  frame(el('div.onb', {},
+    el('h1.screen-title', { text: 'Check your safety code' }),
+    el('p.onb-lede', { text: `Get on a call with ${other()} and read these 8 words to each other. If they match on both phones, nobody got in between you.` }),
+    el('div.card.raised', {}, el('div.words', {}, words.map((w, i) => el('div.word', {}, el('span.word-n', { text: String(i + 1) }), el('span.word-t', { text: w }))))),
     el('button.btn.primary.block', { onclick: async () => { await sync.markVerified(); haptic(); shell(); } }, 'They match'),
-    el('button.btn.block.danger', { onclick: () => sheet('Codes don\'t match', (close) => el('div.stack',
+    el('button.btn.block.danger', { onclick: () => sheet('The words don\'t match', (close) => el('div.stack',
       el('p.muted', { text: 'Don\'t use this space. Someone may have tampered with the pairing. Reset this phone and pair again with a new code, ideally on a different network.' }),
       el('button.btn.block.danger', { onclick: resetDevice }, 'Reset this phone'),
       el('button.btn.block.ghost', { onclick: close }, 'Back'))) }, 'They don\'t match'),
@@ -195,28 +209,36 @@ async function safetyScreen() {
 // ---------- lock ----------
 function lockScreen() {
   document.querySelectorAll('.sheet, .scrim, .toast').forEach((n) => n.remove());
+  goGen++; // any tab still loading must not mount behind the lock screen
   if (current) { current.api._destroy(); try { current.handle?.unmount?.(); } catch {} current = null; }
   dock = null;
   let pin = '';
-  const dots = el('div.row', { style: { justifyContent: 'center', gap: '14px', margin: '24px 0' } });
-  const draw = () => { clear(dots); for (let i = 0; i < 6; i++) dots.appendChild(el(`span.dot${i < pin.length ? '.on' : ''}`, { style: { width: '14px', height: '14px' } })); };
+  const dots = el('div.lock-dots', { 'aria-hidden': 'true' });
+  const draw = () => { clear(dots); for (let i = 0; i < 6; i++) dots.appendChild(el(`span.dot${i < pin.length ? '.on' : ''}`)); };
   const press = async (d) => {
     if (d === 'del') pin = pin.slice(0, -1); else if (pin.length < 6) pin += d;
     draw();
     if (pin.length === 6) {
-      try { await sync.unlock(pin); start(); } catch (e) { pin = ''; draw(); toast(e.wait ? `Too many tries. Wait ${Math.ceil(e.wait / 1000)} s.` : 'Wrong PIN', { error: true }); }
+      try { await sync.unlock(pin); start(); } catch (e) { pin = ''; draw(); dots.classList.remove('shake'); void dots.offsetWidth; dots.classList.add('shake'); toast(e.wait ? `Too many tries. Wait ${Math.ceil(e.wait / 1000)} s.` : 'Wrong PIN', { error: true }); }
     }
   };
-  const pad = el('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(3, 72px)', gap: '16px', justifyContent: 'center' } },
-    ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'del'].map((d) => d ? el('button.icon-btn', { style: { width: '72px', height: '72px', fontSize: '24px' }, onclick: () => press(d), 'aria-label': d === 'del' ? 'Delete' : d }, d === 'del' ? icon('back') : d) : el('span')));
+  const pad = el('div.lock-pad', {},
+    ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'del'].map((d) => d ? el('button.icon-btn.lock-key', { onclick: () => press(d), 'aria-label': d === 'del' ? 'Delete' : d }, d === 'del' ? icon('back') : d) : el('span')));
   draw();
-  frame(el('div.stack.center', { style: { minHeight: '80vh', justifyContent: 'center' } }, icon('lock', 'lg'), el('div.h2', { text: 'Enter your PIN' }), dots, pad));
+  frame(el('div.onb-hero.lock', {}, el('span.welcome-mark.small', { 'aria-hidden': 'true' }), el('h1.onb-hero-title', { text: 'Enter your PIN' }), dots, pad));
 }
 let hiddenAt = 0;
 document.addEventListener('visibilitychange', async () => {
   if (document.visibilityState === 'hidden') hiddenAt = Date.now();
   else if (hiddenAt && Date.now() - hiddenAt > 5 * 60_000 && (await db.kvGet('lock'))) { await sync.lockNow(); lockScreen(); }
 });
+
+/** Travelling: keep my shared time zone current so both clocks and the calendar stay right. */
+async function syncZone() {
+  const k = `profile.${sync.me()}`;
+  const prof = await sync.field(k);
+  if (prof && typeof prof === 'object' && prof.tz !== TZ) await sync.setField(k, { ...prof, tz: TZ });
+}
 
 // ---------- Face ID sign-in ----------
 async function enableKeep() {
@@ -235,7 +257,7 @@ async function offerKeep() {
   if (!sync.isPaired?.() || !(await keep.supported()) || (await keep.enabled())) return;
   try { const t = localStorage.getItem('hw.keepAsk'); if (t && Date.now() - Number(t) < 86400_000) return; localStorage.setItem('hw.keepAsk', String(Date.now())); } catch {}
   sheet('Stay signed in', (close) => el('div.stack',
-    el('p', { text: 'Turn on Face ID sign-in so deleting and re-adding Halfway never logs you out or needs a new code.' }),
+    el('p.keep-lede', { text: 'Turn on Face ID sign-in so deleting and re-adding Halfway never logs you out or needs a new code.' }),
     el('p.meta', { text: 'It uses a passkey saved in your iCloud Keychain. The copy of your keys on our relay is locked with it and useless without your face.' }),
     el('button.btn.primary.block', { onclick: async () => { if (await enableKeep()) close(); } }, 'Turn on Face ID sign-in'),
     el('button.btn.block.ghost', { onclick: () => close() }, 'Later')));
@@ -263,6 +285,7 @@ async function shell() {
   const sub = rest.join('/') || undefined;
   if (FEATURES.some((f) => f.id === tab)) go(tab, sub); else go('us');
   setTimeout(() => offerKeep().catch(() => {}), 2500);
+  syncZone().catch(() => {});
 }
 
 /** Drag a finger along the dock: the glass pill follows it, and letting go opens that tab. */
@@ -341,9 +364,11 @@ function enableSwipe(main, tabs) {
   main.addEventListener('pointercancel', end);
 }
 
+let goGen = 0;
 async function go(id, sub, dir) {
   const f = FEATURES.find((x) => x.id === id);
   if (!f) return;
+  const gen = ++goGen;
   if (current) { current.api._destroy(); try { current.handle?.unmount?.(); } catch {} current = null; }
   for (const b of dock.querySelectorAll('button')) b.classList.toggle('on', b.dataset.id === id);
   moveIndicator(f.hidden ? null : id);
@@ -358,9 +383,13 @@ async function go(id, sub, dir) {
   await api._loadProfiles();
   try {
     const mod = (await f.load()).default;
-    current = { id, api, handle: await mod.mount(screen, api) };
+    const handle = await mod.mount(screen, api);
+    // A newer tab switch won while this one was loading: tear this one down instead of leaking it.
+    if (gen !== goGen) { api._destroy(); try { handle?.unmount?.(); } catch {} return; }
+    current = { id, api, handle };
   } catch (e) {
     console.error(e);
+    if (gen !== goGen) { api._destroy(); return; }
     screen.appendChild(el('div.empty', {}, icon('sparkle'), el('p', { text: `${f.title} is coming soon.` })));
     current = { id, api };
   }
@@ -379,41 +408,46 @@ async function openSettings() {
   const members = Object.entries(sync.S.session.members);
   const keepSup = await keep.supported();
   const keepOn = await keep.enabled();
-  const row = (ic, title, sub, onclick, right) => el('button.card.tap.row', { onclick, style: { width: '100%', textAlign: 'left' } }, icon(ic), el('div.spacer', {}, el('div', { text: title, style: { fontWeight: '600' } }), sub ? el('div.cap', { text: sub }) : null), right || icon('back', 'sm'));
+  const chev = () => { const c = icon('back', 'sm'); c.classList.add('flip', 'set-chev'); return c; };
+  const row = (ic, title, sub, onclick) => el('button.set-row', { onclick }, icon(ic), el('span.set-main', {}, el('span.set-t', { text: title }), sub ? el('span.cap', { text: sub }) : null), chev());
+  const hh = (h) => `${String(h).padStart(2, '0')}:00`;
 
-  sheet('Settings', (close) => el('div.stack',
-    row('us', prof.name || 'Your profile', `${prof.city || 'No city'} · asleep ${prof.sleepFrom ?? 23}:00–${prof.sleepTo ?? 7}:00`, () => { close(); profileSheet(prof); }),
-    row('bell', 'Notifications', typeof Notification === 'undefined' ? 'Open Halfway from your home screen to enable' : Notification.permission === 'granted' ? 'On' : 'Off', async () => { try { await sync.enablePush(); toast('Notifications on'); close(); } catch (e) { toast(e.message, { error: true }); } }),
-    row('bell', 'Sounds', soundOn() ? 'On' : 'Off', () => { setSound(!soundOn()); close(); toast(soundOn() ? 'Sounds on' : 'Sounds off'); if (soundOn()) sfx.done(); }),
-    keepSup ? row('shield', 'Face ID sign-in', keepOn ? 'On. Deleting and re-adding the app keeps you signed in.' : 'Off. Turn on so re-adding the app never needs a code.', async () => { if (keepOn) return toast('Already on'); close(); await enableKeep(); }) : null,
-    row('lock', 'App lock', lock ? 'On: 6-digit PIN, locks after 5 minutes away' : 'Off', () => { close(); lock ? clearPinSheet() : setPinSheet(); }),
-    row('shield', 'Safety code', sync.needsVerify() ? 'Not checked yet' : 'Checked', () => { close(); safetyScreen(); }),
-    el('div.cap', { text: 'Devices', style: { marginTop: '8px' } }),
-    ...members.map(([id, m]) => el('div.card.row', {}, icon('device'), el('div.spacer', {}, el('div', { text: `${m.person === me ? 'Yours' : 'Partner\'s'}${id === sync.S.session.dev ? ' · this device' : ''}`, style: { fontWeight: '600' } }), el('div.cap', { text: `Added ${new Date(m.added || Date.now()).toLocaleDateString()}` })),
-      id !== sync.S.session.dev ? el('button.btn.sm.ghost.danger', { onclick: async () => { if (await confirm('Remove this device?', 'It will stop receiving anything. Use this for a lost phone.', 'Remove', true)) { const ok = await sync.removeDevice(id).catch((e) => { console.warn(e); return false; }); toast(ok ? 'Removed. New keys sent to your other devices.' : 'You\'re offline. Try again when connected.', { error: !ok }); if (ok) close(); } } }, 'Remove') : null)),
-    row('device', 'Add another of my devices', 'Laptop or iPad', () => { close(); inviteScreen('device'); }),
-    row('refresh', 'Partner got a new phone', 'Let it back in and re-send your shared history to it', () => { close(); inviteScreen('restore'); }),
-    el('div.cap', { text: 'Storage and backup', style: { marginTop: '8px' } }),
-    el('div.card', {}, el('div', { text: est ? `${(est.usage / 1048576).toFixed(1)} MB used on this device` : 'Storage size unknown' }), el('div.cap', { text: persisted ? 'Protected from automatic clean-up' : 'Not yet protected from clean-up. Keep Halfway on your home screen and export backups.' }), el('div.cap', { text: 'Deleting the home-screen icon deletes everything on this phone.' })),
-    row('download', 'Export encrypted backup', 'A file protected by a passphrase you choose', () => { close(); backupSheet(); }),
-    row('refresh', 'Import a backup', null, () => { close(); importSheet(); }),
-    el('button.btn.block.ghost.danger', { onclick: async () => { if (await confirm('Reset this phone?', 'Deletes everything Halfway stored on this phone. Your partner keeps their copy.', 'Reset', true)) resetDevice(); } }, 'Reset this phone'),
+  sheet('Settings', (close) => el('div.stack.set', {},
+    el('div.set-group', {},
+      row('us', prof.name || 'Your profile', `${prof.city || 'No city yet'} · asleep ${hh(prof.sleepFrom ?? 23)} to ${hh(prof.sleepTo ?? 7)}`, () => { close(); profileSheet(prof); }),
+      row('bell', 'Notifications', typeof Notification === 'undefined' ? 'Open Halfway from your Home Screen to turn these on' : Notification.permission === 'granted' ? 'On' : 'Off', async () => { try { await sync.enablePush(); toast('Notifications on'); close(); } catch (e) { toast(e.message, { error: true }); } }),
+      row('play', 'Sounds', soundOn() ? 'On' : 'Off', () => { setSound(!soundOn()); close(); toast(soundOn() ? 'Sounds on' : 'Sounds off'); if (soundOn()) sfx.done(); }),
+      keepSup ? row('key', 'Face ID sign-in', keepOn ? 'On. Deleting and re-adding the app keeps you signed in.' : 'Off. Turn on so re-adding the app never needs a code.', async () => { if (keepOn) return toast('Already on'); close(); await enableKeep(); }) : null,
+      row('lock', 'App lock', lock ? 'On. 6-digit PIN, locks after 5 minutes away.' : 'Off', () => { close(); lock ? clearPinSheet() : setPinSheet(); }),
+      row('shield', 'Safety code', sync.needsVerify() ? 'Not checked yet' : 'Checked', () => { close(); safetyScreen(); })),
+    el('h3.set-label', { text: 'Devices' }),
+    el('div.set-group', {},
+      ...members.map(([id, m]) => el('div.card.row', {}, icon('device'), el('span.set-main', {}, el('span.set-t', { text: `${m.person === me ? 'Yours' : `${other()}'s`}${id === sync.S.session.dev ? ' · this device' : ''}` }), el('span.cap', { text: `Added ${new Date(m.added || Date.now()).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}` })),
+        id !== sync.S.session.dev ? el('button.btn.sm.danger', { onclick: async () => { if (await confirm('Remove this device?', 'It will stop receiving anything. Use this for a lost phone.', 'Remove', true)) { const ok = await sync.removeDevice(id).catch((e) => { console.warn(e); return false; }); toast(ok ? 'Removed. New keys sent to your other devices.' : 'You\'re offline. Try again when connected.', { error: !ok }); if (ok) close(); } } }, 'Remove') : null)),
+      row('plus', 'Add another of my devices', 'Laptop or iPad', () => { close(); inviteScreen('device'); }),
+      row('refresh', `${other()} got a new phone`, 'Let it back in and re-send your shared history', () => { close(); inviteScreen('restore'); })),
+    el('h3.set-label', { text: 'Storage and backup' }),
+    el('div.set-group', {},
+      el('div.set-info', {}, el('span.set-t', { text: est ? `${(est.usage / 1048576).toFixed(1)} MB used on this phone` : 'Storage size unknown' }), el('span.cap', { text: persisted ? 'Protected from automatic clean-up.' : 'Not yet protected from clean-up. Keep Halfway on your Home Screen and export backups.' }), el('span.cap', { text: 'Deleting the Home Screen icon deletes everything on this phone.' })),
+      row('download', 'Export encrypted backup', 'A file protected by a passphrase you choose', () => { close(); backupSheet(); }),
+      row('refresh', 'Import a backup', null, () => { close(); importSheet(); })),
+    el('button.btn.block.ghost.danger', { onclick: async () => { if (await confirm('Reset this phone?', `Deletes everything Halfway stored on this phone. ${other()} keeps a copy.`, 'Reset', true)) resetDevice(); } }, 'Reset this phone'),
     el('p.cap.center', { text: 'End-to-end encrypted. The relay sees only scrambled data and deletes it once delivered.' })));
 }
 
 function profileSheet(prof) { profileForm('edit', { tz: TZ, sleepFrom: 23, sleepTo: 7, ...prof }); }
 
-function pinInput() { return el('input.input', { type: 'password', inputmode: 'numeric', pattern: '[0-9]*', maxlength: 6, autocomplete: 'off' }); }
+function pinInput(placeholder) { return el('input.input', { type: 'password', inputmode: 'numeric', pattern: '[0-9]*', maxlength: 6, autocomplete: 'off', placeholder, 'aria-label': placeholder }); }
 function setPinSheet() {
-  const a = pinInput(), b = pinInput();
-  sheet('Set a 6-digit PIN', (close) => el('div.stack', el('p.muted', { text: 'Locks Halfway after 5 minutes away. If you forget it, the only fix is resetting this phone and restoring from your partner.' }), a, b,
+  const a = pinInput('6 digits'), b = pinInput('Same 6 digits again');
+  sheet('Set a 6-digit PIN', (close) => el('div.stack', el('p.muted', { text: `Locks Halfway after 5 minutes away. If you forget it, the only fix is resetting this phone and restoring from ${other()}.` }), a, b,
     el('button.btn.primary.block', { onclick: async () => { if (!/^\d{6}$/.test(a.value) || a.value !== b.value) { toast('Enter the same 6 digits twice', { error: true }); return; } await sync.setPin(a.value); close(); toast('App lock on'); } }, 'Turn on')));
 }
 function clearPinSheet() {
-  sheet('Turn off app lock?', (close) => el('div.stack', el('button.btn.block.danger', { onclick: async () => { await sync.clearPin(); close(); toast('App lock off'); } }, 'Turn off'), el('button.btn.block.ghost', { onclick: close }, 'Cancel')));
+  sheet('Turn off app lock?', (close) => el('div.stack', el('p.muted', { text: 'Halfway will open without a PIN.' }), el('button.btn.block.danger', { onclick: async () => { await sync.clearPin(); close(); toast('App lock off'); } }, 'Turn off'), el('button.btn.block.ghost', { onclick: close }, 'Cancel')));
 }
 function backupSheet() {
-  const p = el('input.input', { type: 'password', placeholder: 'Passphrase (12+ characters)' });
+  const p = el('input.input', { type: 'password', placeholder: 'Passphrase (12+ characters)', 'aria-label': 'Passphrase' });
   sheet('Export backup', (close) => el('div.stack', el('p.muted', { text: 'Save the file to Files or a drive. Without the passphrase nobody can open it, including you.' }), p,
     el('button.btn.primary.block', { onclick: async (ev) => {
       if (p.value.length < 12) { toast('Use at least 12 characters', { error: true }); return; }
@@ -427,9 +461,9 @@ function backupSheet() {
     } }, 'Export')));
 }
 function importSheet() {
-  const f = el('input', { type: 'file', accept: '.halfway,application/octet-stream' });
-  const p = el('input.input', { type: 'password', placeholder: 'Passphrase' });
-  sheet('Import backup', (close) => el('div.stack', f, p, el('button.btn.primary.block', { onclick: async () => {
+  const f = el('input', { type: 'file', accept: '.halfway,application/octet-stream', 'aria-label': 'Backup file' });
+  const p = el('input.input', { type: 'password', placeholder: 'Passphrase', 'aria-label': 'Passphrase' });
+  sheet('Import a backup', (close) => el('div.stack', el('p.muted', { text: 'Choose your .halfway file and type its passphrase.' }), f, p, el('button.btn.primary.block', { onclick: async () => {
     try { const n = await sync.importBackup(f.files[0], p.value); toast(`Restored ${n} items`); close(); go('us'); } catch { toast('Wrong passphrase or not a Halfway backup', { error: true }); }
   } }, 'Import')));
 }

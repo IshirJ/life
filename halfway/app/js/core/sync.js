@@ -80,11 +80,14 @@ export async function keepPayload() {
 /** Become the saved device again on a fresh install, then ask the partner to re-send our history. */
 export async function restoreFromKeep(p) {
   if (!p || p.v !== 1 || !p.session?.space || !p.vault?.dev || !p.device?.id || p.device.id !== p.session.dev) throw new Error('bad payload');
+  const m = p.session.members;
+  if (!m || typeof m !== 'object' || !m[p.session.dev] || !['A', 'B'].includes(p.session.person) || !p.vault.keys?.[p.vault.cur]) throw new Error('bad payload');
+  const before = { session: S.session, pinKey: S.pinKey };
   S.session = p.session;
   S.pinKey = null;
   await db.kvSet('device', p.device);
-  await unlockWith(p.vault);
-  if (!S.keys) throw new Error('bad payload');
+  try { await unlockWith(p.vault); } catch { S.keys = null; }
+  if (!S.keys) { S.session = before.session; S.pinKey = before.pinKey; await db.kvDel('device'); throw new Error('bad payload'); }
   await saveVault();
   await saveSession();
   connect();
@@ -338,6 +341,8 @@ export function connect() {
 }
 export function disconnect() { clearTimeout(retryTimer); const ws = S.ws; S.ws = null; if (ws) ws.close(); }
 document.addEventListener?.('visibilitychange', () => { if (document.visibilityState === 'visible' && !S.ws) { retry = 0; connect(); } });
+// With app lock on, notifications stop showing what was written once the app has been out of view for 5 minutes (see sw.js).
+document.addEventListener?.('visibilitychange', () => { (document.visibilityState === 'hidden' ? db.kvSet('hiddenAt', Date.now()) : db.kvDel('hiddenAt')).catch(() => {}); });
 window.addEventListener?.('online', () => { retry = 0; connect(); });
 
 const wsSend = (o) => { if (S.ws && S.ws.readyState === 1 && S.status === 'online') { S.ws.send(JSON.stringify(o)); return true; } return false; };
@@ -443,7 +448,7 @@ export async function flushOutbox() {
 export const pendingCount = () => db.count('outbox');
 
 // Where tapping the notification opens (a #route inside the app).
-const NOTICE_ROUTE = { tap: 'us', photo: 'photos', drawing: 'photos', note: 'us', mood: 'us', letter: 'letters', lreply: 'letters', voice: 'letters', hold: 'draw/touch', plan: 'plans', quiz: 'quiz', tot: 'together/tot', ttt: 'together/ttt', tttnew: 'together/ttt', answer: 'together/daily', bucket: 'together/bucket' };
+const NOTICE_ROUTE = { tap: 'us', photo: 'photos', drawing: 'photos', note: 'us', mood: 'us', letter: 'letters', lreply: 'letters', voice: 'letters', hold: 'draw/touch', plan: 'plans', reason: 'us', quiz: 'quiz', tot: 'together/tot', ttt: 'together/ttt', tttnew: 'together/ttt', answer: 'together/daily', bucket: 'together/bucket' };
 const DEFAULT_NOTICE = { tap: 'is thinking of you', photo: 'sent a photo', stroke: null, drawing: 'saved a drawing', mood: 'updated their mood', note: 'left you a note', letter: 'wrote you a letter', voice: 'sent a voice note', answer: 'answered today\'s question', goodnight: 'said goodnight', goodmorning: 'said good morning', move: 'made a move', bucket: 'added to the bucket list', reaction: null, field: null };
 
 /** Create, store and send a durable item. Returns the stored item. */
@@ -478,6 +483,18 @@ async function receive(e) {
   let item;
   try { item = C.unpadJson(await C.aesDecrypt(keys.msg, e.nonce, e.ct, C.msgAad(S.session.space, e.id, e.dev, ep))); } catch { ack(); return; }
   if (!item || !isId(item.id, 1, 60) || typeof item.type !== 'string' || item.type.length > 24 || !item.body || typeof item.body !== 'object' || !Number.isFinite(item.ts)) { ack(); return; }
+  // History re-sent by a member device keeps its original author (see resyncTo). Only this wrapper may
+  // carry a claimed author, and only for stored item types, never control items.
+  if (item.type === 'hist') {
+    const h = item.body.item;
+    const okShape = h && isId(h.id, 1, 60) && typeof h.type === 'string' && h.type.length <= 24 && !['ctl', 'member', 'rekey', 'hist', 'chunk'].includes(h.type)
+      && h.body && typeof h.body === 'object' && Number.isFinite(h.ts) && (h.person === 'A' || h.person === 'B') && typeof h.dev === 'string' && h.dev.length <= 60;
+    if (okShape) {
+      const inner = { id: h.id, type: h.type, ts: Math.min(h.ts, now() + 86400_000), person: h.person, dev: h.dev, body: h.body };
+      try { await applyItem(inner, false); } catch (err) { console.warn('hist skipped', err); }
+    }
+    ack(); return;
+  }
   item.dev = e.dev;
   item.person = sender.person; // never trust the claimed author: it is the signing device's owner
   item.ts = Math.min(item.ts, now() + 86400_000); // a skewed or hostile clock can't freeze a value forever
@@ -521,8 +538,18 @@ async function applyItem(item, local) {
   emit('item', { item, local });
 }
 
+// A device may only ask for its own history, at most once every 10 minutes, and never while one is running.
+const resyncing = new Set();
 async function handleCtl(item) {
-  if (item.body.c === 'resync' && isId(item.body.to) && S.session.members[item.body.to]) await resyncTo(item.body.to);
+  if (item.body.c !== 'resync' || !isId(item.body.to) || item.body.to !== item.dev || !S.session.members[item.body.to]) return;
+  const dev = item.body.to;
+  const last = (await db.kvGet('resyncAt')) || {};
+  if (resyncing.has(dev) || now() - (last[dev] || 0) < 600_000) return;
+  resyncing.add(dev);
+  last[dev] = now();
+  await db.kvSet('resyncAt', last);
+  // Not awaited: the request is acknowledged first, so a dropped socket can't make the relay replay it.
+  resyncTo(dev).catch((e) => console.warn('resync', e)).finally(() => resyncing.delete(dev));
 }
 const MAX_CHUNKS = 160; // ~15 MB per file
 const isId = (x, min = 16, max = 40) => typeof x === 'string' && x.length >= min && x.length <= max && /^[A-Za-z0-9_:.-]+$/.test(x);
@@ -536,7 +563,7 @@ async function resyncTo(dev) {
       if (blob) await sendChunks(it.body.f, blob.blob, [dev]);
     }
     const { deleted, ...clean } = it;
-    await enqueue(await sealItem(clean, { to: [dev] }));
+    await enqueue(await sealItem({ id: C.newId(), type: 'hist', ts: now(), person: me(), body: { item: clean } }, { to: [dev] }));
   }
 }
 

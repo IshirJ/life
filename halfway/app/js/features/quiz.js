@@ -1,7 +1,6 @@
 // Our quiz: three rounds — about you, about them (guesses), about us. Answers sync encrypted;
 // each person sees the other's self-answers next to their own guesses.
 const Q = [
-  { id: 'bday', type: 'date', self: 'When is your birthday?', guess: (n) => `When is ${n}'s birthday?` },
   { id: 'colour', self: 'Your favourite colour?', guess: (n) => `${n}'s favourite colour?` },
   { id: 'flower', self: 'Your favourite flower?', guess: (n) => `${n}'s favourite flower?` },
   { id: 'food', self: 'A food you could eat every day?', guess: (n) => `A food ${n} could eat every day?` },
@@ -27,6 +26,23 @@ const US = [
   { id: 'next', q: 'Where should we go next together?' },
   { id: 'joke', q: 'Our best inside joke?' },
 ];
+/** Short labels for showing answers around the app (About page, the daily little thing). */
+export const LABELS = {
+  colour: 'Favourite colour', flower: 'Favourite flower', food: 'Could eat every day', drink: 'Drink order', snack: 'Comfort snack',
+  song: 'On repeat', cheer: 'What helps on a bad day', sleep: 'Falls asleep', trip: 'Dream trip', obsession: 'Current obsession',
+  gift: 'Best gift ever', scent: 'A smell to love', film: 'Never tired of this film', fear: 'A small fear',
+};
+export const US_LABELS = {
+  met: 'Where we met', first: 'Noticed first about you', date1: 'Our first date', oursong: 'Our song',
+  bestday: 'Best day with you', next: 'Where to go next, together', joke: 'Our inside joke',
+};
+/** One person's answers as { self: {q: a}, guess: {q: a}, us: {q: a} }. Dates other than 'official' are never included. */
+export async function factsOf(api, person) {
+  const A = await answers(api);
+  const out = { self: {}, guess: {}, us: {} };
+  for (const [k, v] of Object.entries(A)) { const [who, s, q] = k.split('|'); if (who === person && out[s] && (LABELS[q] || US_LABELS[q])) out[s][q] = v.a; }
+  return out;
+}
 const ROUNDS = { self: Q.map((x) => x.id), guess: Q.map((x) => x.id), us: US.map((x) => x.id) };
 const MAX = 300;
 
@@ -61,18 +77,19 @@ export default {
 
     function home() {
       clear(view);
-      const rounds = [['self', 'About you'], ['guess', `About ${nick()}`], ['us', 'About us']];
+      const rounds = [['self', 'About you', 'Your favourites and little habits'], ['guess', `About ${nick()}`, `What you think ${nick()} would say`], ['us', 'About us', 'The story of you two']];
       const theirTotal = count(them, 'self') + count(them, 'us');
       put(
         el('div.screen-head', {}, back(() => api.nav('together')), el('span')),
         el('h1.screen-title', { text: 'Our quiz' }),
-        el('div.quiz-rounds', {}, rounds.map(([s, label]) => {
+        el('div.quiz-rounds', {}, rounds.map(([s, label, sub]) => {
           const n = count(me, s), total = ROUNDS[s].length;
           return el('button.quiz-round', { onclick: () => play(s, firstOpen(s)) },
-            el('span.qr-name', { text: label }),
-            el('span.qr-meta', {}, el('span.num', { text: `${n}/${total}` }), el('span.qr-bar', {}, el('span', { style: { transform: `scaleX(${n / total})` } }))));
+            el('span.qr-top', {}, el('span.qr-name', { text: label }), el(`span.qr-count${n === total ? '.done' : ''}`, { text: n === total ? 'All done' : `${n} of ${total}` })),
+            el('span.meta', { text: sub }),
+            el('span.qr-bar', {}, el('span', { style: { transform: `scaleX(${n / total})` } })));
         })),
-        theirTotal || count(them, 'guess') ? el('button.btn.primary.block', { onclick: results }, `See ${nick()}'s answers`) : el('p.cap', { text: `${nick()} hasn't answered yet.` }));
+        theirTotal || count(them, 'guess') ? el('button.btn.primary.block', { onclick: results }, `See ${nick()}'s answers`) : el('p.meta.quiz-wait', { text: `${nick()} hasn't answered yet. The answers show up here.` }));
     }
     const firstOpen = (s) => Math.max(0, ROUNDS[s].findIndex((q) => !get(me, s, q)));
 
@@ -82,7 +99,7 @@ export default {
       const q = ROUNDS[s][i];
       const type = qType(s, q);
       const prev = get(me, s, q) || '';
-      const input = type === 'date' ? el('input.input.quiz-input', { type: 'date', value: prev }) : el('textarea.textarea.quiz-input', { maxlength: MAX, rows: 3 });
+      const input = type === 'date' ? el('input.input.quiz-input', { type: 'date', value: prev, 'aria-label': 'Answer' }) : el('textarea.textarea.quiz-input', { maxlength: MAX, rows: 3, placeholder: 'Your answer', 'aria-label': 'Answer' });
       if (type !== 'date') input.value = prev;
       const save = async (next) => {
         const a = input.value.trim().slice(0, MAX);
@@ -96,6 +113,7 @@ export default {
       put(
         el('div.screen-head', {}, back(home), el('span.cap.num', { text: `${i + 1} of ${ROUNDS[s].length}` })),
         el('div.qr-bar.wide', {}, el('span', { style: { transform: `scaleX(${(i + 1) / ROUNDS[s].length})` } })),
+        el('div.meta.quiz-round-label', { text: s === 'self' ? 'About you' : s === 'guess' ? `About ${nick()}` : 'About us' }),
         el('h2.quiz-q', { text: qText(s, q) }),
         input,
         el('div.quiz-nav', {},
@@ -107,24 +125,22 @@ export default {
 
     function results() {
       clear(view);
+      const qa = (question, theirs, mineLabel, mine, noMine) => el('div.qa', {},
+        el('div.qa-q', { text: question }),
+        el(`p.qa-a${theirs ? '.hi' : '.none'}`, { text: theirs || 'Not answered yet' }),
+        el(`p.qa-mine${mine ? '' : '.none'}`, {}, mine ? el('span.meta', { text: `${mineLabel}  ` }) : null, mine || noMine));
       const rows = [];
       for (const q of ROUNDS.self) {
         const theirs = get(them, 'self', q), mine = get(me, 'guess', q);
         if (!theirs && !mine) continue;
-        rows.push(el('div.qa', {},
-          el('div.qa-q', { text: qText('guess', q) }),
-          el('div.qa-row', {}, el('span.kicker', { text: nick() }), el('span.qa-a.hi', { text: theirs ? fmt('self', q, theirs) : 'Not answered' })),
-          el('div.qa-row', {}, el('span.kicker', { text: 'Your guess' }), el('span.qa-a', { text: mine ? fmt('guess', q, mine) : 'No guess yet' }))));
+        rows.push(qa(qText('guess', q), theirs && fmt('self', q, theirs), 'You guessed', mine && fmt('guess', q, mine), 'No guess from you yet'));
       }
-      const usRows = ROUNDS.us.filter((q) => get(them, 'us', q) || get(me, 'us', q)).map((q) => el('div.qa', {},
-        el('div.qa-q', { text: qText('us', q) }),
-        el('div.qa-row', {}, el('span.kicker', { text: nick() }), el('span.qa-a.hi', { text: get(them, 'us', q) ? fmt('us', q, get(them, 'us', q)) : 'Not answered' })),
-        el('div.qa-row', {}, el('span.kicker', { text: 'You' }), el('span.qa-a', { text: get(me, 'us', q) ? fmt('us', q, get(me, 'us', q)) : 'Not answered' }))));
+      const usRows = ROUNDS.us.filter((q) => get(them, 'us', q) || get(me, 'us', q)).map((q) => qa(qText('us', q), get(them, 'us', q) && fmt('us', q, get(them, 'us', q)), 'You said', get(me, 'us', q) && fmt('us', q, get(me, 'us', q)), 'You haven\'t answered yet'));
       put(
         el('div.screen-head', {}, back(home), el('span')),
         el('h1.screen-title', { text: `${nick()}'s answers` }),
-        rows.length ? el('div', {}, rows) : null,
-        usRows.length ? el('div', {}, el('div.kicker.qa-head', { text: 'About us' }), usRows) : null);
+        rows.length ? [el('h2.qa-head', { text: `About ${nick()}` }), ...rows] : null,
+        usRows.length ? [el('h2.qa-head', { text: 'About us' }), ...usRows] : null);
     }
 
     api.items.on('quiz', async ({ local }) => { if (local) return; A = await answers(api); if (view.querySelector('.quiz-rounds')) home(); });

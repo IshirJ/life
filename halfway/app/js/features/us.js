@@ -1,8 +1,8 @@
 // Us: the home screen. Their name and time, the hold-to-send heart, moods, the note,
-// the countdowns (meet-up, both anniversaries, the monthly day, birthday from the quiz) and the ritual.
+// a reason a day, a daily little thing from their quiz answers, the countdowns and the ritual.
 import { zoned, isAsleep, TZ } from '../core/api.js';
-import { answers } from './quiz.js';
-import { upcoming, onDay, dayKey, when, clock } from './plans.js';
+import { factsOf, LABELS, US_LABELS } from './quiz.js';
+import { upcoming, onDay, dayKey, when, clock, whenOf } from './plans.js';
 
 const MOODS = ['Missing you', 'In class', 'At work', 'Out with friends', 'Tired', 'Happy', 'Busy', 'Sleeping'];
 const DAY = 86400000;
@@ -18,6 +18,9 @@ function daysToYearly(iso) {
   return Math.round((next - t) / DAY);
 }
 const ord = (d) => `${d}${(d % 10 > 3 || Math.floor((d % 100) / 10) === 1 || d % 10 === 0) ? 'th' : ['th', 'st', 'nd', 'rd'][d % 10]}`;
+const SAD = /\b(sad|tired|bad|stress|stressed|down|anxious|sick|upset|cry|crying|lonely|missing|miss|exhausted|overwhelmed|ugh|rough|hard)\b/i;
+const validReason = (r) => typeof r.body?.text === 'string' && r.body.text.trim().length > 0 && r.body.text.length <= 240;
+const dayIndex = () => Math.floor(startOfToday().getTime() / DAY);
 const BLOB = 'M60 6c18 0 37 8 46 24s9 38 0 54-27 30-46 30S20 108 11 92 2 46 12 30 42 6 60 6z';
 
 export default {
@@ -71,13 +74,12 @@ export default {
     function paintHero() {
       const p = P();
       const z = zoned(p.tz || TZ);
-      heroWhere.textContent = paired() ? [p.city, z.label].filter(Boolean).join(' · ') : 'Not paired yet';
+      heroWhere.textContent = paired() ? [clean(p.city, 40), z.label].filter(Boolean).join(' · ') : 'Not paired yet';
       heroName.textContent = p.name;
       const on = paired() && api.presence.partnerOnline();
       const asleep = paired() && isAsleep(p);
       heroState.firstChild.className = `dot${on ? ' on' : asleep ? ' sleep' : ''}`;
       heroState.lastChild.textContent = !paired() ? 'Send the code above' : on ? 'Here now' : asleep ? 'Probably asleep' : 'Away';
-      
     }
 
     // ---------- heart ----------
@@ -88,6 +90,44 @@ export default {
     const hint = el('div.heart-hint', { text: 'Hold to send a heartbeat' });
     const lastTap = el('div.meta');
     page.appendChild(el('section.us-heart', {}, heart, el('div.heart-text', {}, el('div.heart-title', { text: 'Heartbeat' }), hint, lastTap)));
+    // ---------- a reason a day: each of you adds reasons; the other sees one a day ----------
+    const reason = el('section.us-reason', { hidden: true });
+    page.appendChild(reason);
+    async function paintReason() {
+      if (!paired()) { reason.hidden = true; return; }
+      const all = (await api.items.list('reason')).filter(validReason).sort((a, b) => a.ts - b.ts);
+      const theirs = all.filter((r) => r.person === P().person), mine = all.filter((r) => r.person === M().person);
+      reason.hidden = false;
+      const add = el('button.link-btn', { onclick: reasonSheet }, mine.length ? `Add another for ${P().name}` : `Write one for ${P().name}`);
+      if (theirs.length) {
+        const i = dayIndex() % theirs.length;
+        refill(reason,
+          el('div.reason-card', {},
+            el('div.reason-head', { text: `Why ${P().name} loves you` }),
+            el('p.reason-text', { text: clean(theirs[i].body.text.trim(), 240) }),
+            el('div.meta', { text: theirs.length > 1 ? `Reason ${i + 1} of ${theirs.length}. A different one tomorrow.` : 'More will show up here, one a day.' })),
+          el('div.row.between', {}, el('span.meta', { text: mine.length ? `${mine.length} from you` : '' }), add));
+      } else {
+        refill(reason,
+          el('div.reason-card.blank', {},
+            el('div.reason-head', { text: 'A reason a day' }),
+            el('p.meta', { text: `Write the reasons you love ${P().name}. One shows up on ${P().name}'s phone each day.` })),
+          el('div.row.between', {}, el('span.meta', { text: mine.length ? `${mine.length} from you` : '' }), add));
+      }
+    }
+    function reasonSheet() {
+      const ta = el('textarea.textarea', { maxlength: 240, placeholder: `I love you because…`, 'aria-label': 'Reason' });
+      sheet(`For ${P().name}`, (close) => el('div.stack', ta,
+        el('p.meta', { text: `${P().name} sees one reason a day, in turn.` }),
+        el('button.btn.primary.block', { onclick: async () => {
+          const text = ta.value.trim().slice(0, 240);
+          if (!text) return;
+          await api.items.put('reason', { text }, { notice: 'wrote a new reason they love you', url: 'us' });
+          api.sfx?.done(); haptic(); close(); toast('Saved'); paintReason();
+        } }, 'Save')));
+    }
+    api.items.on('reason', () => paintReason());
+
     let holdStart = 0, raf = 0;
     const tick = () => { const t = Math.min(1, (Date.now() - holdStart) / 3000); fill.style.transform = `scale(${0.2 + t * 0.8})`; fill.style.opacity = String(0.12 + t * 0.25); hint.textContent = `${((Date.now() - holdStart) / 1000).toFixed(1)} s`; raf = requestAnimationFrame(tick); };
     heart.addEventListener('pointerdown', (e) => { e.preventDefault(); heart.setPointerCapture?.(e.pointerId); holdStart = Date.now(); heart.classList.add('holding'); haptic(); raf = requestAnimationFrame(tick); });
@@ -176,7 +216,20 @@ export default {
       refill(mood,
         el('div.row.between', {}, el('div.kicker', { text: 'Right now' }), el('button.link-btn', { onclick: moodSheet }, 'Set yours')),
         paired() && theirs?.text ? el('div.mood-them', {}, el('span.mood-text', { text: clean(theirs.text, 80) }), theirs.ts ? el('span.cap', { text: `  ${relTime(theirs.ts)}` }) : null) : null,
-        el('div.cap', { text: mine ? `You: ${clean(mine.text, 80)}` : 'You haven\'t set one' }));
+        el('div.cap', { text: mine ? `You: ${clean(mine.text, 80)}` : 'You haven\'t set one' }),
+        await care(theirs));
+    }
+    // When their mood sounds low, show what they said helps (from the quiz) and two quick things to do.
+    async function care(theirs) {
+      if (!paired() || !theirs?.text || !SAD.test(theirs.text) || Date.now() - (theirs.ts || 0) > DAY) return null;
+      const f = (await factsOf(api, P().person)).self;
+      if (!f.cheer && !f.snack) return null;
+      return el('div.care', {},
+        f.cheer ? el('div', {}, el('span.meta', { text: `${P().name} says this helps on a bad day` }), el('p.care-text', { text: clean(f.cheer, 200) })) : null,
+        f.snack ? el('div.meta', { text: `Comfort snack: ${clean(f.snack, 80)}` }) : null,
+        el('div.care-actions', {},
+          el('button.btn.sm', { onclick: () => api.nav('letters') }, 'Write a letter'),
+          el('button.btn.sm', { onclick: () => api.nav('draw', 'touch') }, 'Hold thumbs')));
     }
     function moodSheet() {
       const custom = el('input.input', { placeholder: 'Or your own words', maxlength: 80 });
@@ -198,10 +251,34 @@ export default {
         theirs?.ts ? el('div.cap', { text: relTime(theirs.ts) }) : null);
     }
     function noteSheet(mine) {
-      const ta = el('textarea.textarea', { maxlength: 280 });
+      const ta = el('textarea.textarea', { maxlength: 280, placeholder: `Something for ${P().name} to find`, 'aria-label': 'Note' });
       ta.value = mine?.text || '';
       sheet('Note', (close) => el('div.stack', ta,
         el('button.btn.primary.block', { onclick: async () => { await api.items.put('field', { k: `note.${M().person}`, v: { text: ta.value.trim().slice(0, 280), ts: Date.now() } }, { id: `f:note.${M().person}`, notice: ta.value.trim() ? `left you a note: “${ta.value.trim().slice(0, 90)}”` : null }); close(); toast('Pinned'); } }, 'Pin it')));
+    }
+
+    // ---------- a little thing: one of their quiz answers, a different one each day ----------
+    const fact = el('section.section.us-fact', { hidden: true });
+    page.appendChild(fact);
+    async function paintFact() {
+      if (!paired()) { fact.hidden = true; return; }
+      const f = await factsOf(api, P().person);
+      const pool = [
+        ...Object.keys(LABELS).filter((q) => f.self[q] && q !== 'cheer').map((q) => [LABELS[q], f.self[q]]),
+        ...Object.keys(US_LABELS).filter((q) => f.us[q] && q !== 'met').map((q) => [US_LABELS[q], f.us[q]]),
+      ];
+      if (!pool.length) {
+        fact.hidden = false;
+        refill(fact,
+          el('div.row.between', {}, el('div.kicker', { text: `All about ${P().name}` }), el('button.link-btn', { onclick: () => api.nav('quiz') }, 'Our quiz')),
+          el('p.meta', { text: `When ${P().name} answers the quiz, a little thing shows up here every day.` }));
+        return;
+      }
+      const [label, value] = pool[dayIndex() % pool.length];
+      fact.hidden = false;
+      refill(fact,
+        el('div.row.between', {}, el('div.kicker', { text: `A little thing about ${P().name}` }), el('button.link-btn', { onclick: () => api.nav('about') }, 'See all')),
+        el('button.fact-card', { onclick: () => api.nav('about') }, el('span.meta', { text: label }), el('span.fact-text', { text: clean(value, 200) })));
     }
 
     // ---------- on this day: photos from this date in earlier months ----------
@@ -235,7 +312,7 @@ export default {
         return el(`button.plan-mini${mine ? '' : '.theirs'}`, { onclick: () => api.nav('plans') },
           el('span.plan-mini-who', { text: mine ? 'You' : P().name }),
           el('span.plan-mini-t', { text: b.title }),
-          el('span.meta', { text: today.length ? t : when(b.at, M().tz) }));
+          el('span.meta', { text: today.length ? t : whenOf(b, M().tz) }));
       };
       refill(plans,
         el('div.row.between', {}, el('div.kicker', { text: today.length ? 'Today' : 'Calendar' }), el('button.link-btn', { onclick: () => api.nav('plans') }, 'Open')),
@@ -263,34 +340,39 @@ export default {
       if (isDate(since)) {
         const day = new Date(`${since}T12:00:00`).getDate();
         if (new Date().getDate() === day && daysToYearly(since) !== 0) lines.push(el('div.cnt-line.hi', { text: `Happy ${ord(day)}` }));
-        yearly('Exclusive', since);
+        yearly('Exclusive anniversary', since);
       }
-      if (isDate(dating)) yearly('Dating', dating);
-      if (paired()) {
-        const bday = (await answers(api))[`${P().person}|self|bday`]?.a;
-        if (isDate(bday)) yearly(`${P().name}'s birthday`, bday);
-      }
+      if (isDate(dating)) yearly('Dating anniversary', dating);
+      const bday = localBday();
+      if (isDate(bday)) yearly(`${P().name}'s birthday`, bday);
       refill(count,
         el('div.row.between', {}, el('div.kicker', { text: 'Counting' }), el('button.link-btn', { onclick: datesSheet }, big.length || lines.length ? 'Edit' : 'Add dates')),
         big.length ? el('div.cnt-grid', {}, big) : null,
         lines.length ? el('div.cnt-lines', {}, lines) : null);
     }
+    // Their birthday is kept on this phone only: never synced, so it stays a surprise.
+    const localBday = () => { try { return localStorage.getItem('hw.bday') || ''; } catch { return ''; } };
     async function datesSheet() {
       const meet = (await api.fields.get('meet.next')) || {};
       const since = (await api.fields.get('together.since')) || '';
       const dating = (await api.fields.get('together.dating')) || '';
-      const d = el('input.input', { type: 'date', value: meet.date || '' });
+      const d = el('input.input', { type: 'date', value: meet.date || '', 'aria-label': 'Date' });
       const p = el('input.input', { placeholder: 'Where', maxlength: 30, value: meet.place || '' });
       const s = el('input.input', { type: 'date', value: since });
       const g = el('input.input', { type: 'date', value: dating });
-      sheet('Dates', (close) => el('div.stack',
-        el('label.cap.label', { text: 'Next time together' }), d, p,
-        el('label.cap.label', { text: 'Exclusive since' }), s,
-        el('label.cap.label', { text: 'Started dating' }), g,
+      const bd = el('input.input', { type: 'date', value: localBday() });
+      const field = (label, control) => el('label.field', {}, el('span.cap', { text: label }), control);
+      sheet('Dates', (close) => el('div.stack.form',
+        el('div.field', {}, el('span.cap', { text: 'Next time together' }), d, p),
+        field('Exclusive since', s),
+        field('Started dating', g),
+        field(`${P().name}'s birthday (stays on this phone only)`, bd),
         el('button.btn.primary.block', { onclick: async () => {
           if (d.value !== (meet.date || '') || p.value !== (meet.place || '')) await api.fields.set('meet.next', d.value ? { date: d.value, place: p.value.trim().slice(0, 30) } : null);
           if (s.value !== since) await api.fields.set('together.since', s.value || null);
           if (g.value !== dating) await api.fields.set('together.dating', g.value || null);
+          try { if (bd.value) localStorage.setItem('hw.bday', bd.value); else localStorage.removeItem('hw.bday'); } catch {}
+          paintCount();
           close();
         } }, 'Save')));
     }
@@ -317,7 +399,7 @@ export default {
     async function send(type) { await api.items.put(type, { tz: TZ }); haptic(); }
 
     // ---------- wiring ----------
-    const paintAll = () => { paintBg(); paintOtd(); paintPlans(); paintJar(); paintInvite(); paintHero(); paintTimes(); paintMood(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
+    const paintAll = () => { paintReason(); paintFact(); paintBg(); paintOtd(); paintPlans(); paintJar(); paintInvite(); paintHero(); paintTimes(); paintMood(); paintNote(); paintCount(); paintRitual(); paintLastTap(); };
     paintAll();
     const timer = setInterval(() => { paintHero(); paintTimes(); }, 15000);
     let sraf = 0;
@@ -332,7 +414,7 @@ export default {
     api.fields.on('meet.next', paintCount);
     api.fields.on('together.*', paintCount);
     api.fields.on('profile.*', paintAll);
-    api.items.on('quiz', paintCount);
+    api.items.on('quiz', () => { paintFact(); paintMood(); });
     api.items.on('plan', paintPlans);
     api.items.on('photo', () => { paintBg(); paintOtd(); });
     api.files.on(() => { paintBg(); paintOtd(); });

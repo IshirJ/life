@@ -116,6 +116,7 @@ export default {
     let writeSheet = null;
     const hidden = new Set(); // ids pending delete (undo window)
 
+    root.classList.add('lt');
     root.appendChild(el('link', { rel: 'stylesheet', href: '/css/letters.css' }));
     const writeBtn = el('button.btn.sm.primary', { onclick: () => openWrite(), 'aria-label': 'Write a letter' }, icon('pen', 'sm'), 'Write');
     const segEl = el('div.seg', { role: 'tablist' });
@@ -191,7 +192,7 @@ export default {
       const mine = l.person === me;
       const o = opened[l.body.lid];
       const th = replies.filter((r) => r.body.lid === l.body.lid);
-      const mySeen = seen[`lthread.seen.${l.body.lid}.${me}`] || 0;
+      const mySeen = Number.isFinite(seen[`lthread.seen.${l.body.lid}.${me}`]) ? seen[`lthread.seen.${l.body.lid}.${me}`] : 0;
       const unread = th.some((r) => r.person !== me && r.ts > mySeen);
       const base = mine ? (o ? `Opened ${relTime(o.ts)}` : 'Not opened yet') : (o ? 'Opened' : null);
       const status = [base, th.length ? `${th.length} repl${th.length === 1 ? 'y' : 'ies'}` : null].filter(Boolean).join(' · ') || null;
@@ -340,7 +341,7 @@ export default {
       } }, icon('send', 'sm'), 'Reply');
       const paint = () => {
         const th = replies.filter((r) => r.body.lid === lid);
-        const theirSeen = seen[`lthread.seen.${lid}.${api.partner.person}`] || 0;
+        const theirSeen = Number.isFinite(seen[`lthread.seen.${lid}.${api.partner.person}`]) ? seen[`lthread.seen.${lid}.${api.partner.person}`] : 0;
         const lastMine = [...th].reverse().find((r) => r.person === me);
         list.replaceChildren(...th.map((r, i) => {
           const mine = r.person === me;
@@ -361,7 +362,7 @@ export default {
         el('div.lt-reply-box', {}, ta, send));
       paint();
       threadPaint = paint;
-      api.fields.set(`lthread.seen.${lid}.${me}`, Date.now()).catch(() => {});
+      markSeen(lid);
       openLid = lid;
       return wrap;
     }
@@ -370,11 +371,21 @@ export default {
       replies = (await api.items.list('lreply')).filter(validReply).sort((a, b) => a.ts - b.ts);
       seen = await api.fields.prefix('lthread.seen.');
       if (!alive) return;
-      if (view && threadPaint) { threadPaint(); if (openLid && replies.some((r) => r.body.lid === openLid && r.person !== me && r.ts > (seen[`lthread.seen.${openLid}.${me}`] || 0))) api.fields.set(`lthread.seen.${openLid}.${me}`, Date.now()).catch(() => {}); }
+      if (view && threadPaint) { threadPaint(); if (openLid) markSeen(openLid); }
       renderLetters();
     }
     api.items.on('lreply', () => refreshThreads());
-    api.fields.on('lthread.seen.*', () => refreshThreads());
+    api.fields.on('lthread.seen.*', ({ local } = {}) => { if (!local) refreshThreads(); });
+    // Mark a thread read up to its newest reply. Writes only when that moves forward, so it can never loop,
+    // even if the other phone's clock runs ahead.
+    const seenAt = (lid, who) => { const v = seen[`lthread.seen.${lid}.${who}`]; return Number.isFinite(v) ? v : 0; };
+    function markSeen(lid) {
+      const newest = replies.filter((r) => r.body.lid === lid && r.person !== me).reduce((m, r) => Math.max(m, r.ts), 0);
+      const to = Math.max(newest, Date.now());
+      if (newest <= seenAt(lid, me) && seenAt(lid, me) > 0) return;
+      seen[`lthread.seen.${lid}.${me}`] = to;
+      api.fields.set(`lthread.seen.${lid}.${me}`, to).catch(() => {});
+    }
 
     function onKey(e) { if (e.key === 'Escape') closeView(); }
     function closeView() { if (view) { view.remove(); view = null; threadPaint = null; openLid = null; document.removeEventListener('keydown', onKey); renderLetters(); } }

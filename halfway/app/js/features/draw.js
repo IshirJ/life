@@ -293,7 +293,7 @@ export default {
       const padB = parseFloat(getComputedStyle(root).paddingBottom) || 0;
       // Portrait: toolbar sits under the canvas, above the dock. Landscape: toolbar is beside it,
       // but the canvas still has to stop above the fixed dock.
-      const below = landscape ? Math.max(16, padB - 20) : toolbar.offsetHeight + 12 + padB;
+      const below = landscape ? Math.max(16, padB - 20) : toolbar.offsetHeight + 16 + padB;
       const availH = Math.max(landscape ? 180 : 260, window.innerHeight - top - below);
       const cw = Math.floor(Math.min(availW, availH * ASPECT));
       const ch = Math.floor(cw / ASPECT);
@@ -615,22 +615,28 @@ export default {
     const ARCHIVE_MS = 24 * 3600_000;
     let archiving = false;
     async function maybeArchive() {
-      if (photoF || archiving || !strokes.length || Date.now() - strokes[0].ts < ARCHIVE_MS) return;
+      if (photoF || archiving || mine || !strokes.length) return;
+      const first = strokes[0].ts, newest = strokes[strokes.length - 1].ts;
+      // Old enough, and nobody has drawn in the last 10 minutes (also covers a phone with a wrong clock).
+      if (Date.now() - first < ARCHIVE_MS || Date.now() - newest < 600_000) return;
       archiving = true;
       try {
-        const done = (await api.items.list('drawing')).some((d) => d.body?.cid === cid && d.body?.auto);
-        if (!done) {
-          const list = strokes.slice();
+        const old = cid, list = strokes.slice();
+        // Both phones derive the same next canvas and the same gallery id, so archiving twice converges.
+        const h = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(old)));
+        const next = `c-${[...h.slice(0, 12)].map((x) => x.toString(16).padStart(2, '0')).join('')}`;
+        if (destroyed || mine || cid !== old) return;
+        // Switch first, so anything drawn from now on lands on the fresh canvas.
+        cid = next; strokes = []; committedSids.clear(); live.clear();
+        renderCommitted(); hint.hidden = false; syncTools();
+        await api.fields.set('draw.canvas', next);
+        const arcId = `arc-${old}`.slice(0, 60);
+        if (!(await api.items.list('drawing')).some((d) => d.id === arcId || (d.body?.cid === old && d.body?.auto))) {
           const blob = await renderBlob(list);
           const f = await api.files.put(blob, { kind: 'drawing' });
-          await api.items.put('drawing', { f, w: EXPORT_W, h: EXPORT_H, cid, auto: true, ...span(list) }, { notice: null });
+          await api.items.put('drawing', { f, w: EXPORT_W, h: EXPORT_H, cid: old, auto: true, ...span(list) }, { id: arcId, notice: null });
         }
-        if (destroyed) return;
-        const c = `c-${newId()}`;
-        cid = c; mine = null; strokes = []; committedSids.clear(); live.clear();
-        renderCommitted(); hint.hidden = false; syncTools();
-        await api.fields.set('draw.canvas', c);
-        toast('Yesterday\'s canvas is saved in Photos');
+        if (!destroyed) toast('Yesterday\'s canvas is saved in Photos');
       } catch (e) { console.warn('archive', e); } finally { archiving = false; }
     }
 
@@ -655,6 +661,7 @@ export default {
       stop(touchTimer);
       sendTouch(false);
       renderTouch();
+      setTimeout(() => { if (!holding) dropStream(); }, 400); // mic off as soon as the hold ends
     }
     touchPad.addEventListener('pointerdown', holdStart);
     for (const ev of ['pointerup', 'pointercancel', 'lostpointercapture']) touchPad.addEventListener(ev, (e) => { if (e.pointerId === touchPointer) releaseTouch(); });
@@ -687,13 +694,13 @@ export default {
       touchAction.hidden = online;
       if (!online) {
         touchTitle.textContent = `${n} isn't in the app right now`;
-        touchSub.textContent = holding ? 'They\'ll feel it when they open Halfway.' : 'Touch works when you\'re both here.';
+        touchSub.textContent = holding ? `${partnerName()} will feel it on opening Halfway.` : 'Touch works when you\'re both here.';
       } else if (both) {
         touchTitle.textContent = 'You\'re both here';
         touchSub.textContent = `Your thumb and ${n}'s, on the same spot.`;
       } else if (holding) {
         touchTitle.textContent = `Waiting for ${n}`;
-        touchSub.textContent = `They'll see your ring. Keep holding.`;
+        touchSub.textContent = `${partnerName()} can see your ring. Keep holding.`;
       } else if (them) {
         touchTitle.textContent = `${n} is holding on`;
         touchSub.textContent = 'Put your thumb on the circle.';
@@ -769,7 +776,13 @@ export default {
     function paintMic() { micBtn.replaceChildren(icon('mic', 'sm'), micOn ? 'Voices on while holding' : 'Voices off'); micBtn.classList.toggle('on', micOn); }
     async function ensureStream() {
       if (!micOn || stream || !navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') return;
-      try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }); if (bothStart && !rec) startRec(); }
+      try {
+        const got = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+        // The permission prompt can outlast the hold, the tab or the setting: never keep a mic nobody asked for.
+        if (destroyed || !micOn || !holding || stream) { for (const t of got.getTracks()) t.stop(); return; }
+        stream = got;
+        if (bothStart && !rec) startRec();
+      }
       catch { micOn = false; paintMic(); toast('Microphone is off for Halfway. Turn it on in Settings to send voices.'); }
     }
     function dropStream() { if (rec) stopRec(); if (stream) { for (const t of stream.getTracks()) t.stop(); stream = null; } }

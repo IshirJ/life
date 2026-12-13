@@ -1,74 +1,79 @@
-/* Draw tab, design v2: the canvas is a sheet of paper; tools sit in one calm pill under it. */
-.draw-head { margin-bottom: 14px; }
-.draw-title { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.draw-pres { gap: 7px; white-space: nowrap; }
-.draw-pres .dot { width: 7px; height: 7px; }
-.draw-pres .dot.on { box-shadow: 0 0 0 3px var(--accent-soft); }
-.draw-seg { flex: none; width: 164px; }
-.draw-seg button { min-height: 36px; font-size: 14px; }
+/* Draw tab, design v3: the canvas is a sheet of paper; tools sit in one calm pill under it.
+   Spacing on the 4-pt scale, one 16px gutter, type 12/13/15/17/20/26/34, radius 12/18/24/999. */
+.draw-head { margin-bottom: 16px; align-items: center; }
+.draw-title { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.draw-pres { gap: 8px; white-space: nowrap; font: 500 13px/1.4 var(--sans); letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+.draw-pres > span:last-child { overflow: hidden; text-overflow: ellipsis; }
+.draw-pres .dot { width: 8px; height: 8px; }
+.draw-pres .dot.on { background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.draw-seg { flex: none; width: 176px; padding: 4px; gap: 4px; }
+/* 36px pill, 44px hit area: the tap target fills the whole track height */
+.draw-seg button { position: relative; min-height: 36px; padding: 0; font: 600 15px/1 var(--sans); white-space: nowrap; }
+.draw-seg button::after { content: ''; position: absolute; inset: -4px -2px; }
 
-.draw-body { display: flex; flex-direction: column; gap: 14px; }
+.draw-body { display: flex; flex-direction: column; gap: 16px; }
 .draw-stage-wrap { display: flex; justify-content: center; width: 100%; }
 .draw-stage {
-  position: relative; overflow: hidden; border-radius: 22px;
+  position: relative; overflow: hidden; border-radius: 24px;
   background: var(--raised); box-shadow: var(--shadow);
   touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
 }
 .draw-stage canvas { position: absolute; inset: 0; display: block; touch-action: none; }
 .draw-ink { cursor: crosshair; }
-.draw-hint { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; pointer-events: none; color: var(--faint); font: italic 400 26px/1.2 var(--serif); font-variation-settings: 'SOFT' 100, 'WONK' 1; padding: 0 24px; }
+.draw-hint { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; pointer-events: none; color: var(--muted); font: 400 20px/1.3 var(--sans); padding: 0 24px; overflow-wrap: anywhere; }
 .draw-stage.has-photo .draw-hint { color: #fff; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55); }
 
 /* the partner's cursor and "is drawing" label: the one highlighted thing on the paper */
-.draw-ring { position: absolute; left: 0; top: 0; width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--accent); box-shadow: 0 0 0 5px var(--accent-soft); pointer-events: none; opacity: 0; transition: opacity 400ms var(--ease); will-change: transform; }
+.draw-ring { position: absolute; left: 0; top: 0; width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--accent); box-shadow: 0 0 0 5px var(--accent-soft); pointer-events: none; opacity: 0; transition: opacity 360ms var(--ease); will-change: transform; }
 .draw-ring.on { opacity: 1; transition-duration: 120ms; }
-.draw-activity { position: absolute; left: 12px; top: 12px; pointer-events: none; opacity: 0; transform: translateY(-4px); transition: opacity 300ms var(--ease), transform 300ms var(--ease); background: var(--raised); border-color: transparent; box-shadow: var(--shadow); color: var(--accent); font-weight: 600; }
+.draw-activity { position: absolute; left: 12px; top: 12px; max-width: calc(100% - 24px); height: 32px; font-size: 13px; white-space: nowrap; overflow: hidden; pointer-events: none; opacity: 0; transform: translateY(-4px); transition: opacity 300ms var(--ease), transform 300ms var(--ease); background: var(--raised); border-color: transparent; box-shadow: var(--shadow); color: var(--accent); font-weight: 600; }
+.draw-activity > span:last-child { overflow: hidden; text-overflow: ellipsis; }
 .draw-activity.on { opacity: 1; transform: none; }
-.draw-activity-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.draw-activity-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
 
 /* ---------- tools ---------- */
-.draw-toolbar { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; max-width: 420px; margin: 0 auto; }
-.draw-palette { display: flex; align-items: center; padding: 3px 8px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; }
+.draw-toolbar { display: flex; flex-direction: column; align-items: stretch; gap: 8px; width: 100%; max-width: 420px; margin: 0 auto; }
+.draw-palette { display: flex; align-items: center; justify-content: space-between; padding: 3px 7px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; }
 .draw-swatches, .draw-widths { display: flex; align-items: center; }
-.draw-sep { width: 1px; height: 22px; background: var(--line-2); margin: 0 6px; flex: none; }
-.draw-swatch, .draw-tool { width: 44px; height: 44px; border: 0; padding: 0; background: transparent; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex: none; color: var(--muted); transition: transform 140ms var(--ease), color 140ms; }
+.draw-sep { width: 1px; height: 24px; background: var(--line-2); margin: 0 4px; flex: none; }
+.draw-swatch, .draw-tool { width: 44px; height: 44px; border: 0; padding: 0; background: transparent; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex: none; color: var(--muted); transition: transform 160ms var(--ease), color 160ms, background 160ms; }
 .draw-swatch:active, .draw-tool:active { transform: scale(0.9); }
 .draw-swatch span { width: 24px; height: 24px; border-radius: 50%; transition: transform 200ms var(--spring), box-shadow 160ms; }
 .draw-swatch span.pen-main { box-shadow: inset 0 0 0 1px var(--line-2); }
-.draw-swatch.on span { transform: scale(1.04); box-shadow: 0 0 0 3px var(--card), 0 0 0 5px var(--accent); }
+.draw-swatch.on span { box-shadow: 0 0 0 3px var(--card), 0 0 0 5px var(--accent); }
 .draw-swatch.on span.pen-main { box-shadow: inset 0 0 0 1px var(--line-2), 0 0 0 3px var(--card), 0 0 0 5px var(--accent); }
-.draw-width span { display: block; border-radius: 50%; background: var(--faint); transition: background 140ms, transform 200ms var(--spring); }
+.draw-width span { display: block; border-radius: 50%; background: var(--faint); transition: background 160ms, transform 200ms var(--spring); }
 .draw-width.on span { background: var(--text); transform: scale(1.1); }
-.draw-actions { display: flex; align-items: center; width: 100%; max-width: 340px; padding: 0 4px; }
+.draw-actions { display: flex; align-items: center; gap: 4px; width: 100%; padding: 0 8px; }
 .draw-tool.on { color: var(--text); background: var(--me-soft); }
 .draw-tool.draw-width.on { background: transparent; }
-.draw-tool:disabled { opacity: 0.32; pointer-events: none; }
+.draw-tool:disabled { opacity: 0.4; pointer-events: none; }
 
 /* landscape phones: paper on the left (clear of the dock), tools stacked beside it */
-.draw-body.side { flex-direction: row; align-items: flex-start; gap: 18px; }
+.draw-body.side { flex-direction: row; align-items: flex-start; gap: 16px; }
 .draw-body.side .draw-stage-wrap { width: auto; flex: none; }
 .draw-body.side .draw-toolbar { width: auto; max-width: none; margin: 0; align-items: flex-start; gap: 8px; }
-.draw-body.side .draw-palette { flex-direction: column; padding: 6px; border-radius: 28px; }
-.draw-body.side .draw-sep { width: 60%; height: 1px; margin: 2px 0; }
-.draw-body.side .draw-actions { display: grid; grid-template-columns: repeat(4, 44px); width: auto; padding: 0 7px; }
+.draw-body.side .draw-palette { flex-direction: column; padding: 4px; border-radius: 24px; }
+.draw-body.side .draw-sep { width: 24px; height: 1px; margin: 4px 0; }
+.draw-body.side .draw-actions { display: grid; grid-template-columns: repeat(4, 44px); gap: 0; width: auto; padding: 0 4px; }
 .draw-body.side .draw-actions .spacer { display: none; }
 
 /* ---------- touch: two soft clay blobs ---------- */
-.touch-body { display: flex; flex-direction: column; align-items: center; gap: 26px; padding-top: 3vh; }
-.touch-pad { position: relative; width: min(70vw, 290px); height: min(70vw, 290px); border: 0; background: transparent; padding: 0; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; display: flex; align-items: center; justify-content: center; color: var(--faint); transition: transform 360ms var(--spring); }
+.touch-body { display: flex; flex-direction: column; align-items: center; gap: 24px; padding-top: 16px; text-align: center; }
+.touch-pad { position: relative; width: min(70vw, 290px); height: min(70vw, 290px); border: 0; background: transparent; padding: 0; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; display: flex; align-items: center; justify-content: center; color: var(--muted); transition: transform 360ms var(--spring); }
 .touch-pad.held { transform: scale(0.97); }
 .touch-blob, .touch-ring::before, .touch-glow, .touch-core { will-change: transform; }
 .touch-blob { position: absolute; inset: 0; background: var(--card); border: 1px solid var(--line); border-radius: 44% 56% 41% 59% / 57% 44% 56% 43%; box-shadow: var(--shadow); animation: touch-turn 38s linear infinite; }
-.touch-ring { position: absolute; pointer-events: none; opacity: 0; transform: scale(0.6); transition: opacity 500ms var(--ease), transform 700ms var(--spring); z-index: 1; }
+.touch-ring { position: absolute; pointer-events: none; opacity: 0; transform: scale(0.6); transition: opacity 360ms var(--ease), transform 360ms var(--spring); z-index: 1; }
 .touch-ring::before { content: ''; position: absolute; inset: 0; }
 .touch-ring.them { inset: 9%; }
 .touch-ring.them::before { border: 2.5px solid var(--accent); border-radius: 58% 42% 54% 46% / 45% 57% 43% 55%; animation: touch-turn 22s linear infinite reverse; }
 .touch-ring.me { inset: 21%; }
 .touch-ring.me::before { border: 2.5px solid var(--text); border-radius: 42% 58% 47% 53% / 56% 43% 57% 44%; animation: touch-turn 17s linear infinite; }
 .touch-ring.on { opacity: 1; transform: none; }
-.touch-glow { position: absolute; inset: -8%; border-radius: 52% 48% 46% 54% / 50% 54% 46% 50%; background: var(--accent-soft); box-shadow: 0 0 60px 26px var(--accent-soft); pointer-events: none; opacity: 0; transform: scale(0.85); transition: opacity 900ms var(--ease), transform 1200ms var(--ease); }
+.touch-glow { position: absolute; inset: -8%; border-radius: 52% 48% 46% 54% / 50% 54% 46% 50%; background: var(--accent-soft); box-shadow: 0 0 60px 26px var(--accent-soft); pointer-events: none; opacity: 0; transform: scale(0.85); transition: opacity 360ms var(--ease), transform 360ms var(--ease); }
 .touch-pad.both .touch-glow { opacity: 1; transform: scale(1); animation: touch-breathe 3.2s ease-in-out 1s infinite; }
-.touch-core { position: relative; z-index: 2; width: 34%; height: 34%; border-radius: 50% 50% 46% 54% / 54% 48% 52% 46%; background: var(--raised); box-shadow: 0 1px 2px var(--line), 0 6px 16px -8px var(--line-2); display: flex; align-items: center; justify-content: center; transition: background 400ms var(--ease), color 400ms var(--ease), transform 400ms var(--spring); }
+.touch-core { position: relative; z-index: 2; width: 34%; height: 34%; border-radius: 50% 50% 46% 54% / 54% 48% 52% 46%; background: var(--raised); box-shadow: 0 1px 2px var(--line), 0 6px 16px -8px var(--line-2); display: flex; align-items: center; justify-content: center; transition: background 360ms var(--ease), color 360ms var(--ease), transform 360ms var(--spring); }
 .touch-core svg.i.lg { width: 34px; height: 34px; stroke-width: 1.5; }
 .touch-heart { display: none; }
 .touch-pad.held .touch-core { color: var(--text); }
@@ -78,22 +83,21 @@
 @keyframes touch-turn { to { transform: rotate(360deg); } }
 @keyframes touch-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
 @keyframes touch-beat { 0%, 60%, 100% { transform: scale(1); } 20% { transform: scale(1.08); } 40% { transform: scale(0.98); } }
-.touch-text { display: flex; flex-direction: column; align-items: center; gap: 6px; max-width: 320px; }
-.touch-title { font-size: 24px; }
-.touch-body.both .touch-title { font-size: 30px; }
-.touch-sub { margin: 0; font-size: 15px; }
-.touch-text .btn { margin-top: 10px; }
+.touch-text { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%; max-width: 326px; }
+.touch-title { font: 650 20px/1.3 var(--sans); letter-spacing: -0.015em; overflow-wrap: anywhere; text-wrap: balance; }
+.touch-sub { margin: 0; font: 400 15px/1.45 var(--sans); overflow-wrap: anywhere; }
+.touch-text .btn { margin-top: 8px; font-size: 15px; white-space: nowrap; }
 @media (orientation: landscape) and (max-height: 560px) {
-  .touch-body { flex-direction: row; justify-content: center; gap: 40px; padding-top: 0; }
+  .touch-body { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 16px 32px; padding-top: 0; text-align: left; }
   .touch-pad { width: min(58vh, 230px); height: min(58vh, 230px); }
   .touch-text { align-items: flex-start; }
   .touch-text .center, .touch-text.center, .touch-title, .touch-sub { text-align: left; }
 }
-.touch-body.both .touch-title { font: 400 44px/1.1 var(--script); color: var(--accent); }
+.touch-body.both .touch-title { font: 400 34px/1.3 var(--script); letter-spacing: 0; color: var(--accent); padding: 4px 12px 0; }
 
 /* ---------- holding together ---------- */
 .touch-body { position: relative; }
-.touch-pad.both { transform: scale(var(--grow, 1)); transition: transform 600ms var(--ease); }
+.touch-pad.both { transform: scale(var(--grow, 1)); transition: transform 360ms var(--ease); }
 .touch-pad.both .touch-glow { box-shadow: 0 0 calc(60px + 80px * var(--heat, 0)) calc(26px + 30px * var(--heat, 0)) var(--accent-soft); }
 .touch-fx { position: absolute; inset: 0; pointer-events: none; overflow: visible; z-index: 3; }
 .fx { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; transform: scale(var(--s, 1)); animation: fx-rise 2.4s var(--ease) forwards; }
@@ -101,13 +105,21 @@
 .fx-spark { background: color-mix(in srgb, var(--accent) 55%, #fff); clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%); }
 .fx-dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--accent); opacity: 0.7; }
 @keyframes fx-rise { 0% { opacity: 0; transform: translate(0, 0) scale(calc(var(--s, 1) * 0.3)) rotate(0); } 15% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx, 0), -180px) scale(var(--s, 1)) rotate(40deg); } }
-.touch-clock { font: 650 44px/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -0.03em; color: var(--accent); margin-bottom: 26px; position: relative; z-index: 4; animation: fade-in 300ms var(--ease); }
-.touch-best { text-align: center; margin: -8px 0 0; }
-.touch-mic { gap: 6px; }
-.touch-rec { display: inline-flex; align-items: center; gap: 6px; font: 600 13px/1 var(--sans); color: var(--accent); margin-top: 6px; }
+.touch-clock { font: 650 34px/1.2 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; color: var(--accent); margin-bottom: 8px; position: relative; z-index: 4; animation: fade-in 300ms var(--ease); }
+.touch-best { text-align: center; margin: -8px 0 0; max-width: 100%; text-wrap: balance; font: 400 13px/1.45 var(--sans); overflow-wrap: anywhere; }
+.touch-best:empty { display: none; }
+.touch-mic { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 16px; margin-top: -8px; font: 500 15px/1 var(--sans); color: var(--muted); white-space: nowrap; transition: background 160ms var(--ease), color 160ms var(--ease); }
+.touch-mic.on { background: var(--accent-soft); border-color: transparent; color: var(--accent); font-weight: 600; }
+.touch-rec { display: inline-flex; align-items: center; gap: 8px; font: 600 13px/1.4 var(--sans); color: var(--accent); margin-top: 4px; }
 .touch-rec i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: rec-blink 1s ease-in-out infinite; }
 @keyframes rec-blink { 50% { opacity: 0.25; } }
-.touch-listen { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; max-width: 380px; padding: 14px 16px; border-radius: 22px; background: var(--raised); border: 1px solid var(--line); }
+.touch-listen { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; max-width: 420px; min-height: 76px; padding: 16px; border-radius: 18px; background: var(--raised); border: 1px solid var(--line); text-align: left; }
+.touch-listen > div { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.touch-listen .meta { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.touch-listen .btn { flex: none; font-size: 15px; white-space: nowrap; }
 .touch-listen.fresh { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
-.touch-listen-t { font: 650 16px/1.25 var(--sans); }
-@media (prefers-reduced-motion: reduce) { .fx { display: none; } }
+.touch-listen-t { font: 650 17px/1.3 var(--sans); overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) {
+  .fx { display: none; }
+  .touch-blob, .touch-ring::before, .touch-rec i, .touch-pad.both .touch-glow, .touch-pad.both .touch-core { animation: none; }
+}

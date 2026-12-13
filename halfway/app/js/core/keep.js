@@ -47,21 +47,26 @@ export async function enable(label) {
   let prf = cred.getClientExtensionResults?.().prf?.results?.first;
   prf = prf ? new Uint8Array(prf) : (await assert(rawId)).prf; // Safari gives the PRF only on sign-in
   const rec = { id: await sha(rawId), tok: C.b64u(C.rand(32)), key: await keyFrom(prf) };
+  const old = await db.kvGet('keep');
+  await upload(rec, true);            // only "on" once the copy is really on the relay
   await db.kvSet('keep', rec);
-  await upload(rec);
+  if (old && old.id !== rec.id) post('/api/keep/del', { id: old.id, tok: old.tok }).catch(() => {});
 }
 
 let pending = null;
-async function upload(rec) {
+let dirty = false;
+async function upload(rec, strict = false) {
   rec ||= await db.kvGet('keep');
   if (!rec) return;
   const p = await sync.keepPayload();
-  if (!p) return;
+  if (!p) { if (strict) throw new Error('This phone was set up before Face ID sign-in existed. Ask me to re-add it once.'); return; }
   const w = await C.aesEncrypt(rec.key, C.utf8(JSON.stringify({ ...p, tok: rec.tok })), AAD(rec.id));
   await post('/api/keep/put', { id: rec.id, tok: rec.tok, blob: `${w.iv}.${w.ct}` });
 }
 /** Keep the copy current after key changes (new device, rotation). */
-sync.on('secrets', () => { clearTimeout(pending); pending = setTimeout(() => upload().catch((e) => console.warn('keep', e)), 1500); });
+const later = () => { clearTimeout(pending); pending = setTimeout(() => upload().then(() => { dirty = false; }).catch((e) => { dirty = true; console.warn('keep', e); }), 1500); };
+sync.on('secrets', later);
+sync.on('status', (st) => { if (st === 'online' && dirty) later(); });
 
 /** On a fresh install: Face ID, fetch, decrypt, become the saved device. */
 export async function restore() {

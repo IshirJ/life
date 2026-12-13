@@ -8,7 +8,8 @@ export const MAX_TRIES = 30;      // join attempts per invite before it burns
 const IP_JOIN_LIMIT = 10;          // join attempts per IP per hour
 const IP_CREATE_LIMIT = 5;         // new spaces per IP per hour
 const IP_INVITE_LIMIT = 20;        // invites per IP per hour
-const IP_KEEP_PUT_LIMIT = 60;      // Face ID sign-in copy updates per IP per hour
+const IP_KEEP_PUT_LIMIT = 30;      // Face ID sign-in copy updates per IP per hour
+const MAX_KEEP = 2000;              // Face ID sign-in copies stored in total
 const IP_KEEP_GET_LIMIT = 20;      // Face ID sign-in fetches per IP per hour
 const sha256hex = async (s) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map((x) => x.toString(16).padStart(2, '0')).join('');
 
@@ -62,7 +63,22 @@ export class Directory {
         const h = await sha256hex(b.tok);
         const cur = await this.ctx.storage.get(`k:${b.id}`);
         if (cur && cur.h !== h) return err(403, 'not yours');
+        if (!cur) {
+          // New records are capped overall so nobody can fill this object with junk.
+          const n = (await this.ctx.storage.get('kcount')) || 0;
+          if (n >= MAX_KEEP) return err(507, 'full');
+          await this.ctx.storage.put('kcount', n + 1);
+        }
         await this.ctx.storage.put(`k:${b.id}`, { h, blob: b.blob, at: now });
+        return json({ ok: true });
+      }
+      case '/keep-del': {
+        if (!(await this.limit('kp', b.ip, IP_KEEP_PUT_LIMIT))) return err(429, 'slow down');
+        const cur = await this.ctx.storage.get(`k:${b.id}`);
+        if (cur && cur.h === await sha256hex(b.tok)) {
+          await this.ctx.storage.delete(`k:${b.id}`);
+          await this.ctx.storage.put('kcount', Math.max(0, ((await this.ctx.storage.get('kcount')) || 1) - 1));
+        }
         return json({ ok: true });
       }
       case '/keep-get': {
@@ -81,13 +97,13 @@ export class Directory {
 
   async alarm() {
     const now = Date.now();
-    const all = await this.ctx.storage.list();
+    // Only invites and rate-limit counters expire; Face ID copies (k:) are never loaded here.
+    const inv = await this.ctx.storage.list({ prefix: 'i:' });
+    const rl = await this.ctx.storage.list({ prefix: 'rl:' });
     const dead = [];
-    for (const [k, v] of all) {
-      if (k.startsWith('i:') && v.exp < now) dead.push(k);
-      if (k.startsWith('rl:') && now - v.start > HOUR) dead.push(k);
-    }
-    if (dead.length) await this.ctx.storage.delete(dead);
-    if (all.size - dead.length > 0) await this.ctx.storage.setAlarm(now + HOUR);
+    for (const [k, v] of inv) if (v.exp < now) dead.push(k);
+    for (const [k, v] of rl) if (now - v.start > HOUR) dead.push(k);
+    for (let i = 0; i < dead.length; i += 128) await this.ctx.storage.delete(dead.slice(i, i + 128));
+    if (inv.size + rl.size - dead.length > 0) await this.ctx.storage.setAlarm(now + HOUR);
   }
 }
