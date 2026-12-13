@@ -135,7 +135,9 @@ export class Space {
     const pj = await this.ctx.storage.get(`pj:${b.target}`);
     if (!pj || pj.state !== 'pending') return err(404, 'no such request');
     if (Object.keys(m.members).length >= MAX_DEVICES) return err(409, 'device limit');
-    if (pj.person === 'B' && Object.values(m.members).some((x) => x.person === 'B')) return err(409, 'already paired');
+    // Only a first pairing is limited to one B. A replacement phone (restore) or a second device of hers is fine:
+    // her old, wiped phone is still listed as a member, and refusing here locked her out of her own space.
+    if (pj.type === 'partner' && pj.person === 'B' && Object.values(m.members).some((x) => x.person === 'B')) return err(409, 'already paired');
     m.members[b.target] = { ecdh: pj.ecdh, sig: pj.sig, person: pj.person, added: Date.now() };
     await this.saveMeta(m);
     pj.state = 'approved';

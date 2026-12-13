@@ -183,7 +183,13 @@ async function waitForApproval() {
   for (;;) {
     try {
       const r = await sync.pollJoin();
-      if (r.state === 'approved') { const prof = await sync.field(`profile.${sync.me()}`); if (!prof) return profileForm('join'); return start(); }
+      if (r.state === 'approved') {
+        // A replacement phone gets its profile back with the history: give it a moment before asking again.
+        let prof = await sync.field(`profile.${sync.me()}`);
+        for (let i = 0; !prof && i < 20; i++) { await new Promise((ok) => setTimeout(ok, 750)); prof = await sync.field(`profile.${sync.me()}`); }
+        if (!prof) return profileForm('join');
+        return start();
+      }
       if (r.state === 'denied' || r.state === 'none') { toast('The code was refused. Ask for a new one.', { error: true }); return welcome(); }
     } catch (e) { if (/verified|mismatch/.test(e.message)) { toast(e.message, { error: true }); await db.kvDel('joining'); return welcome(); } }
     await new Promise((r) => setTimeout(r, 3000));
@@ -200,8 +206,7 @@ async function safetyScreen() {
     el('div.card.raised', {}, el('div.words', {}, words.map((w, i) => el('div.word', {}, el('span.word-n', { text: String(i + 1) }), el('span.word-t', { text: w }))))),
     el('button.btn.primary.block', { onclick: async () => { await sync.markVerified(); haptic(); shell(); } }, 'They match'),
     el('button.btn.block.danger', { onclick: () => sheet('The words don\'t match', (close) => el('div.stack',
-      el('p.muted', { text: 'Don\'t use this space. Someone may have tampered with the pairing. Reset this phone and pair again with a new code, ideally on a different network.' }),
-      el('button.btn.block.danger', { onclick: resetDevice }, 'Reset this phone'),
+      el('p.muted', { text: `Don't send anything private until you've sorted it out. Check you both have the newest version (close and reopen Halfway), then compare again. Nothing is deleted.` }),
       el('button.btn.block.ghost', { onclick: close }, 'Back'))) }, 'They don\'t match'),
     el('button.btn.ghost.block', { onclick: shell }, 'Later')));
 }
