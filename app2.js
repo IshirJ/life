@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=270';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=271';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -13509,19 +13509,20 @@ offPill();
 /* ===================== Dec 16: confirmed meetings from Gmail ===================== */
 /* Added once per meeting, in this device's own time zone. Fixed ids, so two devices never make a copy each,
    and a meeting you delete is not added back. */
+/* moved or put on hold: taken off the calendar */
+const GM_DROP=['gm-o9-manes-1216','gm-att-vanbuskirk-1218'];
 const GM_MEET=[
-  {k:'gm-o9-manes-1216',title:'Ryan Manes · o9 Solutions',s:'2026-12-16T21:30:00Z',e:'2026-12-16T22:00:00Z',with:'Ryan Manes',
-   notes:'Introduction meeting you booked through his Google Calendar appointment page (Dec 16, 4:30–5:00 PM ET). The join link is in the Google Calendar invite.'},
-  {k:'gm-att-vanbuskirk-1218',title:'Jennifer Van Buskirk · AT&T',s:'2026-12-18T20:35:00Z',e:'2026-12-18T21:00:00Z',with:'Jennifer Van Buskirk',
-   notes:'Teams call (Dec 18, 2:35–3:00 PM CT), set up by her assistant Rachel Najera.\nJoin: https://teams.microsoft.com/meet/2994249438628479?p=uGksgIi2oMIrFAkQdS'},
+  {k:'gm-o9-manes-1217',title:'Ryan Manes · o9 Solutions',s:'2026-12-17T14:00:00Z',e:'2026-12-17T14:30:00Z',with:'Ryan Manes',
+   notes:'Introduction meeting, moved from Dec 16 (Thu Dec 17, 9:00–9:30 AM ET). Booked through his Google Calendar appointment page; the join link is in the invite.'},
   {k:'gm-alix-grover-1219',title:'Text Vikas Grover · AlixPartners',s:'2026-12-19T15:00:00Z',e:'2026-12-19T15:30:00Z',with:'Vikas Grover',
    notes:'He asked you to text him around 10 AM ET on Saturday to connect: +1 (202) 704-5295.'}
 ];
 function gmLocal(iso){const d=new Date(iso),p=n=>String(n).padStart(2,'0');return{date:`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`,time:`${p(d.getHours())}:${p(d.getMinutes())}`}}
 function gmImport(){try{if(!LOADED||isLocked()||FROZEN||!db||!Array.isArray(db.entries))return;
   const done=new Set(meta.gmDone||[]);let n=0;
+  for(const id of GM_DROP){done.add(id);const i=db.entries.findIndex(x=>x.id===id&&x.type==='meeting');if(i>=0){db.entries.splice(i,1);n++}}
   for(const m of GM_MEET){if(done.has(m.k))continue;done.add(m.k);
-    if(db.entries.some(x=>x.id===m.k))continue;
+    if(db.entries.some(x=>x.id===m.k)||(db.tomb&&db.tomb[m.k]))continue;
     if(Date.parse(m.e)<Date.now())continue;
     const a=gmLocal(m.s),b=gmLocal(m.e);
     db.entries.push({id:m.k,type:'meeting',title:m.title,date:a.date,time:a.time,end:b.date===a.date?b.time:'',with:m.with,notes:m.notes,created:Date.now()});n++}
