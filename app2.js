@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=271';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=272';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -13514,6 +13514,8 @@ const GM_DROP=['gm-o9-manes-1216','gm-att-vanbuskirk-1218'];
 const GM_MEET=[
   {k:'gm-o9-manes-1217',title:'Ryan Manes · o9 Solutions',s:'2026-12-17T14:00:00Z',e:'2026-12-17T14:30:00Z',with:'Ryan Manes',
    notes:'Introduction meeting, moved from Dec 16 (Thu Dec 17, 9:00–9:30 AM ET). Booked through his Google Calendar appointment page; the join link is in the invite.'},
+  {k:'gm-delta-buczkowski-1222',title:'Pete Buczkowski · Delta',s:'2026-12-22T17:30:00Z',e:'2026-12-22T18:00:00Z',with:'Pete Buczkowski',
+   notes:'Call with Pete Buczkowski (Delta), Tue Dec 22, 12:30 PM ET. His Teams invite has not arrived yet; check for it before the call.'},
   {k:'gm-alix-grover-1219',title:'Text Vikas Grover · AlixPartners',s:'2026-12-19T15:00:00Z',e:'2026-12-19T15:30:00Z',with:'Vikas Grover',
    notes:'He asked you to text him around 10 AM ET on Saturday to connect: +1 (202) 704-5295.'}
 ];
@@ -13521,6 +13523,9 @@ function gmLocal(iso){const d=new Date(iso),p=n=>String(n).padStart(2,'0');retur
 function gmImport(){try{if(!LOADED||isLocked()||FROZEN||!db||!Array.isArray(db.entries))return;
   const done=new Set(meta.gmDone||[]);let n=0;
   for(const id of GM_DROP){done.add(id);const i=db.entries.findIndex(x=>x.id===id&&x.type==='meeting');if(i>=0){db.entries.splice(i,1);n++}}
+  /* the semester is over: classes added before Dec 18 2026 are removed once; classes you add later stay */
+  if(!meta.classesCleared1218){const cut=Date.parse('2026-12-18T07:00:00Z'),before=db.entries.length;
+    db.entries=db.entries.filter(x=>!(x.type==='class'&&(x.created||0)<cut));n+=before-db.entries.length;meta.classesCleared1218=1}
   for(const m of GM_MEET){if(done.has(m.k))continue;done.add(m.k);
     if(db.entries.some(x=>x.id===m.k)||(db.tomb&&db.tomb[m.k]))continue;
     if(Date.parse(m.e)<Date.now())continue;
