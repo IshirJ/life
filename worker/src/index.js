@@ -11,7 +11,7 @@ import {
 import { isValidTz, parseYmd } from './tz.js';
 import { searchFood } from './food.js';
 import { SyncHub } from './hub.js';
-import { getImages, imageUsed, getBus, getBusStops, aiFood, aiTest, aiStt, jarvisAsk, postReel, listReels, deleteReels, ingestJobs, listJobs, logScreen, getScreen } from './extras.js';
+import { getImages, imageUsed, getBus, getBusStops, aiFood, aiMenu, aiTest, aiStt, jarvisAsk, postReel, listReels, deleteReels, ingestJobs, listJobs, logScreen, getScreen } from './extras.js';
 
 const MIN = 60 * 1000;
 const DUE_WINDOW = 30 * MIN;
@@ -649,6 +649,8 @@ async function route(request, env, url) {
       return aiStt(request, await config(), env);
     case 'POST /ai/test':
       return aiTest(await config());
+    case 'POST /ai/menu':
+      return aiMenu(request, await config(), env);
     case 'POST /ai/food':
       return aiFood(request, await config(), env);
     case 'POST /reels':

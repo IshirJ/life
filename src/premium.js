@@ -157,7 +157,7 @@ try{document.fonts&&document.fonts.ready.then(()=>masonry())}catch(e){}
   for(let i=0;i<2;i++){const d=addDays(i);if(d<J.start)continue;const x=jDay(d),wd=(new Date(d+'T12:00').getDay()+6)%7;
     const busy=m=>dayItems(d).some(e=>{const cl=e.type==='class'||e.type==='ext';const s=toMin(cl?e.start:e.time);if(s==null)return false;let en=cl?toMin(e.end):s+60;if(en==null||en<=s)en=s+60;return m>=s-5&&m<=en})
     /* meals: skipped on the server if MacroFactor (via Apple Health) already shows enough */
-    if(x.eaten<150)add(`nu:bf:${d}`,atMin(d,10*60+30),'Breakfast logged?','Log it in MacroFactor — protein early makes 180 g easy.',{kcalBelow:150});
+    if(x.eaten<150)add(`nu:bf:${d}`,atMin(d,10*60+30),'Breakfast logged?','Log it in MacroFactor — protein early makes your goal easy.',{kcalBelow:150});
     if(x.eaten<600)add(`nu:ln:${d}`,atMin(d,14*60),'Lunch check','Nothing much logged yet. Log lunch so the day’s numbers stay honest.',{kcalBelow:600});
     if(x.eaten<1400)add(`nu:dn:${d}`,atMin(d,20*60+15),'Close the day','Log dinner in MacroFactor. A logged day is a day that counts.',{kcalBelow:1400});
     if(x.prot<J.protein*.65)add(`nu:pr:${d}`,atMin(d,18*60+30),`Protein check · goal ${J.protein} g`,'Under two-thirds of your goal so far.',{proteinBelow:Math.round(J.protein*.65)});

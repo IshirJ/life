@@ -1860,7 +1860,7 @@ function activityView(){
 /* ===================== notebooks (loaded only when you open them) ===================== */
 let NOTES_P=null;
 function loadNotes(){if(window.NOTES)return Promise.resolve(window.NOTES);if(NOTES_P)return NOTES_P;
-  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=272';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
+  const add=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v=273';s.onload=res;s.onerror=()=>rej(new Error('Couldn’t load '+src));document.head.appendChild(s)});
   NOTES_P=add('pf.js').then(()=>add('notes.js')).then(()=>window.NOTES).catch(e=>{NOTES_P=null;throw e});return NOTES_P}
 async function openNotebooks(id){try{if(!wrap.hidden)closeSheet();const N=await loadNotes();N.open(id)}catch(e){toast('Notebooks need one online open first: '+e.message)}}
 async function notebookStrip(){
@@ -6153,23 +6153,7 @@ if(!P.bus)P.bus='<rect x="4" y="4" width="16" height="14" rx="3"/><path d="M4 11
 :root[data-theme="light"] .rh-bar,:root[data-theme="light"] .rc-row>i,:root[data-theme="light"] .cw-b{background:rgb(0 0 0 / .07)}
 </style>`);
 
-/* ===================== Nov 2: Fall 2026 grades, filled from Canvas + each syllabus (runs once per account) =====================
-   Each class gets its syllabus categories, weights and letter scale. Rules: a blank, "-" or "EX" score is never counted;
-   an explicit 0 is. Work that is due later shows under "Coming up · not counted". Lowest-two quizzes / lowest participation
-   are dropped where the syllabus says so. If a class isn't in your schedule yet, it is added (no meeting times) so it shows here. */
-const GRADES_F26=[{"k":"risk","re":"4644|\\brisk","title":"ISE 4644 Risk Analysis","scale":[["A",93,4],["A-",90,3.7],["B+",88,3.3],["B",83,3],["B-",80,2.7],["C+",78,2.3],["C",73,2],["C-",70,1.7],["D+",68,1.3],["D",63,1],["D-",60,0.7],["F",0,0]],"cats":[{"id":"c26risk-ex","name":"Exams","w":30},{"id":"c26risk-deb","name":"Debates","w":25},{"id":"c26risk-proj","name":"Project","w":30},{"id":"c26risk-att","name":"Attendance","w":15}],"items":[{"name":"Exam 1","cat":"c26risk-ex","score":96,"max":100,"date":"","exam":true,"id":"g26risk-1"},{"name":"Exam 2","cat":"c26risk-ex","score":"","max":100,"date":"","exam":true,"id":"g26risk-2"},{"name":"Exam 3","cat":"c26risk-ex","score":"","max":100,"date":"","exam":true,"id":"g26risk-3"},{"name":"Attendance so far (Canvas total)","cat":"c26risk-att","score":8,"max":11,"date":"","note":"Canvas counts 11 sessions","id":"g26risk-4"},{"name":"Attendance A1","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"present · in the total above","id":"g26risk-5"},{"name":"Attendance A2","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"present · in the total above","id":"g26risk-6"},{"name":"Attendance A3","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"absent · in the total above","id":"g26risk-7"},{"name":"Attendance A4","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"not marked · in the total above","id":"g26risk-8"},{"name":"Attendance A5","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"present · in the total above","id":"g26risk-9"},{"name":"Attendance A6","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"absent · in the total above","id":"g26risk-10"},{"name":"Attendance A7","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"present · in the total above","id":"g26risk-11"},{"name":"Attendance A8","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"present · in the total above","id":"g26risk-12"},{"name":"Attendance A9","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"absent · in the total above","id":"g26risk-13"},{"name":"Attendance A10","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"absent · in the total above","id":"g26risk-14"},{"name":"Attendance A11","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"absent · in the total above","id":"g26risk-15"},{"name":"Attendance A12","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"present · in the total above","id":"g26risk-16"},{"name":"Attendance A13","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"present · in the total above","id":"g26risk-17"},{"name":"Attendance A14","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"absent · in the total above","id":"g26risk-18"},{"name":"Attendance A15","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"absent · in the total above","id":"g26risk-19"},{"name":"Attendance A16","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"not marked · in the total above","id":"g26risk-20"},{"name":"Attendance A17","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"not marked · in the total above","id":"g26risk-21"},{"name":"Attendance A18","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"absent · in the total above","id":"g26risk-22"},{"name":"Attendance A19","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"present · in the total above","id":"g26risk-23"},{"name":"Attendance A20","cat":"c26risk-att","score":"","max":1,"date":"","wait":true,"note":"absent · in the total above","id":"g26risk-24"}]},{"k":"geog","re":"1014|world reg|geog","title":"GEOG 1014 World Regions","scale":[["A",89.5,4],["B",79.7,3],["C",70.15,2],["D",60,1],["F",0,0]],"cats":[{"id":"c26geog-ex","name":"Exams","w":61.5},{"id":"c26geog-qz","name":"Quizzes","w":29.2},{"id":"c26geog-dis","name":"Discussions","w":9.3}],"items":[{"name":"Module 1 Starter Quiz","cat":"c26geog-qz","score":10,"max":10,"date":"2026-09-11","id":"g26geog-1"},{"name":"Discussion: People + Place – North America","cat":"c26geog-dis","score":10,"max":10,"date":"2026-09-18","id":"g26geog-2"},{"name":"Module 3 – Tourism Changes in the Americas","cat":"c26geog-qz","score":20,"max":20,"date":"2026-09-25","id":"g26geog-3"},{"name":"Americas Google Earth Activity","cat":"c26geog-qz","score":48,"max":50,"date":"2026-10-02","id":"g26geog-4"},{"name":"Exam 1 – Americas & Caribbean","cat":"c26geog-ex","score":50,"max":50,"date":"2026-10-09","exam":true,"id":"g26geog-5"},{"name":"Discussion: Scotland vs. Budapest","cat":"c26geog-dis","score":10,"max":10,"date":"2026-10-23","id":"g26geog-6"},{"name":"Reading Quiz — Place Promotion & Branding","cat":"c26geog-qz","score":15,"max":15,"date":"2026-10-30","id":"g26geog-7"},{"name":"Exam 2: Europe & Russia (Ch.2–3)","cat":"c26geog-ex","score":58,"max":60,"date":"2026-11-13","exam":true,"id":"g26geog-8"},{"name":"Discussion: China and Africa","cat":"c26geog-dis","score":"","max":10,"date":"2026-12-04","id":"g26geog-9"},{"name":"World Regions Final Exam","cat":"c26geog-ex","score":90,"max":90,"date":"2026-12-15","exam":true,"id":"g26geog-10"}]},{"k":"pm","re":"4005|project manage","title":"ISE 4005 Project Mgmt & System Design","scale":[["A",94,4],["A-",90,3.7],["B+",87,3.3],["B",84,3],["B-",80,2.7],["C+",77,2.3],["C",74,2],["C-",70,1.7],["D+",67,1.3],["D",64,1],["D-",60,0.7],["F",0,0]],"cats":[{"id":"c26pm-ch","name":"Charter","w":8},{"id":"c26pm-team","name":"Team","w":12},{"id":"c26pm-ind","name":"Individual","w":10},{"id":"c26pm-pres","name":"Prototype pres.","w":10},{"id":"c26pm-rep","name":"Written report","w":10},{"id":"c26pm-pdr","name":"Design review","w":10},{"id":"c26pm-prof","name":"Professionalism","w":10},{"id":"c26pm-cli","name":"Client review","w":10},{"id":"c26pm-adv","name":"Advisor review","w":10},{"id":"c26pm-contrib","name":"Contributions","w":10}],"items":[{"name":"Team Meeting Minutes","cat":"c26pm-team","score":10,"max":10,"date":"2026-08-31","id":"g26pm-1"},{"name":"9/2 In Class Activity","cat":"c26pm-team","score":2,"max":2,"date":"2026-09-02","id":"g26pm-2"},{"name":"Development Approach","cat":"c26pm-team","score":15,"max":15,"date":"2026-09-11","id":"g26pm-3"},{"name":"Team Contract","cat":"c26pm-team","score":15,"max":15,"date":"2026-09-11","id":"g26pm-4"},{"name":"Agile PM In Class Exercise","cat":"c26pm-team","score":3,"max":3,"date":"2026-09-18","id":"g26pm-5"},{"name":"Sept 28 In Class Team Discussion notes","cat":"c26pm-team","score":0,"max":3,"date":"2026-09-28","id":"g26pm-6"},{"name":"Advisor Meeting Log part 1","cat":"c26pm-team","score":3,"max":3,"date":"2026-10-02","id":"g26pm-7"},{"name":"Travel Budgeting","cat":"c26pm-team","score":5,"max":5,"date":"2026-10-02","id":"g26pm-8"},{"name":"Back to School Selfie","cat":"c26pm-ind","score":2,"max":2,"date":"2026-08-24","id":"g26pm-9"},{"name":"Project Preferences","cat":"c26pm-ind","score":5,"max":5,"date":"2026-08-27","id":"g26pm-10"},{"name":"Asset Map","cat":"c26pm-ind","score":10,"max":10,"date":"2026-08-31","id":"g26pm-11"},{"name":"Attendance 8/31","cat":"c26pm-ind","score":2,"max":2,"date":"2026-08-31","id":"g26pm-12"},{"name":"Team Meeting Time","cat":"c26pm-ind","score":2,"max":2,"date":"2026-08-31","id":"g26pm-13"},{"name":"Agile PM Reading","cat":"c26pm-ind","score":10,"max":10,"date":"2026-09-14","id":"g26pm-14"},{"name":"Agile PM Reading Quiz","cat":"c26pm-ind","score":12,"max":12,"date":"2026-09-14","id":"g26pm-15"},{"name":"Professionalism questions","cat":"c26pm-ind","score":1,"max":1,"date":"2026-09-15","id":"g26pm-16"},{"name":"Attendance 10/5","cat":"c26pm-ind","score":2,"max":2,"date":"2026-10-05","id":"g26pm-17"},{"name":"Requirements and Constraints – In Class","cat":"c26pm-ind","score":2,"max":2,"date":"2026-10-07","id":"g26pm-18"},{"name":"Participation 10/12","cat":"c26pm-ind","score":0,"max":2,"date":"2026-10-12","note":"missing","id":"g26pm-19"},{"name":"Attendance 10/21","cat":"c26pm-ind","score":0,"max":2,"date":"2026-10-21","id":"g26pm-20"},{"name":"Strengths Assessment","cat":"c26pm-ind","score":"","max":6,"date":"2026-10-05","id":"g26pm-21"},{"name":"Societal Factors – In Class","cat":"c26pm-ind","score":"","max":4,"date":"2026-10-07","id":"g26pm-22"},{"name":"Presentation Review Quiz","cat":"c26pm-ind","score":"","max":5,"date":"2026-10-16","id":"g26pm-23"},{"name":"Peer Evaluations (CATME) – Midterm","cat":"c26pm-ind","score":"","max":5,"date":"2026-10-19","id":"g26pm-24"},{"name":"GTA Charter Check in","cat":"c26pm-ch","score":10,"max":10,"date":"2026-10-20","id":"g26pm-25"},{"name":"Project Charter","cat":"c26pm-ch","score":"","max":100,"date":"2026-10-26","note":"turned in late","id":"g26pm-26"},{"name":"Concept generation and decision criteria","cat":"c26pm-team","score":"","max":40,"date":"2026-11-06","id":"g26pm-27"},{"name":"Midterm Presentation","cat":"c26pm-team","score":"","max":40,"date":"2026-11-13","id":"g26pm-28"},{"name":"End of Fall Advisor Meeting Log","cat":"c26pm-team","score":"","max":5,"date":"2026-11-20","id":"g26pm-29"},{"name":"Presentation Attendance – Midterm","cat":"c26pm-ind","score":"","max":30,"date":"2026-11-20","id":"g26pm-30"},{"name":"Proposal and Prototype Presentation","cat":"c26pm-pres","score":"","max":100,"date":"2026-12-01","id":"g26pm-31"},{"name":"End of Fall Meeting Minutes","cat":"c26pm-team","score":"","max":5,"date":"2026-12-04","id":"g26pm-32"},{"name":"Final Peer Evaluations (CATME)","cat":"c26pm-ind","score":"","max":5,"date":"2026-12-09","id":"g26pm-33"},{"name":"End of Fall Contribution Log","cat":"c26pm-contrib","score":"","max":40,"date":"2026-12-09","id":"g26pm-34"},{"name":"Prototype Design Review (client)","cat":"c26pm-pdr","score":"","max":100,"date":"2026-12-09","id":"g26pm-35"},{"name":"Written Report","cat":"c26pm-rep","score":"","max":100,"date":"2026-12-09","id":"g26pm-36"},{"name":"Advisor Review/Feedback","cat":"c26pm-adv","score":"","max":100,"date":"2026-12-18","id":"g26pm-37"},{"name":"Client Review/Feedback","cat":"c26pm-cli","score":"","max":100,"date":"2026-12-18","id":"g26pm-38"},{"name":"Professionalism","cat":"c26pm-prof","score":"","max":100,"date":"2026-12-18","id":"g26pm-39"}]},{"k":"hnfe","re":"2544|functional food|hnfe","title":"HNFE 2544 Functional Foods for Health","scale":null,"cats":[{"id":"c26hnfe-ex","name":"Exams","w":29.4},{"id":"c26hnfe-qz","name":"Quizzes","w":35.3,"drop":2},{"id":"c26hnfe-cp","name":"Participation","w":11.8,"drop":1},{"id":"c26hnfe-hw","name":"Homework","w":23.5}],"items":[{"name":"Quiz 1","cat":"c26hnfe-qz","score":30,"max":30,"date":"2026-09-02","id":"g26hnfe-1"},{"name":"Quiz 2","cat":"c26hnfe-qz","score":27,"max":30,"date":"2026-09-06","id":"g26hnfe-2"},{"name":"Quiz 3","cat":"c26hnfe-qz","score":30,"max":30,"date":"2026-09-13","id":"g26hnfe-3"},{"name":"Quiz 4","cat":"c26hnfe-qz","score":30,"max":30,"date":"2026-09-20","id":"g26hnfe-4"},{"name":"Homework 1","cat":"c26hnfe-hw","score":60,"max":60,"date":"2026-09-21","id":"g26hnfe-5"},{"name":"Quiz 5","cat":"c26hnfe-qz","score":30,"max":30,"date":"2026-09-27","id":"g26hnfe-6"},{"name":"Exam 1","cat":"c26hnfe-ex","score":98,"max":100,"date":"2026-10-02","exam":true,"id":"g26hnfe-7"},{"name":"CP1: Current Trends in Functional Foods","cat":"c26hnfe-cp","score":20,"max":20,"date":"2026-10-07","id":"g26hnfe-8"},{"name":"CP2: Sources of Information","cat":"c26hnfe-cp","score":20,"max":20,"date":"2026-10-07","id":"g26hnfe-9"},{"name":"Quiz 6","cat":"c26hnfe-qz","score":30,"max":30,"date":"2026-10-07","id":"g26hnfe-10"},{"name":"Quiz 7","cat":"c26hnfe-qz","score":30,"max":30,"date":"2026-10-11","id":"g26hnfe-11"},{"name":"CP3: Sources of Information on Protein","cat":"c26hnfe-cp","score":"","max":20,"date":"2026-10-18","id":"g26hnfe-12"},{"name":"Quiz 8","cat":"c26hnfe-qz","score":30,"max":30,"date":"2026-10-18","id":"g26hnfe-13"},{"name":"Homework 2","cat":"c26hnfe-hw","score":60,"max":60,"date":"2026-10-19","id":"g26hnfe-14"},{"name":"Quiz 9","cat":"c26hnfe-qz","score":30,"max":30,"date":"2026-10-25","id":"g26hnfe-15"},{"name":"CP4: Discussion on probiotics","cat":"c26hnfe-cp","score":"","max":20,"date":"2026-10-28","id":"g26hnfe-16"},{"name":"Quiz 10","cat":"c26hnfe-qz","score":"","max":30,"date":"2026-11-04","id":"g26hnfe-17"},{"name":"Quiz 11","cat":"c26hnfe-qz","score":"","max":30,"date":"2026-11-08","id":"g26hnfe-18"},{"name":"Homework 3","cat":"c26hnfe-hw","score":"","max":60,"date":"2026-11-17","id":"g26hnfe-19"},{"name":"Exam 2","cat":"c26hnfe-ex","score":"","max":100,"date":"","exam":true,"id":"g26hnfe-20"},{"name":"Final Exam","cat":"c26hnfe-ex","score":"","max":100,"date":"","exam":true,"id":"g26hnfe-21"}]},{"k":"careers","re":"2044|careers","title":"ISE 2044 Careers in ISE","scale":null,"cats":[{"id":"c26careers-dis","name":"Discussions","w":18},{"id":"c26careers-alum","name":"Alumni interview","w":22},{"id":"c26careers-prog","name":"Book progress","w":7.5},{"id":"c26careers-book","name":"Book reflection","w":17.5},{"id":"c26careers-plan","name":"Career plan","w":17},{"id":"c26careers-att","name":"Attendance","w":18}],"items":[{"name":"Discussion #1 (Gabe Kafity)","cat":"c26careers-dis","score":20,"max":20,"date":"2026-09-08","id":"g26careers-1"},{"name":"Discussion #2 (Olivia Ferrare)","cat":"c26careers-dis","score":19,"max":20,"date":"2026-09-15","id":"g26careers-2"},{"name":"Discussion #3 (Lauren Carpenito)","cat":"c26careers-dis","score":20,"max":20,"date":"2026-09-22","id":"g26careers-3"},{"name":"Discussion #4 (Marty Muscatello)","cat":"c26careers-dis","score":20,"max":20,"date":"2026-09-29","id":"g26careers-4"},{"name":"Discussion #5 (Ian Rehmert)","cat":"c26careers-dis","score":"","max":20,"date":"2026-10-06","wait":true,"note":"shows 0 but isn’t in Canvas’s total","id":"g26careers-5"},{"name":"Discussion #6 (Sydney Weeks)","cat":"c26careers-dis","score":20,"max":20,"date":"2026-10-13","id":"g26careers-6"},{"name":"Progress Report on Book Reflection","cat":"c26careers-prog","score":"","max":75,"date":"2026-10-16","id":"g26careers-7"},{"name":"Discussion #7 (Rebecca Ovelgoenner)","cat":"c26careers-dis","score":"","max":20,"date":"2026-10-20","wait":true,"note":"shows 0 but isn’t in Canvas’s total","id":"g26careers-8"},{"name":"Discussion #8 (Mary Hill)","cat":"c26careers-dis","score":"","max":20,"date":"2026-10-27","id":"g26careers-9"},{"name":"Attendance","cat":"c26careers-att","score":180,"max":180,"date":"","id":"g26careers-10"},{"name":"Discussion #9","cat":"c26careers-dis","score":"","max":20,"date":"","id":"g26careers-11"},{"name":"Final Book Reflection","cat":"c26careers-book","score":"","max":100,"date":"2026-11-20","id":"g26careers-12"},{"name":"Alumni Interview Summary","cat":"c26careers-alum","score":"","max":100,"date":"","id":"g26careers-13"},{"name":"Career Plan","cat":"c26careers-plan","score":"","max":100,"date":"","id":"g26careers-14"}]},{"k":"opt","re":"3434|applied opt|optimization","title":"ISE 3434 Applied Optimization","scale":null,"cats":[{"id":"c26opt-qz","name":"Quizzes","w":10},{"id":"c26opt-ic","name":"In-class","w":10},{"id":"c26opt-proj","name":"Term project","w":30},{"id":"c26opt-as","name":"Assignments","w":50}],"items":[{"name":"In-Class 1","cat":"c26opt-ic","score":100,"max":100,"date":"2026-08-28","id":"g26opt-1"},{"name":"In-class 2","cat":"c26opt-ic","score":100,"max":100,"date":"2026-09-02","id":"g26opt-2"},{"name":"Quiz 1","cat":"c26opt-qz","score":100,"max":100,"date":"2026-09-04","id":"g26opt-3"},{"name":"In-class 3","cat":"c26opt-ic","score":100,"max":100,"date":"2026-09-11","id":"g26opt-4"},{"name":"In-Class 4","cat":"c26opt-ic","score":100,"max":100,"date":"2026-09-16","id":"g26opt-5"},{"name":"Assignment 1","cat":"c26opt-as","score":90,"max":100,"date":"2026-09-17","id":"g26opt-6"},{"name":"Quiz 2","cat":"c26opt-qz","score":100,"max":100,"date":"2026-09-24","id":"g26opt-7"},{"name":"In-Class 5","cat":"c26opt-ic","score":"","max":100,"date":"2026-09-28","note":"marked missing, no score","id":"g26opt-8"},{"name":"In-Class 6","cat":"c26opt-ic","score":"","max":100,"date":"2026-10-02","ex":true,"id":"g26opt-9"},{"name":"Assignment 2","cat":"c26opt-as","score":100,"max":100,"date":"2026-10-04","id":"g26opt-10"},{"name":"Quiz 3","cat":"c26opt-qz","score":100,"max":100,"date":"2026-10-08","id":"g26opt-11"},{"name":"In-Class 7","cat":"c26opt-ic","score":"","max":100,"date":"2026-10-16","note":"marked missing, no score","id":"g26opt-12"},{"name":"Assignment 3","cat":"c26opt-as","score":"","max":100,"date":"2026-10-20","id":"g26opt-13"},{"name":"In-class 8","cat":"c26opt-ic","score":"","max":100,"date":"2026-10-23","note":"marked missing, no score","id":"g26opt-14"},{"name":"Quiz 4","cat":"c26opt-qz","score":100,"max":100,"date":"2026-10-25","id":"g26opt-15"},{"name":"In-Class 9","cat":"c26opt-ic","score":100,"max":100,"date":"2026-10-30","id":"g26opt-16"},{"name":"Assignment 4","cat":"c26opt-as","score":"","max":100,"date":"2026-11-05","id":"g26opt-17"},{"name":"Assignment 5","cat":"c26opt-as","score":"","max":100,"date":"","id":"g26opt-18"},{"name":"Term Project","cat":"c26opt-proj","score":"","max":100,"date":"","id":"g26opt-19"}]}];
-function seedGradesF26(){
-  try{if(typeof isLocked==='function'&&isLocked())return;if(!db||!Array.isArray(db.entries))return;
-    const S=db.settings.seeds=db.settings.seeds||{};if(S.gradesF26b)return;
-    /* a meeting is never a course: drop any grades that landed on one (v1 matched "Senior design team meeting") */
-    for(const c of of('class'))if(/meeting/i.test(c.title||'')){c.noGrades=true;if(G()[c.id])delete G()[c.id]}
-    const cls=of('class').filter(c=>!c.noGrades&&!c.sample);let n=0;
-    for(const C of GRADES_F26){const re=new RegExp(C.re,'i');let c=cls.find(x=>re.test(x.title||''))||find('cls26-'+C.k);
-      if(!c){c={id:'cls26-'+C.k,type:'class',title:C.title,days:[],created:Date.now()};db.entries.push(c)}
-      const old=G()[c.id];if(old&&Array.isArray(old.items)&&old.items.length&&!S.gradesF26){(db.gradesBackup=db.gradesBackup||{})[c.id]=old}
-      G()[c.id]={credits:(old&&old.credits)||3,target:'A',scale:C.scale||undefined,cats:C.cats.map(x=>({...x})),items:C.items.map(x=>({...x}))};n++}
-    S.gradesF26=S.gradesF26||Date.now();S.gradesF26b=Date.now();save();if(typeof DATA_VER!=='undefined')DATA_VER++}catch(e){console.warn('grades seed',e)}}
-{const _rG=render;let tried=false;render=function(){const r=_rG.apply(this,arguments);if(!tried&&db&&Array.isArray(db.entries)&&!(typeof isLocked==='function'&&isLocked())){tried=true;seedGradesF26()}return r}}
+/* Grade styles. The Fall 2026 scores that used to be seeded from here live only in your own encrypted data now. */
 (document.body||document.head).insertAdjacentHTML('beforeend',`<style id="gr26">
 .gi-h{display:flex;justify-content:space-between;align-items:center;margin:14px 2px 6px;font:700 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .gi-h span{font-family:var(--ui);letter-spacing:0;opacity:.8}
@@ -6177,11 +6161,13 @@ function seedGradesF26(){
 .gcard .gnext{display:block;margin-top:6px;font-size:12px;color:var(--muted)}.gcard .gnext b{color:var(--ink2)}
 </style>`);
 
-/* ===================== Nov 2: Recomp — the cut from 199 to 180–185 lb, losing fat while building muscle back =====================
+/* ===================== Nov 2: Recomp — losing fat while building muscle back =====================
    First sub-tab of Health. Everything is read from what the app already has: weigh-ins, MacroFactor (via Apple Health → your
    server), Fitbit burn + steps, the Life food log and workouts. New data: db.settings.journey (targets) and db.jwaist (waist). */
 const JRN=()=>{const s=db.settings;if(!s.journey||typeof s.journey!=='object')s.journey={};const j=s.journey;
-  const D={start:'2026-11-02',startW:199,lo:180,hi:185,protein:180,steps:10000,gymDays:4,remind:true,kcal:''};
+  /* neutral starting points: your own numbers live in your data, not in this public file */
+  const w0=(()=>{try{const a=weights();return a.length?num(a[a.length-1].value):0}catch(e){return 0}})()||180;
+  const D={start:today(),startW:w0,lo:Math.round(w0*.9),hi:Math.round(w0*.93),protein:num(s.protein)||150,steps:10000,gymDays:4,remind:true,kcal:''};
   for(const k in D)if(j[k]===undefined)j[k]=D[k];return j};
 const jKcal=()=>num(JRN().kcal)||num(db.settings.kcal)||2200;
 const jGoal=()=>(num(JRN().lo)+num(JRN().hi))/2;
@@ -6568,7 +6554,7 @@ try{document.fonts&&document.fonts.ready.then(()=>masonry())}catch(e){}
   for(let i=0;i<2;i++){const d=addDays(i);if(d<J.start)continue;const x=jDay(d),wd=(new Date(d+'T12:00').getDay()+6)%7;
     const busy=m=>dayItems(d).some(e=>{const cl=e.type==='class'||e.type==='ext';const s=toMin(cl?e.start:e.time);if(s==null)return false;let en=cl?toMin(e.end):s+60;if(en==null||en<=s)en=s+60;return m>=s-5&&m<=en})
     /* meals: skipped on the server if MacroFactor (via Apple Health) already shows enough */
-    if(x.eaten<150)add(`nu:bf:${d}`,atMin(d,10*60+30),'Breakfast logged?','Log it in MacroFactor — protein early makes 180 g easy.',{kcalBelow:150});
+    if(x.eaten<150)add(`nu:bf:${d}`,atMin(d,10*60+30),'Breakfast logged?','Log it in MacroFactor — protein early makes your goal easy.',{kcalBelow:150});
     if(x.eaten<600)add(`nu:ln:${d}`,atMin(d,14*60),'Lunch check','Nothing much logged yet. Log lunch so the day’s numbers stay honest.',{kcalBelow:600});
     if(x.eaten<1400)add(`nu:dn:${d}`,atMin(d,20*60+15),'Close the day','Log dinner in MacroFactor. A logged day is a day that counts.',{kcalBelow:1400});
     if(x.prot<J.protein*.65)add(`nu:pr:${d}`,atMin(d,18*60+30),`Protein check · goal ${J.protein} g`,'Under two-thirds of your goal so far.',{proteinBelow:Math.round(J.protein*.65)});
@@ -11065,7 +11051,7 @@ function orchidToday(el){
   const hd=scene.querySelector('.sghd');scene.insertBefore(sw,hd);
   el.dataset.ov=orchidView;
   [...el.children].forEach(n=>{if(n===scene||n.matches('.sgcap,.sgoff,.sprig,.chips'))return;
-    n.dataset.og=n.matches('.mot,.banner')||n.querySelector('ul.rml,.dls')?'now':'prog'});
+    n.dataset.og=n.matches('.mot,.banner')||n.querySelector('ul.rml,.dls,#mcalls')?'now':'prog'});
   if(bento){
     const q=s=>bento.querySelector(s),car=mk('div','orchid-car');car.dataset.og='now';car.setAttribute('aria-label','Today at a glance');
     const foot=(i,go)=>`<span class="orchid-ff"><span class="orchid-of">${i} of 3</span>${go?`<span class="orchid-go">${go}${chev(1)}</span>`:''}</span>`;
@@ -13506,34 +13492,142 @@ navigator.serviceWorker&&navigator.serviceWorker.addEventListener('message',e=>{
 </style>`);
 offPill();
 
-/* ===================== Dec 16: confirmed meetings from Gmail ===================== */
-/* Added once per meeting, in this device's own time zone. Fixed ids, so two devices never make a copy each,
-   and a meeting you delete is not added back. */
-/* moved or put on hold: taken off the calendar */
-const GM_DROP=['gm-o9-manes-1216','gm-att-vanbuskirk-1218'];
-const GM_MEET=[
-  {k:'gm-o9-manes-1217',title:'Ryan Manes · o9 Solutions',s:'2026-12-17T14:00:00Z',e:'2026-12-17T14:30:00Z',with:'Ryan Manes',
-   notes:'Introduction meeting, moved from Dec 16 (Thu Dec 17, 9:00–9:30 AM ET). Booked through his Google Calendar appointment page; the join link is in the invite.'},
-  {k:'gm-delta-buczkowski-1222',title:'Pete Buczkowski · Delta',s:'2026-12-22T17:30:00Z',e:'2026-12-22T18:00:00Z',with:'Pete Buczkowski',
-   notes:'Call with Pete Buczkowski (Delta), Tue Dec 22, 12:30 PM ET. His Teams invite has not arrived yet; check for it before the call.'},
-  {k:'gm-alix-grover-1219',title:'Text Vikas Grover · AlixPartners',s:'2026-12-19T15:00:00Z',e:'2026-12-19T15:30:00Z',with:'Vikas Grover',
-   notes:'He asked you to text him around 10 AM ET on Saturday to connect: +1 (202) 704-5295.'}
-];
-function gmLocal(iso){const d=new Date(iso),p=n=>String(n).padStart(2,'0');return{date:`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`,time:`${p(d.getHours())}:${p(d.getMinutes())}`}}
-function gmImport(){try{if(!LOADED||isLocked()||FROZEN||!db||!Array.isArray(db.entries))return;
-  const done=new Set(meta.gmDone||[]);let n=0;
-  for(const id of GM_DROP){done.add(id);const i=db.entries.findIndex(x=>x.id===id&&x.type==='meeting');if(i>=0){db.entries.splice(i,1);n++}}
+/* ===================== Dec 16: one-time clean-up (Dec 27: meeting details removed from the code) ===================== */
+/* Calls are now found in your mail on the phone itself (fix13.js). Nothing about a real person, call or grade belongs in this
+   file or any other: this repo is public. */
+function clearOldClasses(){try{if(!LOADED||isLocked()||FROZEN||!db||!Array.isArray(db.entries))return;
   /* the semester is over: classes added before Dec 18 2026 are removed once; classes you add later stay */
-  if(!meta.classesCleared1218){const cut=Date.parse('2026-12-18T07:00:00Z'),before=db.entries.length;
-    db.entries=db.entries.filter(x=>!(x.type==='class'&&(x.created||0)<cut));n+=before-db.entries.length;meta.classesCleared1218=1}
-  for(const m of GM_MEET){if(done.has(m.k))continue;done.add(m.k);
-    if(db.entries.some(x=>x.id===m.k)||(db.tomb&&db.tomb[m.k]))continue;
-    if(Date.parse(m.e)<Date.now())continue;
-    const a=gmLocal(m.s),b=gmLocal(m.e);
-    db.entries.push({id:m.k,type:'meeting',title:m.title,date:a.date,time:a.time,end:b.date===a.date?b.time:'',with:m.with,notes:m.notes,created:Date.now()});n++}
-  meta.gmDone=[...done];saveMeta();
-  if(n){save();DATA_VER++;render(false)}}catch(e){console.error(e)}}
-afterSplash(()=>setTimeout(gmImport,1500));
+  if(meta.classesCleared1218)return;
+  const cut=Date.parse('2026-12-18T07:00:00Z'),before=db.entries.length;
+  db.entries=db.entries.filter(x=>!(x.type==='class'&&(x.created||0)<cut));meta.classesCleared1218=1;saveMeta();
+  if(before!==db.entries.length){save();DATA_VER++;render(false)}}catch(e){console.error(e)}}
+afterSplash(()=>setTimeout(clearOldClasses,1500));
+
+/* ===================== Dec 27: calls found in mail · "What do I order?" · back check on trips ===================== */
+
+/* ---------- 1. calls in your mail, with the time zone worked out ----------
+   Reads the unread mail Life already shows. Nothing is added by itself (a stranger's email can say anything):
+   each call is one tap to add, and the id is fixed so two devices never make two copies. */
+const MC_MON={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+/* people write EST in July and EDT in December: both mean "New York time" */
+const MC_ZONE=[[/^(?:e[sd]?t|eastern.*)$/i,'America/New_York'],[/^(?:c[sd]?t|central.*)$/i,'America/Chicago'],[/^(?:m[sd]?t|mountain.*)$/i,'America/Denver'],[/^(?:p[sd]?t|pacific.*)$/i,'America/Los_Angeles'],[/^(?:ist|india.*)$/i,'Asia/Kolkata'],[/^(?:gst|gulf.*)$/i,'Asia/Dubai'],[/^(?:utc|gmt)$/i,'UTC']];
+const MC_Z='e[sd]?t|c[sd]?t|m[sd]?t|p[sd]?t|ist|gst|(?:utc|gmt)(?:\\s*[+-]\\s*\\d{1,2}(?::?\\d\\d)?)?|(?:eastern|central|mountain|pacific|india|gulf)(?:\\s+(?:standard|daylight))?(?:\\s+time)?';
+const MC_DATE=/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b(?:,?\s+(20\d\d))?/i;
+const MC_TIME=new RegExp('\\b(\\d{1,2})(?::(\\d\\d))?\\s*([ap])?\\.?(?:m\\b\\.?)?(?:\\s*(?:-|–|—|to|until)\\s*(\\d{1,2})(?::(\\d\\d))?\\s*([ap])\\.?m\\b\\.?)?\\s*\\(?\\s*('+MC_Z+')?(?![a-z])','ig');
+const MC_CAL=/^(?:(?:updated\s+)?invitation|appointment booked|reminder|life call)[^:]*:\s*(.+?)\s*@\s/i;
+const MC_SKIP=/^\s*(?:(?:re|fw|fwd):\s*)*(?:accepted|declined|tentative|automatic reply|auto(?:matic)?[- ]?reply|out of office|cancell?ed)/i;
+const MC_WORD=/\b(call|chat|meet(?:ing)?|interview|zoom|teams|google meet|connect|coffee)\b/i;
+function mcWall(y,mo,d,h,mi,zone){
+  if(typeof zone==='number')return Date.UTC(y,mo,d,h,mi)-zone*6e4;
+  const off=t=>{const p={};for(const x of new Intl.DateTimeFormat('en-US',{timeZone:zone,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'}).formatToParts(t))p[x.type]=+x.value;return Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)-t};
+  const w=Date.UTC(y,mo,d,h,mi);let t=w-off(w);t=w-off(t);return t}
+function mcZone(z){z=String(z||'').replace(/\s+/g,' ').trim();if(!z)return null;const g=/^(?:utc|gmt)\s*([+-])\s*(\d{1,2})(?::?(\d\d))?$/i.exec(z);
+  if(g)return(g[1]==='-'?-1:1)*(+g[2]*60+(+g[3]||0));const m=MC_ZONE.find(([r])=>r.test(z));return m?m[1]:null}
+function mcParse(m,now=Date.now()){
+  const sub=cleanStr(m&&m.subject,300);if(!sub||MC_SKIP.test(sub))return null;
+  const cal=MC_CAL.exec(sub),from=cleanStr(String(m.from||'').replace(/<.*>/,''),60);
+  const text=cal?sub.slice(cal[0].length):sub+' \n '+cleanStr(m.preview,300);
+  if(!cal&&(!MC_WORD.test(text)||/no-?reply|do-?not-?reply/i.test(String(m.from||''))))return null;
+  const D=MC_DATE.exec(text);if(!D)return null;const mo=MC_MON[D[1].toLowerCase()],day=+D[2];if(day<1||day>31)return null;
+  /* the first real clock time close after the date; "by 5 PM" is a deadline, not a call */
+  const tail=text.slice(D.index+D[0].length,D.index+D[0].length+70);if(!cal&&/\b(?:by|before|due|deadline|expires?)\s*$/i.test(text.slice(0,D.index).replace(/\b(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*,?\s*$/i,'')))return null;
+  let T=null;MC_TIME.lastIndex=0;for(let x;(x=MC_TIME.exec(tail));){if(x[3]||x[6]){T=x;break}if(!x[0])MC_TIME.lastIndex++}
+  if(!T||+T[1]<1||+T[1]>12||+(T[2]||0)>59)return null;
+  const h24=(h,ap)=>h%12+(/p/i.test(ap)?12:0);
+  let sh;if(T[3])sh=h24(+T[1],T[3]);else{sh=h24(+T[1],T[6]);if(sh*60+ +(T[2]||0)>h24(+T[4],T[6])*60+ +(T[5]||0))sh-=12;if(sh<0)return null}
+  const eh=T[4]&&+T[4]>=1&&+T[4]<=12?h24(+T[4],T[6]):null;
+  let y=+D[3]||0;if(!y){const b=new Date(Date.parse(m.date)||now);y=b.getFullYear();if(Date.UTC(y,mo,day)<b.getTime()-2*864e5)y++}
+  if(new Date(Date.UTC(y,mo,day)).getUTCDate()!==day)return null;
+  const zt=String(T[7]||'').replace(/\s+/g,' ').trim(),zone=mcZone(zt);
+  const title=cal?cleanStr(cal[1].replace(/(?:\.\.\.|…)$/,''),90):cleanStr(`Call · ${from||'from mail'}`,90);
+  return{mail:String(m.id),title,from,sub,wall:{y,mo,day,sh,sm:+(T[2]||0),eh,em:+(T[5]||0)},zone,zt:zt.toUpperCase().slice(0,24),src:m.source}}
+const MC_MY=()=>myTZ()||'UTC';
+function mcTimes(c,zone){const w=c.wall,s=mcWall(w.y,w.mo,w.day,w.sh,w.sm,zone);let e=w.eh==null?s+18e5:mcWall(w.y,w.mo,w.day,w.eh,w.em,zone);if(e<=s)e+=864e5;if(e-s>8*36e5)e=s+18e5;return{s,e}}
+function mcLocal(t){const d=new Date(t),p=n=>String(n).padStart(2,'0');return{date:`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`,time:`${p(d.getHours())}:${p(d.getMinutes())}`}}
+const mcKey=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,60);
+const mcId=m=>'mc-'+String(m).replace(/[^\w-]/g,'').slice(-40);
+function mcFound(){
+  if(isLocked()||!db||!Array.isArray(db.entries))return[];const skip=new Set(db.settings.callSkip||[]),out=[],seen=new Set(),now=Date.now();
+  for(const m of[...(MAILC.items||[])].sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))){
+    let c=null;try{c=mcParse(m,now)}catch(e){}if(!c||skip.has(c.mail)||(db.tomb&&db.tomb[mcId(c.mail)]))continue;
+    const k=mcKey(c.title);if(seen.has(k))continue;seen.add(k);
+    const t=mcTimes(c,c.zone==null?'America/New_York':c.zone);if(t.e<now)continue;
+    if(db.entries.some(x=>x.id===mcId(c.mail)))continue;
+    const L=mcLocal(t.s);if(c.zone!=null&&of('meeting').some(x=>x.date===L.date&&x.time===L.time))continue;
+    const old=of('meeting').find(x=>x.mc&&mcKey(x.title)===k&&dayDiff(x.date)>=0);
+    out.push({...c,...t,old:old?old.id:''})}
+  return out.slice(0,4)}
+const mcWhen=t=>{const L=mcLocal(t);return`${wdOf(L.date).slice(0,3)} ${fmtDate(L.date)}, ${fmtT(L.time)}`};
+function mcSection(){const a=mcFound();if(!a.length)return'';
+  return section('Calls <em>in your mail</em>',`<ul class="list card-s" id="mcalls">${a.map(c=>{const w=c.wall,o=fmtT(`${String(w.sh).padStart(2,'0')}:${String(w.sm).padStart(2,'0')}`);
+    return`<li class="row mcrow"><span class="ico k-gmail">${ic('mail')}</span><div class="mcb"><span class="rt">${esc(c.title)}</span><span class="rs">${c.zone==null?`${esc(o)} on ${esc(fmtDate(mcLocal(Date.UTC(w.y,w.mo,w.day,12)).date))} · no time zone in the email. Which one?`:`${esc(mcWhen(c.s))} your time · ${esc(o)} ${esc(c.zt)}`}</span>
+      <span class="mca">${(c.zone==null?[['America/New_York','ET'],['America/Chicago','CT'],['America/Los_Angeles','PT'],[MC_MY(),'My time']]:[['',c.old?'Move call':'Add call']]).map(([z,l])=>`<button class="mcgo" data-mcadd="${esc(c.mail)}" data-z="${esc(z)}">${esc(l)}</button>`).join('')}<button class="mcno" data-mcskip="${esc(c.mail)}">Ignore</button></span></div></li>`}).join('')}</ul>`)}
+{const _ms=mailSection;mailSection=function(){return mcSection()+_ms.apply(this,arguments)};
+ const _vt=viewToday;viewToday=function(){const h=_vt.apply(this,arguments);return h.includes('id="mcalls"')?h:h+mcSection()}}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-mcadd],[data-mcskip]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();
+  const id=b.dataset.mcadd||b.dataset.mcskip,c=mcFound().find(x=>x.mail===id);
+  if(b.dataset.mcskip)db.settings.callSkip=[...(db.settings.callSkip||[]),id].slice(-200);
+  else if(c){const t=b.dataset.z?mcTimes(c,b.dataset.z):c,A=mcLocal(t.s),B=mcLocal(t.e),o={title:c.title,date:A.date,time:A.time,end:B.date===A.date?B.time:''};
+    const old=c.old&&find(c.old);
+    if(old){Object.assign(old,o);db.settings.callSkip=[...(db.settings.callSkip||[]),id].slice(-200)}
+    else db.entries.push({id:mcId(id),type:'meeting',...o,with:c.from,notes:`From your mail: ${c.sub}`,mc:1,created:Date.now()});
+    toast(`${old?'Moved to':'Added for'} ${mcWhen(t.s)}`)}
+  save();DATA_VER++;const y=SC.scrollTop;render(false);SC.scrollTop=y;tick()},true);
+
+/* ---------- 2. "What do I order?": menu photo → the dishes that fit what's left today ---------- */
+const AIM={on:false,img:null,text:'',items:null,busy:false,err:'',read:0};
+const MENU_PREF='No vegetables. Crispy, not only soft.';
+const menuPref=()=>db.settings.menuPref==null?MENU_PREF:String(db.settings.menuPref);
+/* same goals and same totals as the Recomp page: MacroFactor's day total wins over the Life food log */
+function menuLeft(){const x=jDay(today());return{kcal:Math.max(0,Math.round(jKcal()-num(x.eaten))),protein:Math.max(0,Math.round(num(JRN().protein)-num(x.prot)))}}
+function menuClean(a){return(Array.isArray(a)?a:[]).filter(x=>x&&typeof x==='object').slice(0,6).map(x=>({name:cleanStr(x.name)||'Dish',price:cleanStr(x.price,20),kcal:clampN(x.kcal,0,5000),protein:clampN(x.protein,0,500),fat:clampN(x.fat,0,500),carbs:clampN(x.carbs,0,800),why:cleanStr(x.why,100),ask:cleanStr(x.ask,120),fits:x.fits!==false}))}
+/* small print has to stay readable, so a menu is sent larger than a plate of food */
+function shrinkMenu(file){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const s=Math.min(1,1500/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',.66))};im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('Couldn’t read that photo'))};im.src=u})}
+{const _fb=flBody;flBody=function(){if(FL.tab!=='ai'||!syncOn())return _fb.apply(this,arguments);
+  const sw=`<div class="aim-sw" role="tablist"><button role="tab" aria-selected="${!AIM.on}" data-aim="0">Log what I ate</button><button role="tab" aria-selected="${AIM.on}" data-aim="1">What do I order?</button></div>`;
+  if(!AIM.on)return sw+_fb.apply(this,arguments);const L=menuLeft();
+  return sw+`<div class="aif"><p class="small" style="margin:0">Left today: <b class="num">${fmtN(L.kcal)}</b> kcal · <b class="num">${fmtN(L.protein)}</b> g protein</p>
+    ${AIM.img&&/^data:image\//.test(AIM.img)?`<img class="aif-prev" src="${esc(AIM.img)}" alt="The menu">`:''}
+    <div class="aif-pick"><label>${ic('camera')}Photo of menu<input type="file" accept="image/*" capture="environment" id="aimCam" hidden></label><label>${ic('image')}Screenshot<input type="file" accept="image/*" id="aimLib" hidden></label></div>
+    <label class="fld" for="aimTxt" style="margin:0"><span>Or type the place or dishes</span><textarea id="aimTxt" rows="2" placeholder="e.g. chicken tikka, seekh kebab, club sandwich">${esc(AIM.text)}</textarea></label>
+    <label class="fld" for="aimPref" style="margin:0"><span>Your taste</span><input id="aimPref" value="${esc(menuPref())}" maxlength="300" autocomplete="off"></label>
+    <button class="primary" id="aimGo" ${AIM.busy?'disabled':''}>${AIM.busy?'Reading the menu…':`${ic('sparkles')}Pick for me`}</button>
+    ${AIM.err?`<div class="notice">${esc(AIM.err)}</div>`:''}
+    ${AIM.items&&AIM.items.length?`<div>${AIM.items.map((x,i)=>`<div class="aim-row"><span class="aim-n num">${i+1}</span><div><b>${esc(x.name)}${x.price?` <small>${esc(x.price)}</small>`:''}</b><small>${esc(fmtN(x.kcal))} kcal · ${esc(String(x.protein))} g protein${x.fits?'':` · ${esc(fmtN(x.kcal-L.kcal))} over`}</small>${x.why?`<small>${esc(x.why)}</small>`:''}${x.ask?`<small class="aim-ask">Ask for: ${esc(x.ask)}</small>`:''}</div><button class="mcgo" data-aimadd="${i}">Eat this</button></div>`).join('')}</div><p class="small">Calories and protein are estimates and can be off by 20–30%.</p>`:''}</div>`}}
+document.addEventListener('change',async e=>{const id=e.target.id;if(id==='aimPref'){db.settings.menuPref=cleanStr(e.target.value,300);save();return}
+  if(id!=='aimCam'&&id!=='aimLib')return;const f=e.target.files&&e.target.files[0];if(!f)return;try{AIM.img=await shrinkMenu(f);AIM.items=null;AIM.err='';flRefresh(false)}catch(x){toast(x.message)}});
+document.addEventListener('input',e=>{if(e.target.id==='aimTxt')AIM.text=e.target.value});
+document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('[data-aim],#aimGo,[data-aimadd]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();
+  if(b.dataset.aim!==undefined){AIM.on=b.dataset.aim==='1';flRefresh(false);return}
+  if(b.dataset.aimadd!==undefined){const x=AIM.items&&AIM.items[+b.dataset.aimadd];if(!x)return;FL.cart.push({name:x.name,grams:'',per100:null,servings:1,k:x.kcal,p:x.protein,f:x.fat,c:x.carbs});flRefresh();tick();toast('Added. Tap Log to save it.');return}
+  if(AIM.busy)return;if(!AIM.img&&!AIM.text.trim()){toast('Take a photo of the menu or type some dishes');return}
+  const pf=$('#aimPref');if(pf&&pf.value!==menuPref()){db.settings.menuPref=cleanStr(pf.value,300);save()}
+  AIM.busy=true;AIM.err='';AIM.items=null;flRefresh(false);let to;
+  try{const L=menuLeft(),r=await Promise.race([api('/ai/menu',{method:'POST',body:JSON.stringify({image:AIM.img||undefined,text:AIM.text,pref:menuPref(),kcal:L.kcal,protein:L.protein})}),new Promise((_,rej)=>{to=setTimeout(()=>rej(new Error('No answer after a minute. Try again, or type a few dishes.')),60000)})]);
+    AIM.items=menuClean(r&&r.items);if(!AIM.items.length)AIM.err=cleanStr(r&&r.note,200)||(r&&r.read?'Nothing on that menu suits your taste. Change it above and try again.':'Couldn’t read a menu there. Go closer, or type a few dishes.')}
+  catch(x){AIM.err=x.offline||navigator.onLine===false?'This needs a connection.':/^5\d\d$|1102|exceeded/.test(x.message)?'Your server hit a limit on that photo. Take it closer, or type a few dishes.':x.message}
+  clearTimeout(to);AIM.busy=false;flRefresh(false)},true);
+
+/* ---------- 3. back check: with an injury still open, plans that jolt, lift or twist are flagged in the trip ---------- */
+const BK_RE=/\b(quad|atv|buggy|buggies|dune|roller ?coasters?|coasters?|rides?|theme park|water ?park|slides?|bungee|sky ?div\w*|paraglid\w*|parasail\w*|jet ?ski\w*|speed ?boat|camel|horse\w*|raft\w*|zip ?lin\w*|trampolin\w*|go[- ]?kart\w*|trek\w*|hik\w*|climb\w*|surf\w*|ski(?:ing)?|snowboard\w*|motiongate|ferrari world|legoland|six flags|wonderla|imagicaa)\b/i;
+const bkSafe=/\b(photo|photos|watch|view|spectat\w*|bus|taxi|cab|uber|train|metro|car ride)\b/i;
+const bkOpen=()=>of('injury').filter(e=>e.status!=='Healed'&&!e.sample);
+const bkRisky=t=>{t=String(t||'');return BK_RE.test(t)&&!bkSafe.test(t)};
+{const _ot=openTrip;openTrip=function(id){const r=_ot.apply(this,arguments);try{const inj=bkOpen(),t=find(id);if(!inj.length||!t)return r;
+  const bad=(t.itin||[]).filter(x=>bkRisky(x.text));if(!bad.length)return r;const ids=new Set(bad.map(x=>x.id));
+  $$('#sheetBody [data-itdel]').forEach(b=>{if(ids.has(b.dataset.itdel.split('|')[1]))b.closest('.iti').classList.add('bkbad')});
+  let g=$('#sheetBody .itd');if(g&&g.previousElementSibling&&g.previousElementSibling.classList.contains('set-grp'))g=g.previousElementSibling;if(g&&!$('#bkNote'))g.insertAdjacentHTML('beforebegin',`<div class="notice" id="bkNote"><b>Check before you book.</b> ${esc(inj[0].title||'Your injury')} is still open, and ${bad.length===1?'one plan':bad.length+' plans'} here can jolt, twist or load your body: ${esc(bad.slice(0,3).map(x=>x.text).join(', '))}. Ask your doctor first, or see what else that place has.</div>`)}catch(e){console.warn('back check',e)}return r}}
+
+(document.body||document.head).insertAdjacentHTML('beforeend',`<style id="fx13">
+.mcrow{align-items:flex-start}.mcb{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;padding:4px 0}.mcb .rt,.mcb .rs{white-space:normal;overflow:visible}
+.mca{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}.mcgo,.mcno{min-height:44px;padding:0 16px;border:0;border-radius:var(--r-s);font:600 14px/1 var(--ui,inherit);white-space:nowrap}
+.mcgo{background:var(--ink,#EDEAE4);color:var(--bg,#131311)}.mcno{background:none;color:var(--muted)}.aif #aimGo{flex:none;min-height:50px}
+.aim-sw{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin-bottom:14px;border-radius:var(--r-s);background:color-mix(in srgb,var(--ink,#fff) 7%,transparent)}
+.aim-sw button{min-height:44px;border:0;border-radius:var(--r-xs);background:none;color:var(--muted);font:600 14px/1.2 inherit;font-family:inherit}.aim-sw button[aria-selected=true]{background:color-mix(in srgb,var(--ink,#fff) 13%,transparent);color:var(--ink)}
+.aim-row{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid color-mix(in srgb,var(--ink,#fff) 9%,transparent)}.aim-row:first-child{border-top:0}
+.aim-row>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.aim-row small{color:var(--muted);font-size:13px;line-height:1.35}.aim-row .aim-ask{color:var(--ink2,var(--ink))}.aim-n{min-width:16px;color:var(--muted);padding-top:1px}
+.iti.bkbad span:nth-child(2){color:var(--late,#E8806A)}
+</style>`);
 
 /* after every design has registered: honour a #design= link and apply the saved choice */
 try{const m=/[#&]design=([a-z0-9-]+)/.exec(location.hash);if(m&&DESIGNS[m[1]])localStorage.setItem('lifeDesign',m[1])}catch(e){}

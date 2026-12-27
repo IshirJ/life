@@ -30,6 +30,7 @@ cd ../repo-life && git add -A && git commit -m "..." && git push origin HEAD:mai
 - Rate limits per key, X-Life-TZ header for time zone, POST /oauth/<x>/begin (no key in URLs), push payload carries `enc` for encrypted notification titles.
 
 ## Owner rules (must keep)
+- This repo is PUBLIC. Never put a real person, meeting, phone number, grade, weight or health detail in any file or commit message. Real data goes in through the app or the server.
 - Everything free. Owner must not have to paste new keys, re-copy the Scriptable widget, or edit Gmail.gs. He refuses key rotation / scoped keys.
 - Never ask for, show, paste or upload secrets (life key, Gemini key, passphrase, laptop config files).
 - Laptop work only inside Downloads\IshirOS\; back up before editing; never delete without explicit OK. JARVIS must never pay and never click a final submit/send without "confirm".

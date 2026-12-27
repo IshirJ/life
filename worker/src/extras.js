@@ -252,6 +252,55 @@ async function foodWorkersAI(env, image, text) {
   if (!out) throw new HttpError(502, 'The backup AI’s answer wasn’t readable. Try again.');
   return out;
 }
+// ---------------- "What do I order?": a menu photo (or pasted text) -> dishes that fit what's left today ----------------
+const MENU_SCHEMA = { type: 'OBJECT', properties: { items: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
+  name: { type: 'STRING' }, price: { type: 'STRING' }, kcal: { type: 'NUMBER' }, protein: { type: 'NUMBER' }, fat: { type: 'NUMBER' }, carbs: { type: 'NUMBER' },
+  avoid: { type: 'BOOLEAN' }, match: { type: 'BOOLEAN' }, why: { type: 'STRING' }, ask: { type: 'STRING' } },
+  required: ['name', 'kcal', 'protein', 'fat', 'carbs', 'avoid', 'match'] } }, note: { type: 'STRING' } }, required: ['items'] };
+const MENU_JSON = 'Reply ONLY with JSON: {"items":[{"name":string,"price":string,"kcal":number,"protein":number,"fat":number,"carbs":number,"avoid":boolean,"match":boolean,"why":string,"ask":string}],"note":string}.';
+// The AI only reads the menu and estimates; the ranking is plain arithmetic so the same menu always gives the same order.
+export function rankMenu(list, left) {
+  const kl = Math.max(0, Number(left?.kcal) || 0), pl = Math.max(0, Number(left?.protein) || 0);
+  return list.filter((x) => x.kcal > 0 && !x.avoid).map((x) => {
+    const density = Math.min(1, (x.protein * 4) / x.kcal);              // share of calories that is protein
+    const fills = pl > 0 ? Math.min(1, x.protein / pl) : Math.min(1, x.protein / 50);
+    const fits = kl > 0 ? x.kcal <= kl : true;
+    const over = kl > 0 && !fits ? Math.min(1, (x.kcal - kl) / kl) : 0;
+    return { ...x, fits, score: Math.round((density * 50 + fills * 35 + (x.match ? 15 : 0) - over * 60) * 10) / 10 };
+  }).sort((a, b) => (Number(b.fits) - Number(a.fits)) || b.score - a.score || a.kcal - b.kcal || a.name.localeCompare(b.name));
+}
+const menuNum = (v, hi) => { const n = Number(v); return Number.isFinite(n) ? Math.min(hi, Math.max(0, Math.round(n))) : 0; };
+export async function aiMenu(request, config, env) {
+  const b = await readJson(request, 4_000_000);
+  const parts = [];
+  if (b.image) {
+    const img = String(b.image), comma = img.indexOf(','), head = img.slice(0, Math.max(0, comma));
+    const mt = /^data:(image\/(?:jpeg|png|webp|heic));base64$/.exec(head);
+    if (!mt || comma < 0) return err(400, 'image must be a base64 data URL');
+    parts.push({ inline_data: { mime_type: mt[1], data: img.slice(comma + 1) } });
+  }
+  const text = clip(b.text, 3000).trim(), pref = clip(b.pref, 300).trim();
+  if (!parts.length && !text) return err(400, 'image or text required');
+  const left = { kcal: menuNum(b.kcal, 10000), protein: menuNum(b.protein, 500) };
+  const ask = `You help someone choose food. ${parts.length ? 'Read the menu in the photo.' : 'Read this menu or restaurant description.'}${text ? ` They add: "${text}"` : ''} List up to 20 dishes that are really on it and could be a meal or a filling part of one, leanest first. Never invent a dish. For each, estimate calories, protein, fat and carbs for the whole portion as served (USDA; IFCT for Indian dishes); if the menu prints calories, use those. price is copied from the menu, or empty. Their taste: "${pref || 'none given'}". avoid is true when the dish is mainly something they don't eat; match is true when it clearly suits their taste. why is at most 10 words. ask is one short request to make when ordering that cuts calories or suits their taste, or empty. If no menu is readable, return an empty list and say so in note.`;
+  let out, via = 'gemini';
+  try { out = await gemini(config, [...parts, { text: ask }], MENU_SCHEMA); }
+  catch (e) {
+    // the free backup can only read pasted text: small print in a menu photo is beyond it
+    if (b.image || !env?.AI || (e?.status && e.status !== 429 && e.status < 500 && config.geminiKey)) throw e;
+    let r;
+    try { r = await env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', { messages: [{ role: 'system', content: MENU_JSON }, { role: 'user', content: ask }], max_tokens: 2000 }); }
+    catch (x) { console.error('workers-ai menu', x); throw new HttpError(429, 'Gemini’s free limit is used up and the backup AI is busy too. Try again in a few minutes.'); }
+    out = firstJson(r?.response ?? r);
+    if (!out) throw new HttpError(502, 'The backup AI’s answer wasn’t readable. Try again.');
+    via = 'workers-ai';
+  }
+  const list = (Array.isArray(out?.items) ? out.items : []).slice(0, 25).filter((x) => x && typeof x === 'object' && x.name).map((x) => ({
+    name: clip(x.name, 80).trim(), price: clip(x.price, 20).trim(), kcal: menuNum(x.kcal, 5000), protein: menuNum(x.protein, 500), fat: menuNum(x.fat, 500), carbs: menuNum(x.carbs, 800),
+    avoid: x.avoid === true, match: x.match === true, why: clip(x.why, 100).trim(), ask: clip(x.ask, 120).trim(),
+  }));
+  return json({ items: rankMenu(list, left).slice(0, 6), read: list.length, note: clip(out?.note, 200).trim(), via });
+}
 export async function aiFood(request, config, env) {
   const b = await readJson(request, 4_000_000);
   const parts = [];

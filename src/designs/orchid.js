@@ -42,7 +42,7 @@ function orchidToday(el){
   const hd=scene.querySelector('.sghd');scene.insertBefore(sw,hd);
   el.dataset.ov=orchidView;
   [...el.children].forEach(n=>{if(n===scene||n.matches('.sgcap,.sgoff,.sprig,.chips'))return;
-    n.dataset.og=n.matches('.mot,.banner')||n.querySelector('ul.rml,.dls')?'now':'prog'});
+    n.dataset.og=n.matches('.mot,.banner')||n.querySelector('ul.rml,.dls,#mcalls')?'now':'prog'});
   if(bento){
     const q=s=>bento.querySelector(s),car=mk('div','orchid-car');car.dataset.og='now';car.setAttribute('aria-label','Today at a glance');
     const foot=(i,go)=>`<span class="orchid-ff"><span class="orchid-of">${i} of 3</span>${go?`<span class="orchid-go">${go}${chev(1)}</span>`:''}</span>`;

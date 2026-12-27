@@ -1205,7 +1205,9 @@ const inPerson=p=>!!p&&!/zoom|teams|meet\.google|google meet|online|virtual|webe
 function meetingStarts(days=7){const out=[];for(let i=0;i<days;i++){const d=addDays(i);of('meeting').filter(m=>inPerson(m.place)&&m.time&&(m.date===d||(typeof meetingOn==='function'&&m.repeat&&m.repeat!=='Never'&&meetingOn(m,d)))).forEach(m=>{const t=+atLocal(d,m.time);if(t>Date.now())out.push({t,m})})}return out}
 /* journey.js */
 const JRN=()=>{const s=db.settings;if(!s.journey||typeof s.journey!=='object')s.journey={};const j=s.journey;
-  const D={start:'2026-11-02',startW:199,lo:180,hi:185,protein:180,steps:10000,gymDays:4,remind:true,kcal:''};
+  /* neutral starting points: your own numbers live in your data, not in this public file */
+  const w0=(()=>{try{const a=weights();return a.length?num(a[a.length-1].value):0}catch(e){return 0}})()||180;
+  const D={start:today(),startW:w0,lo:Math.round(w0*.9),hi:Math.round(w0*.93),protein:num(s.protein)||150,steps:10000,gymDays:4,remind:true,kcal:''};
   for(const k in D)if(j[k]===undefined)j[k]=D[k];return j};
 /* journey.js */
 const jKcal=()=>num(JRN().kcal)||num(db.settings.kcal)||2200;
