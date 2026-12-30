@@ -2,8 +2,8 @@
 import * as sync from './core/sync.js';
 import * as db from './core/db.js';
 import { makeApi, TZ, NICK } from './core/api.js';
-import { el, clear, icon, toast, sheet, confirm, haptic, inviteCode } from './core/ui.js';
-import { sfx, reveal, intro, soundOn, setSound } from './core/fx.js';
+import { el, clear, icon, toast, sheet, confirm, haptic, inviteCode, relTime } from './core/ui.js';
+import { sfx, reveal, intro, soundOn, setSound, leave } from './core/fx.js';
 import * as keep from './core/keep.js';
 
 const FEATURES = [
@@ -16,6 +16,10 @@ const FEATURES = [
   { id: 'about', title: 'About', icon: 'heart', hidden: true, load: () => import('./features/about.js') },
   { id: 'plans', title: 'Plans', icon: 'calendar', hidden: true, load: () => import('./features/plans.js') },
 ];
+
+/** Hidden sections light up the dock tab they live under. */
+const PARENT_TAB = { quiz: 'together', plans: 'together', about: 'us' };
+const tabOf = (id) => PARENT_TAB[id] || id;
 
 const root = document.getElementById('app');
 let current = null; // { id, api, mod }
@@ -37,11 +41,20 @@ async function checkForUpdate() {
   const v = await fetchVersion();
   if (!v || !loadedVersion || v === loadedVersion) return;
   const busy = document.querySelector('.sheet') || document.querySelector('.vr-btn.rec') || document.activeElement?.matches?.('input, textarea');
-  if (busy) { pendingReload = true; return; }
+  if (busy) { pendingReload = true; showUpdateBar(); return; }
   location.reload();
 }
 let pendingReload = false;
+/** A new version is waiting because you're in the middle of something: offer it, never force it. */
+function showUpdateBar() {
+  if (document.querySelector('.update-bar')) return;
+  const bar = el('div.update-bar.gone', { role: 'status' }, el('span', { text: 'New version ready' }),
+    el('button.btn.primary', { onclick: () => location.reload() }, 'Reload'));
+  document.body.appendChild(bar);
+  requestAnimationFrame(() => requestAnimationFrame(() => bar.classList.remove('gone')));
+}
 document.addEventListener('visibilitychange', () => {
+  document.documentElement.classList.toggle('away', document.visibilityState !== 'visible');
   if (document.visibilityState === 'visible') checkForUpdate();
   else if (pendingReload) location.reload(); // apply quietly while you're away
 });
@@ -73,7 +86,24 @@ function start() {
 }
 
 // ---------- onboarding ----------
-function frame(...kids) { clear(root); const s = el('div.screen.full', {}, ...kids); root.appendChild(s); return s; }
+/** Replace the whole app with a full-screen step (onboarding, safety code, lock). Anything mounted is torn down
+ *  first, so a tab can't keep running (or be re-rendered by a hash change) behind it. */
+function frame(...kids) {
+  teardown();
+  clear(root);
+  const s = el('div.screen.full', {}, ...kids);
+  root.append(glaze(), s);
+  window.scrollTo(0, 0);
+  return s;
+}
+function teardown() {
+  goGen++;
+  if (current) { current.api._destroy(); try { current.handle?.unmount?.(); } catch {} current = null; }
+  dock = null; statusEl = null;
+  document.body.classList.remove('has-dock');
+}
+const glaze = () => el('div.bg-glaze', { 'aria-hidden': 'true' }, el('span.g1'), el('span.g2'), el('span.g3'));
+const onEnter = (input, fn) => input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); fn(); } });
 /** The name this phone uses for the other one of you (Guppy made the space, so before pairing it is Muffy). */
 const other = () => NICK[sync.me()] || NICK.A;
 const field = (label, control) => el('label.field', {}, el('span.cap', { text: label }), control);
@@ -121,9 +151,11 @@ function profileForm(mode, existing) {
   const city = el('input.input', { placeholder: 'City you\'re in now', value: p.city, maxlength: 40 });
   const from = sleepSelect(p.sleepFrom), to = sleepSelect(p.sleepTo);
   const go = el('button.btn.primary.block', {}, mode === 'create' ? 'Create space' : 'Save');
+  onEnter(name, () => city.focus()); onEnter(city, () => go.click());
   go.onclick = async () => {
+    if (go.disabled) return;
     const prof = { name: name.value.trim().slice(0, 30), city: city.value.trim().slice(0, 40), tz: TZ, sleepFrom: Number(from.value), sleepTo: Number(to.value) };
-    if (!prof.name) { toast('Add your name', { error: true }); return; }
+    if (!prof.name) { toast('Add your name', { error: true }); name.focus(); return; }
     go.disabled = true;
     try {
       if (mode === 'create') { await sync.createSpace(); await sync.setField(`profile.${sync.me()}`, prof); inviteScreen('partner'); }
@@ -141,48 +173,83 @@ function profileForm(mode, existing) {
     go));
 }
 
+const isDeviceLimit = (e) => /device limit/i.test(e?.message || '');
+const DEVICE_LIMIT_MSG = 'Your space is full (8 devices). Remove old phones in Settings, Devices, then try again.';
 async function inviteScreen(type) {
   let code = type === 'partner' ? await sync.currentInvite('partner') : null;
-  try { code ||= await sync.createInvite(type); } catch (e) { toast(e.message, { error: true }); return; }
+  try { code ||= await sync.createInvite(type); } catch (e) { toast(isDeviceLimit(e) ? DEVICE_LIMIT_MSG : (e.message || 'Could not make a code'), { error: true, ms: 7000 }); return; }
   const who = other();
   const lede = type === 'device' ? 'Open Halfway on your other device, tap "I have a code" and paste this. It works once, for 24 hours.'
     : type === 'restore' ? `Send this code to ${who}'s new phone. It works once, for 24 hours. ${who} opens Halfway from the Home Screen, taps "I have a code" and pastes it.`
       : `Send this code to ${who}. It works once, for 24 hours. ${who} opens Halfway from the Home Screen, taps "I have a code" and pastes it.`;
-  const off = sync.on('paired', () => { off(); haptic(); if (type === 'partner') safetyScreen(); else { toast('Device added'); shell(); } });
+  const off = sync.on('paired', () => { off(); haptic(); sfx.done(); if (type === 'partner') safetyScreen(); else { toast(type === 'restore' ? `${who}'s phone is back in. Sending your history.` : 'Device added', { ms: 5000 }); shell(); } });
+  const leaveTo = () => { off(); shell(); };
+  const copied = (btn) => { btn.replaceChildren(icon('check', 'sm'), 'Copied'); btn.classList.add('done'); haptic(); clearTimeout(btn._t); btn._t = setTimeout(() => { btn.replaceChildren('Copy'); btn.classList.remove('done'); }, 1800); };
+  const copyBtn = el('button.btn', { onclick: async () => {
+    try { await navigator.clipboard.writeText(code); copied(copyBtn); } catch { toast('Couldn\'t copy. Press and hold the code to select it.', { error: true }); }
+  } }, 'Copy');
+  const shareText = `Our Halfway code: ${code}\nOpen Halfway from your home screen and tap "I have a code".`;
   frame(el('div.onb', {},
-    el('h1.screen-title', { text: type === 'partner' ? 'Invite your person' : type === 'restore' ? 'A new phone' : 'Add a device' }),
+    type !== 'partner' ? backBtn(leaveTo) : null,
+    el('h1.screen-title', { text: type === 'partner' ? `Invite ${who}` : type === 'restore' ? `${who}'s new phone` : 'Add a device' }),
     el('p.onb-lede', { text: lede }),
     el('div.card.raised.code-card', {}, inviteCode(code)),
     el('div.grid2', {},
-      el('button.btn', { onclick: async () => { await navigator.clipboard?.writeText(code); toast('Copied'); } }, icon('note', 'sm'), 'Copy'),
-      el('button.btn', { onclick: () => navigator.share?.({ text: `Our Halfway code: ${code}\nOpen Halfway from your home screen and tap "I have a code".` }).catch(() => {}) }, icon('share', 'sm'), 'Share')),
-    el('div.onb-wait', {}, el('span.dot.on'), el('span', { text: type === 'device' ? 'Waiting for your other device…' : `Waiting for ${who} to enter it…` })),
-    el('button.btn.block', { onclick: () => { off(); shell(); } }, type === 'partner' ? 'Start using Halfway' : 'Done'),
+      copyBtn,
+      el('button.btn', { onclick: () => { if (navigator.share) navigator.share({ text: shareText }).catch(() => {}); else copyBtn.click(); } }, icon('share', 'sm'), 'Share')),
+    el('div.onb-wait', { role: 'status' }, el('span.dot.on'), el('span', { text: type === 'device' ? 'Waiting for your other device…' : `Waiting for ${who} to enter it…` })),
+    el('button.btn.block', { onclick: leaveTo }, type === 'partner' ? 'Start using Halfway' : 'Done'),
     type === 'partner' ? el('p.cap.onb-note', { text: `You can use the app now. When ${who} enters the code, your phones pair the next time Halfway is open, and everything you made so far is sent over.` }) : null));
 }
 
+/** Codes arrive pasted from Messages with stray spaces, lower case or lost dashes: put them back in shape. */
+export function normalizeCode(raw) {
+  const t = String(raw || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+  if (t.length === 22 && t.startsWith('HW')) return `HW-${t.slice(2, 8)}-${t.slice(8, 15)}-${t.slice(15)}`;
+  return String(raw || '').trim().toUpperCase();
+}
+const CODE_RE = /^HW-[A-Z2-7]{6}-[A-Z2-7]{7}-[A-Z2-7]{7}$/;
 function joinForm() {
-  const input = el('input.input.code-input', { placeholder: 'HW-XXXXXX-XXXXXXX-XXXXXXX', autocapitalize: 'characters', autocomplete: 'off', spellcheck: false, 'aria-label': 'Code' });
+  const input = el('input.input.code-input', { placeholder: 'HW-XXXXXX-XXXXXXX-XXXXXXX', autocapitalize: 'characters', autocomplete: 'off', autocorrect: 'off', spellcheck: false, enterkeyhint: 'go', 'aria-label': 'Code', 'aria-describedby': 'join-err' });
+  const err = el('p.onb-err', { id: 'join-err', role: 'alert' });
   const go = el('button.btn.primary.block', {}, 'Join');
+  const bad = (msg) => { err.textContent = msg; input.classList.remove('bad'); void input.offsetWidth; input.classList.add('bad'); input.setAttribute('aria-invalid', 'true'); };
+  input.addEventListener('input', () => { if (err.textContent) { err.textContent = ''; input.classList.remove('bad'); input.removeAttribute('aria-invalid'); } });
+  input.addEventListener('blur', () => { const n = normalizeCode(input.value); if (n !== input.value && CODE_RE.test(n)) input.value = n; });
+  onEnter(input, () => go.click());
   go.onclick = async () => {
+    if (go.disabled) return;
+    const code = normalizeCode(input.value);
+    if (!code) { bad('Paste the code first.'); input.focus(); return; }
+    if (!CODE_RE.test(code)) { bad('That doesn\'t look like a Halfway code. It starts with HW- and has three groups.'); return; }
+    input.value = code;
     go.disabled = true;
-    try { await sync.joinWithCode(input.value); waitForApproval(); } catch (e) { toast(e.status === 404 ? 'That code isn\'t valid or has expired.' : e.status === 429 ? 'Too many tries. Wait an hour.' : e.message, { error: true }); go.disabled = false; }
+    try { await sync.joinWithCode(code); waitForApproval(); } catch (e) {
+      bad(isDeviceLimit(e) ? 'This space is full (8 devices). Old phones need removing in Settings, Devices first.' : e.status === 404 ? 'That code isn\'t valid or has expired. Ask for a new one.' : e.status === 429 ? 'Too many tries. Wait an hour.' : !navigator.onLine ? 'You\'re offline. Connect and try again.' : (e.message || 'Could not join'));
+      go.disabled = false;
+    }
   };
   frame(el('div.onb', {},
     backBtn(welcome),
     el('h1.screen-title', { text: 'Enter your code' }),
     el('p.onb-lede', { text: 'Paste the code you were sent.' }),
-    input, go));
+    input, err, go));
 }
 
+let waitGen = 0;
 async function waitForApproval() {
+  const gen = ++waitGen;
+  const note = el('p.welcome-tag', { role: 'status', text: 'The other phone is checking the code. Open Halfway there if this takes more than a minute.' });
   frame(el('div.onb-hero', {},
     el('span.welcome-mark.beating', { 'aria-hidden': 'true' }),
     el('h1.onb-hero-title', { text: 'Connecting you' }),
-    el('p.welcome-tag', { text: 'The other phone is checking the code. Open Halfway there if this takes more than a minute.' })));
+    note,
+    el('button.btn.ghost', { onclick: async () => { waitGen++; await db.kvDel('joining'); joinForm(); } }, 'Use a different code')));
   for (;;) {
+    if (gen !== waitGen) return;
     try {
       const r = await sync.pollJoin();
+      if (gen !== waitGen) return;
       if (r.state === 'approved') {
         // A replacement phone gets its profile back with the history: give it a moment before asking again.
         let prof = await sync.field(`profile.${sync.me()}`);
@@ -190,8 +257,14 @@ async function waitForApproval() {
         if (!prof) return profileForm('join');
         return start();
       }
+      if (gen !== waitGen) return;
       if (r.state === 'denied' || r.state === 'none') { toast('The code was refused. Ask for a new one.', { error: true }); return welcome(); }
-    } catch (e) { if (/verified|mismatch/.test(e.message)) { toast(e.message, { error: true }); await db.kvDel('joining'); return welcome(); } }
+      note.textContent = 'The other phone is checking the code. Open Halfway there if this takes more than a minute.';
+    } catch (e) {
+      if (gen !== waitGen) return;
+      if (/verified|mismatch/.test(e.message)) { toast(e.message, { error: true }); await db.kvDel('joining'); return welcome(); }
+      if (!navigator.onLine || e instanceof TypeError) note.textContent = 'You\'re offline. This carries on when you\'re back.';
+    }
     await new Promise((r) => setTimeout(r, 3000));
   }
 }
@@ -204,7 +277,7 @@ async function safetyScreen() {
     el('h1.screen-title', { text: 'Check your safety code' }),
     el('p.onb-lede', { text: `Get on a call with ${other()} and read these 8 words to each other. If they match on both phones, nobody got in between you.` }),
     el('div.card.raised', {}, el('div.words', {}, words.map((w, i) => el('div.word', {}, el('span.word-n', { text: String(i + 1) }), el('span.word-t', { text: w }))))),
-    el('button.btn.primary.block', { onclick: async () => { await sync.markVerified(); haptic(); shell(); } }, 'They match'),
+    el('button.btn.primary.block', { onclick: async (e) => { e.currentTarget.disabled = true; await sync.markVerified(); haptic(); sfx.done(); shell(); } }, 'They match'),
     el('button.btn.block.danger', { onclick: () => sheet('The words don\'t match', (close) => el('div.stack',
       el('p.muted', { text: `Don't send anything private until you've sorted it out. Check you both have the newest version (close and reopen Halfway), then compare again. Nothing is deleted.` }),
       el('button.btn.block.ghost', { onclick: close }, 'Back'))) }, 'They don\'t match'),
@@ -212,30 +285,56 @@ async function safetyScreen() {
 }
 
 // ---------- lock ----------
-function lockScreen() {
-  document.querySelectorAll('.sheet, .scrim, .toast').forEach((n) => n.remove());
-  goGen++; // any tab still loading must not mount behind the lock screen
-  if (current) { current.api._destroy(); try { current.handle?.unmount?.(); } catch {} current = null; }
-  dock = null;
-  let pin = '';
+/** PIN pad. Wrong PINs shake and say so in place (a toast would cover the keys). After 5 wrong tries sync.js
+ *  makes you wait (30 s, doubling, up to an hour): the pad greys out and counts down, and the wait survives a reload. */
+async function lockScreen() {
+  document.querySelectorAll('.sheet, .sheet-gone, .scrim, .toast, .update-bar').forEach((n) => n.remove());
+  let pin = '', busy = false, waitTimer = null;
   const dots = el('div.lock-dots', { 'aria-hidden': 'true' });
+  const msg = el('p.lock-msg', { role: 'status', 'aria-live': 'polite' });
   const draw = () => { clear(dots); for (let i = 0; i < 6; i++) dots.appendChild(el(`span.dot${i < pin.length ? '.on' : ''}`)); };
+  const say = (t, err = false) => { msg.textContent = t; msg.classList.toggle('err', err); };
+  const startWait = (until) => {
+    clearInterval(waitTimer);
+    pad.classList.add('wait');
+    const tick = () => {
+      const left = Math.ceil((until - Date.now()) / 1000);
+      if (left <= 0 || !pad.isConnected) { clearInterval(waitTimer); pad.classList.remove('wait'); if (pad.isConnected) say(''); return; }
+      say(`Too many tries. Try again in ${left >= 60 ? `${Math.ceil(left / 60)} min` : `${left} s`}.`, true);
+    };
+    tick(); waitTimer = setInterval(tick, 1000);
+  };
   const press = async (d) => {
+    if (busy || pad.classList.contains('wait')) return;
     if (d === 'del') pin = pin.slice(0, -1); else if (pin.length < 6) pin += d;
+    if (msg.classList.contains('err')) say('');
     draw();
-    if (pin.length === 6) {
-      try { await sync.unlock(pin); start(); } catch (e) { pin = ''; draw(); dots.classList.remove('shake'); void dots.offsetWidth; dots.classList.add('shake'); toast(e.wait ? `Too many tries. Wait ${Math.ceil(e.wait / 1000)} s.` : 'Wrong PIN', { error: true }); }
+    if (pin.length < 6) return;
+    busy = true; say('Checking…');
+    try { await sync.unlock(pin); clearInterval(waitTimer); haptic(); start(); }
+    catch (e) {
+      pin = ''; draw(); busy = false;
+      dots.classList.remove('shake'); void dots.offsetWidth; dots.classList.add('shake');
+      if (e.wait) { startWait(Date.now() + e.wait); return; }
+      const f = await db.kvGet('pinFails').catch(() => null);
+      if (f?.until > Date.now()) startWait(f.until);
+      else say(f?.n >= 3 ? `Wrong PIN. ${5 - f.n} ${5 - f.n === 1 ? 'try' : 'tries'} before a wait.` : 'Wrong PIN', true);
+      if (!(f?.until > Date.now())) toast('Wrong PIN', { error: true, ms: 2500 }); // also below the keys (it never covers them: no dock here)
     }
   };
   const pad = el('div.lock-pad', {},
-    ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'del'].map((d) => d ? el('button.icon-btn.lock-key', { onclick: () => press(d), 'aria-label': d === 'del' ? 'Delete' : d }, d === 'del' ? icon('back') : d) : el('span')));
+    ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'del'].map((d) => d ? el(`button.icon-btn.lock-key${d === 'del' ? '.plain' : ''}`, { onclick: () => press(d), 'aria-label': d === 'del' ? 'Delete' : d }, d === 'del' ? icon('back') : d) : el('span')));
   draw();
-  frame(el('div.onb-hero.lock', {}, el('span.welcome-mark.small', { 'aria-hidden': 'true' }), el('h1.onb-hero-title', { text: 'Enter your PIN' }), dots, pad));
+  frame(el('div.onb-hero.lock', {}, el('span.welcome-mark.small', { 'aria-hidden': 'true' }), el('h1.onb-hero-title', { text: 'Enter your PIN' }), dots, msg, pad));
+  const onKey = (e) => { if (!pad.isConnected) { removeEventListener('keydown', onKey); return; } if (/^[0-9]$/.test(e.key)) press(e.key); else if (e.key === 'Backspace') press('del'); };
+  addEventListener('keydown', onKey);
+  const f = await db.kvGet('pinFails').catch(() => null);
+  if (f?.until > Date.now()) startWait(f.until);
 }
 let hiddenAt = 0;
 document.addEventListener('visibilitychange', async () => {
   if (document.visibilityState === 'hidden') hiddenAt = Date.now();
-  else if (hiddenAt && Date.now() - hiddenAt > 5 * 60_000 && (await db.kvGet('lock'))) { await sync.lockNow(); lockScreen(); }
+  else if (hiddenAt && Date.now() - hiddenAt > 5 * 60_000 && !sync.isLocked() && (await db.kvGet('lock'))) { await sync.lockNow(); lockScreen(); }
 });
 
 /** Travelling: keep my shared time zone current so both clocks and the calendar stay right. */
@@ -259,12 +358,13 @@ async function enableKeep() {
 }
 /** Once paired, ask (at most once a day) until it's on. */
 async function offerKeep() {
-  if (!sync.isPaired?.() || !(await keep.supported()) || (await keep.enabled())) return;
+  if (!dock || !sync.isPaired?.() || !(await keep.supported()) || (await keep.enabled())) return;
+  if (!dock || document.querySelector('.sheet')) return; // never stack on top of something you opened
   try { const t = localStorage.getItem('hw.keepAsk'); if (t && Date.now() - Number(t) < 86400_000) return; localStorage.setItem('hw.keepAsk', String(Date.now())); } catch {}
   sheet('Stay signed in', (close) => el('div.stack',
     el('p.keep-lede', { text: 'Turn on Face ID sign-in so deleting and re-adding Halfway never logs you out or needs a new code.' }),
     el('p.meta', { text: 'It uses a passkey saved in your iCloud Keychain. The copy of your keys on our relay is locked with it and useless without your face.' }),
-    el('button.btn.primary.block', { onclick: async () => { if (await enableKeep()) close(); } }, 'Turn on Face ID sign-in'),
+    el('button.btn.primary.block', { onclick: async (e) => { const b = e.currentTarget; b.disabled = true; if (await enableKeep()) close(); else b.disabled = false; } }, 'Turn on Face ID sign-in'),
     el('button.btn.block.ghost', { onclick: () => close() }, 'Later')));
 }
 
@@ -272,59 +372,109 @@ async function offerKeep() {
 let dock = null;
 let statusEl = null;
 async function shell() {
+  teardown();
   clear(root);
   const main = el('main', { id: 'main' });
-  statusEl = el('div.status-strip', { hidden: true });
+  statusEl = el('div.status-strip.gone', { role: 'status', 'aria-live': 'polite' });
   const tabs = FEATURES.filter((f) => !f.hidden);
   const ind = el('span.dock-ind', { 'aria-hidden': 'true' });
-  dock = el('nav.dock', { 'aria-label': 'Sections' }, ind, tabs.map((f) => el('button', { dataset: { id: f.id }, onclick: () => { if (dockDragged) { dockDragged = false; return; } go(f.id); }, 'aria-label': f.title }, icon(f.icon), el('span', { text: f.title }))));
-  const bg = el('div.bg-glaze', { 'aria-hidden': 'true' }, el('span.g1'), el('span.g2'), el('span.g3'));
-  root.append(bg, statusEl, main, dock);
-  const showStatus = (s) => { statusEl.hidden = s === 'online'; clear(statusEl).append(el(`span.dot${s === 'connecting' ? '.sleep' : ''}`), el('span', { text: s === 'connecting' ? 'Connecting…' : 'Offline. Changes send when you\'re back.' })); };
-  sync.on('status', showStatus);
-  showStatus(sync.S.status);
+  dock = el('nav.dock.arrive', { 'aria-label': 'Sections' }, ind, tabs.map((f) => el('button', { dataset: { id: f.id }, onclick: () => { if (dockDragged) { dockDragged = false; return; } if (current?.id === f.id) { if (current.api?.sub) go(f.id); else window.scrollTo({ top: 0, behavior: 'smooth' }); return; } go(f.id, undefined, dirTo(f.id)); }, 'aria-label': f.title }, icon(f.icon), el('span', { text: f.title }))));
+  root.append(glaze(), statusEl, main, dock);
+  document.body.classList.add('has-dock');
+  setTimeout(() => dock?.classList.remove('arrive'), 700);
+  const off = sync.on('status', showStatus);
+  const strip = statusEl;
+  const offWatch = setInterval(() => { if (!strip.isConnected) { off(); clearInterval(offWatch); } }, 5000);
+  showStatus(sync.S.status, true);
   enableSwipe(main, tabs);
   enableDockDrag();
-  intro();
   const [tab, ...rest] = (location.hash.slice(1) || 'us').split('/');
   const sub = rest.join('/') || undefined;
-  if (FEATURES.some((f) => f.id === tab)) go(tab, sub); else go('us');
+  const p = FEATURES.some((f) => f.id === tab) ? go(tab, sub) : go('us');
+  intro();
+  await p;
   setTimeout(() => offerKeep().catch(() => {}), 2500);
   syncZone().catch(() => {});
 }
 
-/** Drag a finger along the dock: the glass pill follows it, and letting go opens that tab. */
+/** Connection state as a small glass pill floating over the top of the page: it never moves the layout.
+ *  Short blips (the first second of every open, a quick reconnect) don't show at all. */
+let statusTimer = null, statusShown = false;
+function showStatus(s, first = false) {
+  const strip = statusEl;
+  if (!strip) return;
+  clearTimeout(statusTimer);
+  if (navigator.onLine === false) s = 'offline'; // the socket can take a while to notice; the phone already knows
+  if (s === 'online') {
+    if (statusShown) {
+      clear(strip).append(el('span.dot.on'), el('span', { text: 'Back online' }));
+      statusTimer = setTimeout(() => { strip.classList.add('gone'); statusShown = false; }, 1400);
+    } else strip.classList.add('gone');
+    return;
+  }
+  statusTimer = setTimeout(() => {
+    clear(strip).append(el(`span.dot${s === 'connecting' ? '.sleep' : ''}`), el('span', { text: s === 'connecting' ? 'Connecting…' : 'Offline. Changes send when you\'re back.' }));
+    strip.classList.remove('gone'); statusShown = true;
+  }, first || s === 'connecting' ? 2500 : 900);
+}
+
+// The phone dropping its connection shows the pill within a second, whatever the socket is doing.
+window.addEventListener('offline', () => showStatus('offline'));
+window.addEventListener('online', () => showStatus(sync.S.status === 'online' ? 'online' : 'connecting'));
+
+/** Which way a tab switch slides: forward (to the right in the dock) enters from the right. */
+function dirTo(id) {
+  const tabs = FEATURES.filter((f) => !f.hidden).map((f) => f.id);
+  const a = tabs.indexOf(tabOf(current?.id)), b = tabs.indexOf(id);
+  return a < 0 || b < 0 || a === b ? undefined : b > a ? 'left' : 'right';
+}
+
+/** Drag a finger along the dock: the glass pill follows it 1:1, and letting go opens that tab. */
 let dockDragged = false;
 function enableDockDrag() {
-  let sx = 0, on = false, moved = false, last = null;
-  const under = (x) => [...dock.querySelectorAll('button')].find((b) => { const r = b.getBoundingClientRect(); return x >= r.left && x <= r.right; });
-  dock.addEventListener('pointerdown', (e) => { on = true; moved = false; sx = e.clientX; last = null; }, { passive: true });
-  dock.addEventListener('pointermove', (e) => {
+  const d = dock;
+  let sx = 0, on = false, moved = false, last = null, raf = 0, px = 0;
+  const btns = () => [...d.querySelectorAll('button')];
+  const under = (x) => btns().find((b) => { const r = b.getBoundingClientRect(); return x >= r.left && x <= r.right; });
+  const paint = () => {
+    raf = 0;
+    const ind = d.querySelector('.dock-ind');
+    const b = under(px) || last;
+    if (!ind || !b) return;
+    const dr = d.getBoundingClientRect(), w = b.offsetWidth;
+    ind.style.width = `${w}px`;
+    ind.style.transform = `translateX(${Math.max(6, Math.min(dr.width - w - 6, px - dr.left - w / 2))}px)`;
+  };
+  d.addEventListener('pointerdown', (e) => { on = true; moved = false; sx = e.clientX; last = null; }, { passive: true });
+  d.addEventListener('pointermove', (e) => {
     if (!on) return;
     if (!moved && Math.abs(e.clientX - sx) < 8) return;
     moved = true;
-    dock.classList.add('dragging');
+    d.classList.add('dragging');
+    px = e.clientX;
+    raf ||= requestAnimationFrame(paint);
     const b = under(e.clientX);
-    const ind = dock.querySelector('.dock-ind');
-    const dr = dock.getBoundingClientRect();
-    if (ind && b) { const w = b.offsetWidth; ind.style.transform = `translateX(${Math.max(6, Math.min(dr.width - w - 6, e.clientX - dr.left - w / 2))}px)`; }
-    if (b && b !== last) { last = b; haptic(); sfx.tick(); }
+    if (b && b !== last) { last = b; haptic(); sfx.tick(); for (const x of btns()) x.classList.toggle('on', x === b); }
   }, { passive: true });
   const end = () => {
     if (!on) return;
     on = false;
-    dock.classList.remove('dragging');
-    if (moved && last) { dockDragged = true; setTimeout(() => { dockDragged = false; }, 400); go(last.dataset.id); }
-    else if (moved && current) moveIndicator(current.id);
+    d.classList.remove('dragging');
+    if (moved && last) {
+      dockDragged = true; setTimeout(() => { dockDragged = false; }, 400);
+      if (last.dataset.id !== current?.id) go(last.dataset.id, undefined, dirTo(last.dataset.id));
+      else moveIndicator(current.id);
+    } else if (moved && current) moveIndicator(current.id);
   };
-  dock.addEventListener('pointerup', end);
-  dock.addEventListener('pointercancel', end);
+  d.addEventListener('pointerup', end);
+  d.addEventListener('pointercancel', () => { on && moved && current && (d.classList.remove('dragging'), moveIndicator(current.id)); on = false; for (const x of btns()) x.classList.toggle('on', x.dataset.id === tabOf(current?.id)); });
 }
 
-/** Slide the dock's pill to the active tab. */
+/** Slide the dock's pill to the active tab (drag = -1..1 follows a swipe in progress). */
 function moveIndicator(id, drag = 0) {
   if (!dock) return;
-  const btn = dock.querySelector(`button[data-id="${id}"]`);
+  id = id && tabOf(id);
+  const btn = id && dock.querySelector(`button[data-id="${id}"]`);
   const ind = dock.querySelector('.dock-ind');
   if (!ind) return;
   if (!btn) { ind.style.opacity = '0'; return; }
@@ -334,35 +484,43 @@ function moveIndicator(id, drag = 0) {
 }
 window.addEventListener('resize', () => current && moveIndicator(current.id));
 
-/** Swipe left/right anywhere on a screen to move between tabs (not on canvases, inputs, sliders or sheets). */
+/** Swipe left/right anywhere on a screen to move between tabs (not on canvases, inputs, sliders or sheets).
+ *  The page follows the finger; letting go past a third of a swipe (or flicking) switches, else it springs back. */
 function enableSwipe(main, tabs) {
-  let sx = 0, sy = 0, active = false, locked = null, t0 = 0;
+  let sx = 0, sy = 0, active = false, locked = null, t0 = 0, lastDx = 0;
   const ignore = (t) => !!t.closest('canvas, input, textarea, select, .seg, .no-swipe, [data-noswipe], .sheet, .heart-btn, .ttt, .quiz-input');
   main.addEventListener('pointerdown', (e) => {
     if (e.pointerType === 'mouse' || ignore(e.target)) return;
-    sx = e.clientX; sy = e.clientY; active = true; locked = null; t0 = Date.now();
+    sx = e.clientX; sy = e.clientY; active = true; locked = null; t0 = Date.now(); lastDx = 0;
   }, { passive: true });
   main.addEventListener('pointermove', (e) => {
     if (!active) return;
     const dx = e.clientX - sx, dy = e.clientY - sy;
     if (locked === null && (Math.abs(dx) > 12 || Math.abs(dy) > 12)) locked = Math.abs(dx) > Math.abs(dy) * 1.4 ? 'x' : 'y';
     if (locked !== 'x') return;
+    lastDx = dx;
     const i = tabs.findIndex((f) => f.id === current?.id);
     const scr = main.firstChild;
-    if (scr && i >= 0) { const edge = (dx > 0 && i === 0) || (dx < 0 && i === tabs.length - 1); scr.style.transform = `translateX(${edge ? dx * 0.2 : dx * 0.6}px)`; scr.style.opacity = String(1 - Math.min(0.4, Math.abs(dx) / 800)); moveIndicator(current.id, Math.max(-1, Math.min(1, -dx / 320))); }
+    if (scr && i >= 0) {
+      const edge = (dx > 0 && i === 0) || (dx < 0 && i === tabs.length - 1);
+      scr.style.transition = 'none';
+      scr.style.transform = `translateX(${edge ? dx * 0.2 : dx * 0.6}px)`;
+      scr.style.opacity = String(1 - Math.min(0.4, Math.abs(dx) / 800));
+      moveIndicator(current.id, edge ? 0 : Math.max(-1, Math.min(1, -dx / 320)));
+    }
   }, { passive: true });
   const end = (e) => {
     if (!active) return;
     active = false;
     const scr = main.firstChild;
-    const dx = (e.clientX ?? sx) - sx;
+    const dx = e.type === 'pointercancel' ? lastDx : (e.clientX ?? sx) - sx;
     const i = tabs.findIndex((f) => f.id === current?.id);
     const fast = Math.abs(dx) > 40 && Date.now() - t0 < 300;
     if (locked === 'x' && i >= 0 && (Math.abs(dx) > 90 || fast)) {
       const j = dx < 0 ? i + 1 : i - 1;
-      if (j >= 0 && j < tabs.length) { sfx.swish(); go(tabs[j].id, undefined, dx < 0 ? 'left' : 'right'); return; }
+      if (j >= 0 && j < tabs.length) { sfx.swish(); go(tabs[j].id, undefined, dx < 0 ? 'left' : 'right', Math.max(48, Math.min(160, Math.abs(dx) * 0.6))); return; }
     }
-    if (scr) { scr.style.transition = 'transform 220ms var(--ease), opacity 220ms'; scr.style.transform = ''; scr.style.opacity = ''; setTimeout(() => { scr.style.transition = ''; }, 240); }
+    if (scr && locked === 'x') { scr.style.transition = 'transform 320ms var(--spring), opacity 220ms'; scr.style.transform = ''; scr.style.opacity = ''; setTimeout(() => { if (scr.style.transform === '') scr.style.transition = ''; }, 340); }
     if (current) moveIndicator(current.id);
   };
   main.addEventListener('pointerup', end);
@@ -370,24 +528,32 @@ function enableSwipe(main, tabs) {
 }
 
 let goGen = 0;
-async function go(id, sub, dir) {
+async function go(id, sub, dir, from) {
   const f = FEATURES.find((x) => x.id === id);
-  if (!f) return;
+  const mainEl = document.getElementById('main');
+  if (!f || !dock || !mainEl) return;
   const gen = ++goGen;
+  // Pushed screens (calendar, quiz, about) go back to whichever tab opened them.
+  if (f.hidden && current && !FEATURES.find((x) => x.id === current.id)?.hidden) { try { sessionStorage.setItem('hw.from', current.id); } catch {} }
   if (current) { current.api._destroy(); try { current.handle?.unmount?.(); } catch {} current = null; }
-  for (const b of dock.querySelectorAll('button')) b.classList.toggle('on', b.dataset.id === id);
-  moveIndicator(f.hidden ? null : id);
+  const tab = tabOf(id);
+  for (const b of dock.querySelectorAll('button')) { b.classList.toggle('on', b.dataset.id === tab); if (b.dataset.id === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
+  moveIndicator(tab);
   history.replaceState(null, '', `#${id}${sub ? `/${sub}` : ''}`);
-  const main = clear(document.getElementById('main'));
+  const main = clear(mainEl);
   const screen = el(`div.screen${dir ? `.enter-${dir}` : ''}`);
+  if (from) screen.style.setProperty('--enter-from', `${Math.round(from)}px`);
   main.appendChild(screen);
-  const api = makeApi((tab, s) => go(tab, s));
+  window.scrollTo(0, 0);
+  const api = makeApi((tab, s) => go(tab, s, dirTo(tab)));
   api.openSettings = openSettings;
   api.sub = sub;
   api.sfx = sfx;
   await api._loadProfiles();
+  if (gen !== goGen) { api._destroy(); return; }
   try {
     const mod = (await f.load()).default;
+    if (gen !== goGen) { api._destroy(); return; }
     const handle = await mod.mount(screen, api);
     // A newer tab switch won while this one was loading: tear this one down instead of leaking it.
     if (gen !== goGen) { api._destroy(); try { handle?.unmount?.(); } catch {} return; }
@@ -395,90 +561,211 @@ async function go(id, sub, dir) {
   } catch (e) {
     console.error(e);
     if (gen !== goGen) { api._destroy(); return; }
-    screen.appendChild(el('div.empty', {}, icon('sparkle'), el('p', { text: `${f.title} is coming soon.` })));
+    screen.appendChild(el('div.empty', {}, icon('sparkle'), el('p', { text: `${f.title} couldn't open. Close Halfway and open it again.` })));
     current = { id, api };
   }
-  window.scrollTo(0, 0);
   setTimeout(() => reveal(screen), 60);
   setTimeout(() => reveal(screen), 600); // content that paints after async reads
 }
 
 // ---------- settings ----------
+/** Settings: grouped rows. Switches flip in place (the sheet stays open); anything that needs its own
+ *  screen or sheet opens on top and updates the row when it's done. */
 async function openSettings() {
+  if (document.querySelector('.sheet[aria-label="Settings"]')) return;
   const me = sync.me();
   const prof = (await sync.field(`profile.${me}`)) || {};
-  const lock = await db.kvGet('lock');
   const est = await navigator.storage?.estimate?.().catch(() => null);
   const persisted = await navigator.storage?.persisted?.().catch(() => false);
-  const members = Object.entries(sync.S.session.members);
+  const lastBackup = await db.kvGet('lastBackup').catch(() => null);
   const keepSup = await keep.supported();
-  const keepOn = await keep.enabled();
+  let keepOn = await keep.enabled();
+  let lock = !!(await db.kvGet('lock'));
   const chev = () => { const c = icon('back', 'sm'); c.classList.add('flip', 'set-chev'); return c; };
-  const row = (ic, title, sub, onclick) => el('button.set-row', { onclick }, icon(ic), el('span.set-main', {}, el('span.set-t', { text: title }), sub ? el('span.cap', { text: sub }) : null), chev());
+  const sw = (on) => el(`span.switch${on ? '.on' : ''}`, { 'aria-hidden': 'true' });
+  const row = (ic, title, sub, onclick, tail = chev()) => {
+    const cap = sub ? el('span.cap', { text: sub }) : null;
+    const b = el('button.set-row', { onclick }, icon(ic), el('span.set-main', {}, el('span.set-t', { text: title }), cap), tail);
+    b.setSub = (t) => { if (cap) cap.textContent = t; };
+    return b;
+  };
+  const toggleRow = (ic, title, sub, on, onclick) => {
+    const s = sw(on);
+    const b = row(ic, title, sub, onclick, s);
+    b.setAttribute('role', 'switch'); b.setAttribute('aria-checked', String(!!on));
+    b.setOn = (v) => { s.classList.toggle('on', !!v); b.setAttribute('aria-checked', String(!!v)); };
+    return b;
+  };
   const hh = (h) => `${String(h).padStart(2, '0')}:00`;
+  const fmt = (t) => new Date(t).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
 
-  sheet('Settings', (close) => el('div.stack.set', {},
+  // notifications
+  const notifState = () => typeof Notification === 'undefined' ? 'none' : Notification.permission;
+  const notifSub = (st) => st === 'none' ? 'Open Halfway from your Home Screen to turn these on' : st === 'granted' ? `On. You'll hear when ${other()} sends something.` : st === 'denied' ? 'Blocked. Allow them in iOS Settings, Notifications, Halfway.' : 'Off';
+  const notif = toggleRow('bell', 'Notifications', notifSub(notifState()), notifState() === 'granted', async () => {
+    const st = notifState();
+    if (st === 'none' || st === 'denied') { toast(notifSub(st), { ms: 5000 }); return; }
+    notif.disabled = true;
+    try { await sync.enablePush(); notif.setOn(true); notif.setSub(notifSub('granted')); haptic(); if (st === 'granted') toast('Notifications are on'); }
+    catch (e) { notif.setSub(notifSub(notifState())); toast(e.message || 'Could not turn them on', { error: true }); }
+    finally { notif.disabled = false; }
+  });
+  const sound = toggleRow('play', 'Sounds', null, soundOn(), () => { setSound(!soundOn()); sound.setOn(soundOn()); haptic(); if (soundOn()) sfx.done(); });
+  const keepRow = keepSup ? toggleRow('key', 'Face ID sign-in', keepOn ? 'On. Deleting and re-adding the app keeps you signed in.' : 'Off. Turn on so re-adding the app never needs a code.', keepOn, async () => {
+    if (keepOn) { toast('Face ID sign-in is on for this phone'); return; }
+    keepRow.disabled = true;
+    if (await enableKeep()) { keepOn = true; keepRow.setOn(true); keepRow.setSub('On. Deleting and re-adding the app keeps you signed in.'); }
+    keepRow.disabled = false;
+  }) : null;
+  const lockSub = (on) => on ? 'On. 6-digit PIN, locks after 5 minutes away.' : 'Off';
+  const lockRow = toggleRow('lock', 'App lock', lockSub(lock), lock, () => {
+    const done = (on) => { lock = on; lockRow.setOn(on); lockRow.setSub(lockSub(on)); closeSettings(); }; // the app changed how it opens: back to the page
+    if (lock) clearPinSheet(() => done(false)); else setPinSheet(() => done(true));
+  });
+
+  const devGroup = el('div.set-group');
+  /** "Added 3 Jan · seen 2 h ago": dead phones from past wipes stand out (14+ days unseen) so they can be removed. */
+  const seenText = (id, m) => {
+    const added = `Added ${fmt(m.added || Date.now())}`;
+    if (id === sync.S.session.dev) return `${added} · in use now`;
+    const t = sync.S.seen?.[id];
+    if (!Number.isFinite(t)) return `${added} · not seen recently`;
+    if (Date.now() - t > 14 * 86400_000) return `${added} · last seen ${fmt(t)} · Probably an old phone`;
+    return `${added} · seen ${relTime(t)}`;
+  };
+  const renderDevices = () => {
+    clear(devGroup);
+    for (const [id, m] of Object.entries(sync.S.session.members)) {
+      const r = el('div.card.row', { dataset: { key: id } }, icon('device'),
+        el('span.set-main', {}, el('span.set-t', { text: `${m.person === me ? 'Yours' : `${other()}'s`}${id === sync.S.session.dev ? ' · this device' : ''}` }), el('span.cap', { text: seenText(id, m) })),
+        id !== sync.S.session.dev ? el('button.btn.sm.danger', { 'aria-label': `Remove ${m.person === me ? 'your' : `${other()}'s`} device`, onclick: async (e) => {
+          const b = e.currentTarget;
+          if (!(await confirm('Remove this device?', 'It will stop receiving anything. Use this for a lost phone.', 'Remove', true))) return;
+          b.disabled = true;
+          const ok = await sync.removeDevice(id).catch((err) => { console.warn(err); return false; });
+          toast(ok ? 'Removed. New keys sent to your other devices.' : 'You\'re offline. Try again when connected.', { error: !ok });
+          if (ok) { await leave(r); r.remove(); closeSettings(); } else b.disabled = false;
+        } }, 'Remove') : null);
+      devGroup.appendChild(r);
+    }
+    devGroup.append(
+      row('plus', 'Add another of my devices', 'Laptop or iPad', () => { closeAll(); inviteScreen('device'); }),
+      row('refresh', `${other()} got a new phone`, 'Let it back in and re-send your shared history', () => { closeAll(); inviteScreen('restore'); }));
+  };
+  renderDevices();
+
+  const used = est?.usage ? est.usage / 1048576 : null;
+  const meter = est?.quota ? el('span.set-meter', { 'aria-hidden': 'true' }, el('span', { style: { transform: `scaleX(${Math.max(0.01, Math.min(1, est.usage / est.quota))})` } })) : null;
+  let closeSettings = () => {};
+  const closeAll = () => { document.querySelectorAll('.sheet').length && closeSettings(); };
+  const s = sheet('Settings', (close) => { closeSettings = close; return el('div.stack.set', {},
     el('div.set-group', {},
-      row('us', prof.name || 'Your profile', `${prof.city || 'No city yet'} · asleep ${hh(prof.sleepFrom ?? 23)} to ${hh(prof.sleepTo ?? 7)}`, () => { close(); profileSheet(prof); }),
-      row('bell', 'Notifications', typeof Notification === 'undefined' ? 'Open Halfway from your Home Screen to turn these on' : Notification.permission === 'granted' ? 'On' : 'Off', async () => { try { await sync.enablePush(); toast('Notifications on'); close(); } catch (e) { toast(e.message, { error: true }); } }),
-      row('play', 'Sounds', soundOn() ? 'On' : 'Off', () => { setSound(!soundOn()); close(); toast(soundOn() ? 'Sounds on' : 'Sounds off'); if (soundOn()) sfx.done(); }),
-      keepSup ? row('key', 'Face ID sign-in', keepOn ? 'On. Deleting and re-adding the app keeps you signed in.' : 'Off. Turn on so re-adding the app never needs a code.', async () => { if (keepOn) return toast('Already on'); close(); await enableKeep(); }) : null,
-      row('lock', 'App lock', lock ? 'On. 6-digit PIN, locks after 5 minutes away.' : 'Off', () => { close(); lock ? clearPinSheet() : setPinSheet(); }),
+      row('us', NICK[me === 'A' ? 'B' : 'A'], `${prof.city || 'No city yet'} · asleep ${hh(prof.sleepFrom ?? 23)} to ${hh(prof.sleepTo ?? 7)}`, () => { close(); profileSheet(prof); }),
+      notif, sound, keepRow, lockRow,
       row('shield', 'Safety code', sync.needsVerify() ? 'Not checked yet' : 'Checked', () => { close(); safetyScreen(); })),
     el('h3.set-label', { text: 'Devices' }),
-    el('div.set-group', {},
-      ...members.map(([id, m]) => el('div.card.row', {}, icon('device'), el('span.set-main', {}, el('span.set-t', { text: `${m.person === me ? 'Yours' : `${other()}'s`}${id === sync.S.session.dev ? ' · this device' : ''}` }), el('span.cap', { text: `Added ${new Date(m.added || Date.now()).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}` })),
-        id !== sync.S.session.dev ? el('button.btn.sm.danger', { onclick: async () => { if (await confirm('Remove this device?', 'It will stop receiving anything. Use this for a lost phone.', 'Remove', true)) { const ok = await sync.removeDevice(id).catch((e) => { console.warn(e); return false; }); toast(ok ? 'Removed. New keys sent to your other devices.' : 'You\'re offline. Try again when connected.', { error: !ok }); if (ok) close(); } } }, 'Remove') : null)),
-      row('plus', 'Add another of my devices', 'Laptop or iPad', () => { close(); inviteScreen('device'); }),
-      row('refresh', `${other()} got a new phone`, 'Let it back in and re-send your shared history', () => { close(); inviteScreen('restore'); })),
+    devGroup,
     el('h3.set-label', { text: 'Storage and backup' }),
     el('div.set-group', {},
-      el('div.set-info', {}, el('span.set-t', { text: est ? `${(est.usage / 1048576).toFixed(1)} MB used on this phone` : 'Storage size unknown' }), el('span.cap', { text: persisted ? 'Protected from automatic clean-up.' : 'Not yet protected from clean-up. Keep Halfway on your Home Screen and export backups.' }), el('span.cap', { text: 'Deleting the Home Screen icon deletes everything on this phone.' })),
-      row('download', 'Export encrypted backup', 'A file protected by a passphrase you choose', () => { close(); backupSheet(); }),
-      row('refresh', 'Import a backup', null, () => { close(); importSheet(); })),
+      el('div.set-info', {},
+        el('span.set-t', { text: used != null ? `${used < 10 ? used.toFixed(1) : Math.round(used)} MB used on this phone` : 'Storage size unknown' }),
+        meter,
+        el('span.cap', { text: persisted ? 'Protected from automatic clean-up.' : 'Not yet protected from clean-up. Keep Halfway on your Home Screen and export backups.' }),
+        el('span.cap', { text: 'Deleting the Home Screen icon deletes everything on this phone.' })),
+      row('download', 'Export encrypted backup', lastBackup ? `Last one ${fmt(lastBackup)}` : 'No backup yet. A file locked with a passphrase you choose.', () => backupSheet(() => backupRowSub())),
+      row('refresh', 'Import a backup', null, () => importSheet(close))),
     el('button.btn.block.ghost.danger', { onclick: async () => { if (await confirm('Reset this phone?', `Deletes everything Halfway stored on this phone. ${other()} keeps a copy.`, 'Reset', true)) resetDevice(); } }, 'Reset this phone'),
-    el('p.cap.center', { text: 'End-to-end encrypted. The relay sees only scrambled data and deletes it once delivered.' })));
+    el('p.cap.center', { text: 'End-to-end encrypted. The relay sees only scrambled data and deletes it once delivered.' })); });
+  const backupRowSub = async () => { const t = await db.kvGet('lastBackup'); const r = [...s.root.querySelectorAll('.set-row')].find((n) => n.textContent.startsWith('Export')); r?.setSub?.(`Last one ${fmt(t)}`); };
 }
 
 function profileSheet(prof) { profileForm('edit', { tz: TZ, sleepFrom: 23, sleepTo: 7, ...prof }); }
 
-function pinInput(placeholder) { return el('input.input', { type: 'password', inputmode: 'numeric', pattern: '[0-9]*', maxlength: 6, autocomplete: 'off', placeholder, 'aria-label': placeholder }); }
-function setPinSheet() {
+function pinInput(placeholder) { return el('input.input', { type: 'password', inputmode: 'numeric', pattern: '[0-9]*', maxlength: 6, autocomplete: 'off', enterkeyhint: 'done', placeholder, 'aria-label': placeholder }); }
+function setPinSheet(onDone) {
   const a = pinInput('6 digits'), b = pinInput('Same 6 digits again');
-  sheet('Set a 6-digit PIN', (close) => el('div.stack', el('p.muted', { text: `Locks Halfway after 5 minutes away. If you forget it, the only fix is resetting this phone and restoring from ${other()}.` }), a, b,
-    el('button.btn.primary.block', { onclick: async () => { if (!/^\d{6}$/.test(a.value) || a.value !== b.value) { toast('Enter the same 6 digits twice', { error: true }); return; } await sync.setPin(a.value); close(); toast('App lock on'); } }, 'Turn on')));
+  const err = el('p.onb-err', { role: 'alert' });
+  const go = el('button.btn.primary.block', {}, 'Turn on');
+  for (const x of [a, b]) x.addEventListener('input', () => { x.value = x.value.replace(/\D/g, '').slice(0, 6); err.textContent = ''; });
+  onEnter(a, () => b.focus()); onEnter(b, () => go.click());
+  const { close } = sheet('Set a 6-digit PIN', el('div.stack', el('p.muted', { text: `Locks Halfway after 5 minutes away. If you forget it, the only fix is resetting this phone and restoring from ${other()}.` }), a, b, err, go));
+  go.onclick = async () => {
+    if (go.disabled) return;
+    if (!/^\d{6}$/.test(a.value)) { err.textContent = 'Use exactly 6 digits.'; a.focus(); return; }
+    if (a.value !== b.value) { err.textContent = 'The two PINs don\'t match.'; b.focus(); return; }
+    go.disabled = true; go.textContent = 'Turning on…';
+    try { await sync.setPin(a.value); close(); toast('App lock on'); haptic(); onDone?.(); }
+    catch (e) { err.textContent = e.message || 'Could not set the PIN'; go.disabled = false; go.textContent = 'Turn on'; }
+  };
 }
-function clearPinSheet() {
-  sheet('Turn off app lock?', (close) => el('div.stack', el('p.muted', { text: 'Halfway will open without a PIN.' }), el('button.btn.block.danger', { onclick: async () => { await sync.clearPin(); close(); toast('App lock off'); } }, 'Turn off'), el('button.btn.block.ghost', { onclick: close }, 'Cancel')));
+function clearPinSheet(onDone) {
+  sheet('Turn off app lock?', (close) => el('div.stack', el('p.muted', { text: 'Halfway will open without a PIN.' }),
+    el('button.btn.block.danger', { onclick: async (e) => { const b = e.currentTarget; b.disabled = true; try { await sync.clearPin(); close(); toast('App lock off'); onDone?.(); } catch (er) { toast(er.message || 'Could not turn it off', { error: true }); b.disabled = false; } } }, 'Turn off'),
+    el('button.btn.block.ghost', { onclick: close }, 'Cancel')));
 }
-function backupSheet() {
-  const p = el('input.input', { type: 'password', placeholder: 'Passphrase (12+ characters)', 'aria-label': 'Passphrase' });
-  sheet('Export backup', (close) => el('div.stack', el('p.muted', { text: 'Save the file to Files or a drive. Without the passphrase nobody can open it, including you.' }), p,
-    el('button.btn.primary.block', { onclick: async (ev) => {
-      if (p.value.length < 12) { toast('Use at least 12 characters', { error: true }); return; }
-      ev.target.disabled = true;
+function backupSheet(onDone) {
+  const p = el('input.input', { type: 'password', placeholder: 'Passphrase (12+ characters)', 'aria-label': 'Passphrase', autocomplete: 'new-password' });
+  const p2 = el('input.input', { type: 'password', placeholder: 'Same passphrase again', 'aria-label': 'Same passphrase again', autocomplete: 'new-password' });
+  const err = el('p.onb-err', { role: 'alert' });
+  const go = el('button.btn.primary.block', {}, 'Export');
+  for (const x of [p, p2]) x.addEventListener('input', () => { err.textContent = ''; });
+  onEnter(p, () => p2.focus()); onEnter(p2, () => go.click());
+  const { close } = sheet('Export backup', el('div.stack', el('p.muted', { text: 'Save the file to Files or a drive. Without the passphrase nobody can open it, including you.' }), p, p2, err, go));
+  go.onclick = async () => {
+    if (go.disabled) return;
+    if (p.value.length < 12) { err.textContent = 'Use at least 12 characters.'; p.focus(); return; }
+    if (p.value !== p2.value) { err.textContent = 'The two passphrases don\'t match.'; p2.focus(); return; }
+    go.disabled = true; go.textContent = 'Locking it up…';
+    try {
       const blob = await sync.exportBackup(p.value);
       const file = new File([blob], `halfway-${new Date().toISOString().slice(0, 10)}.halfway`, { type: 'application/octet-stream' });
       if (navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file] }).catch(() => {});
-      else { const a = el('a', { href: URL.createObjectURL(file), download: file.name }); a.click(); }
+      else { const u = URL.createObjectURL(file); const a = el('a', { href: u, download: file.name }); document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 10_000); }
       await db.kvSet('lastBackup', Date.now());
-      close();
-    } }, 'Export')));
+      close(); toast('Backup saved'); onDone?.();
+    } catch (e) { err.textContent = e.message || 'Could not make the backup'; go.disabled = false; go.textContent = 'Export'; }
+  };
 }
-function importSheet() {
+function importSheet(closeSettings) {
   const f = el('input', { type: 'file', accept: '.halfway,application/octet-stream', 'aria-label': 'Backup file' });
-  const p = el('input.input', { type: 'password', placeholder: 'Passphrase', 'aria-label': 'Passphrase' });
-  sheet('Import a backup', (close) => el('div.stack', el('p.muted', { text: 'Choose your .halfway file and type its passphrase.' }), f, p, el('button.btn.primary.block', { onclick: async () => {
-    try { const n = await sync.importBackup(f.files[0], p.value); toast(`Restored ${n} items`); close(); go('us'); } catch { toast('Wrong passphrase or not a Halfway backup', { error: true }); }
-  } }, 'Import')));
+  const p = el('input.input', { type: 'password', placeholder: 'Passphrase', 'aria-label': 'Passphrase', autocomplete: 'current-password' });
+  const err = el('p.onb-err', { role: 'alert' });
+  const go = el('button.btn.primary.block', {}, 'Import');
+  f.addEventListener('change', () => { err.textContent = ''; });
+  p.addEventListener('input', () => { err.textContent = ''; });
+  onEnter(p, () => go.click());
+  const { close } = sheet('Import a backup', el('div.stack', el('p.muted', { text: 'Choose your .halfway file and type its passphrase.' }), f, p, err, go));
+  go.onclick = async () => {
+    if (go.disabled) return;
+    if (!f.files?.[0]) { err.textContent = 'Choose the backup file first.'; return; }
+    if (!p.value) { err.textContent = 'Type the passphrase.'; p.focus(); return; }
+    go.disabled = true; go.textContent = 'Opening…';
+    try { const n = await sync.importBackup(f.files[0], p.value); close(); closeSettings?.(); toast(`Restored ${n} items`); go_(current?.id || 'us'); }
+    catch { err.textContent = 'Wrong passphrase or not a Halfway backup.'; go.disabled = false; go.textContent = 'Import'; p.select(); }
+  };
 }
-async function resetDevice() { sync.disconnect(); await db.clearAll(); location.reload(); }
+const go_ = (id) => go(id);
+async function resetDevice() {
+  sync.disconnect();
+  await db.clearAll();
+  try { for (const k of Object.keys(localStorage)) if (k.startsWith('hw.') && k !== 'hw.sound') localStorage.removeItem(k); sessionStorage.clear(); } catch {}
+  location.replace('/');
+}
 
 window.addEventListener('hashchange', () => {
   if (!dock) return;
   const [tab, ...rest] = location.hash.slice(1).split('/');
   const sub = rest.join('/') || undefined;
-  if (FEATURES.some((f) => f.id === tab) && (tab !== current?.id || (sub || undefined) !== current?.api?.sub)) go(tab, sub);
+  if (!FEATURES.some((f) => f.id === tab)) {
+    // #nonsense (an old link, a typo): back to Us, with the address fixed so Back doesn't loop.
+    history.replaceState(null, '', '#us');
+    if (current?.id !== 'us' || current?.api?.sub) go('us', undefined, dirTo('us'));
+    return;
+  }
+  if (tab !== current?.id || (sub || undefined) !== current?.api?.sub) {
+    document.querySelectorAll('.sheet').length && document.querySelectorAll('.scrim').forEach((n) => n.click());
+    go(tab, sub, dirTo(tab));
+  }
 });
 sync.on('paired', (e) => { if (dock && e.type === 'partner') { haptic(); safetyScreen(); } });
 sync.on('item', ({ item, local }) => {
@@ -487,8 +774,8 @@ sync.on('item', ({ item, local }) => {
   else if (['letter', 'photo', 'voice', 'drawing'].includes(item.type) || (item.type === 'field' && /^note\./.test(item.body?.k || ''))) sfx.arrive();
 });
 sync.on('field', ({ k, local }) => { if (!local && /^note\./.test(k)) sfx.arrive(); });
-sync.on('removed', async () => { toast('This device was removed from your space.', { error: true }); });
-sync.on('reload', () => current && go(current.id));
+sync.on('removed', async () => { toast('This device was removed from your space.', { error: true, ms: 8000 }); });
+sync.on('reload', () => current && dock && go(current.id, current.api?.sub));
 sync.on('members', () => { if (sync.needsVerify() && dock) toast('Devices changed. Check your safety code again in Settings.', { ms: 6000 }); });
 
 boot().catch((e) => { console.error(e); frame(el('div.empty', {}, el('p', { text: `Halfway couldn't start: ${e.message}` }))); });

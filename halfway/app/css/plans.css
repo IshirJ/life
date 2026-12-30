@@ -1,5 +1,5 @@
 /* Our calendar: a strip of days, then the day's entries. Yours are ink, theirs are accent. */
-.cal-strip { display: flex; gap: 8px; overflow-x: auto; margin: 8px -16px 0; padding: 4px 16px 12px; scroll-padding: 0 16px; scroll-snap-type: x proximity; scrollbar-width: none; }
+.cal-strip { position: relative; display: flex; gap: 8px; overflow-x: auto; margin: 8px -16px 0; padding: 8px 16px 16px; scroll-padding: 0 16px; scroll-snap-type: x proximity; scrollbar-width: none; }
 .cal-strip::-webkit-scrollbar { display: none; }
 .cal-chip { flex: none; width: 52px; min-height: 68px; padding: 8px 0; border-radius: 18px; border: 1px solid var(--line); background: var(--raised); color: var(--text); display: flex; flex-direction: column; align-items: center; gap: 4px; scroll-snap-align: center; transition: transform 200ms var(--spring), background 160ms, color 160ms; }
 .cal-chip:active { transform: scale(0.94); }
@@ -10,12 +10,12 @@
 .cal-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--text); }
 .cal-dots i.them { background: var(--accent); }
 .cal-chip.on .cal-dots i { background: var(--accent-ink); }
-.cal-day-title { font: 650 20px/1.25 var(--sans); letter-spacing: -0.015em; margin: 16px 0 12px; }
+.cal-day-title { font: 650 20px/1.25 var(--sans); letter-spacing: -0.015em; margin: 8px 0 16px; }
 .cal-empty { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
 .cal-empty p { margin: 0; }
 .cal-empty .link-btn { padding: 0; }
-.plans { display: flex; flex-direction: column; gap: 12px; }
-.plan { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 0 8px; align-items: start; padding: 16px 8px 16px 20px; border-radius: 18px; background: var(--raised); border: 1px solid var(--line); box-shadow: var(--shadow); overflow: hidden; animation: fade-in 240ms var(--ease); }
+.plans { display: flex; flex-direction: column; gap: 8px; }
+.plan { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 0 8px; align-items: start; padding: 16px 8px 16px 24px; border-radius: 18px; background: var(--raised); border: 1px solid var(--line); box-shadow: var(--shadow); overflow: hidden; }
 .plan.theirs { padding-right: 16px; }
 .plan-bar { position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--text); }
 .plan.theirs .plan-bar { background: var(--accent); }
@@ -26,6 +26,14 @@
 .plan-title { font: 600 17px/1.3 var(--sans); letter-spacing: -0.01em; overflow-wrap: anywhere; }
 .plan .icon-btn { margin: -8px 0; }
 /* add sheet */
-.cal-when { gap: 12px; }
+.cal-when { gap: 8px; }
 .cal-when .input { flex: 1; min-width: 0; }
 .cal-allday { align-self: flex-start; }
+
+.cal-chip.past:not(.on) { color: var(--muted); background: transparent; }
+.cal-chip.today:not(.on) { border-color: var(--accent); }
+.cal-chip.today:not(.on) .cal-num { color: var(--accent); }
+.plan.past { background: transparent; box-shadow: none; }
+.plan.past .plan-title { color: var(--muted); }
+.plan-clock { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.cal-empty { min-height: 88px; }

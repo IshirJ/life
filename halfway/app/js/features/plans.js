@@ -1,6 +1,7 @@
 // Calendar: what each of you has on, day by day, plus calls, dates and trips you plan together.
 // Timed entries show in both local times. All-day entries keep the date they were added for.
 import { TZ } from '../core/api.js';
+import { flip, leave, enter, sfx } from '../core/fx.js';
 
 const KINDS = [['day', 'My day'], ['call', 'Call'], ['date', 'Date'], ['trip', 'Trip']];
 const KIND = Object.fromEntries(KINDS);
@@ -38,82 +39,127 @@ export default {
   async mount(root, api) {
     const { el, icon, sheet, toast, withUndo } = api.ui;
     root.appendChild(el('link', { rel: 'stylesheet', href: '/css/plans.css' }));
-    const tz = api.me.tz;
-    let sel = dayKey(Date.now(), tz);
+    const tz = api.me.tz || TZ;
+    const todayKey = () => dayKey(Date.now(), tz);
+    const shift = (k, n) => { const d = new Date(`${k}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+    // #plans/2027-01-10 opens on that day.
+    let sel = typeof api.sub === 'string' && D_RE.test(api.sub) && !Number.isNaN(Date.parse(`${api.sub}T12:00:00Z`)) ? api.sub : todayKey();
     const hidden = new Set();
     const strip = el('div.cal-strip.no-swipe', { role: 'tablist', 'aria-label': 'Days' });
     const dayTitle = el('h2.cal-day-title');
     const list = el('div.plans');
     root.append(
-      el('div.screen-head', {}, el('button.icon-btn', { onclick: () => api.nav('us'), 'aria-label': 'Back' }, icon('back')), el('button.btn.primary.sm', { onclick: () => addSheet() }, icon('plus', 'sm'), 'Add')),
+      el('div.screen-head', {}, el('button.icon-btn', { onclick: () => api.nav((() => { try { return sessionStorage.getItem('hw.from') || 'us'; } catch { return 'us'; } })()), 'aria-label': 'Back' }, icon('back')), el('button.btn.primary.sm', { onclick: () => addSheet() }, icon('plus', 'sm'), 'Add')),
       el('h1.screen-title', { text: 'Our calendar' }),
       strip, dayTitle, list);
 
-    // Two weeks from today as day chips, with a dot for each person who has something on.
-    async function paintStrip() {
-      const items = await all(api);
+    // A week back to a month ahead as day chips (or a window around the chosen day), a dot for each person with something on.
+    async function paintStrip(items) {
+      const t = todayKey();
+      let from = shift(t, -7), to = shift(t, 30);
+      if (sel < from || sel > to) { from = shift(sel, -7); to = shift(sel, 21); }
       const days = [];
-      for (let i = -1; i < 14; i++) days.push(dayKey(Date.now() + i * DAY_MS, tz));
+      for (let k = from; k <= to && days.length < 60; k = shift(k, 1)) days.push(k);
       const who = (k) => new Set(items.filter((p) => !hidden.has(p.id) && keyOf(p.body, tz) === k).map((p) => p.person));
+      const prevScroll = strip.scrollLeft, had = strip.children.length;
       strip.replaceChildren(...days.map((k) => {
         const d = new Date(`${k}T12:00:00`);
         const w = who(k);
-        return el(`button.cal-chip${k === sel ? '.on' : ''}`, { role: 'tab', 'aria-selected': String(k === sel), onclick: () => { sel = k; paint(); } },
+        return el(`button.cal-chip${k === sel ? '.on' : ''}${k === t ? '.today' : ''}${k < t ? '.past' : ''}`, { role: 'tab', 'aria-selected': String(k === sel), 'aria-label': d.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' }), dataset: { k }, onclick: () => { if (sel === k) return; sel = k; paint(); } },
           el('span.cal-dow', { text: d.toLocaleDateString(undefined, { weekday: 'short' }) }),
           el('span.cal-num', { text: String(d.getDate()) }),
           el('span.cal-dots', {}, w.has(api.me.person) ? el('i.me') : null, w.has(api.partner.person) ? el('i.them') : null));
       }));
-      const on = strip.querySelector('.on');
-      if (on) strip.scrollLeft = on.offsetLeft - strip.clientWidth / 2 + on.offsetWidth / 2;
+      if (had) strip.scrollLeft = prevScroll;
+      // Centre the chosen day once the strip has a layout (on first mount it isn't in the page yet).
+      requestAnimationFrame(() => {
+        const on = strip.querySelector('.on');
+        if (!on || !strip.isConnected) return;
+        const target = on.offsetLeft - strip.clientWidth / 2 + on.offsetWidth / 2;
+        strip.scrollTo({ left: target, behavior: had && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' });
+      });
     }
+    let lastSel = null;
     async function paint() {
-      await paintStrip();
-      const today = dayKey(Date.now(), tz);
+      const everything = await all(api);
+      await paintStrip(everything);
+      const t = todayKey();
       const d = new Date(`${sel}T12:00:00`);
-      dayTitle.textContent = sel === today ? 'Today' : sel === dayKey(Date.now() + DAY_MS, tz) ? 'Tomorrow' : d.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
-      const items = (await onDay(api, sel)).filter((p) => !hidden.has(p.id));
-      list.replaceChildren(...(items.length ? items.map(row) : [el('div.cal-empty', {},
-        el('p.meta', { text: 'Nothing on yet' }),
+      dayTitle.textContent = sel === t ? 'Today' : sel === shift(t, 1) ? 'Tomorrow' : sel === shift(t, -1) ? 'Yesterday' : d.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long', ...(sel.slice(0, 4) !== t.slice(0, 4) ? { year: 'numeric' } : {}) });
+      const items = everything.filter((p) => keyOf(p.body, tz) === sel && !hidden.has(p.id)).sort(order(tz));
+      // Same day: rows slide into their new places. New day: plain swap.
+      const same = lastSel === sel, done = same ? flip(list) : () => {};
+      lastSel = sel;
+      list.replaceChildren(...(items.length ? items.map(row) : [el('div.cal-empty', { dataset: { key: 'empty' } },
+        el('p.meta', { text: sel < t ? 'Nothing was on' : 'Nothing on yet' }),
         el('button.link-btn', { onclick: () => addSheet(sel) }, 'Add to this day'))]));
+      done();
+      if (!same && lastSel !== null && list.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) list.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: 'cubic-bezier(.2,.8,.2,1)' });
     }
+    // Their local time, with the weekday when it falls on a different day for them.
+    const theirTime = (at) => (dayKey(at, api.partner.tz) === dayKey(at, tz) ? clock(at, api.partner.tz) : timeOnly(at, api.partner.tz));
     function row(p) {
       const b = p.body;
       const mine = p.person === api.me.person;
+      const past = b.d ? b.d < todayKey() : b.at < Date.now();
       const times = b.d ? [el('div.meta', { text: 'All day' })] : [
-        el('div.meta', { text: `${clock(b.at, tz)} for you` }),
-        el('div.meta', { text: `${clock(b.at, api.partner.tz)} for ${api.partner.name}` }),
+        el('div.meta.plan-t', {}, el('span.plan-clock', { text: clock(b.at, tz) }), ' for you'),
+        el('div.meta', { text: `${theirTime(b.at)} for ${api.partner.name}` }),
       ];
-      return el(`div.plan${mine ? '.mine' : '.theirs'}`, {},
+      const node = el(`div.plan${mine ? '.mine' : '.theirs'}${past ? '.past' : ''}`, { dataset: { key: p.id } },
         el('span.plan-bar', { 'aria-hidden': 'true' }),
         el('div.plan-main', {},
           el('div.plan-top', {}, el('span.plan-who', { text: mine ? 'You' : api.partner.name }), el('span.plan-kind', { text: KIND[b.kind] })),
           el('div.plan-title', { text: b.title }),
           ...times),
-        mine ? el('button.icon-btn.plain', { 'aria-label': 'Delete', onclick: () => { hidden.add(p.id); paint(); withUndo('Removed', () => api.items.remove(p.id), () => { hidden.delete(p.id); paint(); }); } }, icon('trash', 'sm')) : null);
+        mine ? el('button.icon-btn.plain', { 'aria-label': `Delete ${b.title}`, onclick: async () => {
+          if (hidden.has(p.id)) return;
+          hidden.add(p.id);
+          const f = flip(list);
+          await leave(node);
+          node.remove(); f();
+          if (!list.children.length) paint(); else paintStrip(await all(api));
+          withUndo('Removed', () => api.items.remove(p.id), async () => {
+            hidden.delete(p.id);
+            await paint();
+            enter(list.querySelector(`[data-key="${CSS.escape(p.id)}"]`));
+          });
+        } }, icon('trash', 'sm')) : null);
+      return node;
     }
     function addSheet(day = sel) {
-      const title = el('input.input', { placeholder: 'What are you up to?', maxlength: 60 });
+      const title = el('input.input', { placeholder: 'What are you up to?', maxlength: 60, 'aria-label': 'What' });
       const date = el('input.input', { type: 'date', value: day, 'aria-label': 'Day' });
       const time = el('input.input', { type: 'time', 'aria-label': 'Time' });
       let kind = 'day', allDay = false;
       const allBtn = el('button.chip.cal-allday', { 'aria-pressed': 'false', onclick: () => { allDay = !allDay; allBtn.classList.toggle('on', allDay); allBtn.setAttribute('aria-pressed', String(allDay)); time.hidden = allDay; } }, 'All day');
-      const chips = el('div.chips', {}, KINDS.map(([k, label]) => el(`button.chip${k === kind ? '.on' : ''}`, { onclick: (e) => { kind = k; for (const c of chips.children) c.classList.toggle('on', c === e.currentTarget); } }, label)));
+      const chips = el('div.chips', {}, KINDS.map(([k, label]) => el(`button.chip${k === kind ? '.on' : ''}`, { 'aria-pressed': String(k === kind), onclick: (e) => { kind = k; for (const c of chips.children) { c.classList.toggle('on', c === e.currentTarget); c.setAttribute('aria-pressed', String(c === e.currentTarget)); } } }, label)));
+      let busy = false;
       sheet('Add to our calendar', (close) => el('div.stack', title, chips, el('div.row.cal-when', {}, date, time), allBtn,
-        el('p.meta', { text: `Use your own time. It shows in ${api.partner.name}'s time on ${api.partner.name}'s phone.` }),
+        el('p.meta', { text: `Use your own time. ${api.partner.name} sees it in ${api.partner.name}'s time.` }),
         el('button.btn.primary.block', { onclick: async () => {
+          if (busy) return;
           const t = title.value.trim().slice(0, 60);
-          if (!t || !D_RE.test(date.value)) { toast('Add what and which day', { error: true }); return; }
-          if (!allDay && !time.value) { toast('Pick a time or tap All day', { error: true }); return; }
-          const body = allDay ? { title: t, kind, d: date.value, at: new Date(`${date.value}T00:00`).getTime() } : { title: t, kind, at: new Date(`${date.value}T${time.value}`).getTime() };
+          if (!t) { title.focus(); toast('Add what it is', { error: true }); return; }
+          if (!D_RE.test(date.value)) { date.focus(); toast('Pick a day', { error: true }); return; }
+          if (!allDay && !time.value) { time.focus(); toast('Pick a time or tap All day', { error: true }); return; }
+          const at = allDay ? new Date(`${date.value}T00:00`).getTime() : new Date(`${date.value}T${time.value}`).getTime();
+          if (!Number.isFinite(at)) { toast('Check the day and time', { error: true }); return; }
+          const body = allDay ? { title: t, kind, d: date.value, at } : { title: t, kind, at };
+          busy = true;
           const nice = new Date(`${date.value}T12:00:00`).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' });
-          await api.items.put('plan', body, { notice: `added “${t}” on ${nice}`, url: 'plans' });
-          api.sfx?.done();
+          try { await api.items.put('plan', body, { notice: `added “${t}” on ${nice}`, url: `plans/${date.value}` }); } finally { busy = false; }
+          sfx.done();
           sel = allDay ? date.value : dayKey(body.at, tz);
           close();
           paint();
         } }, 'Save')));
+      setTimeout(() => title.focus({ preventScroll: true }), 60);
     }
-    api.items.on('plan', paint);
+    api.items.on('plan', ({ deleted, item }) => { if (deleted) hidden.delete(item.id); paint(); });
+    let day = todayKey();
+    const timer = setInterval(() => { if (todayKey() !== day) { day = todayKey(); paint(); } }, 60000);
     paint();
+    return { unmount() { clearInterval(timer); } };
   },
 };

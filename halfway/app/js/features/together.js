@@ -4,10 +4,13 @@ import { ICONS } from '../core/icons.js';
 import { QUESTIONS } from './data/questions.js';
 import { PAIRS } from './data/thisorthat.js';
 import { CITIES } from './data/cities.js';
+import { upcoming as upcomingPlans, whenOf } from './plans.js';
+import { countUp, flip, leave, enter } from '../core/fx.js';
 
 ICONS.versus = 'M8 4v16|M16 4v16|M4 8l4-4 4 4|M12 16l4 4 4-4';
 ICONS.hash = 'M9 4v16|M15 4v16|M4 9h16|M4 15h16';
 ICONS.chevron = 'M9 5l7 7-7 7';
+ICONS.grip = 'M9 6h.01|M15 6h.01|M9 12h.01|M15 12h.01|M9 18h.01|M15 18h.01';
 ICONS.search = 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z|M20 20l-4-4';
 
 // ---------- time ----------
@@ -79,6 +82,9 @@ function roundPairs(week) {
   return idx.slice(s, s + 10);
 }
 
+/** Short stable id from a string (FNV-1a, base36). */
+function gid(str) { let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
+
 const LINES = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]];
 /** Derive a board from ordered moves. Each turn takes the earliest legal move by the right player for that turn number. */
 function deriveGame(game, allMoves) {
@@ -101,7 +107,9 @@ function deriveGame(game, allMoves) {
   return { g, first, cells, n, winner, line, draw, over, turn: over ? null : (n % 2 === 0 ? first : other(first)) };
 }
 async function loadTtt(api) {
-  const games = await validItems(api, 'tttnew');
+  const seen = new Set();
+  // Both phones can tap Rematch at the same moment: game ids are derived, so the two starts share an id; keep the first.
+  const games = (await validItems(api, 'tttnew')).filter((gm) => (seen.has(gm.body.g) ? false : (seen.add(gm.body.g), true)));
   const moves = await validItems(api, 'ttt');
   const all = games.map((gm) => deriveGame(gm, moves));
   return { all, cur: all[all.length - 1] || null };
@@ -112,7 +120,20 @@ async function loadBucket(api) {
   const raw = await api.fields.prefix('bucket.done.');
   const done = {};
   for (const [k, v] of Object.entries(raw)) if (V.done(v)) done[k.slice(12)] = v;
-  return { items, done };
+  const ord = await api.fields.get('bucket.order');
+  const order = Array.isArray(ord) && ord.length <= 2000 ? ord.filter((x) => typeof x === 'string' && x.length <= 80) : [];
+  return { items, done, order };
+}
+/** Next date night from the shared calendar (plan items of kind 'date'). */
+async function nextDate(api) {
+  try { return (await upcomingPlans(api)).find((p) => p.body.kind === 'date' && !p.body.d && p.body.at > Date.now() - 2 * 3600_000) || null; } catch { return null; }
+}
+function fmtUntil(ms) {
+  if (ms <= 0) return 'Now';
+  const t = Math.floor(ms / 1000), d = Math.floor(t / 86400), h = Math.floor((t % 86400) / 3600), m = Math.floor((t % 3600) / 60), sec = t % 60;
+  if (d) return `${d}d ${h}h ${String(m).padStart(2, '0')}m ${String(sec).padStart(2, '0')}s`;
+  if (h) return `${h}h ${String(m).padStart(2, '0')}m ${String(sec).padStart(2, '0')}s`;
+  return `${m}m ${String(sec).padStart(2, '0')}s`;
 }
 
 async function loadDate(api) {
@@ -123,6 +144,15 @@ async function loadDate(api) {
 }
 
 async function loadGeo(api, person) { const v = await api.fields.get(`geo.${person}`); return V.geo(v) ? v : null; }
+/** The city a person picked here, else the one in their profile (when it's in the city list). */
+async function geoOf(api, person) {
+  const g = await loadGeo(api, person);
+  if (g) return g;
+  const prof = person === api.me.person ? api.me : api.partner;
+  const name = String(prof?.city || '').split(',')[0].trim().toLowerCase();
+  const ct = name ? CITIES.find((x) => x.name.toLowerCase() === name) : null;
+  return ct ? { name: ct.name, country: ct.country, lat: ct.lat, lon: ct.lon, prof: true } : null;
+}
 
 // ---------- geography ----------
 const RAD = Math.PI / 180;
@@ -206,7 +236,7 @@ export default {
     const every = (fn, ms) => { const t = setInterval(() => { if (alive) fn(); }, ms); timers.push(t); return t; };
     const debounce = (fn, ms = 60) => { let t; return () => { clearTimeout(t); t = setTimeout(() => { if (alive) fn(); }, ms); }; };
     const me = api.me.person, them = api.partner.person;
-    const P = () => api.partner.name || 'your person';
+    const P = () => api.nameOf(them);
     const nameOf = (p) => (p === me ? 'You' : P());
     const ctx = { root, api, el, clear, icon, every, debounce, me, them, P, nameOf, alive: () => alive };
 
@@ -218,9 +248,12 @@ export default {
 
 function subHead(c, title, right) {
   const { el, icon, api } = c;
-  return el('div.screen-head', {},
-    el('div.row', {}, el('button.icon-btn', { onclick: () => api.nav('together'), 'aria-label': 'Back to Together' }, icon('back')), el('h1.screen-title', { text: title })),
-    right || null);
+  // One pattern for every pushed screen: back on its own row (actions right), title below.
+  const f = document.createDocumentFragment();
+  f.append(
+    el('div.screen-head.sub-head', {}, el('button.icon-btn', { onclick: () => api.nav('together'), 'aria-label': 'Back to Together' }, icon('back')), right || el('span')),
+    el('h1.screen-title', { text: title }));
+  return f;
 }
 
 // ---------- hub ----------
@@ -254,6 +287,11 @@ async function hub(c) {
   const set = (id, text, due = false) => { rows[id].status.textContent = text; rows[id].row.classList.toggle('due', due); };
   let dnVal = null;
   async function refresh() {
+    let plans = [];
+    try { plans = await upcomingPlans(api); } catch {}
+    const np = plans[0];
+    set('calendar', np ? `Next: ${np.body.title}, ${whenOf(np.body, api.me.tz)}` : 'Nothing planned yet');
+
     let quiz = [];
     try { quiz = (await api.items.list('quiz')).filter((it) => isObj(it) && isP(it.person)); } catch {}
     const qMine = quiz.filter((it) => it.person === me).length, qThem = quiz.length - qMine;
@@ -284,16 +322,16 @@ async function hub(c) {
     else set('ttt', `Waiting for ${P()}`);
 
     dnVal = await loadDate(api);
-    set('date', dnVal ? 'Counting down now' : 'Press play at the same moment');
+    const nd = plans.find((p) => p.body.kind === 'date' && !p.body.d && p.body.at > Date.now() - 2 * 3600_000);
+    set('date', dnVal ? 'Counting down now' : nd ? `${nd.body.title}, ${nd.body.at > Date.now() ? `in ${fmtLeft(nd.body.at - Date.now())}` : 'now'}` : 'Plan one, or press play together');
 
     const bk = await loadBucket(api);
     const nDone = bk.items.filter((it) => bk.done[it.id]).length;
     set('bucket', bk.items.length ? `${bk.items.length - nDone} to do, ${nDone} done` : 'Add the first thing');
 
-    const ga = await loadGeo(api, me), gb = await loadGeo(api, them);
+    const ga = await geoOf(api, me), gb = await geoOf(api, them);
     if (ga && gb) set('geo', `${Math.round(haversine(ga, gb)).toLocaleString()} km apart`);
-    else if (gb) set('geo', `${P()} picked a city, your turn`, true);
-    else set('geo', ga ? `Waiting for ${P()}` : 'Pick your cities');
+    else set('geo', ga ? `Waiting for ${P()}'s city` : 'Choose your city');
     tickDn();
   }
 
@@ -418,6 +456,7 @@ async function tot(c) {
   const body = el('div.stack');
   root.appendChild(body);
   let saving = false;
+  let shownScore = 0;
 
   async function choose(x) {
     if (saving || picks.length >= 10) return;
@@ -461,8 +500,11 @@ async function tot(c) {
     }
     const th = theirs.body.picks;
     const n = my.filter((x, k) => x === th[k]).length;
+    const scoreN = el('span', { text: String(shownScore) });
+    requestAnimationFrame(() => countUp(scoreN, n, { ms: 900 }));
+    shownScore = n;
     body.append(el('div.tg-score', { 'aria-label': `You matched on ${n} of 10` },
-      el('div.tg-score-n.num', { text: `${n}` }, el('span.tg-of', { text: '/10' })),
+      el('div.tg-score-n.num', {}, scoreN, el('span.tg-of', { text: '/10' })),
       el('div.tg-quip', { text: n >= 8 ? 'Practically the same person.' : n >= 5 ? 'Enough in common, enough to argue about.' : 'Opposites, apparently.' })));
     body.append(resultList(my, th));
   }
@@ -486,7 +528,9 @@ async function tot(c) {
 async function ttt(c) {
   const { root, api, el, clear, me, them, P } = c;
   root.appendChild(subHead(c, 'Tic-tac-toe'));
-  const score = el('div.tg-scoreline');
+  const scW = el('b.num', { text: '0' }), scL = el('b.num', { text: '0' }), scD = el('b.num', { text: '0' });
+  const scDraw = el('span.tg-sc', { hidden: true }, 'Draws ', scD);
+  const score = el('div.tg-scoreline', {}, el('span.tg-sc.me', {}, 'You ', scW), el('span.tg-sc.them', {}, `${P()} `, scL), scDraw);
   const status = el('div.tg-ttt-status');
   const board = el('div.tg-board', { role: 'grid', 'aria-label': 'Board' });
   const lineSvg = s('svg', { class: 'tg-winline', viewBox: '0 0 300 300', 'aria-hidden': 'true' });
@@ -502,10 +546,15 @@ async function ttt(c) {
   let state = null;
   let busy = false;
 
-  async function newGame(first) {
-    const g = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
-    await api.items.put('tttnew', { g, first }, { notice: 'started a game of tic-tac-toe' });
-    api.ui.haptic();
+  // The next game's id comes from the one before it, so if both phones tap Rematch at once they start the same game.
+  let starting = false;
+  async function newGame(first, from, why = 'r') {
+    if (starting) return;
+    starting = true;
+    const g = from ? `${why}${gid(from.g + why)}` : 'g1';
+    try { await api.items.put('tttnew', { g, first }, { notice: 'started a game of tic-tac-toe' }); api.ui.haptic(); }
+    catch (e) { api.ui.toast(e.message, { error: true }); }
+    finally { starting = false; }
   }
   async function play(i) {
     if (busy || !state || state.over || state.turn !== me || state.cells[i]) return;
@@ -519,16 +568,14 @@ async function ttt(c) {
     state = cur;
     let w = 0, l = 0, d = 0;
     for (const gm of all) { if (gm.winner === me) w++; else if (gm.winner) l++; else if (gm.draw) d++; }
-    clear(score).append(
-      el('span.tg-sc.me', {}, 'You ', el('b.num', { text: `${w}` })),
-      el('span.tg-sc.them', {}, `${P()} `, el('b.num', { text: `${l}` })),
-      ...(d ? [el('span.tg-sc', {}, 'Draws ', el('b.num', { text: `${d}` }))] : []));
+    countUp(scW, w); countUp(scL, l); countUp(scD, d);
+    scDraw.hidden = !d;
     clear(actions);
     clear(lineSvg);
     if (!cur) {
       cellBtns.forEach((b) => { clear(b); b.className = 'tg-cell'; b.disabled = true; });
       status.textContent = 'No game yet';
-      actions.append(el('button.btn.primary.block', { onclick: () => newGame(me) }, 'Start a game'));
+      actions.append(el('button.btn.primary.block', { onclick: () => newGame(me, all[all.length - 1] || null, 'n') }, 'Start a game'));
       return;
     }
     cur.cells.forEach((p, i) => {
@@ -549,8 +596,8 @@ async function ttt(c) {
     else if (cur.draw) status.textContent = 'Draw';
     else status.textContent = cur.turn === me ? 'Your move' : `Waiting for ${P()}`;
     status.classList.toggle('due', !cur.over && cur.turn === me);
-    if (cur.over) actions.append(el('button.btn.primary.block', { onclick: () => newGame(other(cur.first)) }, 'Rematch'), el('p.cap.center', { text: `${other(cur.first) === me ? 'You go' : `${P()} goes`} first next` }));
-    else actions.append(el('button.btn.ghost.block.sm', { onclick: async () => { if (await api.ui.confirm('Start over?', 'This game will be left unfinished.', 'Start over')) newGame(other(cur.first)); } }, 'Start over'));
+    if (cur.over) actions.append(el('button.btn.primary.block', { onclick: () => newGame(other(cur.first), cur) }, 'Rematch'), el('p.cap.center', { text: `${other(cur.first) === me ? 'You go' : `${P()} goes`} first next` }));
+    else actions.append(el('button.btn.ghost.block.sm', { onclick: async () => { if (await api.ui.confirm('Start over?', 'This game will be left unfinished.', 'Start over')) newGame(other(cur.first), cur, 's'); } }, 'Start over'));
   }
   api.items.on('ttt', c.debounce(render, 30));
   api.items.on('tttnew', c.debounce(render, 30));
@@ -562,7 +609,65 @@ async function date(c) {
   const { root, api, el, clear, me, P } = c;
   root.appendChild(subHead(c, 'Date night'));
   const body = el('div.stack');
-  root.appendChild(body);
+  const planBox = el('section.tg-plan', { 'aria-label': 'Next date night' });
+  root.append(planBox, el('h2.tg-section.kicker.tg-sync-h', { text: 'Press play together' }), body);
+
+  // ----- the next date night, from the shared calendar -----
+  let plan = null;
+  // One primary at a time: with nothing planned, "Plan a date night" leads; once there's a plan, "Start countdown" does.
+  const startBtn = el('button.btn.block', { onclick: () => start() }, api.ui.icon('play', 'sm'), 'Start countdown');
+  const syncPrimary = () => startBtn.classList.toggle('primary', !!plan);
+  const planCount = el('div.tg-plan-count.num');
+  function planSheet(old) {
+    const pad = (n) => String(n).padStart(2, '0');
+    const base = old ? new Date(old.body.at) : (() => { const d = new Date(Date.now() + DAY); d.setHours(20, 0, 0, 0); return d; })();
+    const title = el('input.input', { placeholder: 'Dinner over video', maxlength: 60, value: old ? old.body.title : '', 'aria-label': 'What' });
+    const day = el('input.input', { type: 'date', value: `${base.getFullYear()}-${pad(base.getMonth() + 1)}-${pad(base.getDate())}`, 'aria-label': 'Day' });
+    const time = el('input.input', { type: 'time', value: `${pad(base.getHours())}:${pad(base.getMinutes())}`, 'aria-label': 'Time' });
+    api.ui.sheet(old ? 'Change date night' : 'Plan a date night', (close) => el('div.stack.tg-plan-form', {},
+      title, el('div.row.tg-plan-when', {}, day, time),
+      el('p.cap', { text: `Use your own time. ${P()} sees it in their time.` }),
+      el('button.btn.primary.block', { onclick: async (ev) => {
+        const t = title.value.trim().slice(0, 60) || 'Date night';
+        const at = new Date(`${day.value}T${time.value}`).getTime();
+        if (!Number.isFinite(at)) { api.ui.toast('Pick a day and a time', { error: true }); return; }
+        if (at < Date.now()) { api.ui.toast('Pick a time that hasn\u2019t passed', { error: true }); return; }
+        ev.currentTarget.disabled = true;
+        try {
+          if (old && old.person === me) await api.items.remove(old.id);
+          const nice = new Date(at).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' });
+          await api.items.put('plan', { title: t, kind: 'date', at }, { notice: `planned a date night: ${t}, ${nice}`, url: 'together/date' });
+          api.ui.haptic(); close();
+        } catch (e) { api.ui.toast(e.message, { error: true }); ev.currentTarget.disabled = false; }
+      } }, old ? 'Save' : 'Plan it'),
+      old && old.person === me ? el('button.btn.ghost.block.danger', { onclick: async () => { close(); await api.items.remove(old.id); } }, 'Remove') : null));
+  }
+  async function renderPlan() {
+    plan = await nextDate(api);
+    clear(planBox);
+    if (!plan) {
+      planBox.append(el('div.kicker', { text: 'Next date night' }), el('p.tg-plan-none', { text: 'Nothing planned yet' }),
+        el('button.btn.primary', { onclick: () => planSheet(null) }, api.ui.icon('calendar', 'sm'), 'Plan a date night'));
+      planBox.classList.remove('has');
+      syncPrimary();
+      return;
+    }
+    planBox.classList.add('has');
+    const mine = plan.person === me;
+    planBox.append(
+      el('div.kicker', { text: 'Next date night' }),
+      el('div.tg-plan-title', { text: plan.body.title }),
+      el('div.cap', { text: `${whenOf(plan.body, api.me.tz)} for you · ${whenOf(plan.body, api.partner.tz)} for ${P()}` }),
+      planCount,
+      el('div.row.tg-plan-acts', {},
+        mine ? el('button.btn.sm', { onclick: () => planSheet(plan) }, api.ui.icon('pen', 'sm'), 'Change') : el('button.btn.sm', { onclick: () => api.nav('plans') }, api.ui.icon('calendar', 'sm'), 'Open calendar')));
+    syncPrimary();
+    planTick();
+  }
+  function planTick() { if (plan) { const t = fmtUntil(plan.body.at - Date.now()); if (planCount.textContent !== t) planCount.textContent = t; } }
+  c.every(planTick, 1000);
+  api.items.on('plan', c.debounce(renderPlan));
+  await renderPlan();
   const label = el('input.input', { placeholder: 'Past Lives, episode 3', maxlength: 80, 'aria-label': 'What are you watching' });
   const delays = [[10_000, '10 s'], [30_000, '30 s'], [60_000, '1 min']];
   let delay = 10_000;
@@ -581,7 +686,7 @@ async function date(c) {
         el('div.stack.tg-dn-form', {},
           el('label.kicker', { text: 'Watching' }), label,
           el('label.kicker', { text: 'Count down from' }), seg,
-          el('button.btn.primary.block', { onclick: start }, api.ui.icon('play', 'sm'), 'Start countdown')),
+          startBtn),
         el('div.tg-wait', {}, el(`span.dot${api.presence.partnerOnline() ? '.on' : ''}`), el('span', { text: api.presence.partnerOnline() ? `${P()} has the app open` : `${P()} sees it when they open Halfway` })));
       return;
     }
@@ -632,40 +737,125 @@ async function bucket(c) {
   root.append(el('div.stack', {}, el('div.row.tg-addrow', {}, input, add), body));
   const vaseEmpty = () => el('div.tg-empty', {}, vase(), el('p', { text: 'Nothing yet' }));
   const hidden = new Set();
+  const sheet = el('div.paper.tg-list');
+  let order = [];
+  let dragging = false, pending = false;
 
   async function render() {
-    const { items, done } = await loadBucket(api);
+    if (dragging) { pending = true; return; }
+    const { items, done, order: ord } = await loadBucket(api);
+    order = ord;
     const vis = items.filter((it) => !hidden.has(it.id));
-    const todo = vis.filter((it) => !done[it.id]).reverse();
+    const pos = new Map(order.map((id, i) => [id, i]));
+    // Hand-ordered rows keep their place; anything not ordered yet sits on top, newest first.
+    const todo = vis.filter((it) => !done[it.id]).sort((a, b) => {
+      const pa = pos.has(a.id) ? pos.get(a.id) : -1, pb = pos.has(b.id) ? pos.get(b.id) : -1;
+      if (pa < 0 && pb < 0) return b.ts - a.ts;
+      return pa - pb;
+    });
     const fin = vis.filter((it) => done[it.id]).sort((a, b) => done[b.id].ts - done[a.id].ts);
-    clear(body);
-    if (!vis.length) { body.appendChild(vaseEmpty()); return; }
+    if (!vis.length) { clear(body).appendChild(vaseEmpty()); return; }
+    if (sheet.parentNode !== body) clear(body).appendChild(sheet);
     const row = (it) => {
       const d = done[it.id];
       const meta = d ? `Done by ${nameOf(d.by).replace('You', 'you')}, ${api.ui.fmtDate(d.ts)}` : `Added by ${nameOf(it.person).replace('You', 'you')}`;
-      return el(`div.tg-bk${d ? '.done' : ''}`, { dataset: { id: it.id } },
+      const grip = d ? null : el('button.icon-btn.plain.tg-grip', { 'aria-label': `Move ${it.body.text}`, title: 'Drag to reorder' }, api.ui.icon('grip', 'sm'));
+      const node = el(`div.tg-bk${d ? '.done' : ''}`, { dataset: { id: it.id, key: it.id } },
         el('button.tg-check', { 'aria-label': d ? 'Mark not done' : 'Mark done', 'aria-pressed': String(!!d), onclick: () => toggle(it, d) }, d ? api.ui.icon('check', 'sm') : null),
         el('div.tg-bk-txt', {}, el('div', { text: it.body.text }), el('div.cap', { text: meta })),
-        el('button.icon-btn.plain.tg-del', { 'aria-label': 'Delete', onclick: () => del(it) }, api.ui.icon('trash', 'sm')));
+        grip,
+        el('button.icon-btn.plain.tg-del', { 'aria-label': 'Delete', onclick: () => del(it, node) }, api.ui.icon('trash', 'sm')));
+      if (grip) grip.addEventListener('pointerdown', (e) => startDrag(e, node));
+      return node;
     };
-    const sheet = el('div.paper.tg-list');
-    sheet.append(el('div.tg-list-head', {}, el('span.kicker', { text: 'To do' }), el('span.num.tg-list-n', { text: `${todo.length}` })));
-    if (todo.length) sheet.append(...todo.map(row)); else sheet.append(el('p.cap.tg-list-none', { text: 'All done. Add the next one.' }));
-    if (fin.length) sheet.append(el('div.tg-list-head', {}, el('span.kicker', { text: 'Done' }), el('span.num.tg-list-n', { text: `${fin.length}` })), ...fin.map(row));
-    body.append(sheet);
+    const after = flip(sheet);
+    const nTodo = el('span.num.tg-list-n', { text: String(todo.length) });
+    sheet.replaceChildren(
+      el('div.tg-list-head', { dataset: { key: 'h-todo' } }, el('span.kicker', { text: 'To do' }), nTodo),
+      ...(todo.length ? todo.map(row) : [el('p.cap.tg-list-none', { text: 'All done. Add the next one.', dataset: { key: 'none' } })]),
+      ...(fin.length ? [el('div.tg-list-head', { dataset: { key: 'h-done' } }, el('span.kicker', { text: 'Done' }), el('span.num.tg-list-n', { text: String(fin.length) })), ...fin.map(row)] : []));
+    after();
   }
   async function toggle(it, d) {
     api.ui.haptic();
     await api.fields.set(`bucket.done.${it.id}`, d ? null : { by: me, ts: Date.now() });
   }
-  function del(it) {
+  async function del(it, node) {
+    await leave(node);
     hidden.add(it.id);
-    render();
-    api.ui.withUndo('Removed from the list', () => api.items.remove(it.id), () => { hidden.delete(it.id); if (c.alive()) render(); });
+    await render();
+    api.ui.withUndo('Removed from the list', () => api.items.remove(it.id), async () => {
+      hidden.delete(it.id);
+      if (!c.alive()) return;
+      await render();
+      enter(sheet.querySelector(`[data-key="${CSS.escape(it.id)}"]`));
+    });
+  }
+
+  // ----- drag to reorder: the lifted row follows the finger, the others slide out of its way -----
+  function startDrag(e, node) {
+    if (e.button > 0) return;
+    e.preventDefault();
+    const rows = [...sheet.querySelectorAll('.tg-bk:not(.done)')];
+    const from = rows.indexOf(node);
+    if (from < 0 || rows.length < 2) return;
+    dragging = true;
+    const rects = rows.map((r) => r.getBoundingClientRect());
+    const h = rects[from].height;
+    const y0 = e.clientY;
+    let to = from;
+    node.classList.add('lift');
+    sheet.classList.add('sorting');
+    api.ui.haptic();
+    const grip = e.currentTarget;
+    try { grip.setPointerCapture(e.pointerId); } catch {}
+    const move = (ev) => {
+      const dy = ev.clientY - y0;
+      node.style.transform = `translateY(${dy}px) scale(1.02)`;
+      const mid = rects[from].top + h / 2 + dy;
+      let n = 0;
+      for (let i = 0; i < rects.length; i++) if (i !== from && rects[i].top + rects[i].height / 2 < mid) n++;
+      if (n !== to) { to = n; api.ui.haptic(); }
+      rows.forEach((r, i) => {
+        if (i === from) return;
+        const shift = from < to ? (i > from && i <= to ? -h : 0) : (i >= to && i < from ? h : 0);
+        r.style.transform = shift ? `translateY(${shift}px)` : '';
+      });
+    };
+    const end = async () => {
+      grip.removeEventListener('pointermove', move);
+      grip.removeEventListener('pointerup', end);
+      grip.removeEventListener('pointercancel', end);
+      const ids = rows.map((r) => r.dataset.id);
+      const [m] = ids.splice(from, 1);
+      ids.splice(to, 0, m);
+      node.classList.remove('lift');
+      sheet.classList.remove('sorting');
+      if (to === from) { rows.forEach((r) => { r.style.transform = ''; }); dragging = false; if (pending) { pending = false; render(); } return; }
+      // Settle: put the DOM in the new order, then FLIP every row from where it was drawn.
+      const drawn = new Map(rows.map((r) => [r, r.getBoundingClientRect()]));
+      rows.forEach((r) => { r.style.transform = ''; });
+      const anchor = rows[rows.length - 1].nextSibling;
+      for (const id of ids) sheet.insertBefore(rows.find((r) => r.dataset.id === id), anchor);
+      for (const r of rows) {
+        const a = drawn.get(r), b = r.getBoundingClientRect();
+        const dy = a.top - b.top;
+        if (dy) r.animate?.([{ transform: `translateY(${dy}px)` }, { transform: 'none' }], { duration: 220, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      }
+      const keep = order.filter((id) => !ids.includes(id));
+      order = [...ids, ...keep].slice(0, 2000);
+      dragging = false;
+      try { await api.fields.set('bucket.order', order); } catch (er) { api.ui.toast(er.message, { error: true }); }
+      if (pending) { pending = false; render(); }
+    };
+    grip.addEventListener('pointermove', move);
+    grip.addEventListener('pointerup', end);
+    grip.addEventListener('pointercancel', end);
   }
   const later = c.debounce(render);
   api.items.on('bucket', later);
   api.fields.on('bucket.done.*', later);
+  api.fields.on('bucket.order', later);
   await render();
 }
 
@@ -703,19 +893,15 @@ async function geo(c) {
   }
 
   async function render() {
-    const a = await loadGeo(api, me), b = await loadGeo(api, them);
+    // Both profiles already name a city, so the result shows straight away; "Change" on your own row is the one way to pick another.
+    const a = await geoOf(api, me), b = await geoOf(api, them);
     clear(body);
-    const prof = api.me.city ? CITIES.find((ct) => ct.name.toLowerCase() === String(api.me.city).trim().toLowerCase()) : null;
     const who = (label, g, mine) => el(`${mine ? 'button' : 'div'}.tg-who-row${mine ? '.mine' : ''}`, mine ? { onclick: picker, 'aria-label': g ? `Change your city, now ${g.name}` : 'Choose your city' } : {},
       el('div.tg-who-top', {}, el(`span.tg-pin.${mine ? 'me' : 'them'}`), el('span.kicker', { text: label }), mine ? el('span.tg-who-act', { text: g ? 'Change' : 'Choose' }) : null),
       el(`div.tg-who-city${g ? '' : '.none'}`, { text: g ? g.name : mine ? 'Your city' : 'Not yet' }),
-      el('div.cap.tg-who-co', { text: g ? g.country : mine ? 'Tap to pick' : `Waiting for ${P()}` }));
+      el('div.cap.tg-who-co', { text: g ? g.country : mine ? '\u00a0' : `Waiting for ${P()}` }));
     body.append(el('div.grid2.tg-who-grid', {}, who('You', a, true), who(P(), b, false)));
-    if (!a && prof) body.append(el('button.btn.block', { onclick: () => api.fields.set(`geo.${me}`, { name: prof.name, country: prof.country, lat: prof.lat, lon: prof.lon }) }, api.ui.icon('pin', 'sm'), `Use ${prof.name}`));
-    if (!a || !b) {
-      body.append(el('div.tg-empty', {}, vase(), el('p', { text: !a ? 'Pick your city' : `Waiting for ${P()}` })));
-      return;
-    }
+    if (!a || !b) return;
     const km = haversine(a, b);
     if (km < 1) {
       body.append(el('div.tg-dist', {}, el('div.big', { text: 'Same city' }), el('p.muted', { text: 'Go and find each other.' })));

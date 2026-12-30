@@ -118,7 +118,7 @@ with paired() as (pa, pb, errors):
         pg.locator('nav.dock button[data-id="photos"]').click()
     for pg in (pa, pb):
         pg.locator('.ph-empty').wait_for(timeout=15000)
-    assert 'Your first photo will start your shared gallery' in pb.locator('.ph-empty').inner_text()
+    assert 'Photos you and Guppy send live here' in pb.locator('.ph-empty').inner_text(), pb.locator('.ph-empty').inner_text()
     shot(pa, 'empty_a'); v2(pa, 'empty')
     assert pa.locator('.ph-empty svg.ph-vase').count() == 1
     print('ok empty state on both')

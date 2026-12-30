@@ -4,14 +4,15 @@ from harness import paired, URL
 
 
 def hub(pg):
-    pg.locator('nav.dock button[data-id="together"]').click()
+    # Back to the hub: the sub-screen's back button if there is one, else the dock tab.
+    pg.evaluate("() => { location.hash = 'together'; }")
     pg.locator('.tg-entry').first.wait_for()
 
 
 def open_(pg, sub):
     hub(pg)
     pg.locator(f'.tg-entry[data-id="{sub}"]').click()
-    pg.locator('.screen-head .screen-title').wait_for()
+    pg.locator('#main .screen-title').wait_for()
 
 
 def shot(pg, name):
@@ -68,6 +69,7 @@ with paired() as (pa, pb, errors):
         pb.locator('.tg-opt').nth(x).click(); time.sleep(0.08)
     pb.locator('.tg-score[aria-label="You matched on 7 of 10"]').wait_for(timeout=8000)
     pa.locator('.tg-score[aria-label="You matched on 7 of 10"]').wait_for(timeout=10000)
+    pa.locator('.tg-score-n span', has_text='7').first.wait_for(timeout=3000)
     assert pa.locator('.tg-score-n').inner_text().replace('\n', '') == '7/10'
     assert pa.locator('.tg-res.match').count() == 7
     shot(pa, 'tot_result')
@@ -150,13 +152,16 @@ with paired() as (pa, pb, errors):
 
     # ---- 6. halfway point ----
     open_(pa, 'geo'); open_(pb, 'geo')
-    shot(pa, 'geo_empty')
-    pa.get_by_role('button', name='Use Dubai').click()   # suggestion from profile city
+    # Both profile cities are known, so the result shows straight away, no asking.
     pa.locator('.tg-who-city', has_text='Dubai').wait_for(timeout=5000)
-    pb.locator('.tg-who-row', has_text='Your city').click()
+    pa.locator('.tg-dist .big').wait_for(timeout=5000)
+    shot(pa, 'geo_profile')
+    # "Change" is the one way to pick another city; the pick syncs to the other phone.
+    pb.locator('.tg-who-row.mine').click()
     pb.get_by_placeholder('Search cities').fill('madr')
     shot(pb, 'geo_picker')
     pb.locator('.tg-city', has_text='Madrid').click()
+    pa.get_by_role('button', name='Change your city, now Dubai').wait_for(timeout=5000)
     for pg in (pa, pb):
         pg.locator('.tg-dist .big').wait_for(timeout=10000)
     km_a = pa.locator('.tg-dist .big').inner_text(); km_b = pb.locator('.tg-dist .big').inner_text()

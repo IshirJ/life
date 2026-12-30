@@ -21,7 +21,7 @@ with paired() as (pa, pb, errors):
     pa.locator('.fact-text', has_text='deep red, a bit magenta').wait_for(timeout=10000)
     print('daily little thing OK')
     pa.locator('.fact-card').click()
-    pa.locator('.ab-tile', has_text='deep red, a bit magenta').wait_for(timeout=8000)
+    pa.locator('.ab-dl-row', has_text='deep red, a bit magenta').wait_for(timeout=8000)
     print('about page OK')
     pa.evaluate("() => { location.hash = 'quiz'; }")
     pa.get_by_role('button', name="See Muffy's answers").click()

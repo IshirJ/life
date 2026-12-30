@@ -1,6 +1,10 @@
 {
+  "id": "/",
   "name": "Halfway",
   "short_name": "Halfway",
+  "description": "A private, end-to-end encrypted space for two.",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -8,8 +12,39 @@
   "background_color": "#f6eee8",
   "theme_color": "#f6eee8",
   "icons": [
-    { "src": "/icons/icon-192.png?v=hearts", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icons/icon-512.png?v=hearts", "sizes": "512x512", "type": "image/png" },
-    { "src": "/icons/icon-512.png?v=hearts", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/icons/icon-192.png?v=hearts",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png?v=hearts",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png?v=hearts",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Letters",
+      "url": "/#letters"
+    },
+    {
+      "name": "Touch",
+      "url": "/#draw/touch"
+    },
+    {
+      "name": "Photos",
+      "url": "/#photos"
+    },
+    {
+      "name": "Plans",
+      "url": "/#plans"
+    }
   ]
 }

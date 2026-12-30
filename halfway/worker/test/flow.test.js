@@ -280,7 +280,13 @@ test('websocket message budget drops floods', async () => {
   const env = await makeEnv();
   const { a } = await pair(env);
   a.sws.take();
-  for (let i = 0; i < 130; i++) await a.send({ t: 'live', e: { nonce: 'AAAAAAAAAAAAAAAA', ct: 'AAAA' } });
+  // live strokes (~30/s while drawing) have their own room: 20 s worth in one window is dropped quietly, never an error
+  for (let i = 0; i < 700; i++) await a.send({ t: 'live', e: { nonce: 'AAAAAAAAAAAAAAAA', ct: 'AAAA' } });
+  assert.ok(!a.sws.take().some((m) => m.t === 'error'));
+  // ...and a drawing flood does not starve acks and puts
+  await a.send({ t: 'ack', ids: [] });
+  assert.ok(a.sws.take().some((m) => m.t === 'synced'));
+  for (let i = 0; i < 260; i++) await a.send({ t: 'ack', ids: [] });
   assert.ok(a.sws.take().some((m) => m.t === 'error' && m.error === 'slow down'));
 });
 

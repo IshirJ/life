@@ -6,7 +6,7 @@ import { makeVapid, sendPush } from './webpush.js';
 
 const DAY = 86400_000;
 export const KEEP_MS = 7 * DAY;          // undelivered ciphertext is purged after 7 days
-export const MAX_DEVICES = 6;
+export const MAX_DEVICES = 8;           // a wiped phone stays listed until removed; leave room to restore
 export const MAX_CT = 400_000;            // b64u chars per envelope (~300 KB)
 const MAX_LIVE = 65_536;
 const PUSH_GAP = 120_000;                 // at most one push per device per 2 minutes
@@ -17,7 +17,8 @@ const MAX_QUEUE_BYTES = 400_000_000;      // ~400 MB of undelivered ciphertext p
 const MAX_QUEUE_ITEMS = 20_000;
 const MAX_TL = 1000;
 const MAX_INVITES_PER_HOUR = 6;
-const MSG_BUDGET = 120;                   // WebSocket messages per socket per 10 s (live strokes ~30/s fit)
+const MSG_BUDGET = 240;                   // non-live WebSocket messages per socket per 10 s (clients pace puts to 100)
+const LIVE_BUDGET = 600;                  // live messages per socket per 10 s (drawing sends ~30/s; dropped silently beyond)
 const PUSH_CONTACT = 'https://halfway.ishir1089.workers.dev/';
 
 const pad = (n) => String(n).padStart(12, '0');
@@ -54,7 +55,7 @@ export class Space {
 
   publicMembers(m) {
     const out = {};
-    for (const [id, d] of Object.entries(m.members)) out[id] = { ecdh: d.ecdh, sig: d.sig, person: d.person, added: d.added };
+    for (const [id, d] of Object.entries(m.members)) out[id] = { ecdh: d.ecdh, sig: d.sig, person: d.person, added: d.added, ...(d.seen ? { seen: d.seen } : {}) };
     return out;
   }
 
@@ -198,6 +199,8 @@ export class Space {
       if (!ok) { ws.close(4001, 'bad auth'); return; }
       a.authed = true; a.sent = 0;
       ws.serializeAttachment(a);
+      // Last time each device connected, so a phone that was wiped (and never comes back) can be spotted and removed.
+      if (Date.now() - (m.members[a.dev].seen || 0) > 3600_000) { m.members[a.dev].seen = Date.now(); await this.saveMeta(m); }
       const vapid = await this.ctx.storage.get('vapid');
       const pending = [];
       for (const [k, v] of await this.ctx.storage.list({ prefix: 'pj:' })) if (v.state === 'pending') pending.push({ dev: k.slice(3), ecdh: v.ecdh, sig: v.sig, mac: v.mac, lookup: v.lookup, person: v.person, type: v.type });
@@ -209,9 +212,17 @@ export class Space {
     }
 
     const t = Date.now();
-    if (!a.win || t - a.win > 10_000) { a.win = t; a.cnt = 0; }
-    if (++a.cnt > MSG_BUDGET) { if (a.cnt === MSG_BUDGET + 1) this.send(ws, { t: 'error', error: 'slow down' }); ws.serializeAttachment(a); return; }
-    ws.serializeAttachment(a);
+    if (!a.win || t - a.win > 10_000) { a.win = t; a.cnt = 0; a.lcnt = 0; }
+    // Live strokes have their own, larger budget: a minute of drawing must not starve puts and acks
+    // (one shared budget of 120 froze the partner's canvas after ~4 s of continuous drawing).
+    if (msg.t === 'live') {
+      a.lcnt = (a.lcnt || 0) + 1;
+      ws.serializeAttachment(a);
+      if (a.lcnt > LIVE_BUDGET) return;
+    } else {
+      if (++a.cnt > MSG_BUDGET) { if (a.cnt === MSG_BUDGET + 1) this.send(ws, { t: 'error', error: 'slow down' }); ws.serializeAttachment(a); return; }
+      ws.serializeAttachment(a);
+    }
     switch (msg.t) {
       case 'put': return this.put(ws, a, m, msg.e);
       case 'ack': return this.ack(ws, a, msg.ids);

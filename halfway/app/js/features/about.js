@@ -1,6 +1,7 @@
 // All about them: the quiz answers, laid out as a keepsake. Everything here is read on this phone
 // from the encrypted quiz items; nothing is fetched or sent.
 import { factsOf, LABELS, US_LABELS } from './quiz.js';
+import { countUp } from '../core/fx.js';
 
 const FAVES = ['colour', 'flower', 'food', 'drink', 'snack', 'song', 'film', 'scent', 'trip', 'obsession', 'gift', 'fear'];
 const US_ORDER = ['first', 'bestday', 'date1', 'oursong', 'joke', 'next', 'met'];
@@ -25,6 +26,7 @@ export default {
       el('h1.screen-title', { text: `All about ${name()}` }),
       body);
 
+    let lastScore = null;
     async function paint() {
       const theirs = await factsOf(api, api.partner.person);
       const mine = await factsOf(api, api.me.person);
@@ -41,7 +43,7 @@ export default {
       if (tiles.length) {
         kids.push(el('section', {},
           el('h2.ab-h', { text: `${name()}'s favourites` }),
-          el('div.ab-grid', {}, tiles.map((q) => el('div.ab-tile', {}, el('span.meta', { text: LABELS[q] }), el('p.ab-val', { text: theirs.self[q] }))))));
+          el('dl.ab-dl', {}, tiles.map((q) => el('div.ab-dl-row', {}, el('dt.meta', { text: LABELS[q] }), el('dd.ab-val', { text: theirs.self[q] }))))));
       }
       const us = US_ORDER.filter((q) => theirs.us[q]);
       if (us.length) {
@@ -50,14 +52,17 @@ export default {
           el('div.ab-list', {}, us.map((q) => el('div.ab-us', {},
             el('span.meta', { text: US_LABELS[q] }),
             el('p.ab-quote', { text: theirs.us[q] }),
-            mine.us[q] ? el('p.ab-mine', {}, el('span.meta', { text: 'You said  ' }), mine.us[q]) : null)))));
+            mine.us[q] ? el('p.ab-mine', {}, el('span.meta', { text: 'You said' }), ' ', mine.us[q]) : null)))));
       }
       const guessed = Object.keys(LABELS).filter((q) => theirs.self[q] && mine.guess[q]);
       if (guessed.length) {
         const hits = guessed.filter((q) => close(theirs.self[q], mine.guess[q]));
+        const score = el('span.num', { text: String(lastScore ?? 0) });
+        lastScore = hits.length;
+        requestAnimationFrame(() => countUp(score, hits.length));
         kids.push(el('section', {},
           el('h2.ab-h', { text: `How well you know ${name()}` }),
-          el('div.ab-score', {}, el('span.ab-score-n', { text: `${hits.length} of ${guessed.length}` }), el('span.meta', { text: 'guesses you got right' })),
+          el('div.ab-score', { 'aria-label': `${hits.length} of ${guessed.length} guesses right` }, el('span.ab-score-n', {}, score, ` of ${guessed.length}`), el('span.meta', { text: 'guesses right' })),
           el('div.ab-list', {}, guessed.map((q) => {
             const ok = hits.includes(q);
             return el(`div.ab-guess${ok ? '.ok' : ''}`, {},
@@ -65,12 +70,12 @@ export default {
               el('div.ab-guess-main', {},
                 el('span.meta', { text: LABELS[q] }),
                 el('p.ab-val', { text: theirs.self[q] }),
-                el('p.ab-mine', {}, el('span.meta', { text: 'You guessed  ' }), mine.guess[q])));
+                el('p.ab-mine', {}, el('span.meta', { text: 'You guessed' }), ' ', mine.guess[q])));
           }))));
       }
       if (!kids.length) {
         kids.push(el('div.ab-empty', {},
-          el('p', { text: `${name()} hasn't answered the quiz yet. Once that happens, this page fills itself in.` }),
+          el('p', { text: `${name()} hasn't answered the quiz yet.` }),
           el('button.btn.primary', { onclick: () => api.nav('quiz') }, 'Open our quiz')));
       } else {
         kids.push(el('button.btn.block', { onclick: () => api.nav('quiz') }, 'Answer more in our quiz'));

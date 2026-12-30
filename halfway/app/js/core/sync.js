@@ -21,6 +21,7 @@ export const S = {
   online: new Set(),
   vapid: null,
   sentIds: new Set(),
+  seen: {},        // device id -> when the relay last saw it connect
 };
 const api = (path, body) => fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
   .then(async (r) => { const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(j.error || `HTTP ${r.status}`), { status: r.status }); return j; });
@@ -38,6 +39,7 @@ export async function load() {
   S.session = s;
   const lock = await db.kvGet('lock');
   if (!lock) await openVault();
+  else { await db.kvDel('ntKey'); await db.kvDel('ntKeys'); await db.kvDel('ntNames'); } // closed while unlocked: notifications go private again
   return s;
 }
 export const isLocked = () => !!S.session && !S.keys;
@@ -91,7 +93,7 @@ export async function restoreFromKeep(p) {
   await saveVault();
   await saveSession();
   connect();
-  const ask = () => putItem('ctl', { c: 'resync', to: S.session.dev }, { notice: null }).catch(() => {});
+  const ask = () => requestResync(0);
   if (S.status === 'online') ask(); else { const off = on('status', (st) => { if (st === 'online') { off(); ask(); } }); }
   return S.session;
 }
@@ -289,7 +291,9 @@ async function handleJoinRequest(jr) {
   await saveSession();
   emit('members', members);
   await putItem('member', { id: jr.dev, ecdh: jr.ecdh, sig: jr.sig, person }, { notice: null }); // tell our other devices
-  await resyncTo(jr.dev); // anything sent before they joined (profiles, history) reaches them now
+  // Anything sent before they joined (profiles, history) reaches them now. Saved as a job, not awaited.
+  const last = (await db.kvGet('resyncAt')) || {}; last[jr.dev] = now(); await db.kvSet('resyncAt', last);
+  resyncTo(jr.dev).catch((e) => console.warn('resync', e));
   emit('paired', { dev: jr.dev, person: jr.person, type: jr.type });
 }
 
@@ -317,7 +321,6 @@ export const needsVerify = () => !!S.session && Object.values(S.session.members)
 // ---------- connection ----------
 let retry = 0;
 let retryTimer = null;
-let pingTimer = null;
 function setStatus(s) { if (S.status !== s) { S.status = s; emit('status', s); } }
 
 export function connect() {
@@ -326,10 +329,16 @@ export function connect() {
   const proto = location.protocol === 'https:' ? 'wss' : 'ws';
   const ws = new WebSocket(`${proto}://${location.host}/api/ws?space=${S.session.space}&dev=${encodeURIComponent(S.session.dev)}`);
   S.ws = ws;
-  ws.onmessage = (ev) => onMessage(ws, ev.data).catch((e) => console.error('msg', e));
+  // One message at a time, in arrival order: a 'ready' is handled before the queue it announces, a rekey
+  // before the items sealed under it, and a burst of history can't open hundreds of IndexedDB writes at once.
+  let chain = Promise.resolve();
+  ws.onmessage = (ev) => { chain = chain.then(() => onMessage(ws, ev.data)).catch((e) => console.error('msg', e)); };
   ws.onclose = (ev) => {
-    if (S.ws === ws) S.ws = null;
-    clearInterval(pingTimer);
+    clearInterval(ws.pingTimer);
+    // An old socket closing late (after disconnect() and a newer connect()) must not mark the live one offline.
+    if (S.ws !== ws && S.ws) return;
+    S.ws = null;
+    S.sentIds.clear(); // anything sent on this socket without a 'stored' reply goes again on the next one
     S.online.clear();
     emit('presence', S.online);
     setStatus('offline');
@@ -343,30 +352,73 @@ export function disconnect() { clearTimeout(retryTimer); const ws = S.ws; S.ws =
 document.addEventListener?.('visibilitychange', () => { if (document.visibilityState === 'visible' && !S.ws) { retry = 0; connect(); } });
 // With app lock on, notifications stop showing what was written once the app has been out of view for 5 minutes (see sw.js).
 document.addEventListener?.('visibilitychange', () => { (document.visibilityState === 'hidden' ? db.kvSet('hiddenAt', Date.now()) : db.kvDel('hiddenAt')).catch(() => {}); });
-window.addEventListener?.('online', () => { retry = 0; connect(); });
+window.addEventListener?.('online', () => { retry = 0; clearTimeout(retryTimer); connect(); });
+// The browser knows the network is gone before the socket does: show it now and drop the dead socket
+// (the outbox keeps everything; 'online' reconnects at once).
+window.addEventListener?.('offline', () => {
+  const ws = S.ws;
+  S.ws = null;
+  S.sentIds.clear();
+  if (ws) { clearInterval(ws.pingTimer); try { ws.close(); } catch {} }
+  S.online.clear();
+  emit('presence', S.online);
+  setStatus('offline');
+});
 
 const wsSend = (o) => { if (S.ws && S.ws.readyState === 1 && S.status === 'online') { S.ws.send(JSON.stringify(o)); return true; } return false; };
+const DAY = 86400_000;
+const KEEP_ON_RELAY = 7 * DAY; // worker/src/space.js KEEP_MS
+
+// Acks go in batches (the relay takes up to 200 ids at once and sends the next batch of queued items on
+// each ack). One ack per item used to blow the relay's per-socket message budget during a big resync,
+// and dropped acks left items queued. An empty ack still pulls the next batch, so items that have to
+// wait here (unknown key epoch) can't stall the queue behind them.
+let ackIds = [];
+let ackTimer = null;
+let ackWanted = false;
+function queueAck(id) {
+  if (id) ackIds.push(id);
+  ackWanted = true;
+  if (ackIds.length >= 100) sendAcks();
+  else if (!ackTimer) ackTimer = setTimeout(sendAcks, 150);
+}
+function sendAcks() {
+  clearTimeout(ackTimer); ackTimer = null;
+  if (!ackWanted) return;
+  ackWanted = false;
+  const ids = ackIds.splice(0, 200);
+  wsSend({ t: 'ack', ids }); // if the socket is gone the relay simply re-sends these later; duplicates are dropped
+  if (ackIds.length) queueAck();
+}
 
 async function onMessage(ws, raw) {
   const m = JSON.parse(raw);
+  if (ws !== S.ws && m.t !== 'msg') return; // a socket we already replaced: only its data is still worth keeping
   switch (m.t) {
     case 'challenge': {
       const d = await device();
-      ws.send(JSON.stringify({ t: 'auth', s: await C.sign(d.sigPriv, `hw1|ws|${S.session.space}|${d.id}|${m.n}`) }));
+      const s = await C.sign(d.sigPriv, `hw1|ws|${S.session.space}|${d.id}|${m.n}`);
+      if (ws.readyState === 1) ws.send(JSON.stringify({ t: 'auth', s }));
       return;
     }
     case 'ready': {
       retry = 0;
+      S.sentIds.clear();
+      const lastSync = await db.kvGet('lastSync');
       setStatus('online');
       S.vapid = m.vapid;
       await mergeMembers(m.members);
       S.online = new Set(m.online.filter((x) => x !== S.session.dev));
       emit('presence', S.online);
-      clearInterval(pingTimer);
-      pingTimer = setInterval(() => { try { ws.send('{"t":"ping"}'); } catch {} }, 25000);
+      clearInterval(ws.pingTimer);
+      ws.pingTimer = setInterval(() => { if (ws.readyState === 1) ws.send('{"t":"ping"}'); else clearInterval(ws.pingTimer); }, 25000);
       for (const jr of m.pending || []) handleJoinRequest(jr).catch(console.error);
       flushOutbox();
       refreshPushSub().catch(() => {});
+      resumeResyncs().catch((e) => console.warn('resync resume', e));
+      // Away longer than the relay keeps undelivered items (7 days, purged hourly): some may be gone. Ask
+      // our other devices to re-send history from a month before we were last in sync; duplicates are dropped.
+      if (Number.isFinite(lastSync) && now() - lastSync > KEEP_ON_RELAY - 3600_000) requestResync(Math.max(1, lastSync - 30 * DAY));
       return;
     }
     case 'presence':
@@ -377,14 +429,14 @@ async function onMessage(ws, raw) {
     case 'join-request': handleJoinRequest(m).catch(console.error); return;
     case 'stored': await db.del('outbox', m.id); S.sentIds.delete(m.id); emit('outbox'); return;
     case 'msg': await receive(m.e); return;
-    case 'synced': emit('synced'); return;
+    case 'synced': sendAcks(); db.kvSet('lastSync', now()).catch(() => {}); emit('synced'); return;
     case 'live': await receiveLive(m.e); return;
     case 'tl': emit('tl', m); return;
     case 'tl-ok': emit('tl-ok', m); return;
     case 'error':
       console.warn('relay error', m.error);
       if (m.id && /^bad /.test(m.error)) { await db.del('outbox', m.id); S.sentIds.delete(m.id); } // can never succeed
-      else { S.sentIds.clear(); clearTimeout(flushTimer); flushTimer = setTimeout(flushOutbox, 15_000); } // slow down / full: retry later
+      else { S.sentIds.clear(); clearTimeout(flushTimer); flushTimer = null; schedule(15_000); } // slow down / full: retry later
       return;
     default: return;
   }
@@ -395,6 +447,8 @@ async function mergeMembers(serverMembers) {
   // The relay can only take devices away from our list, never add or re-key one. New devices
   // arrive only through our own approval or a signed, encrypted 'member' item from a known device.
   const mine = S.session.members;
+  S.seen = {};
+  for (const [id, d] of Object.entries(serverMembers || {})) if (Number.isFinite(d?.seen)) S.seen[id] = d.seen; // last connect, per device (Settings)
   const revoked = new Set(S.session.revoked || []);
   let changed = false;
   for (const id of Object.keys(mine)) {
@@ -409,6 +463,7 @@ async function addMember(id, d, { announce }) {
   S.session.members[id] = { ecdh: d.ecdh, sig: d.sig, person: d.person, added: now() };
   await saveSession();
   emit('members', S.session.members);
+  replayHeld(); // anything it sent before we knew it
   if (announce) await putItem('member', { id, ecdh: d.ecdh, sig: d.sig, person: d.person }, { notice: null });
   return true;
 }
@@ -427,24 +482,40 @@ async function sealItem(item, { to, notice } = {}) {
   e.s = await C.sign(d.sigPriv, C.envelopeSigInput(S.session.space, e));
   return e;
 }
-async function enqueue(e) { await db.put('outbox', { id: e.id, e, at: now() }); flushOutbox(); }
+// Strictly increasing enqueue stamps keep the outbox first-in first-out even within one millisecond
+// (a rekey must leave before the items sealed under the new key, file chunks before their manifest).
+let lastAt = 0;
+const nextAt = () => (lastAt = Math.max(now(), lastAt + 0.001));
+async function enqueue(e, { flush = true } = {}) { await db.put('outbox', { id: e.id, e, at: nextAt() }); if (flush) flushOutbox(); }
 let flushing = false;
+let flushAgain = false;
 let flushTimer = null;
+// The relay allows a fixed number of messages per socket per 10 s (acks and live strokes have their own
+// room). Puts are paced to OUT_BUDGET per window so a big resync drains steadily instead of tripping it.
+const OUT_WINDOW = 10_000;
+const OUT_BUDGET = 100;
+let sentTimes = [];
 export async function flushOutbox() {
-  if (flushing || S.status !== 'online') return;
+  if (S.status !== 'online') return;
+  if (flushing) { flushAgain = true; return; }
   flushing = true;
   try {
-    const box = (await db.all('outbox')).sort((a, b) => a.at - b.at);
-    let sent = 0;
-    for (const o of box) {
-      if (S.sentIds.has(o.id)) continue;
-      if (sent >= 50) { clearTimeout(flushTimer); flushTimer = setTimeout(flushOutbox, 10_000); break; } // stay under the relay's rate budget
-      if (!wsSend({ t: 'put', e: o.e })) break;
-      S.sentIds.add(o.id); sent++;
-    }
+    do {
+      flushAgain = false;
+      sentTimes = sentTimes.filter((t) => now() - t < OUT_WINDOW);
+      if (sentTimes.length >= OUT_BUDGET) { schedule(OUT_WINDOW - (now() - sentTimes[0]) + 50); break; }
+      const box = (await db.all('outbox')).sort((a, b) => a.at - b.at);
+      for (const o of box) {
+        if (S.sentIds.has(o.id)) continue;
+        if (sentTimes.length >= OUT_BUDGET) { schedule(OUT_WINDOW - (now() - sentTimes[0]) + 50); break; }
+        if (!wsSend({ t: 'put', e: o.e })) break;
+        S.sentIds.add(o.id); sentTimes.push(now());
+      }
+    } while (flushAgain && S.status === 'online');
   } finally { flushing = false; }
   emit('outbox');
 }
+function schedule(ms) { if (flushTimer) return; flushTimer = setTimeout(() => { flushTimer = null; flushOutbox(); }, Math.max(50, ms)); }
 export const pendingCount = () => db.count('outbox');
 
 // Where tapping the notification opens (a #route inside the app).
@@ -473,13 +544,19 @@ const held = new Map();
 function replayHeld() { const list = [...held.values()]; held.clear(); for (const e of list) receive(e).catch((err) => console.warn('held', err)); }
 
 async function receive(e) {
-  const ack = () => wsSend({ t: 'ack', ids: [e.id] });
+  const ack = () => queueAck(e.id);
+  // Locked (or locking) mid-batch: leave it on the relay, it comes again after unlock. Acking here lost items.
+  if (!S.keys || !S.session) return;
+  if (!e || typeof e.dev !== 'string' || typeof e.id !== 'string') return;
   const sender = S.session.members[e.dev];
-  if (!S.keys || !sender || !(await C.verify(sender.sig, e.s, C.envelopeSigInput(S.session.space, e)))) { ack(); return; }
+  // A device the relay knows but whose 'member' item hasn't reached us yet (a just-restored phone writing
+  // before the announcement lands): wait for it instead of dropping what it sent. Removed devices: drop.
+  if (!sender) { if ((S.session.revoked || []).includes(e.dev)) ack(); else { if (held.size < 2000) held.set(e.id, e); queueAck(); } return; }
+  if (!(await C.verify(sender.sig, e.s, C.envelopeSigInput(S.session.space, e)))) { ack(); return; }
   const ep = e.ep == null ? '0' : e.ep;
   if (!C.isEpoch(ep) || (e.ep != null && ep === '0')) { ack(); return; }
   const keys = S.epKeys.get(ep);
-  if (!keys) { if (held.size < 2000) held.set(e.id, e); return; }
+  if (!keys) { if (held.size < 2000) held.set(e.id, e); queueAck(); return; }
   let item;
   try { item = C.unpadJson(await C.aesDecrypt(keys.msg, e.nonce, e.ct, C.msgAad(S.session.space, e.id, e.dev, ep))); } catch { ack(); return; }
   if (!item || !isId(item.id, 1, 60) || typeof item.type !== 'string' || item.type.length > 24 || !item.body || typeof item.body !== 'object' || !Number.isFinite(item.ts)) { ack(); return; }
@@ -487,10 +564,10 @@ async function receive(e) {
   // carry a claimed author, and only for stored item types, never control items.
   if (item.type === 'hist') {
     const h = item.body.item;
-    const okShape = h && isId(h.id, 1, 60) && typeof h.type === 'string' && h.type.length <= 24 && !['ctl', 'member', 'rekey', 'hist', 'chunk'].includes(h.type)
+    const okShape = h && isId(h.id, 1, 60) && typeof h.type === 'string' && h.type.length <= 24 && !['ctl', 'member', 'rekey', 'hist', 'chunk', 'tlshares'].includes(h.type)
       && h.body && typeof h.body === 'object' && Number.isFinite(h.ts) && (h.person === 'A' || h.person === 'B') && typeof h.dev === 'string' && h.dev.length <= 60;
     if (okShape) {
-      const inner = { id: h.id, type: h.type, ts: Math.min(h.ts, now() + 86400_000), person: h.person, dev: h.dev, body: h.body };
+      const inner = { id: h.id, type: h.type, ts: Math.min(h.ts, now() + 86400_000), person: h.person, dev: h.dev, body: h.body, ...(isId(h.ref, 1, 60) ? { ref: h.ref } : {}) };
       try { await applyItem(inner, false); } catch (err) { console.warn('hist skipped', err); }
     }
     ack(); return;
@@ -507,9 +584,11 @@ async function applyItem(item, local) {
   if (item.type === 'ctl') { if (!local) await handleCtl(item); return; }
   if (item.type === 'member') { if (!local) await addMember(item.body.id, item.body, { announce: false }); return; }
   if (item.type === 'rekey') { if (!local) await handleRekey(item); return; }
+  if (item.type === 'tlshares') { if (!local) await saveTlShares(item.body?.s); return; }
   if (item.type === 'chunk') {
     const b = item.body || {};
     if (!isId(b.f) || !Number.isInteger(b.i) || b.i < 0 || b.i >= MAX_CHUNKS || typeof b.d !== 'string' || b.d.length > C.CHUNK * 1.4) return;
+    if (await store.hasBlob(b.f)) return; // a re-sent piece of a file we already have: don't leave it lying around
     await store.putChunk({ k: `${item.body.f}:${item.body.i}`, f: item.body.f, d: item.body.d }); await tryAssemble(item.body.f); return; }
   const prev = await store.getItem(item.id);
   if (item.type === 'field') {
@@ -538,43 +617,102 @@ async function applyItem(item, local) {
   emit('item', { item, local });
 }
 
-// A device may only ask for its own history, at most once every 10 minutes, and never while one is running.
-const resyncing = new Set();
+// A device may only ask for its own history, and never while one is running for it. (A 10-minute gate made a
+// phone restored twice in a row, or healing soon after pairing, get nothing the second time.)
 async function handleCtl(item) {
   if (item.body.c !== 'resync' || !isId(item.body.to) || item.body.to !== item.dev || !S.session.members[item.body.to]) return;
   const dev = item.body.to;
+  const since = Number.isFinite(item.body.since) && item.body.since > 0 ? item.body.since : 0;
   const last = (await db.kvGet('resyncAt')) || {};
-  if (resyncing.has(dev) || now() - (last[dev] || 0) < 600_000) return;
-  resyncing.add(dev);
+  if (running.has(dev) || now() - (last[dev] || 0) < 5_000) return; // duplicates of one request (every device of ours gets it)
   last[dev] = now();
   await db.kvSet('resyncAt', last);
   // Not awaited: the request is acknowledged first, so a dropped socket can't make the relay replay it.
-  resyncTo(dev).catch((e) => console.warn('resync', e)).finally(() => resyncing.delete(dev));
+  resyncTo(dev, since).catch((e) => console.warn('resync', e));
+}
+/** Ask our other devices to re-send history from `since` (0 = everything) to this device. */
+export function requestResync(since = 0) {
+  if (!S.session || !S.keys) return Promise.resolve(false);
+  return putItem('ctl', { c: 'resync', to: S.session.dev, ...(since ? { since } : {}) }, { notice: null }).then(() => true, () => false);
 }
 const MAX_CHUNKS = 160; // ~15 MB per file
 const isId = (x, min = 16, max = 40) => typeof x === 'string' && x.length >= min && x.length <= max && /^[A-Za-z0-9_:.-]+$/.test(x);
 
-/** Re-send everything this device holds to a newly approved device, oldest first. */
-async function resyncTo(dev) {
-  const items = (await store.allItems()).sort((a, b) => a.ts - b.ts);
-  for (const it of items) {
-    if (it.type === 'file') {
-      const blob = await store.getBlob(it.body.f);
-      if (blob) await sendChunks(it.body.f, blob.blob, [dev]);
+/**
+ * Re-send everything this device holds (from `since`) to another member device, oldest first, keeping
+ * each item's original author. The job is saved, with a cursor, so it carries on after a reload, a lock or
+ * the app being closed half-way (it used to live only in memory: a big history could be cut off for good).
+ * Everything is queued in the outbox, which drains at the relay's pace and survives dropped sockets.
+ */
+const running = new Set();
+async function resyncTo(dev, since = 0) {
+  const jobs = (await db.kvGet('resyncJobs')) || {};
+  jobs[dev] = { since, from: since, at: now() };
+  await db.kvSet('resyncJobs', jobs);
+  return runResync(dev);
+}
+async function saveJob(dev, job) {
+  const jobs = (await db.kvGet('resyncJobs')) || {};
+  if (job) jobs[dev] = job; else delete jobs[dev];
+  await db.kvSet('resyncJobs', jobs);
+}
+async function resumeResyncs() {
+  const jobs = (await db.kvGet('resyncJobs')) || {};
+  for (const [dev, job] of Object.entries(jobs)) {
+    if (!S.session.members[dev] || now() - job.at > 14 * DAY) { await saveJob(dev, null); continue; }
+    runResync(dev).catch((e) => console.warn('resync', e));
+  }
+}
+async function runResync(dev) {
+  if (running.has(dev)) return;
+  running.add(dev);
+  try {
+    const job = (await db.kvGet('resyncJobs'))?.[dev];
+    if (!job) return;
+    const to = [dev];
+    if (job.from === job.since) { // first pass: time-lock shares this phone has opened (the relay forgets them 30 days after the date)
+      const s = {};
+      for (const k of await db.keys('kv')) if (typeof k === 'string' && k.startsWith('tl:')) { const v = await db.kvGet(k); if (typeof v === 'string') s[k.slice(3)] = v; }
+      for (let i = 0, ks = Object.keys(s); i < ks.length; i += 200) {
+        const part = Object.fromEntries(ks.slice(i, i + 200).map((k) => [k, s[k]]));
+        await enqueue(await sealItem({ id: C.newId(), type: 'tlshares', ts: now(), person: me(), body: { s: part } }, { to }), { flush: false });
+      }
     }
-    const { deleted, ...clean } = it;
-    await enqueue(await sealItem({ id: C.newId(), type: 'hist', ts: now(), person: me(), body: { item: clean } }, { to: [dev] }));
+    // Deleted items travel only as their tombstone ('del'); their content isn't re-sent.
+    const items = (await store.allItems()).filter((it) => it.ts >= job.from && !it.deleted).sort((a, b) => a.ts - b.ts);
+    let n = 0;
+    for (const it of items) {
+      if (!S.keys || !S.session?.members[dev]) return; // locked or removed: the saved job resumes (or is dropped) later
+      if (it.type === 'file') {
+        const blob = await store.getBlob(it.body.f);
+        if (blob) await sendChunks(it.body.f, blob.blob, to, { flush: false });
+      }
+      const { deleted, ...clean } = it;
+      await enqueue(await sealItem({ id: C.newId(), type: 'hist', ts: now(), person: me(), body: { item: clean } }, { to }), { flush: false });
+      if (++n % 20 === 0) { job.from = it.ts; await saveJob(dev, job); flushOutbox(); }
+    }
+    await saveJob(dev, null);
+    flushOutbox();
+    emit('resynced', { dev, n });
+  } finally { running.delete(dev); }
+}
+/** Time-lock shares from another of our devices (resync) or a backup: kept so those letters stay readable. */
+async function saveTlShares(s) {
+  if (!s || typeof s !== 'object') return;
+  for (const [lid, share] of Object.entries(s).slice(0, 2000)) {
+    if (isId(lid, 1, 60) && typeof share === 'string' && /^[A-Za-z0-9_-]{20,64}$/.test(share) && !(await db.kvGet(`tl:${lid}`))) await db.kvSet(`tl:${lid}`, share);
   }
 }
 
 // ---------- files ----------
-async function sendChunks(fileId, blob, to) {
+async function sendChunks(fileId, blob, to, { flush = true } = {}) {
   const bytes = new Uint8Array(await blob.arrayBuffer());
   const n = Math.ceil(bytes.length / C.CHUNK) || 1;
   for (let i = 0; i < n; i++) {
     const item = { id: C.newId(), type: 'chunk', ts: now(), person: me(), body: { f: fileId, i, d: C.b64u(bytes.subarray(i * C.CHUNK, (i + 1) * C.CHUNK)) } };
-    await enqueue(await sealItem(item, { to }));
+    await enqueue(await sealItem(item, { to }), { flush: false });
   }
+  if (flush) flushOutbox();
   return n;
 }
 /** Send a Blob (already resized by the caller). Returns the file id; refer to it from your item body. */
@@ -771,7 +909,9 @@ export async function exportBackup(pass) {
   for (const id of await store.allBlobIds()) { const b = await store.getBlob(id); if (b) blobs.push({ id: b.id, mime: b.mime, d: C.b64u(new Uint8Array(await b.blob.arrayBuffer())) }); }
   const salt = C.rand(16);
   const k = await C.passKey(pass, salt);
-  const plain = C.utf8(JSON.stringify({ v: 1, space: S.session.space, items, blobs, at: now() }));
+  const tl = {};
+  for (const k of await db.keys('kv')) if (typeof k === 'string' && k.startsWith('tl:')) { const v = await db.kvGet(k); if (typeof v === 'string') tl[k.slice(3)] = v; }
+  const plain = C.utf8(JSON.stringify({ v: 1, space: S.session.space, items, blobs, tl, at: now() }));
   const { iv, ct } = await C.aesEncrypt(k, plain, 'halfway-backup-v1');
   return new Blob([JSON.stringify({ halfway: 1, salt: C.b64u(salt), iv, ct })], { type: 'application/octet-stream' });
 }
@@ -780,11 +920,16 @@ export async function importBackup(file, pass) {
   const k = await C.passKey(pass, C.unb64u(j.salt));
   const data = JSON.parse(C.fromUtf8(await C.aesDecrypt(k, j.iv, j.ct, 'halfway-backup-v1')));
   if (data.space !== S.session.space) throw new Error('This backup belongs to a different space.');
-  for (const b of data.blobs) if (!(await store.hasBlob(b.id))) await store.putBlob({ id: b.id, blob: new Blob([C.unb64u(b.d)], { type: b.mime }), at: now() });
+  for (const b of data.blobs || []) if (b && isId(b.id) && typeof b.d === 'string' && !(await store.hasBlob(b.id))) await store.putBlob({ id: b.id, blob: new Blob([C.unb64u(b.d)], { type: typeof b.mime === 'string' ? b.mime : '' }), at: now() });
+  await saveTlShares(data.tl);
   let n = 0;
-  for (const it of data.items) {
-    if (!it || typeof it.id !== 'string' || typeof it.type !== 'string' || ['ctl', 'member', 'chunk', 'rekey'].includes(it.type) || await store.hasItem(it.id)) continue;
-    try { await applyItem(it, true); n++; } catch {}
+  // Tombstones last, so a deleted item is marked deleted whatever order the backup lists them in.
+  const list = (data.items || []).filter((it) => it && isId(it.id, 1, 60) && typeof it.type === 'string' && it.body && typeof it.body === 'object' && Number.isFinite(it.ts) && (it.person === 'A' || it.person === 'B')
+    && !['ctl', 'member', 'chunk', 'rekey', 'hist', 'tlshares'].includes(it.type)).sort((a, b) => (a.type === 'del') - (b.type === 'del') || a.ts - b.ts);
+  for (const it of list) {
+    if (it.type !== 'field' && await store.hasItem(it.id)) continue;
+    const { deleted, ...clean } = it;
+    try { const before = await store.getItem(it.id); await applyItem(clean, true); if (!before || (await store.getItem(it.id))?.ts !== before.ts) n++; } catch {}
   }
   emit('reload');
   return n;

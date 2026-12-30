@@ -2,7 +2,14 @@
 // Partner content is untrusted: every body is validated, every string goes in via el()/textContent.
 import { el, clear, icon, toast, sheet, withUndo, haptic, relTime } from '../core/ui.js';
 import { ICONS } from '../core/icons.js';
-import { newId } from '../core/crypto.js';
+import { leave, enter, sfx } from '../core/fx.js';
+
+/** 128-bit random id, base64url (22 chars), same shape as core ids. */
+function newId() {
+  const b = crypto.getRandomValues(new Uint8Array(16));
+  let s = ''; for (const x of b) s += String.fromCharCode(x);
+  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
 
 ICONS.seal = 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z|M9 12.5l2 2 4-4.5';
 
@@ -14,6 +21,9 @@ const NS = 'http://www.w3.org/2000/svg';
 // Memory only: decrypted capsules, unsent draft, last segment. Lost when the app closes.
 const plain = new Map();
 let draft = { mode: 'when', when: CONDITIONS[0], custom: '', title: '', text: '', hint: '', at: null };
+// A plain letter is stored as an open-when letter ("Open when you like") with plain: true, so older phones still read it.
+const PLAIN_WHEN = 'you like';
+const isPlain = (l) => l.body.mode === 'when' && l.body.plain === true;
 let lastSeg = 'letters';
 
 // ---------- validation ----------
@@ -165,6 +175,8 @@ export default {
       const capsules = list.filter((l) => l.body.mode === 'date').sort((a, b) => a.body.at - b.body.at);
       const sent = list.filter((l) => l.body.mode === 'when' && l.person === me).sort((a, b) => b.ts - a.ts);
 
+      // One primary per screen: with nothing written yet, the empty state's button is the call to action.
+      writeBtn.classList.toggle('primary', !!list.length);
       if (!list.length) {
         lettersPane.appendChild(el('div.lt-empty', {},
           vase(),
@@ -178,7 +190,7 @@ export default {
         lettersPane.appendChild(el('div.lt-grid', {}, forMe.map(envelopeCard)));
       }
       if (capsules.length) {
-        lettersPane.appendChild(section('Time capsules', 'The relay holds half the key until the date.'));
+        lettersPane.appendChild(section('Time capsules', 'Each one stays locked until its date, on both phones.'));
         lettersPane.appendChild(el('div.lt-caps', {}, capsules.map(capsuleCard)));
       }
       if (sent.length) {
@@ -196,16 +208,18 @@ export default {
       const unread = th.some((r) => r.person !== me && r.ts > mySeen);
       const base = mine ? (o ? `Opened ${relTime(o.ts)}` : 'Not opened yet') : (o ? 'Opened' : null);
       const status = [base, th.length ? `${th.length} repl${th.length === 1 ? 'y' : 'ies'}` : null].filter(Boolean).join(' · ') || null;
-      const card = el(`button.lt-env${unread ? '.unread' : ''}${mine ? '.mine' : ''}${o ? '.opened' : ''}`, {
-        onclick: () => openWhen(l),
-        'aria-label': `Open when ${l.body.when}${status ? `. ${status}` : ''}`,
+      const plainL = isPlain(l);
+      const head = plainL ? (l.body.title || l.body.text.split('\n').find((x) => x.trim()) || 'A letter').slice(0, 80) : l.body.when;
+      const card = el(`button.lt-env${unread ? '.unread' : ''}${mine ? '.mine' : ''}${o ? '.opened' : ''}${plainL ? '.plain' : ''}`, {
+        onclick: () => openWhen(l, card),
+        'aria-label': `${plainL ? `Letter: ${head}` : `Open when ${l.body.when}`}${unread ? '. New reply' : ''}${status ? `. ${status}` : ''}`,
         dataset: { lid: l.body.lid },
       },
       flap(),
       !o ? el(`span.lt-seal${mine ? '.me' : ''}`) : null,
       el('div.lt-env-body', {},
-        el('div.lt-env-cap', { text: 'Open when' }),
-        el('div.lt-env-when', { text: l.body.when }),
+        el('div.lt-env-cap', { text: plainL ? 'A letter' : 'Open when' }),
+        el('div.lt-env-when', { text: head }),
         status ? el(`div.lt-env-status${o && mine ? '.ok' : ''}`, { text: status }) : null));
       card.style.setProperty('--tilt', tilt(l.body.lid));
       return card;
@@ -247,14 +261,14 @@ export default {
       api.fields.set(`letter.opened.${l.body.lid}`, v);
     }
 
-    function openWhen(l) {
+    function openWhen(l, from) {
       haptic();
       const mine = l.person === me;
       const o = opened[l.body.lid];
       markOpened(l);
       showLetter({
-        item: l,
-        cap: `Open when ${l.body.when}`,
+        item: l, from,
+        cap: isPlain(l) ? (mine ? `For ${api.partner.name}` : `From ${api.partner.name}`) : `Open when ${l.body.when}`,
         title: l.body.title,
         text: l.body.text,
         meta: mine ? (o ? `Opened ${relTime(o.ts)}` : 'Not opened yet') : `Written ${relTime(l.ts)}`,
@@ -266,11 +280,12 @@ export default {
     async function openCapsule(l, card) {
       const { lid, at } = l.body;
       const cached = plain.get(lid);
-      if (cached) return showCapsule(l, cached);
+      if (cached) return showCapsule(l, cached, card);
       if (Date.now() < at) { nudge(card); toast(`Opens in ${until(at - Date.now())}`); return; }
       if (opening) return;
-      if (api.presence.status() !== 'online') { toast('Opening a time capsule needs a connection.', { error: true }); return; }
       opening = true;
+      for (let i = 0; i < 30 && api.presence.status() !== 'online'; i++) await new Promise((r) => setTimeout(r, 200));
+      if (api.presence.status() !== 'online') { opening = false; toast('Opening a time capsule needs a connection.', { error: true }); return; }
       card.classList.add('busy');
       try {
         const r = await api.timelock.open(lid, l.body.iv, l.body.ct);
@@ -281,7 +296,7 @@ export default {
           plain.set(lid, { title: obj.title, text: obj.text });
           haptic();
           markOpened(l);
-          showCapsule(l, plain.get(lid));
+          showCapsule(l, plain.get(lid), card);
           renderLetters();
         } else if (r && r.locked) {
           nudge(card);
@@ -289,7 +304,7 @@ export default {
         } else if (r && (r.offline || r.timeout)) {
           toast('Opening a time capsule needs a connection. Try again in a moment.', { error: true });
         } else {
-          toast('The relay no longer has this letter\'s key, so it can\'t be opened.', { error: true });
+          toast('This capsule\'s key has expired, so it can\'t be opened on this phone.', { error: true });
         }
       } catch {
         if (alive) toast('This letter couldn\'t be opened on this phone.', { error: true });
@@ -298,30 +313,47 @@ export default {
         card.classList.remove('busy');
       }
     }
-    function showCapsule(l, p) {
+    function showCapsule(l, p, from) {
       const mine = l.person === me;
-      showLetter({ item: l, cap: `Sealed ${whenStamp(l.ts)}, opened on ${whenStamp(l.body.at)}`, title: p.title, text: p.text, meta: mine ? `For ${api.partner.name}` : null });
+      showLetter({ item: l, from, cap: `Sealed ${whenStamp(l.ts)}, opened on ${whenStamp(l.body.at)}`, title: p.title, text: p.text, meta: mine ? `For ${api.partner.name}` : null });
     }
     function nudge(card) { card.classList.remove('nudge'); void card.offsetWidth; card.classList.add('nudge'); }
 
-    function showLetter({ item, cap, title, text, meta }) {
-      closeView();
+    function showLetter({ item, cap, title, text, meta, from }) {
+      closeView(true);
       const mine = item.person === me;
-      const close = el('button.icon-btn', { onclick: closeView, 'aria-label': 'Close letter' }, icon('close'));
-      const del = mine ? el('button.btn.sm.ghost.danger', { onclick: () => { closeView(); removeLetter(item); } }, icon('trash', 'sm'), 'Delete') : null;
+      const close = el('button.icon-btn.lt-glass', { onclick: () => closeView(), 'aria-label': 'Close letter' }, icon('close'));
+      const del = mine ? el('button.btn.sm.lt-glass.lt-del', { onclick: () => { closeView(); removeLetter(item); } }, icon('trash', 'sm'), 'Delete') : null;
+      const paper = el(`article.lt-paper${mine ? '.mine' : ''}`, {},
+        el(`span.lt-paper-seal${mine ? '.me' : ''}`),
+        el('div.lt-paper-text', { text }),
+        el(`div.lt-sign${mine ? '.me' : ''}`, { text: api.nameOf(item.person) }),
+        meta ? el('div.cap.lt-paper-meta', { text: meta }) : null);
       view = el('div.lt-view', { role: 'dialog', 'aria-modal': 'true', 'aria-label': title || cap },
+        el('div.lt-glow', { 'aria-hidden': 'true' }),
         el('div.lt-view-bar', {}, close, del),
-        el('article.lt-paper', {},
-          el(`span.lt-paper-seal${mine ? '.me' : ''}`),
-          el('div.lt-paper-cap', { text: cap }),
-          title ? el('h1.lt-paper-title', { text: title }) : el('div.lt-paper-gap'),
-          el('div.lt-paper-text', { text }),
-          el(`div.lt-sign${mine ? '.me' : ''}`, { text: mine ? api.nameOf(item.person) : api.partner.name }),
-          meta ? el('div.cap.lt-paper-meta', { text: meta }) : null),
+        el('header.lt-hero', {},
+          el('div.lt-hero-cap', { text: cap }),
+          title ? el('h1.lt-hero-title', { text: title }) : null),
+        paper,
         item.body?.lid ? thread(item) : null);
-      view.querySelector('.lt-paper').style.setProperty('--tilt', tilt(item.id));
       document.body.appendChild(view);
+      document.documentElement.classList.add('lt-open');
+      document.body.classList.add('has-overlay');
       document.addEventListener('keydown', onKey);
+      // Motion 4: the letter grows out of the envelope (or jar) it was tapped on.
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (from && from.isConnected && !still && paper.animate) {
+        const a = from.getBoundingClientRect(), b = paper.getBoundingClientRect();
+        if (a.width && b.width) {
+          view.classList.add('flip');
+          const sy = Math.min(1, a.height / Math.max(1, b.height));
+          paper.animate([
+            { transformOrigin: '0 0', transform: `translate(${a.left - b.left}px, ${a.top - b.top}px) scale(${a.width / b.width}, ${sy})`, opacity: 0.4 },
+            { transformOrigin: '0 0', transform: 'none', opacity: 1 },
+          ], { duration: 420, easing: 'cubic-bezier(.2,.9,.25,1.02)' });
+        }
+      }
       close.focus({ preventScroll: true });
     }
     // ----- replies: a thread under each letter, like notes pinned below it -----
@@ -336,7 +368,7 @@ export default {
         send.disabled = true;
         try {
           await api.items.put('lreply', { lid, text }, { notice: `replied to your letter: “${text.slice(0, 80)}”`, url: `letters/l:${lid}` });
-          ta.value = ''; api.sfx?.done(); haptic();
+          ta.value = ''; sfx.done(); haptic();
         } catch (e) { toast('Could not send', { error: true }); } finally { send.disabled = false; }
       } }, icon('send', 'sm'), 'Reply');
       const paint = () => {
@@ -388,7 +420,17 @@ export default {
     }
 
     function onKey(e) { if (e.key === 'Escape') closeView(); }
-    function closeView() { if (view) { view.remove(); view = null; threadPaint = null; openLid = null; document.removeEventListener('keydown', onKey); renderLetters(); } }
+    function closeView(instant = false) {
+      if (!view) return;
+      const v = view;
+      view = null; threadPaint = null; openLid = null;
+      document.removeEventListener('keydown', onKey);
+      document.documentElement.classList.remove('lt-open');
+      document.body.classList.remove('has-overlay');
+      if (instant || !v.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) v.remove();
+      else { v.style.pointerEvents = 'none'; v.animate([{ opacity: 1 }, { opacity: 0, transform: 'translateY(16px)' }], { duration: 200, easing: 'ease-in' }).finished.then(() => v.remove(), () => v.remove()); }
+      if (alive) renderLetters();
+    }
 
     function removeLetter(item) {
       hidden.add(item.id);
@@ -434,19 +476,23 @@ export default {
       const dt = el('input.input.lt-date', { type: 'datetime-local', 'aria-label': 'Opens on', min: toLocalInput(Date.now() + 60_000), max: toLocalInput(Date.now() + 365 * DAY) });
       dt.value = toLocalInput(draft.at);
       dt.addEventListener('input', () => { const t = fromLocalInput(dt.value); if (Number.isFinite(t)) draft.at = t; });
-      const hint = el('input.input', { placeholder: 'A line they can read now (optional)', maxlength: MAX_HINT, value: draft.hint, 'aria-label': 'Visible line' });
+      const hint = el('input.input', { placeholder: `A line ${api.partner.name} can read now (optional)`, maxlength: MAX_HINT, value: draft.hint, 'aria-label': 'Visible line' });
       hint.addEventListener('input', () => { draft.hint = hint.value; });
+      const lockNote = el('span');
+      const updLock = () => { lockNote.textContent = `It can't be opened before ${whenStamp(draft.at)}, on either phone. Sealing needs a connection.`; };
+      dt.addEventListener('input', updLock);
+      updLock();
       dateBox.append(el('label.kicker.label', { text: 'Opens on' }), dt, hint,
-        el('p.cap.lt-note', {}, icon('lock', 'sm'), el('span', { text: 'The relay holds half the key until the date. Needs a connection.' })));
+        el('p.cap.lt-note', {}, icon('lock', 'sm'), lockNote));
 
       const drawMode = () => {
         clear(modeSeg);
-        for (const [id, label] of [['when', 'Open when'], ['date', 'On a date']]) {
+        for (const [id, label] of [['when', 'Open when'], ['plain', 'Just a letter'], ['date', 'On a date']]) {
           modeSeg.appendChild(el(`button${draft.mode === id ? '.on' : ''}`, { onclick: () => { draft.mode = id; drawMode(); } }, label));
         }
         whenBox.hidden = draft.mode !== 'when';
         dateBox.hidden = draft.mode !== 'date';
-        go.textContent = draft.mode === 'date' ? 'Seal until then' : 'Seal letter';
+        go.textContent = draft.mode === 'date' ? 'Seal until then' : draft.mode === 'plain' ? 'Send letter' : 'Seal letter';
       };
       const go = el('button.btn.primary.block');
       go.addEventListener('click', async () => {
@@ -461,22 +507,27 @@ export default {
       const title = draft.title.trim().slice(0, MAX_TITLE);
       const text = draft.text.replace(/\s+$/, '').slice(0, MAX_TEXT);
       if (!text.trim()) { toast('Write something first.', { error: true }); return false; }
-      if (draft.mode === 'when') {
+      if (draft.mode === 'plain') {
+        const lid = newId();
+        await api.items.put('letter', { lid, mode: 'when', when: PLAIN_WHEN, plain: true, title, text }, { notice: 'wrote you a letter', url: `letters/l:${lid}` });
+        toast(`Sent. ${api.partner.name} will see it in Letters.`);
+      } else if (draft.mode === 'when') {
         const when = (draft.when || draft.custom).trim().replace(/\s+/g, ' ').slice(0, MAX_WHEN);
         if (!when) { toast('Finish the "Open when" line.', { error: true }); return false; }
-        await api.items.put('letter', { lid: newId(), mode: 'when', when, title, text }, { notice: 'wrote you a letter' });
+        const lid = newId();
+        await api.items.put('letter', { lid, mode: 'when', when, title, text }, { notice: 'wrote you a letter', url: `letters/l:${lid}` });
         toast(`Sealed. ${api.partner.name} will see it in Letters.`);
       } else {
         const at = draft.at;
         if (!Number.isFinite(at) || at <= Date.now()) { toast('Pick a time in the future.', { error: true }); return false; }
         if (at > Date.now() + 365 * DAY) { toast('Pick a date within a year.', { error: true }); return false; }
-        if (api.presence.status() !== 'online') { toast('Sealing a time capsule needs a connection, so the relay can hold its key. Try again when you\'re online.', { error: true, ms: 5000 }); return false; }
+        if (api.presence.status() !== 'online') { toast('Sealing a time capsule needs a connection. Try again when you\'re online.', { error: true, ms: 5000 }); return false; }
         const lid = newId();
         const sealed = await api.timelock.seal(lid, { title, text }, at);
-        if (!sealed) { toast('Couldn\'t reach the relay. Nothing was sent.', { error: true }); return false; }
+        if (!sealed) { toast('Couldn\'t connect. Nothing was sent.', { error: true }); return false; }
         const { iv, ct } = sealed;
         const hint = draft.hint.trim().slice(0, MAX_HINT);
-        await api.items.put('letter', { lid, mode: 'date', at, ...(hint ? { hint } : {}), iv, ct }, { notice: 'sealed a letter for you' });
+        await api.items.put('letter', { lid, mode: 'date', at, ...(hint ? { hint } : {}), iv, ct }, { notice: 'sealed a letter for you', url: `letters/l:${lid}` });
         toast(`Sealed until ${whenStamp(at)}.`);
       }
       haptic();
@@ -582,6 +633,32 @@ export default {
       }, 200);
     }
     function stopRec() { if (R.rec && R.rec.state !== 'inactive') R.rec.stop(); }
+
+    // One record button for idle and recording, so it can grow a label instead of being swapped out.
+    // Hold to talk (release stops), or tap to start and tap again to stop.
+    const recLbl = el('span.vr-lbl');
+    const recIc = el('span.vr-ic', {}, icon('mic'), icon('stop'));
+    const recBtn = el('button.vr-btn', { type: 'button' }, recIc, el('span.vr-lbl-wrap', {}, recLbl));
+    const hold = { down: false, at: 0, wantStop: false };
+    recBtn.addEventListener('pointerdown', (e) => {
+      if (e.button > 0) return;
+      if (R.phase === 'recording') { hold.down = false; stopRec(); return; }
+      if (R.phase !== 'idle') return;
+      hold.down = true; hold.at = performance.now(); hold.wantStop = false;
+      try { recBtn.setPointerCapture(e.pointerId); } catch {}
+      startRec().then(() => { if (hold.wantStop && R.phase === 'recording') stopRec(); });
+    });
+    const release = () => {
+      if (!hold.down) return;
+      hold.down = false;
+      const held = performance.now() - hold.at > 450;
+      if (!held) { const l = recBox.querySelector('.vr-lbl'); if (l && R.phase === 'recording') l.textContent = 'Tap to stop'; return; }
+      if (R.phase === 'recording') stopRec(); else hold.wantStop = true;
+    };
+    recBtn.addEventListener('pointerup', release);
+    recBtn.addEventListener('pointercancel', release);
+    recBtn.addEventListener('click', (e) => { if (e.detail !== 0) return; if (R.phase === 'recording') stopRec(); else if (R.phase === 'idle') startRec(); }); // keyboard
+    recBtn.addEventListener('contextmenu', (e) => e.preventDefault());
     function cancelRec() { R.cancelled = true; stopRec(); }
 
     async function sendVoice(btn) {
@@ -618,18 +695,24 @@ export default {
         return;
       }
       if (R.phase === 'idle' || R.phase === 'asking') {
-        recBox.append(
-          el('button.vr-btn', { onclick: startRec, disabled: R.phase === 'asking', 'aria-label': 'Record a voice note' }, icon('mic')),
-          el('div.vr-txt', {}, el('div.title-serif', { text: 'Say something' }), el('div.cap', { text: 'Up to a minute' })));
+        recBtn.classList.remove('rec');
+        recBtn.disabled = R.phase === 'asking' && !hold.down;
+        recBtn.setAttribute('aria-label', 'Record a voice note');
+        recLbl.textContent = '';
+        recBox.append(recBtn,
+          el('div.vr-txt', {}, el('div.title-serif', { text: 'Say something' }), el('div.cap', { text: 'Hold to talk, or tap to start. Up to a minute.' })));
         return;
       }
       if (R.phase === 'recording') {
-        recBox.append(
-          el('button.vr-btn.rec', { onclick: stopRec, 'aria-label': 'Stop recording' }, icon('stop')),
+        recBtn.disabled = false;
+        recBtn.setAttribute('aria-label', 'Stop recording');
+        recLbl.textContent = hold.down ? 'Release to stop' : 'Tap to stop';
+        recBox.append(recBtn,
           el('div.vr-txt', {},
             el('div.row.vr-timer', {}, el('span.vr-time.num', { text: '0:00' }), el('span.cap', { text: `of ${mmss(MAX_REC)}` })),
             el('div.vr-meter', { 'aria-hidden': 'true' }, Array.from({ length: 13 }, () => el('i')))),
-          el('button.btn.sm.ghost', { onclick: cancelRec }, 'Cancel'));
+          el('button.btn.sm.ghost.vr-cancel', { onclick: cancelRec }, 'Cancel'));
+        requestAnimationFrame(() => recBtn.classList.add('rec')); // motion 8: the button grows its label while recording
         return;
       }
       // preview / sending
@@ -647,7 +730,7 @@ export default {
     const players = new Set();
     function makePlayer(src, dur, meta, seed = '') {
       const audio = el('audio', { preload: 'metadata' });
-      const btn = el('button.icon-btn.vn-play', { 'aria-label': 'Play' }, icon('play'));
+      const btn = el('button.icon-btn.vn-play', { 'aria-label': 'Play' }, el('span.vn-ic', {}, icon('play'), icon('pause')));
       // Waveform-ish bars: stable per note, shaped by a soft envelope so it reads like speech.
       const N = 34;
       const bars = Array.from({ length: N }, (_, i) => {
@@ -678,7 +761,8 @@ export default {
         time.textContent = audio.paused && audio.currentTime === 0 ? mmss(dur) : mmss(audio.currentTime);
       };
       const loop = () => { paint(); if (!audio.paused) raf = requestAnimationFrame(loop); };
-      const setIcon = (playing) => { clear(btn).appendChild(icon(playing ? 'pause' : 'play')); btn.setAttribute('aria-label', playing ? 'Pause' : 'Play'); node.classList.toggle('playing', playing); };
+      // Motion 7: play and pause morph into each other (both drawn, cross-scaled), never a hard swap.
+      const setIcon = (playing) => { btn.setAttribute('aria-label', playing ? 'Pause' : 'Play'); node.classList.toggle('playing', playing); };
       audio.addEventListener('play', () => { for (const p of players) if (p.audio !== audio) p.audio.pause(); setIcon(true); raf = requestAnimationFrame(loop); });
       audio.addEventListener('pause', () => { setIcon(false); cancelAnimationFrame(raf); paint(); });
       audio.addEventListener('ended', () => { audio.currentTime = 0; setIcon(false); paint(); });
@@ -731,7 +815,7 @@ export default {
           const mine = v.person === me;
           const who = mine ? 'You' : api.nameOf(v.person);
           const player = makePlayer(null, v.body.dur, `${who} · ${relTime(v.ts)}`, v.body.f);
-          const node = el(`div.vn-row${mine ? '.mine' : ''}`, { dataset: { id: v.id } }, player.node,
+          const node = el(`div.vn-row${mine ? '.mine' : '.them'}`, { dataset: { id: v.id } }, player.node,
             mine ? el('button.icon-btn.plain.vn-del', { 'aria-label': 'Delete voice note', onclick: () => removeVoice(v) }, icon('trash', 'sm')) : null);
           r = { node, player, item: v };
           rows.set(v.id, r);
@@ -747,12 +831,18 @@ export default {
         }
       }
     }
-    function removeVoice(v) {
+    async function removeVoice(v) {
       const r = rows.get(v.id);
       r?.player.stop();
+      if (r) await leave(r.node);
       hidden.add(v.id);
       renderVoices();
-      withUndo('Voice note deleted', () => { if (hidden.has(v.id)) api.items.remove(v.id); }, () => { hidden.delete(v.id); if (alive) renderVoices(); });
+      withUndo('Voice note deleted', () => { if (hidden.has(v.id)) api.items.remove(v.id); }, async () => {
+        hidden.delete(v.id);
+        if (!alive) return;
+        await renderVoices();
+        const n = rows.get(v.id)?.node; if (n) { n.getAnimations?.().forEach((a) => a.cancel()); enter(n); }
+      });
     }
 
     // ---------- subscriptions ----------
@@ -768,17 +858,32 @@ export default {
 
     drawRec();
     await Promise.all([loadLetters(), loadVoices()]);
-    if (typeof api.sub === 'string' && api.sub.startsWith('l:')) {
-      const l = letters.find((x) => x.body.lid === api.sub.slice(2));
-      if (l && l.body.mode === 'when') openWhen(l);
+    // Deep link #letters/l:<lid> (notifications) opens that letter, whatever its kind.
+    async function deepLink(lid) {
+      // Drop the sub-route once handled, so the same link (a second tap on the notification) fires again.
+      if (location.hash === `#letters/l:${lid}`) history.replaceState(null, '', '#letters');
+      const l = letters.find((x) => x.body.lid === lid);
+      const card = [...lettersPane.querySelectorAll('[data-lid]')].find((n) => n.dataset.lid === lid) || null;
+      if (l && l.body.mode === 'when') openWhen(l, card);
+      else if (l && card) {
+        card.scrollIntoView({ block: 'center' });
+        // A time capsule only opens once its date has passed; before that the link shows the jar and how long is left.
+        await openCapsule(l, card);
+      } else if (!l) toast('That letter hasn\u2019t arrived on this phone yet.');
     }
+    const mountLid = typeof api.sub === 'string' && api.sub.startsWith('l:') ? api.sub.slice(2) : null;
+    // The shell only re-mounts when the sub-route changes, so a repeat of this mount's own link is handled here.
+    const onHash = () => { if (mountLid && location.hash === `#letters/l:${mountLid}`) deepLink(mountLid); };
+    window.addEventListener('hashchange', onHash);
+    if (mountLid) await deepLink(mountLid);
 
     return {
       unmount() {
         alive = false;
+        window.removeEventListener('hashchange', onHash);
         clearInterval(tickTimer);
         clearInterval(relTimer);
-        closeView();
+        closeView(true);
         writeSheet?.close();
         if (R.rec && R.rec.state !== 'inactive') { R.cancelled = true; try { R.rec.stop(); } catch {} }
         stopMic();

@@ -31,7 +31,7 @@ with paired() as (pa, pb, errors):
     pa.get_by_placeholder('Where').fill('Dubai')
     pa.get_by_role('button', name='Save').click()
     pb.locator('.cnt-num').first.wait_for(timeout=8000)
-    pb.locator('.cap', has_text='days until Dubai').first.wait_for(timeout=8000)
+    pb.locator('.us-count .meta', has_text='days until Dubai').first.wait_for(timeout=8000)
     print('countdown OK:', pb.locator('.cnt-num').first.inner_text(), 'days')
     # goodnight streak
     pa.get_by_role('button', name='Goodnight', exact=True).click(); pb.get_by_role('button', name='Goodnight', exact=True).click()

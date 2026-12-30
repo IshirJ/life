@@ -72,7 +72,7 @@ def poll(page, expr, timeout=15000):
 
 
 def online(page):
-    poll(page, "!document.querySelector('.status-strip') || document.querySelector('.status-strip').hidden")
+    poll(page, "!document.querySelector('.status-strip') || document.querySelector('.status-strip').hidden || document.querySelector('.status-strip').classList.contains('gone')")
 
 
 def main():
@@ -104,7 +104,7 @@ def main():
         view = pb.locator('.lt-view')
         expect(view).to_be_visible()
         assert pb.locator('.lt-paper-text').inner_text() == LETTER, pb.locator('.lt-paper-text').inner_text()
-        expect(pb.locator('.lt-paper-title')).to_have_text('For the 3 a.m. version of you')
+        expect(pb.locator('.lt-hero-title')).to_have_text('For the 3 a.m. version of you')
         pb.wait_for_timeout(700)
         shot(pb, '05_b_letter_open')
         pb.get_by_role('button', name='Close letter').click()
@@ -154,7 +154,7 @@ def main():
         cap_b.click()
         expect(pb.locator('.lt-view')).to_be_visible(timeout=10000)
         assert pb.locator('.lt-paper-text').inner_text() == CAPSULE
-        expect(pb.locator('.lt-paper-title')).to_have_text('Week one, done')
+        expect(pb.locator('.lt-hero-title')).to_have_text('Week one, done')
         pb.wait_for_timeout(700)
         shot(pb, '12_b_capsule_open')
         pb.get_by_role('button', name='Close letter').click()

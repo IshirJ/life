@@ -1,6 +1,7 @@
 // Draw tab: a live shared canvas (both draw at once, strokes stream over the live channel and are
 // stored as durable `stroke` items on lift) and a "Touch" mode (hold your thumbs on the same circle).
 import { ICONS } from '../core/icons.js';
+import { countUp } from '../core/fx.js';
 
 ICONS.canvasNew = 'M5 4h9l5 5v11H5z|M14 4v5h5|M12 12v6|M9 15h6';
 ICONS.fingerprint = 'M6.5 6.2A8 8 0 0 1 20 12v1|M4 12a8 8 0 0 1 1-3.9|M8 12a4 4 0 0 1 8 0v1.5a12 12 0 0 1-1.3 5.5|M12 12v2a8 8 0 0 1-1.6 4.8|M8 15.5a6 6 0 0 1-1.6 3|M19.6 16.5a14 14 0 0 1-.9 3';
@@ -161,7 +162,7 @@ export default {
     }
     readTheme();
 
-    const partnerName = () => api.partner.name || 'Your person';
+    const partnerName = () => api.partner.name || api.nameOf(api.partner.person);
     const me = api.me.person;
 
     // ----- route: plain canvas or drawing over a photo -----
@@ -211,7 +212,7 @@ export default {
     const activity = el('div.pill.draw-activity', { 'aria-live': 'polite' }, el('span.draw-activity-dot'), el('span', {}));
     const hint = el('div.draw-hint', {}, el('div', { text: 'Draw something.' }));
     const stage = el('div.draw-stage', {}, bgC, inkC, hint, ring, activity);
-    const stageWrap = el('div.draw-stage-wrap', {}, stage);
+    const stageWrap = el('div.draw-stage-wrap', { dataset: { noswipe: '' } }, stage);
 
     const swatches = PENS.map((p) => el('button.draw-swatch', {
       'aria-label': p.n, dataset: { pen: p.k },
@@ -229,24 +230,28 @@ export default {
       el('div.draw-actions', {}, eraserBtn, undoBtn, el('div.spacer'), saveBtn, newBtn));
     const drawView = el('div.draw-body', {}, stageWrap, toolbar);
 
-    // ----- touch view -----
+    // ----- touch view: a full-bleed hero (ambient glow, the newest shared photo graded under a scrim) -----
     const myRing = el('div.touch-ring.me');
     const theirRing = el('div.touch-ring.them');
     const glow = el('div.touch-glow');
-    const touchPad = el('button.touch-pad', { 'aria-label': 'Hold your thumb here' },
+    const touchPad = el('button.touch-pad', { 'aria-label': 'Hold your thumb here', dataset: { noswipe: '' } },
       glow, el('div.touch-blob'), theirRing, myRing,
       el('div.touch-core', {}, icon('fingerprint', 'lg touch-fp'), icon('heart', 'lg touch-heart')));
     const touchTitle = el('div.title-serif.center.touch-title', {});
     const touchSub = el('p.muted.center.touch-sub', {});
     const touchAction = el('button.btn.sm', { onclick: () => api.nav('us'), hidden: true }, icon('heart', 'sm'), 'Send a tap from Us');
     const touchFx = el('div.touch-fx', { 'aria-hidden': 'true' });
-    const touchClock = el('div.touch-clock', { hidden: true });
-    const touchBest = el('p.meta.touch-best');
+    const touchClock = el('div.touch-clock', { 'aria-live': 'off' }, '0:00');
+    const touchBest = el('span.touch-best');
+    const recDot = el('span.touch-rec', {}, el('i'), 'Recording');
+    const touchMeta = el('p.meta.touch-meta', {}, touchBest, recDot);
     let micOn = (() => { try { return localStorage.getItem('hw.holdmic') !== '0'; } catch { return true; } })();
     const micBtn = el('button.chip.touch-mic', { onclick: () => { micOn = !micOn; try { localStorage.setItem('hw.holdmic', micOn ? '1' : '0'); } catch {} paintMic(); if (!micOn) dropStream(); } });
-    const recDot = el('span.touch-rec', { hidden: true }, el('i'), 'Recording');
     const listen = el('div.touch-listen', { hidden: true });
-    const touchView = el('div.touch-body', { hidden: true }, touchFx, touchClock, touchPad, el('div.touch-text', {}, touchTitle, touchSub, touchAction, recDot), touchBest, micBtn, listen);
+    const heroImg = el('img.touch-hero-img', { alt: '', draggable: false, hidden: true });
+    const hero = el('div.touch-hero', { 'aria-hidden': 'true' }, heroImg, el('div.touch-hero-scrim'), el('div.touch-hero-glow'));
+    const touchView = el('div.touch-body', { hidden: true }, hero, touchFx, touchClock, touchPad,
+      el('div.touch-text', {}, touchTitle, touchSub, touchAction, touchMeta), el('div.touch-foot', {}, listen, micBtn));
 
     root.append(drawView, touchView);
 
@@ -268,13 +273,20 @@ export default {
       segTouch.classList.toggle('on', m === 'touch'); segTouch.setAttribute('aria-selected', String(m === 'touch'));
       drawView.hidden = m !== 'draw';
       touchView.hidden = m !== 'touch';
+      root.classList.toggle('touching', m === 'touch');
+      if (!photoF && location.hash.startsWith('#draw')) { try { history.replaceState(null, '', m === 'touch' ? '#draw/touch' : '#draw'); } catch {} }
+      if (m === 'touch') paintHero();
       if (m !== 'touch' && typeof dropStream === 'function') dropStream();
       if (m === 'draw') layout(); else { releaseTouch(); renderTouch(); }
     }
 
     // ----- presence -----
+    // Live strokes or a held thumb prove the partner is here even before the presence ping lands.
+    let lastLiveAt = 0;
+    const partnerHere = () => api.presence.partnerOnline() || Date.now() - lastLiveAt < 4000;
+    const sawLive = () => { const was = partnerHere(); lastLiveAt = Date.now(); if (!was) renderPresence(); };
     function renderPresence() {
-      const on = api.presence.partnerOnline();
+      const on = partnerHere();
       presDot.classList.toggle('on', on);
       presText.textContent = on ? `${partnerName()} is here` : `${partnerName()} is away`;
       renderTouch();
@@ -293,7 +305,12 @@ export default {
       const padB = parseFloat(getComputedStyle(root).paddingBottom) || 0;
       // Portrait: toolbar sits under the canvas, above the dock. Landscape: toolbar is beside it,
       // but the canvas still has to stop above the fixed dock.
-      const below = landscape ? Math.max(16, padB - 20) : toolbar.offsetHeight + 16 + padB;
+      // Stop 16px above the floating dock (not the whole scroll clearance) so the paper gets every pixel.
+      // Layout boxes only (offsetHeight + computed bottom): the dock may be mid-animation (transformed).
+      const dock = document.querySelector('nav.dock');
+      const dockB = dock ? parseFloat(getComputedStyle(dock).bottom) : NaN;
+      const clear = dock && dock.offsetHeight && Number.isFinite(dockB) ? dock.offsetHeight + dockB + 16 : padB;
+      const below = landscape ? Math.max(16, clear) : toolbar.offsetHeight + 16 + clear;
       const availH = Math.max(landscape ? 180 : 260, window.innerHeight - top - below);
       const cw = Math.floor(Math.min(availW, availH * ASPECT));
       const ch = Math.floor(cw / ASPECT);
@@ -524,6 +541,7 @@ export default {
     api.live.on('draw', ({ data, person }) => {
       if (person === me || mode !== 'draw' || !data || typeof data.sid !== 'string' || !ID.test(data.sid)) return;
       if (committedSids.has(data.sid) || !validStyle(data)) return;
+      sawLive();
       if (data.cid !== undefined && data.cid !== cid) return; // partner is on another canvas (e.g. a photo)
       const i = Number.isInteger(data.i) && data.i >= 0 && data.i < LIVE_MAX_PTS ? data.i : null;
       const pts = validPts(data.pts, 400);
@@ -545,7 +563,9 @@ export default {
       invalidate();
     });
     api.live.on('cursor', ({ data, person }) => {
-      if (person === me || mode !== 'draw' || !data || (data.cid !== undefined && data.cid !== cid)) return;
+      if (person === me || !data) return;
+      sawLive();
+      if (mode !== 'draw' || (data.cid !== undefined && data.cid !== cid)) return;
       if (typeof data.x === 'number' && typeof data.y === 'number') showRing(data.x, data.y);
     });
     // Drop live strokes whose durable item never came (partner closed the app mid-line).
@@ -600,6 +620,9 @@ export default {
       if (!strokes.length) { toast('Draw something first'); return; }
       saveBtn.disabled = true;
       try {
+        const sp = span(strokes);
+        // Saving the same lines twice would put the same drawing in the gallery twice.
+        if ((await api.items.list('drawing')).some((d) => d.body?.cid === cid && d.body?.to === sp.to && d.body?.from === sp.from)) { toast('Already saved in Photos'); return; }
         const blob = await renderBlob(strokes);
         const f = await api.files.put(blob, { kind: 'drawing' });
         await api.items.put('drawing', { f, w: EXPORT_W, h: EXPORT_H, cid, ...span(strokes) }, { notice: 'saved your drawing to the gallery', url: 'photos' });
@@ -631,7 +654,8 @@ export default {
         renderCommitted(); hint.hidden = false; syncTools();
         await api.fields.set('draw.canvas', next);
         const arcId = `arc-${old}`.slice(0, 60);
-        if (!(await api.items.list('drawing')).some((d) => d.id === arcId || (d.body?.cid === old && d.body?.auto))) {
+        const sp = span(list);
+        if (!(await api.items.list('drawing')).some((d) => d.id === arcId || (d.body?.cid === old && (d.body?.auto || (d.body?.to === sp.to && d.body?.from === sp.from))))) {
           const blob = await renderBlob(list);
           const f = await api.files.put(blob, { kind: 'drawing' });
           await api.items.put('drawing', { f, w: EXPORT_W, h: EXPORT_H, cid: old, auto: true, ...span(list) }, { id: arcId, notice: null });
@@ -640,19 +664,36 @@ export default {
       } catch (e) { console.warn('archive', e); } finally { archiving = false; }
     }
 
+    // A phone left open on Draw past the 24 hours archives too, and so does one coming back to the foreground.
+    every(() => { if (!document.hidden) maybeArchive(); }, 60_000);
+    const onShow = () => { if (document.visibilityState === 'visible') maybeArchive(); };
+    document.addEventListener('visibilitychange', onShow);
+    api.onCleanup(() => document.removeEventListener('visibilitychange', onShow));
+    // Keyboard: Cmd/Ctrl+Z undoes my last line.
+    const onKey = (e) => {
+      if (mode !== 'draw' || !(e.metaKey || e.ctrlKey) || e.shiftKey || e.key.toLowerCase() !== 'z') return;
+      if (e.target.closest?.('input, textarea, [contenteditable]') || document.querySelector('.sheet')) return;
+      e.preventDefault(); undo();
+    };
+    document.addEventListener('keydown', onKey);
+    api.onCleanup(() => document.removeEventListener('keydown', onKey));
+
     // ----- touch mode -----
     const sendTouch = (on) => api.live.send('touch', { on });
+    function beginHold() {
+      holding = true;
+      haptic();
+      if (partnerHere()) ensureStream(); // warm the mic only when a hold together is possible
+      sendTouch(true);
+      touchTimer = every(() => sendTouch(true), TOUCH_SEND_MS);
+      renderTouch();
+    }
     function holdStart(e) {
       if (holding) return;
       e.preventDefault();
       touchPointer = e.pointerId;
       try { touchPad.setPointerCapture(e.pointerId); } catch {}
-      holding = true;
-      haptic();
-      ensureStream();
-      sendTouch(true);
-      touchTimer = every(() => sendTouch(true), TOUCH_SEND_MS);
-      renderTouch();
+      beginHold();
     }
     function releaseTouch() {
       if (!holding) return;
@@ -661,28 +702,33 @@ export default {
       stop(touchTimer);
       sendTouch(false);
       renderTouch();
-      setTimeout(() => { if (!holding) dropStream(); }, 400); // mic off as soon as the hold ends
+      dropStream(); // the mic goes off the moment the hold ends
     }
     touchPad.addEventListener('pointerdown', holdStart);
     for (const ev of ['pointerup', 'pointercancel', 'lostpointercapture']) touchPad.addEventListener(ev, (e) => { if (e.pointerId === touchPointer) releaseTouch(); });
     touchPad.addEventListener('contextmenu', (e) => e.preventDefault());
-    touchPad.addEventListener('keydown', (e) => { if ((e.key === ' ' || e.key === 'Enter') && !holding && !e.repeat) { holding = true; sendTouch(true); touchTimer = every(() => sendTouch(true), TOUCH_SEND_MS); renderTouch(); e.preventDefault(); } });
+    touchPad.addEventListener('keydown', (e) => { if ((e.key === ' ' || e.key === 'Enter') && !holding && !e.repeat) { e.preventDefault(); beginHold(); } });
     touchPad.addEventListener('keyup', (e) => { if (e.key === ' ' || e.key === 'Enter') releaseTouch(); });
-    const onVis = () => { if (document.visibilityState === 'hidden') releaseTouch(); };
+    touchPad.addEventListener('blur', () => { if (touchPointer === null) releaseTouch(); });
+    const onVis = () => { if (document.visibilityState === 'hidden') { releaseTouch(); dropStream(); player?.pause(); } };
     document.addEventListener('visibilitychange', onVis);
     api.onCleanup(() => document.removeEventListener('visibilitychange', onVis));
 
     api.live.on('touch', ({ data, person }) => {
       if (person === me || !data || typeof data.on !== 'boolean') return;
+      if (data.on) sawLive();
       partnerHoldAt = data.on ? Date.now() : 0;
       if (partnerHolding !== data.on) { partnerHolding = data.on; renderTouch(); }
     });
+    let wasHere = partnerHere();
     every(() => {
       if (partnerHolding && Date.now() - partnerHoldAt > TOUCH_STALE_MS) { partnerHolding = false; renderTouch(); }
+      const here = partnerHere();
+      if (here !== wasHere) { wasHere = here; renderPresence(); }
     }, 300);
 
     function renderTouch() {
-      const online = api.presence.partnerOnline();
+      const online = partnerHere();
       const them = partnerHolding && online;
       const both = holding && them;
       myRing.classList.toggle('on', holding);
@@ -694,13 +740,13 @@ export default {
       touchAction.hidden = online;
       if (!online) {
         touchTitle.textContent = `${n} isn't in the app right now`;
-        touchSub.textContent = holding ? `${partnerName()} will feel it on opening Halfway.` : 'Touch works when you\'re both here.';
+        touchSub.textContent = holding ? `${n} will see it on opening Halfway.` : `Touch works when you and ${n} are both here.`;
       } else if (both) {
         touchTitle.textContent = 'You\'re both here';
         touchSub.textContent = `Your thumb and ${n}'s, on the same spot.`;
       } else if (holding) {
         touchTitle.textContent = `Waiting for ${n}`;
-        touchSub.textContent = `${partnerName()} can see your ring. Keep holding.`;
+        touchSub.textContent = `${n} can see your ring. Keep holding.`;
       } else if (them) {
         touchTitle.textContent = `${n} is holding on`;
         touchSub.textContent = 'Put your thumb on the circle.';
@@ -713,47 +759,79 @@ export default {
       wasBoth = both;
     }
 
-    // ----- holding together: it grows, fills with hearts and sparkles, keeps a record, and records voices -----
-    const fmtHold = (ms) => { const t = Math.floor(ms / 1000); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`; };
-    let bothStart = 0, growRaf = 0, nextFx = 0, lastMark = 0;
+    // The hero behind Touch: the newest shared photo, warm-graded under a scrim, with a slow glow.
+    let heroF = null;
+    async function paintHero() {
+      const p = (await api.items.list('photo')).filter((x) => typeof x.body?.f === 'string' && x.body.f.length <= 40).sort((a, b) => b.ts - a.ts)[0];
+      if (destroyed || !p || p.body.f === heroF) return;
+      const url = await api.files.url(p.body.f);
+      if (!url || destroyed) return;
+      heroF = p.body.f;
+      heroImg.onload = () => { heroImg.hidden = false; hero.classList.add('has-photo'); };
+      heroImg.src = url;
+    }
+    api.items.on('photo', () => { if (mode === 'touch') paintHero(); });
+
+    // ----- holding together: it grows, hearts rise from a fixed pool, the clock counts up, voices are recorded -----
+    const fmtSec = (t) => `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
+    const fmtHold = (ms) => fmtSec(Math.floor(ms / 1000));
+    let bothStart = 0, growRaf = 0, nextFx = 0, lastMark = 0, lastSec = -1, lastHeat = -1;
     const SHAPES = ['heart', 'spark', 'heart', 'dot'];
+    const FX_MAX = 28;
+    const pool = [];        // reused particle nodes; never more than FX_MAX in the DOM
+    function grabFx() {
+      let p = pool.find((x) => !x._busy);
+      if (!p && pool.length < FX_MAX) { p = document.createElement('span'); pool.push(p); touchFx.appendChild(p); }
+      return p || null;
+    }
     function puff(t) {
-      const p = document.createElement('span');
-      const k = SHAPES[Math.floor(Math.random() * SHAPES.length)];
-      p.className = `fx fx-${k}`;
+      const p = grabFx();
+      if (!p) return;
+      p._busy = true;
+      p.className = `fx fx-${SHAPES[Math.floor(Math.random() * SHAPES.length)]}`;
       const r = touchPad.getBoundingClientRect(), v = touchView.getBoundingClientRect();
       const a = Math.random() * Math.PI * 2, rad = r.width * (0.3 + Math.random() * 0.25);
       p.style.left = `${r.left - v.left + r.width / 2 + Math.cos(a) * rad}px`;
       p.style.top = `${r.top - v.top + r.height / 2 + Math.sin(a) * rad}px`;
-      p.style.setProperty('--dx', `${(Math.random() - 0.5) * 120}px`);
-      p.style.setProperty('--s', String(0.6 + Math.random() * 0.8 + Math.min(1, t / 60)));
-      p.style.animationDuration = `${1.8 + Math.random() * 1.6}s`;
-      p.addEventListener('animationend', () => p.remove(), { once: true });
-      touchFx.appendChild(p);
+      const s = 0.6 + Math.random() * 0.8 + Math.min(1, t / 60), dx = (Math.random() - 0.5) * 120;
+      const anim = p.animate([
+        { opacity: 0, transform: `translate(0, 0) scale(${s * 0.3}) rotate(0deg)` },
+        { opacity: 1, offset: 0.15 },
+        { opacity: 0, transform: `translate(${dx}px, -180px) scale(${s}) rotate(40deg)` },
+      ], { duration: 1800 + Math.random() * 1600, easing: 'cubic-bezier(.25,.8,.25,1)', fill: 'forwards' });
+      anim.onfinish = anim.oncancel = () => { p._busy = false; };
     }
     function growLoop() {
       const ms = Date.now() - bothStart, t = ms / 1000;
       touchPad.style.setProperty('--grow', String(1 + Math.min(0.2, t / 50)));
-      touchView.style.setProperty('--heat', String(Math.min(1, t / 40)));
-      touchClock.textContent = fmtHold(ms);
+      const sec = Math.floor(t);
+      if (sec !== lastSec) {
+        lastSec = sec;
+        countUp(touchClock, sec, { ms: 320, format: fmtSec });
+        const heat = Math.round(Math.min(1, t / 40) * 10) / 10; // the bloom changes in steps, not every frame
+        if (heat !== lastHeat) { lastHeat = heat; touchView.style.setProperty('--heat', String(heat)); }
+      }
       const now = performance.now();
-      if (now > nextFx && touchFx.childElementCount < 60) { puff(t); nextFx = now + Math.max(70, 520 - t * 18); }
+      if (now > nextFx) { puff(t); nextFx = now + Math.max(90, 520 - t * 18); }
       if (Math.floor(t / 10) > lastMark) { lastMark = Math.floor(t / 10); haptic(); }
       growRaf = requestAnimationFrame(growLoop);
     }
     function startBoth() {
-      bothStart = Date.now(); lastMark = 0; nextFx = 0;
-      touchClock.hidden = false;
+      bothStart = Date.now(); lastMark = 0; nextFx = 0; lastSec = -1; lastHeat = -1;
+      touchClock.dataset.n = '0'; touchClock.textContent = '0:00';
+      touchClock.classList.add('on');
       cancelAnimationFrame(growRaf); growRaf = requestAnimationFrame(growLoop);
-      startRec();
+      if (stream) startRec(); else ensureStream();
     }
+    let clockOff = 0;
     async function endBoth() {
       cancelAnimationFrame(growRaf);
       const ms = bothStart ? Date.now() - bothStart : 0;
       bothStart = 0;
       touchPad.style.setProperty('--grow', '1');
       touchView.style.setProperty('--heat', '0');
-      setTimeout(() => { if (!bothStart) touchClock.hidden = true; }, 2500);
+      clearTimeout(clockOff);
+      clockOff = setTimeout(() => { if (!bothStart) touchClock.classList.remove('on'); }, 2500);
       stopRec();
       if (ms < 2000) return;
       const prev = await bestHold();
@@ -761,47 +839,59 @@ export default {
       if (ms > (prev?.ms || 0)) toast(`Longest hold yet: ${fmtHold(ms)}`);
       paintBest();
     }
+    api.onCleanup(() => clearTimeout(clockOff));
     async function bestHold() {
       const list = (await api.items.list('hold')).filter((h) => Number.isFinite(h.body?.ms) && h.body.ms > 0 && h.body.ms < 6 * 3600_000);
       return list.reduce((b, h) => (!b || h.body.ms > b.ms ? { ms: h.body.ms, ts: h.ts } : b), null);
     }
     async function paintBest() {
       const b = await bestHold();
-      touchBest.textContent = b ? `Longest together: ${fmtHold(b.ms)} · ${new Date(b.ts).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}` : 'Hold on together. The longer you do, the bigger it gets.';
+      if (destroyed) return;
+      touchBest.textContent = b ? `Longest together: ${fmtHold(b.ms)} · ${new Date(b.ts).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}` : 'The longer you both hold, the bigger it grows.';
     }
     api.items.on('hold', () => paintBest());
 
     // Voice: while both thumbs are down, each phone records its side and sends it when you let go.
     let stream = null, rec = null, chunks = [], recAt = 0, recCap = 0;
-    function paintMic() { micBtn.replaceChildren(icon('mic', 'sm'), micOn ? 'Voices on while holding' : 'Voices off'); micBtn.classList.toggle('on', micOn); }
+    function paintMic() {
+      // Expanding button: with a Listen card beside it the toggle folds down to its icon.
+      micBtn.replaceChildren(icon('mic', 'sm'), el('span.touch-mic-l', { text: micOn ? 'Voices on while holding' : 'Voices off' }));
+      micBtn.classList.toggle('on', micOn);
+      micBtn.setAttribute('aria-pressed', String(micOn));
+      micBtn.setAttribute('aria-label', micOn ? 'Voices on while holding' : 'Voices off');
+    }
+    let asking = false;
     async function ensureStream() {
-      if (!micOn || stream || !navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') return;
+      if (!micOn || stream || asking || !navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') return;
+      asking = true;
       try {
         const got = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
         // The permission prompt can outlast the hold, the tab or the setting: never keep a mic nobody asked for.
-        if (destroyed || !micOn || !holding || stream) { for (const t of got.getTracks()) t.stop(); return; }
+        if (destroyed || !micOn || !holding || mode !== 'touch' || stream) { for (const tr of got.getTracks()) tr.stop(); return; }
         stream = got;
         if (bothStart && !rec) startRec();
       }
       catch { micOn = false; paintMic(); toast('Microphone is off for Halfway. Turn it on in Settings to send voices.'); }
+      finally { asking = false; }
     }
-    function dropStream() { if (rec) stopRec(); if (stream) { for (const t of stream.getTracks()) t.stop(); stream = null; } }
+    function dropStream() { if (rec) stopRec(); if (stream) { for (const tr of stream.getTracks()) tr.stop(); stream = null; } }
     const pickMime = () => { for (const m of ['audio/mp4', 'audio/webm;codecs=opus']) if (MediaRecorder.isTypeSupported?.(m)) return m; return ''; };
     function startRec() {
       if (!micOn || !stream || rec) return;
       const mime = pickMime();
       try { rec = new MediaRecorder(stream, mime ? { mimeType: mime, audioBitsPerSecond: 64000 } : undefined); } catch { rec = null; return; }
       chunks = []; recAt = Date.now();
-      rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
-      const r = rec;
-      rec.onstop = () => sendVoice(r, chunks.slice(), (Date.now() - recAt) / 1000);
+      const parts = chunks;
+      rec.ondataavailable = (e) => { if (e.data && e.data.size) parts.push(e.data); };
+      const r = rec, at = recAt;
+      rec.onstop = () => sendVoice(r, parts.slice(), (Date.now() - at) / 1000);
       rec.start(1000);
-      recDot.hidden = false;
+      touchView.classList.add('recording');
       recCap = setTimeout(() => stopRec(), 180_000);
     }
     function stopRec() {
       clearTimeout(recCap);
-      recDot.hidden = true;
+      touchView.classList.remove('recording');
       if (rec && rec.state !== 'inactive') { try { rec.stop(); } catch {} }
       rec = null;
     }
@@ -812,35 +902,46 @@ export default {
       try {
         const f = await api.files.put(blob, { kind: 'voice' });
         await api.items.put('voice', { f, dur: Math.round(dur * 10) / 10, mime: blob.type.slice(0, 60), hold: true }, { notice: `held your thumb and left you a ${Math.round(dur)} s voice note`, url: 'draw/touch' });
-        toast('Your voice is on its way');
+        if (!destroyed) toast('Your voice is on its way');
       } catch (e) { console.warn('voice', e); }
     }
-    // Listen: the newest voice from them, played only when you tap.
+    // Listen: the newest voice from them. It plays only when tapped (play, pause, then Play again).
     const heardKey = 'hw.heard';
     const heard = () => { try { return new Set(JSON.parse(localStorage.getItem(heardKey) || '[]')); } catch { return new Set(); } };
-    let player = null;
+    let player = null, playingId = null;
     async function paintListen() {
       const v = (await api.items.list('voice')).filter((x) => x.person !== me && x.body?.hold && typeof x.body.f === 'string').sort((a, b) => b.ts - a.ts)[0];
-      if (!v) { listen.hidden = true; return; }
+      if (destroyed) return;
+      if (!v) { listen.hidden = true; micBtn.classList.remove('folded'); return; }
+      micBtn.classList.add('folded');
       const fresh = !heard().has(v.id);
+      const playing = playingId === v.id && player && !player.paused;
+      const midway = !playing && playingId === v.id && player && player.currentTime > 0 && !player.ended;
+      const label = playing ? 'Pause' : midway ? 'Resume' : fresh ? 'Listen' : 'Play again';
       listen.hidden = false;
-      const btn = el('button.btn.primary.sm', { onclick: async () => {
+      const btn = el('button.btn.primary.sm.touch-play', { 'aria-label': label, onclick: async () => {
+        if (playingId === v.id && player && !player.paused) { player.pause(); return; }
+        if (playingId === v.id && player && player.currentTime > 0 && !player.ended) { player.play().catch(() => {}); return; }
         const url = await api.files.url(v.body.f);
         if (!url) { toast('Still arriving. Try again in a moment.'); return; }
+        if (destroyed) return;
         player?.pause();
-        player = new Audio(url);
-        player.play().catch(() => toast('Could not play it', { error: true }));
+        const a = new Audio(url);
+        player = a; playingId = v.id;
+        const repaint = () => { if (player === a) paintListen(); };
+        a.onplay = a.onpause = a.onended = repaint;
+        a.play().catch(() => { toast('Could not play it', { error: true }); repaint(); });
         const h = heard(); h.add(v.id); try { localStorage.setItem(heardKey, JSON.stringify([...h].slice(-100))); } catch {}
-        paintListen();
-      } }, icon('play', 'sm'), fresh ? 'Listen' : 'Play again');
+      } }, el('span.touch-play-ic', {}, icon(playing ? 'pause' : 'play', 'sm')), el('span', { text: label }));
       listen.replaceChildren(
         el('div', {}, el('div.touch-listen-t', { text: fresh ? `${partnerName()} left you a voice` : `${partnerName()}'s last voice` }),
           el('div.meta', { text: `${Math.round(v.body.dur || 0)} s · ${new Date(v.ts).toLocaleString(undefined, { weekday: 'short', hour: 'numeric', minute: '2-digit' })}` })),
         btn);
       listen.classList.toggle('fresh', fresh);
+      listen.classList.toggle('playing', !!playing);
     }
     api.items.on('voice', () => paintListen());
-    api.onCleanup(() => { player?.pause(); dropStream(); cancelAnimationFrame(growRaf); });
+    api.onCleanup(() => { if (player) { player.onplay = player.onpause = player.onended = null; player.pause(); } dropStream(); cancelAnimationFrame(growRaf); for (const p of pool) p.getAnimations?.().forEach((a) => a.cancel()); });
     paintMic(); paintBest(); paintListen();
 
     // ----- boot -----

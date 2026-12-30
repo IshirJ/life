@@ -45,6 +45,9 @@ function drewWhen(it) {
   const same = new Date(it.from).toDateString() === new Date(it.to).toDateString();
   return `${it.auto ? 'Our canvas' : 'drew this'} · ${stamp(it.from)}${it.to - it.from > 60000 ? ` to ${same ? hm(it.to) : stamp(it.to)}` : ''}`;
 }
+/** Drawings that are the same canvas over the same span of lines are one drawing (two phones archiving at
+ *  once, or a manual save followed by the automatic one). Photos are never merged. */
+const dupKey = (it) => (it.type === 'drawing' && it.cid ? (it.auto ? `a|${it.cid}` : it.from ? `s|${it.cid}|${it.from}|${it.to}` : null) : null);
 function cleanReaction(item) {
   const b = item?.body;
   if (!b || !isId(b.target)) return null;
@@ -93,6 +96,7 @@ export default {
     const reactions = new Map(); // target -> { A: {r, ts}, B: {r, ts} }
     const urls = new Map();      // f -> object URL (owned by core, never revoked here)
     const resolving = new Map(); // f -> Promise
+    const arrivingF = new Set(); // files we asked for that have not fully arrived yet
     let view = 'grid';
     let viewer = null;
     let alive = true;
@@ -114,7 +118,11 @@ export default {
       if (resolving.has(f)) return resolving.get(f);
       const p = api.files.url(f).then((u) => {
         resolving.delete(f);
-        if (u && alive) { urls.set(f, u); swapIn(f, u); }
+        if (u && alive) { arrivingF.delete(f); urls.set(f, u); swapIn(f, u); }
+        else if (!u && alive && !arrivingF.has(f)) {
+          arrivingF.add(f);
+          for (const t of root.querySelectorAll(`.ph-tile[data-f="${CSS.escape(f)}"]`)) if (!t.querySelector('.ph-arriving')) t.appendChild(el('span.ph-arriving', { text: 'Arriving' }));
+        }
         return u;
       }).catch(() => { resolving.delete(f); return null; });
       resolving.set(f, p);
@@ -127,7 +135,7 @@ export default {
     function setTileImage(tile, u, instant = false) {
       if (tile.dataset.ready === '1') return;
       tile.dataset.ready = '1';
-      const img = el('img.ph-img', { alt: '', decoding: 'async', draggable: false });
+      const img = el('img.ph-img', { alt: '', decoding: 'async', loading: 'lazy', draggable: false });
       if (instant) {
         // Already stored locally: no placeholder, no fade (avoids a flash on every re-render).
         img.classList.add('in');
@@ -141,23 +149,29 @@ export default {
       tile.insertBefore(img, tile.querySelector('.ph-mark'));
     }
 
+    // Big albums: decrypting every photo up front is slow, so tiles fetch their image when they near the screen.
+    const io = 'IntersectionObserver' in window ? new IntersectionObserver((es) => {
+      for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); resolve(e.target.dataset.f); }
+    }, { rootMargin: '600px 0px' }) : null;
+    const lazy = (t, f) => { if (io) io.observe(t); else resolve(f); };
+
     // ---------- tiles ----------
     function tile(it, cls = '') {
       const mine = it.person === me;
       const t = el(`button.ph-tile${cls}`, {
         type: 'button',
-        dataset: { f: it.f, id: it.id },
+        dataset: { f: it.f, id: it.id, key: it.id },
         'aria-label': `${it.type === 'drawing' ? 'Drawing' : 'Photo'} from ${whoName(it.person)}, ${fmtDate(it.ts)}`,
         onclick: () => openViewer(it.id),
       });
       const u = urls.get(it.f);
       if (!u) t.appendChild(it.thumb ? el('img.ph-ph', { src: it.thumb, alt: '', draggable: false }) : el('div.ph-ph.blank'));
-      t.appendChild(el(`span.ph-mark.${mine ? 'me' : 'them'}`));
+      t.appendChild(el(`span.ph-mark.${it.type === 'drawing' && it.auto ? 'both' : mine ? 'me' : 'them'}`));
       if (it.type === 'drawing') t.appendChild(el('span.ph-kind', {}, icon('draw', 'sm')));
       if (u) setTileImage(t, u, true);
       else {
-        t.appendChild(el('span.ph-arriving', { text: 'Arriving' }));
-        resolve(it.f);
+        if (arrivingF.has(it.f)) t.appendChild(el('span.ph-arriving', { text: 'Arriving' }));
+        lazy(t, it.f);
       }
       return t;
     }
@@ -165,11 +179,12 @@ export default {
     // ---------- layout ----------
     const camInput = el('input', { type: 'file', accept: 'image/*', capture: 'environment', hidden: true, 'aria-hidden': 'true', tabindex: '-1' });
     const libInput = el('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true, 'aria-hidden': 'true', tabindex: '-1' });
+    const addMain = el('button.icon-btn.ph-add-main', { type: 'button', 'aria-label': 'Library', onclick: () => libInput.click() }, icon('plus'));
     const head = el('div.screen-head', {},
       el('h1.screen-title', { text: 'Photos' }),
       el('div.row.ph-add', {},
         el('button.icon-btn', { type: 'button', 'aria-label': 'Camera', onclick: () => camInput.click() }, icon('camera')),
-        el('button.icon-btn.ph-add-main', { type: 'button', 'aria-label': 'Library', onclick: () => libInput.click() }, icon('plus'))));
+        addMain));
     const segGrid = el('button', { type: 'button', role: 'tab', 'aria-label': 'Grid' }, 'Grid');
     const segTime = el('button', { type: 'button', role: 'tab', 'aria-label': 'Timeline' }, 'Timeline');
     segGrid.addEventListener('click', () => setView('grid'));
@@ -200,9 +215,13 @@ export default {
       segTime.setAttribute('aria-selected', String(view === 'timeline'));
       const list = visible();
       bar.hidden = !list.length;
+      addMain.classList.toggle('plain', !list.length);
+      io?.disconnect(); // old tiles are about to go; the new ones observe themselves
       clear(body);
       if (!list.length) {
-        body.appendChild(el('div.ph-empty', {}, icon('vase', 'ph-vase'), el('p', { text: 'Your first photo will start your shared gallery' })));
+        body.appendChild(el('div.ph-empty', {}, icon('vase', 'ph-vase'),
+          el('p', { text: `Photos you and ${api.partner.name || api.nameOf(api.partner.person)} send live here` }),
+          el('button.btn.primary', { type: 'button', onclick: () => libInput.click() }, icon('plus', 'sm'), 'Choose photos')));
         return;
       }
       const months = [];
@@ -304,7 +323,7 @@ export default {
           }
           haptic();
           s.close();
-          const offline = api.presence.status?.() && api.presence.status() !== 'online';
+          const offline = !navigator.onLine || (api.presence.status?.() && api.presence.status() !== 'online');
           toast(offline ? 'Saved. It sends when you\'re back online.' : prepared.length > 1 ? `${prepared.length} photos sent` : 'Photo sent');
         } catch (e) {
           console.warn('photo send failed', e);
@@ -316,54 +335,67 @@ export default {
       });
     }
 
-    // ---------- viewer ----------
+    // ---------- viewer: a full-bleed hero. The photo opens out of its tile, edge to edge on a graded
+    // ambient copy of itself; controls and words sit on scrims. ----------
+    const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const tileFor = (id) => body.querySelector(`.ph-tile[data-id="${CSS.escape(id)}"]`);
+    function onScreen(n) {
+      if (!n) return null;
+      const r = n.getBoundingClientRect();
+      return r.width && r.bottom > 0 && r.top < innerHeight ? r : null;
+    }
     function openViewer(id) {
-      if (viewer) viewer.close();
+      if (viewer) viewer.close(true);
       let list = visible();
       let idx = Math.max(0, list.findIndex((x) => x.id === id));
       if (!list.length) return;
 
+      const amb = el('img.pv-amb', { alt: '', draggable: false });
       const img = el('img.pv-img', { alt: '', draggable: false });
       const ph = el('img.pv-ph', { alt: '', draggable: false });
       const arriving = el('span.ph-arriving.pv-arriving', { text: 'Arriving' });
       const photo = el('div.pv-photo', {}, ph, img, arriving);
-      const caption = el('p.ph-caption.pv-caption', { onclick: () => { caption.classList.toggle('full'); sizePhoto(); } });
-      const pol = el('div.pv-pol', {}, photo, caption);
-      const frame = el('div.pv-frame', {}, pol);
+      const frame = el('div.pv-frame', {}, photo);
       const prev = el('button.icon-btn.pv-nav.prev', { type: 'button', 'aria-label': 'Previous', onclick: () => step(-1) }, icon('back'));
       const next = el('button.icon-btn.pv-nav.next', { type: 'button', 'aria-label': 'Next', onclick: () => step(1) }, icon('fwd'));
       const stage = el('div.pv-stage', {}, frame, prev, next);
-      const counter = el('span.cap.pv-count');
+      const counter = el('span.pv-count');
       const closeBtn = el('button.icon-btn.pv-close', { type: 'button', 'aria-label': 'Close', onclick: () => close() }, icon('close'));
       const top = el('div.pv-top', {}, closeBtn, counter, el('span.pv-top-spacer'));
+      const caption = el('p.ph-caption.pv-caption', { onclick: () => caption.classList.toggle('full') });
       const meta = el('div.row.pv-meta');
       const rxSummary = el('div.pv-rx');
       const rxButtons = el('div.chips.pv-react', { role: 'group', 'aria-label': 'React' });
       const acts = el('div.pv-actions');
-      const info = el('div.pv-info', {}, meta, rxSummary, rxButtons, acts);
-      const overlay = el('div.pv', { role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Photo' }, top, stage, info);
+      const info = el('div.pv-info', {}, meta, caption, rxSummary, rxButtons, acts);
+      const shade = el('div.pv-shade', {}, amb, el('div.pv-grade'));
+      const overlay = el('div.pv', { role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Photo' }, shade, stage, top, info);
       document.body.appendChild(overlay);
-      document.body.classList.add('pv-open');
+      document.body.classList.add('pv-open', 'has-overlay');
+      // Give the viewer its own history entry, so the phone's back gesture just closes it.
+      // pushState doesn't fire hashchange, so the shell doesn't re-mount the tab.
+      let pushed = false;
+      try {
+        if (history.state && history.state.pv) history.replaceState({ pv: id }, '', `#photos/view:${id}`);
+        else history.pushState({ pv: id }, '', `#photos/view:${id}`);
+        pushed = true;
+      } catch {}
 
       const cur = () => list[idx];
 
-      // Size the photo inside its polaroid so photo + white border + caption fit the stage exactly.
-      function sizePhoto() { sizeOnce(); sizeOnce(); } // second pass: caption wraps at the photo width
-      function sizeOnce() {
+      // The photo fills the stage width (edge to edge) and as much height as the info leaves.
+      function sizePhoto() {
         const it = cur();
         if (!it) return;
-        const cs = getComputedStyle(stage);
-        const sw = stage.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-        const sh = stage.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
-        const pcs = getComputedStyle(pol);
-        const padX = parseFloat(pcs.paddingLeft) + parseFloat(pcs.paddingRight);
-        const padY = parseFloat(pcs.paddingTop) + parseFloat(pcs.paddingBottom);
-        const capH = caption.hidden ? 0 : caption.offsetHeight + parseFloat(getComputedStyle(caption).marginTop);
-        const aw = Math.max(80, sw - padX), ah = Math.max(80, sh - padY - capH);
-        const k = Math.min(aw / it.w, ah / it.h);
-        photo.style.width = `${Math.floor(it.w * k)}px`;
-        photo.style.height = `${Math.floor(it.h * k)}px`;
-        caption.style.maxWidth = `${Math.floor(it.w * k)}px`;
+        const sw = stage.clientWidth, sh = stage.clientHeight;
+        const k = Math.min(sw / it.w, sh / it.h);
+        const w = Math.floor(it.w * k), h = Math.floor(it.h * k);
+        photo.style.width = `${w}px`;
+        photo.style.height = `${h}px`;
+        photo.classList.toggle('inset', w < sw - 2);
+        // Short photos sit centred below the floating controls instead of hugging the top of the screen.
+        const tb = top.offsetHeight;
+        frame.style.paddingTop = sh - h >= tb * 2 ? `${tb}px` : '';
       }
       const onResize = () => sizePhoto();
       window.addEventListener('resize', onResize);
@@ -372,38 +404,39 @@ export default {
         const it = cur();
         if (!it) { close(); return; }
         counter.textContent = list.length > 1 ? `${idx + 1} of ${list.length}` : '';
+        counter.hidden = list.length < 2;
         prev.hidden = idx <= 0;
         next.hidden = idx >= list.length - 1;
         overlay.setAttribute('aria-label', it.type === 'drawing' ? 'Drawing' : 'Photo');
         const u = urls.get(it.f);
         if (u) {
-          if (img.dataset.f !== it.f) { const fresh = !img.dataset.f; img.classList.toggle('in', !fresh); img.onload = () => img.classList.add('in'); img.src = u; img.dataset.f = it.f; }
+          if (img.dataset.f !== it.f) { img.classList.add('in'); img.src = u; img.dataset.f = it.f; }
+          if (amb.dataset.f !== it.f) { amb.src = u; amb.dataset.f = it.f; }
           ph.hidden = true; arriving.hidden = true; img.hidden = false;
         } else {
           img.hidden = true; img.removeAttribute('src'); img.dataset.f = '';
-          ph.hidden = !it.thumb; if (it.thumb) ph.src = it.thumb;
+          ph.hidden = !it.thumb; if (it.thumb) { ph.src = it.thumb; amb.src = it.thumb; amb.dataset.f = ''; }
           arriving.hidden = false;
           resolve(it.f);
         }
         caption.textContent = it.caption;
         caption.hidden = !it.caption;
         caption.classList.remove('full');
-        caption.style.maxWidth = '';
-        pol.style.transform = `rotate(${tilt(it.id, 1.4)}deg)`;
-        pol.classList.toggle('no-cap', !it.caption);
         sizePhoto();
+        const both = it.type === 'drawing' && it.auto;
         clear(meta).append(
-          el(`span.ph-dot.${it.person === me ? 'me' : 'them'}`),
-          el('span.pv-who', { text: whoName(it.person) }),
-          el('span.cap', { text: it.type === 'drawing' ? drewWhen(it) : `sent this ${relTime(it.ts)}`, title: new Date(it.ts).toLocaleString() }));
+          both ? el('span.ph-dot.both') : el(`span.ph-dot.${it.person === me ? 'me' : 'them'}`),
+          el('span.pv-who', { text: both ? `You and ${api.partner.name || api.nameOf(api.partner.person)}` : whoName(it.person) }),
+          el('span.pv-when', { text: it.type === 'drawing' ? drewWhen(it) : `sent this ${relTime(it.ts)}`, title: new Date(it.ts).toLocaleString() }));
         fillReactions();
         clear(acts);
         acts.append(el('button.btn.sm.ghost', { type: 'button', onclick: () => share(it) }, icon('share', 'sm'), 'Save'));
-        if (it.type === 'photo') acts.append(el('button.btn.sm.ghost', { type: 'button', onclick: () => { close(); api.nav('draw', `photo:${it.f}`); } }, icon('draw', 'sm'), 'Draw on this'));
+        if (it.type === 'photo') acts.append(el('button.btn.sm.ghost', { type: 'button', onclick: () => { close(true); api.nav('draw', `photo:${it.f}`); } }, icon('draw', 'sm'), 'Draw on this'));
         if (it.person === me) acts.append(el('button.btn.sm.ghost.danger', { type: 'button', onclick: () => del(it) }, icon('trash', 'sm'), 'Delete'));
       }
       function fillReactions() {
         const it = cur();
+        if (!it) return;
         const m = reactions.get(it.id) || {};
         clear(rxSummary);
         for (const p of [me, api.partner.person]) {
@@ -422,43 +455,66 @@ export default {
       }
       async function react(it, r) {
         haptic();
-        const item = await api.items.put('reaction', { target: it.id, r }, { notice: null });
-        addReaction(cleanReaction(item));
-        if (viewer && cur()?.id === it.id) fillReactions();
-      }
-      function step(d) {
-        const n = idx + d;
-        if (n < 0 || n >= list.length) { bounce(d); return; }
-        idx = n;
-        fill();
-      }
-      function bounce(d) {
-        frame.style.transition = 'transform 220ms var(--spring)';
-        frame.style.transform = `translateX(${-d * 18}px)`;
-        setTimeout(() => { frame.style.transform = ''; }, 120);
+        try {
+          const item = await api.items.put('reaction', { target: it.id, r }, { notice: null });
+          addReaction(cleanReaction(item));
+        } catch { toast('Could not save that', { error: true }); }
+        if (viewer === handle && cur()?.id === it.id) fillReactions();
       }
 
-      // swipe
-      let sx = null, sy = 0, dx = 0, pid = null;
+      // ----- motion: every animation is interruptible; a new input finishes the running one -----
+      const settle = () => { for (const a of frame.getAnimations()) a.finish(); };
+      function step(d, fromSwipe = false) {
+        const n = idx + d;
+        if (n < 0 || n >= list.length) { bounce(d); return; }
+        settle();
+        // State changes at once (keys, buttons and swipes all agree); only the picture slides in.
+        const w = stage.clientWidth || innerWidth;
+        const fromX = fromSwipe ? (parseFloat(frame.dataset.dx) || 0) + d * w * 0.5 : d * w * 0.35;
+        idx = n; fill();
+        frame.style.transform = '';
+        frame.dataset.dx = '0';
+        if (!still()) frame.animate([{ transform: `translateX(${fromX}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 280, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      }
+      function bounce(d) {
+        settle();
+        frame.style.transform = '';
+        frame.animate([{ transform: 'none' }, { transform: `translateX(${-d * 18}px)` }, { transform: 'none' }], { duration: 280, easing: 'cubic-bezier(.2,.9,.25,1.05)' });
+      }
+
+      // swipe sideways to move, swipe down to close
+      let sx = null, sy = 0, dx = 0, dy = 0, pid = null, axis = null;
       stage.addEventListener('pointerdown', (e) => {
         if (e.target.closest('button')) return;
-        sx = e.clientX; sy = e.clientY; dx = 0; pid = e.pointerId;
-        frame.style.transition = 'none';
+        settle();
+        sx = e.clientX; sy = e.clientY; dx = 0; dy = 0; pid = e.pointerId; axis = null;
       });
       stage.addEventListener('pointermove', (e) => {
         if (sx == null || e.pointerId !== pid) return;
-        dx = e.clientX - sx;
-        if (Math.abs(e.clientY - sy) > Math.abs(dx) * 1.5 && Math.abs(dx) < 10) return;
-        const edge = (dx > 0 && idx === 0) || (dx < 0 && idx === list.length - 1);
-        frame.style.transform = `translateX(${edge ? dx * 0.3 : dx}px)`;
+        dx = e.clientX - sx; dy = e.clientY - sy;
+        if (!axis && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) axis = Math.abs(dx) >= Math.abs(dy) ? 'x' : 'y';
+        if (axis === 'x') {
+          const edge = (dx > 0 && idx === 0) || (dx < 0 && idx === list.length - 1);
+          const x = edge ? dx * 0.3 : dx;
+          frame.style.transform = `translateX(${x}px)`;
+          frame.dataset.dx = String(x);
+        } else if (axis === 'y' && dy > 0) {
+          frame.style.transform = `translateY(${dy}px) scale(${1 - Math.min(0.2, dy / 1600)})`;
+          overlay.style.setProperty('--pv-fade', String(Math.max(0.3, 1 - dy / 400)));
+        }
       });
       const endSwipe = (e) => {
         if (sx == null || (e && e.pointerId !== pid)) return;
         sx = null;
-        frame.style.transition = 'transform 260ms var(--ease), opacity 200ms';
-        frame.style.transform = '';
-        if (Math.abs(dx) > 60) step(dx < 0 ? 1 : -1);
-        dx = 0;
+        if (axis === 'x' && Math.abs(dx) > 60 && ((dx < 0 && idx < list.length - 1) || (dx > 0 && idx > 0))) { step(dx < 0 ? 1 : -1, true); }
+        else if (axis === 'y' && dy > 110) { close(); }
+        else if (axis) {
+          const from = frame.style.transform;
+          frame.style.transform = '';
+          overlay.style.removeProperty('--pv-fade');
+          if (from && !still()) frame.animate([{ transform: from }, { transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.2,.9,.25,1.05)' });
+        }
+        dx = dy = 0; axis = null;
       };
       stage.addEventListener('pointerup', endSwipe);
       stage.addEventListener('pointercancel', endSwipe);
@@ -471,14 +527,40 @@ export default {
       };
       document.addEventListener('keydown', onKey);
 
-      function close() {
+      // Open: the photo grows out of the tile that was tapped (FLIP), the room darkens around it.
+      function morph(fromRect, reverse) {
+        const to = photo.getBoundingClientRect();
+        if (!fromRect || !to.width || still()) return null;
+        // scale so the photo covers the tile, and clip it to the tile's square while it travels
+        const s = Math.max(fromRect.width / to.width, fromRect.height / to.height);
+        const cx = fromRect.left + fromRect.width / 2 - (to.left + to.width / 2);
+        const cy = fromRect.top + fromRect.height / 2 - (to.top + to.height / 2);
+        const ix = Math.max(0, (to.width - fromRect.width / s) / 2), iy = Math.max(0, (to.height - fromRect.height / s) / 2);
+        const a = { transform: `translate(${cx}px, ${cy}px) scale(${s})`, clipPath: `inset(${iy}px ${ix}px round ${12 / s}px)` };
+        const b = { transform: 'none', clipPath: 'inset(0px 0px round 0px)' };
+        return photo.animate(reverse ? [b, a] : [a, b], { duration: reverse ? 260 : 340, easing: reverse ? 'cubic-bezier(.4,0,.2,1)' : 'cubic-bezier(.2,.9,.25,1)', fill: reverse ? 'forwards' : 'none' });
+      }
+      let closing = false;
+      function close(instant = false, fromPop = false) {
+        if (closing) return;
+        closing = true;
         document.removeEventListener('keydown', onKey);
         window.removeEventListener('resize', onResize);
-        overlay.remove();
-        document.body.classList.remove('pv-open');
         if (viewer === handle) viewer = null;
+        if (!viewer) document.body.classList.remove('has-overlay');
+        // Closed by a button, Escape or swipe: drop the viewer's history entry too (popstate then finds nothing open).
+        if (pushed && !fromPop && !instant && history.state && history.state.pv === id) { try { history.back(); } catch {} }
+        const done = () => { overlay.remove(); if (!viewer) document.body.classList.remove('pv-open'); };
+        if (instant || still()) { done(); return; }
+        settle();
+        const r = onScreen(tileFor(cur()?.id || ''));
+        overlay.classList.add('closing');
+        const m = r && !frame.style.transform ? morph(r, true) : null;
+        overlay.animate([{ opacity: 1 }, { opacity: 0 }], { duration: m ? 260 : 200, easing: 'ease', fill: 'forwards', delay: m ? 60 : 0 }).onfinish = done;
+        if (!m) frame.animate([{ transform: frame.style.transform || 'none' }, { transform: 'translateY(24px) scale(.96)' }], { duration: 200, fill: 'forwards' });
       }
       const handle = {
+        id,
         item: cur,
         refresh: fill,
         reactions: () => fillReactions(),
@@ -495,6 +577,11 @@ export default {
       };
       viewer = handle;
       fill();
+      if (!still()) {
+        const from = onScreen(tileFor(id));
+        for (const n of [shade, top, info]) n.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, easing: 'ease' });
+        if (!morph(from, false)) frame.animate([{ opacity: 0, transform: 'scale(.96)' }, { opacity: 1, transform: 'none' }], { duration: 240, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      }
       closeBtn.focus({ preventScroll: true });
     }
 
@@ -515,23 +602,56 @@ export default {
       a.remove();
     }
 
-    function del(it) {
-      hidden.add(it.id);
+    // Delete: the tile shrinks away and its neighbours slide into place; undo brings it back the same way.
+    function snapTiles() { return new Map([...body.querySelectorAll('.ph-tile[data-id]')].map((t) => [t.dataset.id, t.getBoundingClientRect()])); }
+    function playTiles(before, arrived) {
+      if (still()) return;
+      for (const t of body.querySelectorAll('.ph-tile[data-id]')) {
+        const f = before.get(t.dataset.id), l = t.getBoundingClientRect();
+        if (t.dataset.id === arrived || !f) {
+          if (t.dataset.id === arrived) t.animate([{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'cubic-bezier(.2,.9,.25,1.05)' });
+          continue;
+        }
+        const ddx = f.left - l.left, ddy = f.top - l.top;
+        if (ddx || ddy) t.animate([{ transform: `translate(${ddx}px, ${ddy}px)` }, { transform: 'none' }], { duration: 300, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      }
+    }
+    async function del(it) {
       haptic();
+      hidden.add(it.id);
       if (viewer) viewer.relist();
+      const t = tileFor(it.id);
+      if (t && !still()) await t.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'scale(.6)' }], { duration: 220, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'forwards' }).finished.catch(() => {});
+      if (!alive) return;
+      const before = snapTiles();
       render();
+      playTiles(before);
       withUndo(it.type === 'drawing' ? 'Drawing deleted' : 'Photo deleted',
         () => { api.items.remove(it.id).catch((e) => console.warn('delete failed', e)); },
-        () => { hidden.delete(it.id); if (alive) { render(); viewer?.relist(); } });
+        () => {
+          hidden.delete(it.id);
+          if (!alive) return;
+          const b4 = snapTiles();
+          render();
+          playTiles(b4, it.id);
+          viewer?.relist();
+        });
     }
 
     // ---------- data ----------
     const [photos, drawings, rx] = await Promise.all([api.items.list('photo'), api.items.list('drawing'), api.items.list('reaction')]);
-    const autoSeen = new Set();
-    for (const raw of [...photos, ...drawings].sort((a, b) => a.ts - b.ts)) { const c = clean(raw); if (!c) continue; if (c.auto && c.cid) { if (autoSeen.has(c.cid)) continue; autoSeen.add(c.cid); } items.set(c.id, c); }
+    const seen = new Map(); // dupKey -> id of the copy we show (the first one)
+    const admit = (c) => {
+      const k = dupKey(c);
+      if (k) { const had = seen.get(k); if (had && had !== c.id && items.has(had)) return false; seen.set(k, c.id); }
+      items.set(c.id, c);
+      return true;
+    };
+    for (const raw of [...photos, ...drawings].sort((a, b) => a.ts - b.ts)) { const c = clean(raw); if (c) admit(c); }
     for (const raw of rx) addReaction(cleanReaction(raw));
     // Prime URLs for blobs already stored so the first paint shows real images.
-    await Promise.all([...items.values()].map((it) => api.files.url(it.f).then((u) => { if (u) urls.set(it.f, u); }).catch(() => {})));
+    // Only the first screenful: the rest load as they scroll near.
+    await Promise.all(visible().slice(0, 24).map((it) => api.files.url(it.f).then((u) => { if (u) urls.set(it.f, u); }).catch(() => {})));
 
     let renderQueued = false;
     const queueRender = () => {
@@ -546,8 +666,7 @@ export default {
       }
       const c = clean(item);
       if (!c || items.has(c.id)) return;
-      items.set(c.id, c);
-      queueRender();
+      if (admit(c)) queueRender();
     };
     api.items.on('photo', onItem);
     api.items.on('drawing', onItem);
@@ -560,15 +679,25 @@ export default {
 
     render();
 
+    // Back (gesture or button) while the viewer is open closes it and stays on Photos.
+    const onPop = () => {
+      if (viewer && !(history.state && history.state.pv === viewer.id)) viewer.close(false, true);
+    };
+    window.addEventListener('popstate', onPop);
+
     if (typeof api.sub === 'string' && api.sub.startsWith('view:')) {
       const id = api.sub.slice(5);
+      // A deep link: sit the grid underneath, so back from the viewer lands on Photos rather than leaving.
+      try { history.replaceState(null, '', '#photos'); api.sub = undefined; } catch {}
       if (items.has(id)) openViewer(id);
     }
 
     return {
       unmount() {
         alive = false;
-        viewer?.close();
+        window.removeEventListener('popstate', onPop);
+        io?.disconnect();
+        viewer?.close(true);
       },
     };
   },
