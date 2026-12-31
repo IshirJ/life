@@ -166,3 +166,10 @@
 @media (max-width: 360px) { .us-name { font-size: 72px; } .heart-btn, .heart-prog { width: 120px; height: 120px; } .heart-blob, .heart-ring { width: 100px; height: 100px; } .us-heart, .us-jar { gap: 16px; } .jar { margin: 0 8px; } }
 @media (prefers-reduced-motion: reduce) { .heart-btn svg.i.lg, .hero-glow, .us-state .dot.on { animation: none; } .heart-btn.pulse .heart-blob { animation: none; } }
 .hero-where:empty { display: none; }
+
+/* never need a code again */
+.us-signin { display: flex; flex-direction: column; gap: 8px; margin: 16px 0 8px; padding: 16px; border-radius: 18px; background: var(--raised); border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line)); }
+.us-signin[hidden] { display: none; }
+.signin-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.signin-t { font: 650 17px/1.3 var(--sans); margin-bottom: 4px; }
+.signin-row .btn { flex: none; }

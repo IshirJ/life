@@ -595,7 +595,7 @@ async function applyItem(item, local) {
     const k = item.body?.k;
     if (typeof k !== 'string' || !k || k.length > 120 || item.id !== `f:${k}`) return;
     // Per-person values can only be written by that person's devices.
-    const own = /^(profile|mood|note|geo)\.([AB])$/.exec(k);
+    const own = /^(profile|mood|note|geo|keep)\.([AB])$/.exec(k);
     if (own && own[2] !== item.person) return;
     if (prev && (prev.ts > item.ts || (prev.ts === item.ts && prev.dev >= item.dev))) return;
     await store.putItem(item);

@@ -349,12 +349,21 @@ async function enableKeep() {
   try {
     await keep.enable(sync.me() === 'A' ? 'Guppy' : 'Muffy');
     toast('Face ID sign-in is on. Re-adding the app keeps you signed in.', { ms: 5000 });
+    publishKeep().catch(() => {});
     haptic(); sfx.done();
     return true;
   } catch (e) {
     if (e?.name !== 'NotAllowedError' && e?.name !== 'AbortError') toast(e.message || 'Could not turn it on', { error: true, ms: 6000 });
     return false;
   }
+}
+/** Share whether this phone can come back without a code, so the other phone can see it (keep.A / keep.B). */
+async function publishKeep() {
+  if (!sync.isPaired?.()) return;
+  const v = { on: await keep.enabled(), sup: await keep.supported() };
+  const k = `keep.${sync.me()}`;
+  const cur = await sync.field(k);
+  if (!cur || cur.on !== v.on || cur.sup !== v.sup) await sync.setField(k, v);
 }
 /** Once paired, ask (at most once a day) until it's on. */
 async function offerKeep() {
@@ -394,6 +403,7 @@ async function shell() {
   intro();
   await p;
   setTimeout(() => offerKeep().catch(() => {}), 2500);
+  setTimeout(() => publishKeep().catch(() => {}), 4000);
   syncZone().catch(() => {});
 }
 
@@ -549,6 +559,7 @@ async function go(id, sub, dir, from) {
   api.openSettings = openSettings;
   api.sub = sub;
   api.sfx = sfx;
+  api.signin = { enable: async () => { const ok = await enableKeep(); return ok; }, supported: () => keep.supported(), enabled: () => keep.enabled() };
   await api._loadProfiles();
   if (gen !== goGen) { api._destroy(); return; }
   try {

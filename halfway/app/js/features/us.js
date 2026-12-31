@@ -127,6 +127,29 @@ export default {
           : el('button.btn.primary.block', { onclick: async () => { try { await api.pairing.create(); paintInvite(); } catch (e) { toast(e.message, { error: true }); } } }, 'New code'));
     }
 
+    // ---------- never need a code again: Face ID sign-in on both phones ----------
+    const signin = el('section.us-signin', { hidden: true });
+    page.appendChild(signin);
+    async function paintSignin() {
+      if (!paired() || !api.signin) { signin.hidden = true; return; }
+      const mine = await api.fields.get(`keep.${M().person}`);
+      const theirs = await api.fields.get(`keep.${P().person}`);
+      const meOn = await api.signin.enabled(), meSup = await api.signin.supported();
+      const themOn = theirs?.on === true;
+      if (meOn && themOn) { signin.hidden = true; return; }
+      signin.hidden = false;
+      const rows = [];
+      if (!meOn) rows.push(meSup
+        ? el('div.signin-row', {}, el('div', {}, el('div.signin-t', { text: 'Turn on Face ID sign-in' }), el('div.meta', { text: 'If this app is ever deleted or re-added, you come straight back with everything. No code.' })),
+            el('button.btn.primary.sm', { onclick: async (e) => { e.currentTarget.disabled = true; await api.signin.enable(); paintSignin(); } }, 'Turn on'))
+        : el('div.meta', { text: 'Face ID sign-in needs iOS 18 or newer on this phone. Until then, keep a backup (Settings) and don\'t delete the app.' }));
+      if (meOn && !themOn) rows.push(el('div.meta', { text: theirs?.sup === false ? `${P().name}'s phone needs iOS 18 for Face ID sign-in.` : `${P().name} hasn't turned on Face ID sign-in yet. Once both are on, you'll never need a code again.` }));
+      else if (!themOn) rows.push(el('div.meta', { text: `${P().name} needs to turn it on too.` }));
+      refill(signin, ...rows);
+      void mine;
+    }
+    api.fields.on('keep.*', () => later(paintSignin));
+
     // ---------- heartbeat: hold to send ----------
     const R = 64, CIRC = 2 * Math.PI * R;
     const ring = svg('svg', { viewBox: '0 0 140 140', class: 'heart-prog', 'aria-hidden': 'true' });
@@ -509,7 +532,7 @@ export default {
     }); };
     window.addEventListener('scroll', onScroll, { passive: true });
     api.onCleanup(() => { window.removeEventListener('scroll', onScroll); cancelAnimationFrame(sraf); });
-    const ALL = [paintHero, paintInvite, paintBg, paintLastTap, paintJarQ, paintMood, paintNote, paintReason, paintPlans, paintRitual, paintCount, paintTimes, paintFact, paintOtd];
+    const ALL = [paintHero, paintInvite, paintSignin, paintBg, paintLastTap, paintJarQ, paintMood, paintNote, paintReason, paintPlans, paintRitual, paintCount, paintTimes, paintFact, paintOtd];
     api.pairing.on(() => later(...ALL));
     api.presence.on(() => later(paintHero));
     api.fields.on('mood.*', () => later(paintMood));
